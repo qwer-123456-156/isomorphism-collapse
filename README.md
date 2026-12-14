@@ -1,0 +1,194 @@
+# Public AI Interoperability Lab
+
+### When does similarity reduce verification cost? A synthetic + real-data stress test
+
+**Status**: research prototype `v0.3.1` · not a production system · not a proof of P=NP  
+**Language**: Python 3.10+ · NumPy · Matplotlib · optional PyTorch / sentence-transformers  
+**Reports**: [synthetic](REPORT.md) · [contaminated](REPORT_NOISE.md) · [dynamic/percolation](REPORT_V3.md) · [real-data validation](REPORT_REAL.md) · [education pilot simulation](REPORT_EDU_SIM.md)
+
+---
+
+## One-sentence finding
+
+On 2,000 AG News texts embedded with `all-MiniLM-L6-v2`, only **0.0207%** of pairs exceed cosine **0.85**; a calibrated threshold of **0.685** reaches **85.4%** precision but only **0.28%** coverage; the real high-similarity graph is fragmented (GCC **2.5%**) and needs **~73%** translator nodes for 80% consensus.
+
+> **Similarity is not schema equivalence. High precision often means very low coverage. Thresholds must be calibrated, not borrowed.**
+
+---
+
+## Why this matters
+
+AI systems increasingly mediate access to knowledge, public services, and collective decisions. If semantic reuse only works on a narrow, high-confidence slice, we need to measure:
+
+- **who is covered** by the reuse;
+- **who is misclassified** by high similarity;
+- **who maintains** the index when beliefs drift;
+- **who can appeal** when a cheap wrong answer is accepted.
+
+This repository is a testbed for those questions. It is deliberately small, reproducible, and explicit about its limits.
+
+---
+
+## Results at a glance
+
+| Metric | Synthetic baseline | Real AG News + MiniLM |
+|---|---:|---:|
+| Mean cosine similarity | 0.4296 | **0.0555** |
+| Median cosine similarity | 0.2424 | **0.0424** |
+| 99th percentile | 0.9716 | **0.3675** |
+| $P(s\geq0.85)$ | **35.40%** | **0.0207%** |
+| Calibrated threshold | 0.85 (model-derived) | **0.685** |
+| Precision at threshold | — | **85.37%** |
+| Coverage at threshold | — | **0.2815%** |
+| Conditional false accept | — | **14.63%** |
+| Base GCC | 8.70% | **2.50%** |
+| Consensus threshold $q_c$ | 4.16% | **73.0%** |
+
+> Synthetic similarity statistics are from the V1 pair sample; synthetic GCC/$q_c$ are from the V3 1,000-agent network. Real statistics are from AG News + MiniLM. They are not a controlled head-to-head benchmark; see the reports for exact definitions.
+
+See [REPORT_REAL.md](REPORT_REAL.md) for definitions and caveats.
+
+---
+
+## What this is not
+
+- **Not a proof of P=NP**, nor a claim that “P=NP under isomorphism” has been demonstrated.
+- **Not a social theory** or a prediction about real groups/classes.
+- **Not a production benchmark**: time is normalized operation steps, not wall-clock.
+- **Not a claim that 0.85 is universal**; the real-data section shows the opposite.
+- **Not a claim that “translator nodes” are people to manipulate**; it is a network abstraction.
+- **Not legal/ethical advice** for deploying AI in schools, militaries, or public services.
+
+---
+
+## Repository map
+
+```text
+isomorphism_collapse.py             # synthetic V1: verification-cost simulation
+isomorphism_collapse_noisy.py       # V2: jitter, pseudo-isomorphism, heavy tails
+isomorphism_collapse_v3.py          # V3: random walk, index decay, cross-dim, percolation
+v3_real_validation.py               # real-data validation: AG News + MiniLM
+REPORT*.md                          # full technical reports
+PROJECT_CHARTER.md                  # values, evidence standard, red lines, 90-day plan
+docs/                               # methods, limitations, literature, roadmap, FAQ
+data/                               # derived metrics and small data samples
+figures/                            # publication-quality figures
+requirements.txt                    # core synthetic dependencies
+requirements-real.txt               # real embedding dependencies
+```
+
+---
+
+## Quick start
+
+### Synthetic V1–V3
+
+```bash
+cd isomorphism_collapse
+pip install -r requirements.txt
+
+python isomorphism_collapse.py --outdir .
+python isomorphism_collapse_noisy.py --outdir .
+python isomorphism_collapse_v3.py --outdir .
+```
+
+### Real-data validation
+
+```bash
+pip install -r requirements-real.txt
+python v3_real_validation.py
+```
+
+The first real-data run downloads AG News and `all-MiniLM-L6-v2` via Hugging Face. If direct access is unavailable:
+
+```bash
+# Windows PowerShell
+$env:HF_ENDPOINT="https://hf-mirror.com"
+python v3_real_validation.py
+```
+
+The script caches embeddings under `data/real/` and writes:
+
+- `data/real/real_results.json`
+- `figures/fig_real_vs_synthetic.png`
+- `figures/fig_real_percolation.png`
+
+---
+
+## Data and model
+
+- **Synthetic**: generated in-code; deterministic seeds; no personal data.
+- **Real**: AG News (2,000 texts, 4 topics), encoded with `sentence-transformers/all-MiniLM-L6-v2` (384-d, L2-normalized).
+- **Labels**: AG News topic labels are a **coarse proxy** for “same schema”, not a true task-equivalence label.
+- **No personal data, no scraped private content, no military data.**
+
+See [data/README.md](data/README.md) for files and licensing notes.
+
+---
+
+## Reproducibility
+
+- Every experiment is seeded.
+- `data/real/real_results.json` records the exact metrics.
+- All figures are generated from scripts in this repository.
+- Negative results are reported, not hidden.
+- If a result cannot be reproduced, open an issue with the command, seed, and environment.
+
+---
+
+## Contributing
+
+We especially welcome:
+
+1. **Another public dataset** with real task labels (not topic proxies).
+2. **A second embedding model** (BGE, E5, Chinese models) and threshold-transfer curves.
+3. **A real collaboration/teacher/co-authorship network** for percolation.
+4. **A real semantic-cache pilot** measuring tokens/GPU-hours, not synthetic steps.
+5. **An energy measurement** with CodeCarbon or a power meter.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for acceptance criteria and five “good first issues”.
+
+---
+
+## Docs
+
+- [Methods](docs/METHODS.md)
+- [One-page brief (中文)](docs/ONE_PAGER.md) · [English](docs/ONE_PAGER_EN.md)
+- [Limitations](docs/LIMITATIONS.md)
+- [Literature map](docs/LITERATURE.md) · [Annotated notes](docs/LITERATURE_NOTES.md)
+- [Roadmap](docs/ROADMAP.md)
+- [Pre-enlistment handoff](docs/HANDOFF.md)
+- [Outreach protocol](docs/OUTREACH.md) · [Email drafts](docs/OUTREACH_EMAILS.md)
+- [Pilot options](docs/PILOT_OPTIONS.md) · [Two-week pilot template](docs/PILOT_TEMPLATE.md)
+- [AI + peer-led general education pilot](docs/EDU_PILOT_PROPOSAL.md)
+- [Education pilot mechanism simulation](REPORT_EDU_SIM.md)
+- [FAQ](docs/FAQ.md)
+- [Launch post templates](docs/LAUNCH_POST.md)
+- [Release notes](RELEASE_NOTES.md)
+- [Project charter](PROJECT_CHARTER.md)
+
+---
+
+## Citation
+
+If you use this code or the negative result, cite the repository and the relevant report. A `CITATION.cff` is provided; update the author/URL fields before publishing.
+
+---
+
+## License
+
+- Code: **MIT** (see [LICENSE](LICENSE)).
+- Documentation and reports: **CC BY 4.0** (see [LICENSE-DOCS](LICENSE-DOCS)).
+
+---
+
+## Contact
+
+Open a GitHub issue with:
+
+- the command you ran,
+- the seed,
+- the environment (`python --version`, package versions),
+- what you expected vs. what happened.
+
+> **The goal is not to defend a thesis. The goal is to make the claim falsifiable, the failure modes visible, and the tool useful to someone else.**

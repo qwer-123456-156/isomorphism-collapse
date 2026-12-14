@@ -1,0 +1,24 @@
+{
+  "dataset": "ag_news",
+  "n": 2000,
+  "dim": 384,
+  "labels": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ],
+  "label_counts": {
+    "World": 477,
+    "Sports": 338,
+    "Business": 408,
+    "Sci/Tech": 777
+  },
+  "mean_similarity": 0.055536940693855286,
+  "median_similarity": 0.04240108281373978,
+  "q90": 0.17857182025909424,
+  "q95": 0.23225365579128265,
+  "q99": 0.3674854338169098,
+  "q999": 0.6921086311340332,
+  "max": 1.000000238418579
+}

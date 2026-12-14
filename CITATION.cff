@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this repository, cite the software and the relevant technical report."
+title: "Public AI Interoperability Lab: Isomorphism-Collapse Stress Tests"
+abstract: >-
+  A synthetic and real-data testbed for asking when representation similarity
+  reduces verification cost, when it produces false acceptance, how LSH indexes
+  decay under belief drift, and how cross-schema translation affects network
+  consensus. The repository reports a negative real-data result: the synthetic
+  0.85 cosine threshold does not transfer to AG News + MiniLM embeddings.
+authors:
+  - family-names: "Contributors"
+    given-names: "Public AI Interoperability Lab"
+version: "0.3.1"
+date-released: "2026-12-14"
+license: "MIT"
+repository-code: "https://github.com/<your-org>/<your-repo>"
+url: "https://github.com/<your-org>/<your-repo>"
+keywords:
+  - representation alignment
+  - semantic interoperability
+  - locality-sensitive hashing
+  - percolation
+  - public AI
+  - verification cost
+preferred-citation:
+  type: software
+  title: "Public AI Interoperability Lab: Isomorphism-Collapse Stress Tests"
+  authors:
+    - family-names: "Contributors"
+      given-names: "Public AI Interoperability Lab"
+  year: 2026
+  version: "0.3.1"
+  license: "MIT"
