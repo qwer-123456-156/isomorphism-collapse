@@ -157,7 +157,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for acceptance criteria and five “good 
 - [Limitations](docs/LIMITATIONS.md)
 - [Literature map](docs/LITERATURE.md) · [Annotated notes](docs/LITERATURE_NOTES.md)
 - [Roadmap](docs/ROADMAP.md)
-- [Pre-enlistment handoff](docs/HANDOFF.md)
+- [Maintenance handoff](docs/HANDOFF.md)
 - [Outreach protocol](docs/OUTREACH.md) · [Email drafts](docs/OUTREACH_EMAILS.md)
 - [Pilot options](docs/PILOT_OPTIONS.md) · [Two-week pilot template](docs/PILOT_TEMPLATE.md)
 - [AI + peer-led general education pilot](docs/EDU_PILOT_PROPOSAL.md)

@@ -1,7 +1,7 @@
 # Release notes — v0.3.1 public
 
 **Date:** 2026-12-14  
-**Status:** research prototype; frozen for the author's military service.
+**Status:** research prototype; currently paused.
 
 ## What is included
 
@@ -46,7 +46,7 @@ Start with:
 
 ## Citation
 
-Update `CITATION.cff` with the author's name and repository URL before publishing.
+`CITATION.cff` includes the repository URL; update the author fields if needed.
 
 ## License
 
