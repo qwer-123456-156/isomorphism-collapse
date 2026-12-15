@@ -3,6 +3,8 @@
 **Date:** 2026-12-14  
 **Status:** research prototype; currently paused.
 
+> **License history:** v0.3.1 was released under MIT. The current main branch is AGPL-3.0-or-later for code; prior MIT permissions remain valid. See `EVIDENCE_LEDGER.md`.
+
 ## What is included
 
 - Synthetic V1–V3 code and reports.
@@ -46,8 +48,8 @@ Start with:
 
 ## Citation
 
-`CITATION.cff` includes the repository URL; update the author fields if needed.
+`CITATION.cff` includes the repository URL and author/date placeholders; update them if needed.
 
 ## License
 
-Code: MIT. Documentation/reports: CC BY 4.0.
+Code: AGPL-3.0-or-later. Documentation/reports: CC BY 4.0.

@@ -1,6 +1,6 @@
 # V3 动态跨维渗流仿真报告
 
-**分类标签**：INTERNAL / SIMULATION ONLY  
+**分类标签**：SIMULATION ONLY  
 **说明**：本报告是合成数据上的工程仿真，不含真实机密、真实群体数据或真实政治判断。A/B 仅作为 96 维与 128 维两个合成种群的标签。  
 **代码**：[`isomorphism_collapse_v3.py`](isomorphism_collapse_v3.py)  
 **真实数据验证**：[`REPORT_REAL.md`](REPORT_REAL.md) · [`v3_real_validation.py`](v3_real_validation.py)  
@@ -36,9 +36,11 @@ V3 在 V2 的“5% 抖动 + 5% 伪同构 + 重尾”基础上，叠加了四项�
 | 污染朴素系统能耗 / 碳排 | **104.57 MJ / 16.877 kgCO₂** |
 | 鲁棒系统能耗 / 碳排 | **17.04 MJ / 2.750 kgCO₂** |
 
+> **Scope of the q_c result:** the 4.16% critical density is a synthetic result for the 1,000-node network with KMeans 20 clusters and 100% bridge success. The real-data validation in `REPORT_REAL.md` gives q_c≈73% under the AG News topic proxy; the two are not interchangeable.
+
 一句话结论：
 
-> **V3 里最稀缺的资源不是算力，而是“翻译节点”。** 没有翻译节点，网络只是 20 个互不相通的家族碎片（GCC 8.7%）；只需要约 **4.2%** 的智能体承担跨 Schema 翻译，全局高同构共识才在 80% 覆盖阈值上出现。翻译质量越差，临界密度越高：验证成功率 50% 时需要 **7.9%**，100% 时只需 **3.6%**。
+> **在本次合成设定下，最稀缺的资源不是算力，而是“翻译节点”。** 没有翻译节点，网络只是 20 个互不相通的家族碎片（GCC 8.7%）；在 1,000 节点、KMeans 20 簇、100% 桥接成功率的条件下，约 **4.2%** 的智能体承担跨 Schema 翻译时，全局高同构共识才在 80% 覆盖阈值上出现；该数值不可外推。真实数据验证（阈值 0.685、AG News 主题代理）给出的 q_c 约为 **73%**，说明真实 embedding 网络更稀疏。翻译质量越差，合成网络中的临界密度越高：验证成功率 50% 时需要 **7.9%**，100% 时只需 **3.6%**。
 
 ---
 
@@ -184,6 +186,8 @@ $$
 | q=5% 时 GCC | 88.7% |
 | q=10% 时 GCC | 100% |
 
+> These numbers are for the synthetic 1,000-node network. They are not a universal constant and should not be transferred to real embedding or collaboration networks without recalibration; see `REPORT_REAL.md`.
+
 翻译质量—临界密度关系：
 
 | 翻译验证成功率 | $q_c$ |
@@ -267,7 +271,7 @@ $$
 
 ### 7.3 渗流：投资“翻译节点”，而不是“全体同质化”
 
-- 全局共识的临界密度 $q_c\approx4.16\%$；如果翻译成功率只有 50%，$q_c$ 升到 **7.91%**。
+- 全局共识的临界密度 $q_c\approx4.16\%$（仅限本合成网络与 KMeans/桥接设定；真实数据验证中约为 **73%**）；如果翻译成功率只有 50%，合成网络中的 $q_c$ 升到 **7.91%**。
 - 建议把 5%–8% 的节点培养成**双语/跨 Schema 翻译节点**，并给它们更高的验证预算；
 - 监控 GCC、q、翻译成功率；当 q 接近 $q_c$ 时，系统对翻译节点故障极度敏感，需要冗余。
 

@@ -2,6 +2,12 @@
 
 ### When does similarity reduce verification cost? A synthetic + real-data stress test
 
+**Project:** Isomorphism-Collapse (同构约束下的计算复杂度坍缩仿真)  
+**Author:** [AUTHOR]  
+**First completed:** [FIRST_COMPLETION_DATE]  
+**Current version:** v0.3.1 (real-validation milestone; proposed tag `v3-real-validation`)  
+**Public release:** 2026-12-14
+
 **Status**: research prototype `v0.3.1` · not a production system · not a proof of P=NP  
 **Language**: Python 3.10+ · NumPy · Matplotlib · optional PyTorch / sentence-transformers  
 **Reports**: [synthetic](REPORT.md) · [contaminated](REPORT_NOISE.md) · [dynamic/percolation](REPORT_V3.md) · [real-data validation](REPORT_REAL.md) · [education pilot simulation](REPORT_EDU_SIM.md)
@@ -13,6 +19,14 @@
 On 2,000 AG News texts embedded with `all-MiniLM-L6-v2`, only **0.0207%** of pairs exceed cosine **0.85**; a calibrated threshold of **0.685** reaches **85.4%** precision but only **0.28%** coverage; the real high-similarity graph is fragmented (GCC **2.5%**) and needs **~73%** translator nodes for 80% consensus.
 
 > **Similarity is not schema equivalence. High precision often means very low coverage. Thresholds must be calibrated, not borrowed.**
+
+---
+
+## Project positioning
+
+> 真实语义嵌入环境下，同构约束的在线验证成本校准、动态索引鲁棒性与跨维/网络渗流预实验仿真。
+
+This is a **preliminary simulation study**. It is not a production system, not a proof of P=NP, and not a direct prediction about real social or military systems.
 
 ---
 
@@ -50,6 +64,14 @@ See [REPORT_REAL.md](REPORT_REAL.md) for definitions and caveats.
 
 ---
 
+### Additional real-data findings
+
+- **Dynamic random walk (5% relative noise)**: t=10 index invalidation **12.64%**; average cosine remains **0.9877**.
+- **Cross-dimensional linear translation**: at threshold **0.685**, coverage **0.0079%**, conditional conflict **4.35%**; at **0.45**, coverage **0.153%**, conditional conflict **19.92%**.
+- **Real percolation**: 0.685 threshold gives **2,107** edges, mean degree **2.11**, and base GCC **2.50%**; 80% consensus requires **q_c ≈ 73.0%** (about **1,460 / 2,000** translator nodes).
+
+---
+
 ## What this is not
 
 - **Not a proof of P=NP**, nor a claim that “P=NP under isomorphism” has been demonstrated.
@@ -58,6 +80,20 @@ See [REPORT_REAL.md](REPORT_REAL.md) for definitions and caveats.
 - **Not a claim that 0.85 is universal**; the real-data section shows the opposite.
 - **Not a claim that “translator nodes” are people to manipulate**; it is a network abstraction.
 - **Not legal/ethical advice** for deploying AI in schools, militaries, or public services.
+- **Not a direct prediction for social or military systems**; no deployment or operational advice is provided.
+- **Not a software copyright certificate or registration claim**; see [PATENT_COPYRIGHT_NOTICE.md](PATENT_COPYRIGHT_NOTICE.md).
+
+---
+
+## Limitations
+
+- AG News’ four topic labels are a **coarse proxy** for “same schema”; they are not task-equivalence labels.
+- The 96-d / 128-d cross-dimensional setup is a **PCA simulation**, not two real embedding models.
+- The percolation setup uses **KMeans 20 clusters + synthetic translator edges**, not a real collaboration network.
+- This is not a causal experiment and has no production deployment.
+- The 0.85 threshold, 4.16% synthetic q_c, and 73.0% real-data q_c are **conditional on the data and parameters**; do not reuse them as universal constants.
+- Raw AG News text is not redistributed; check the dataset license before redistributing it.
+- The project is not a proof of P=NP, not a social theory, and not a direct prediction for real groups or military systems.
 
 ---
 
@@ -71,6 +107,12 @@ v3_real_validation.py               # real-data validation: AG News + MiniLM
 REPORT*.md                          # full technical reports
 PROJECT_CHARTER.md                  # values, evidence standard, red lines, 90-day plan
 docs/                               # methods, limitations, literature, roadmap, FAQ
+scripts/make_manifest.py            # SHA-256 manifest generator
+EVIDENCE_LEDGER.md                  # dates, tags, hashes, publication records
+PATENT_COPYRIGHT_NOTICE.md          # copyright and patent risk notice
+ETHICAL_USE.md                      # non-binding ethical expectations
+HARNESS_REMEDIATION.md              # compliance remediation report
+LICENSE / LICENSE-DOCS              # AGPL-3.0-or-later (code) / CC BY 4.0 (docs)
 data/                               # derived metrics and small data samples
 figures/                            # publication-quality figures
 requirements.txt                    # core synthetic dependencies
@@ -133,6 +175,7 @@ See [data/README.md](data/README.md) for files and licensing notes.
 - All figures are generated from scripts in this repository.
 - Negative results are reported, not hidden.
 - If a result cannot be reproduced, open an issue with the command, seed, and environment.
+- Generate a source/report/figure hash manifest with `python scripts/make_manifest.py` (writes `manifest.json`).
 
 ---
 
@@ -153,6 +196,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for acceptance criteria and five “good 
 ## Docs
 
 - [Methods](docs/METHODS.md)
+- [Evidence ledger](EVIDENCE_LEDGER.md)
+- [Patent/copyright notice](PATENT_COPYRIGHT_NOTICE.md)
+- [Ethical use expectations](ETHICAL_USE.md)
 - [One-page brief (中文)](docs/ONE_PAGER.md) · [English](docs/ONE_PAGER_EN.md)
 - [Limitations](docs/LIMITATIONS.md)
 - [Literature map](docs/LITERATURE.md) · [Annotated notes](docs/LITERATURE_NOTES.md)
@@ -171,14 +217,21 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for acceptance criteria and five “good 
 
 ## Citation
 
-If you use this code or the negative result, cite the repository and the relevant report. A `CITATION.cff` is provided; update the author/URL fields before publishing.
+If you use this code or the negative result, cite the repository and the relevant report. A `CITATION.cff` is provided; replace the `[AUTHOR]` and date placeholders before publishing.
 
 ---
 
-## License
+## License and use
 
-- Code: **MIT** (see [LICENSE](LICENSE)).
+Copyright (C) 2026 [AUTHOR]. Attribution must be preserved.
+
+- Code: **AGPL-3.0-or-later** (see [LICENSE](LICENSE)).
 - Documentation and reports: **CC BY 4.0** (see [LICENSE-DOCS](LICENSE-DOCS)).
+- [ETHICAL_USE.md](ETHICAL_USE.md) records the author’s ethical expectations; these are **not additional license conditions**.
+
+> **License history:** the public `v0.3.1` release was published under MIT. The current main branch is AGPL-3.0-or-later for code from the compliance revision onward; prior MIT permissions remain valid and cannot be revoked retroactively. See [EVIDENCE_LEDGER.md](EVIDENCE_LEDGER.md).
+
+No software copyright registration number is claimed; see [PATENT_COPYRIGHT_NOTICE.md](PATENT_COPYRIGHT_NOTICE.md).
 
 ---
 

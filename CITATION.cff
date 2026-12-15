@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this repository, cite the software and the relevant technical report."
+message: "If you use this repository, cite the software and the relevant technical report. License history: v0.3.1 was released under MIT; current main is AGPL-3.0-or-later."
 title: "Public AI Interoperability Lab: Isomorphism-Collapse Stress Tests"
 abstract: >-
   A synthetic and real-data testbed for asking when representation similarity
@@ -8,11 +8,10 @@ abstract: >-
   consensus. The repository reports a negative real-data result: the synthetic
   0.85 cosine threshold does not transfer to AG News + MiniLM embeddings.
 authors:
-  - family-names: "Contributors"
-    given-names: "Public AI Interoperability Lab"
+  - name: "[AUTHOR]"
 version: "0.3.1"
 date-released: "2026-12-14"
-license: "MIT"
+license: "AGPL-3.0-or-later"
 repository-code: "https://github.com/qwer-123456-156/isomorphism-collapse"
 url: "https://github.com/qwer-123456-156/isomorphism-collapse"
 keywords:
@@ -26,8 +25,7 @@ preferred-citation:
   type: software
   title: "Public AI Interoperability Lab: Isomorphism-Collapse Stress Tests"
   authors:
-    - family-names: "Contributors"
-      given-names: "Public AI Interoperability Lab"
+    - name: "[AUTHOR]"
   year: 2026
   version: "0.3.1"
-  license: "MIT"
+  license: "AGPL-3.0-or-later"

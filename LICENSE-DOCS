@@ -1,3 +1,5 @@
+Copyright (C) 2026 [AUTHOR]
+
 Documentation and reports in this repository are licensed under the
 Creative Commons Attribution 4.0 International License (CC BY 4.0).
 
@@ -9,5 +11,5 @@ License summary: https://creativecommons.org/licenses/by/4.0/
 Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 
 Suggested attribution:
-"Public AI Interoperability Lab contributors, Isomorphism-Collapse V3
+"[AUTHOR], Isomorphism-Collapse (同构约束下的计算复杂度坍缩仿真)
 technical reports, 2026, CC BY 4.0."
