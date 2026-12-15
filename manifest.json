@@ -1,7 +1,7 @@
 {
   "project": "Isomorphism-Collapse",
   "algorithm": "sha256",
-  "generated_utc": "2026-12-15T06:00:22+00:00",
+  "generated_utc": "2026-12-15T06:43:53+00:00",
   "root": ".",
   "file_count": 89,
   "files": [
@@ -12,8 +12,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1275,
-      "sha256": "3716c68227139eb4d731b1115ab33e1f2bf6f2858731ffc66f15602bca6f0d53"
+      "bytes": 1308,
+      "sha256": "8577d2cce16a088ac908d4af460a25a00dd2ce8851748b47a0a6b5c503ad5c8f"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -22,33 +22,33 @@
     },
     {
       "path": "ETHICAL_USE.md",
-      "bytes": 1170,
-      "sha256": "d5989c2a29596d01b2a53ffb79a4eab0b28d5918cf570afcc477aea3a54d94fb"
+      "bytes": 1195,
+      "sha256": "83791f4e36e277cb898acfcdfd254132ef7937f17ced265fbf1fd991d28dfd66"
     },
     {
       "path": "EVIDENCE_LEDGER.md",
-      "bytes": 4475,
-      "sha256": "bccdc4ab2fa7011d66ce096fe643cb7f39cda8ab8c88a515d2fa00f5b1fd919f"
+      "bytes": 4657,
+      "sha256": "f3c64b559ebfd9a757eb0383e898aaef18e98047c397a06b0ea4de70e1908def"
     },
     {
       "path": "HARNESS_REMEDIATION.md",
-      "bytes": 7401,
-      "sha256": "d789736f6e035278a75a349021ba6b5b005701e1e942475b5306177ee6de96c4"
+      "bytes": 7534,
+      "sha256": "de252dc56d4f34469b249604f4b125b563fc8dfcb412587c6cbc2b5b45c2758f"
     },
     {
       "path": "LICENSE",
-      "bytes": 35259,
-      "sha256": "8d120ab9c7bb72cbb33e8eee0857a8fead8bcef6a582d5d66572de7c4f1b6f65"
+      "bytes": 35939,
+      "sha256": "72883c59a32846843d1f4bde85d218f4471dcf324f8fe6a4570a5213a45e03c7"
     },
     {
       "path": "LICENSE-DOCS",
-      "bytes": 607,
-      "sha256": "1cb6a198f405e07ef61cd257b8c3d845598b6790f904dbbbc992c7d80d5981f1"
+      "bytes": 624,
+      "sha256": "ec3c1e2580bedc98a3b5c25dcba6dfb52a0be3655c57f4fa2a49e554dc8d8786"
     },
     {
       "path": "PATENT_COPYRIGHT_NOTICE.md",
-      "bytes": 4347,
-      "sha256": "e7888fc72a8a2ebdbe17071d26671c2d11ee40ec4612479726a00310e7d78777"
+      "bytes": 4442,
+      "sha256": "91df4f7c732979f6f460a669020471b210f879e45d9ed2420ac7b8fe73db0ee4"
     },
     {
       "path": "PROJECT_CHARTER.md",
@@ -57,8 +57,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10834,
-      "sha256": "bc0d8f1f7f982a3ddaf8f58fd7153634b5b8d6fea012df43e7b3ff8f58a1ca20"
+      "bytes": 11114,
+      "sha256": "8ead754ce26cd42a5baa93b5e373f791e42bd2ccd0483a33a98a2fc16ac13fd4"
     },
     {
       "path": "RELEASE_NOTES.md",

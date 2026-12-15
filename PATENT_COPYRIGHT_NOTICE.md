@@ -2,7 +2,7 @@
 
 **Status date:** 2026-12-15  
 **Scope:** Isomorphism-Collapse (同构约束下的计算复杂度坍缩仿真)  
-**Copyright holder:** [AUTHOR]
+**Copyright holder:** 谢佳峻
 
 This file is an engineering/compliance notice, not legal advice. For filing,
 licensing, or enforcement decisions, consult a qualified lawyer or registered

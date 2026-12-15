@@ -10,9 +10,9 @@ except where explicitly stated.
 | Field | Value |
 |---|---|
 | Project | Isomorphism-Collapse (同构约束下的计算复杂度坍缩仿真) |
-| Author / copyright holder | [AUTHOR] |
-| Project start | [PROJECT_START_DATE] |
-| First completed | [FIRST_COMPLETION_DATE] |
+| Author / copyright holder | 谢佳峻 |
+| Project start | 2026-12-11 |
+| First completed | 2026-12-14 |
 | Current public release | v0.3.1, released 2026-12-14 |
 | Current revision | v0.3.1 plus compliance/documentation remediation |
 | Code license | AGPL-3.0-or-later |
@@ -79,11 +79,11 @@ regenerated after any file changes, regenerate `manifest.json.sha256` too.
 | Record | Location |
 |---|---|
 | Local source/report backup | `archive/` (excluded from the public manifest) |
-| Historical conversation / generation records | [LOCAL_HISTORY_PATH], kept private |
-| Public repository | [GITHUB_REPO_URL] |
-| Public release | [GITHUB_RELEASE_URL] |
+| Historical conversation / generation records | private local archive, kept private |
+| Public repository | https://github.com/qwer-123456-156/isomorphism-collapse |
+| Public release | https://github.com/qwer-123456-156/isomorphism-collapse/releases/tag/v0.3.1 |
 | Public release date | 2026-12-14 |
-| Other publication platforms | [PUBLICATION_PLATFORM_AND_DATE] |
+| Other publication platforms | GitHub, 2026-12-14 |
 
 Do not commit identity documents, phone numbers, private correspondence, or
 credentials to this repository. Keep any registration/patent correspondence in
@@ -102,8 +102,8 @@ a private archive.
 
 ## 6. Known gaps
 
-- The exact project start date and first-completion date require author
-  confirmation.
+- Project start is `2026-12-11`; first completion is `2026-12-14`, the public
+  v0.3.1 release date.
 - The current remote repository history has not been verified from this
   workspace.
 - Independent reproduction and external methodological review are still open.

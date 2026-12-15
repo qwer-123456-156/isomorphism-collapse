@@ -8,7 +8,7 @@ abstract: >-
   consensus. The repository reports a negative real-data result: the synthetic
   0.85 cosine threshold does not transfer to AG News + MiniLM embeddings.
 authors:
-  - name: "[AUTHOR]"
+  - name: "谢佳峻"
 version: "0.3.1"
 date-released: "2026-12-14"
 license: "AGPL-3.0-or-later"
@@ -25,7 +25,7 @@ preferred-citation:
   type: software
   title: "Public AI Interoperability Lab: Isomorphism-Collapse Stress Tests"
   authors:
-    - name: "[AUTHOR]"
+    - name: "谢佳峻"
   year: 2026
   version: "0.3.1"
   license: "AGPL-3.0-or-later"

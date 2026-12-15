@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-15  
 **Scope:** Isomorphism-Collapse (同构约束下的计算复杂度坍缩仿真) workspace  
-**Status:** local files updated; remote commit/release, placeholders, copyright
+**Status:** local files updated; remote commit/release, copyright
 status, and patent decisions remain manual.
 
 ## 1. What was done
@@ -10,15 +10,15 @@ status, and patent decisions remain manual.
 | File | Action | Notes |
 |---|---|---|
 | `LICENSE` | Replaced MIT with AGPL-3.0-or-later | Project/author/year header plus the official GNU AGPL v3 text |
-| `LICENSE-DOCS` | Updated | CC BY 4.0 retained; attribution uses `[AUTHOR]`, 2026 |
+| `LICENSE-DOCS` | Updated | CC BY 4.0 retained; attribution uses `谢佳峻`, 2026 |
 | `README.md` | Updated | Project positioning, author/date/version block, cross-dimensional results, limitations, license history, license/ethics section |
-| `CITATION.cff` | Updated | Code license changed to AGPL-3.0-or-later; author placeholders; license-history note |
+| `CITATION.cff` | Updated | Code license changed to AGPL-3.0-or-later; author name filled; license-history note |
 | `RELEASE_NOTES.md` | Updated | License history note; code license line changed to AGPL |
 | `REPORT.md` | Updated | Qualified the 2,418× synthetic result; softened “足以指导” to a controlled hypothesis |
 | `REPORT_V3.md` | Updated | Removed `INTERNAL`; qualified the synthetic q_c=4.16% result and linked it to the real-data q_c≈73% |
 | `REPORT_REAL.md` | Updated | Retitled as a pre-experiment report; softened “可观察” to a conditional, non-causal statement |
 | `ETHICAL_USE.md` | Added | Non-binding ethical expectations; explicitly not license conditions |
-| `EVIDENCE_LEDGER.md` | Added | Dates/version/tag status, manifest instructions, publication placeholders, known gaps |
+| `EVIDENCE_LEDGER.md` | Added | Dates/version/tag status, manifest instructions, publication records, known gaps |
 | `PATENT_COPYRIGHT_NOTICE.md` | Added | Copyright, software-registration, and patent-novelty risk notice |
 | `scripts/make_manifest.py` | Added | SHA-256 manifest generator for public source/report/figure files |
 | `HARNESS_REMEDIATION.md` | Added | This report |
@@ -98,11 +98,11 @@ git push origin v3-real-validation
 
 ## 5. Manual actions still required
 
-1. Replace `[AUTHOR]` in `LICENSE`, `README.md`, `CITATION.cff`,
-   `LICENSE-DOCS`, `ETHICAL_USE.md`, and `PATENT_COPYRIGHT_NOTICE.md`.
-2. Replace `[PROJECT_START_DATE]` and `[FIRST_COMPLETION_DATE]`; fill
-   `[GITHUB_REPO_URL]`, `[GITHUB_RELEASE_URL]`, `[LOCAL_HISTORY_PATH]`, and
-   other placeholders in `EVIDENCE_LEDGER.md`.
+1. Author fields are filled with `谢佳峻`; verify that this matches the
+   copyright applicant and keep the spelling consistent.
+2. Dates are filled as project start `2026-12-11` and first completion
+   `2026-12-14` (public v0.3.1 release). Repository and release URLs are
+   filled; `private local archive` is used instead of a personal path.
 3. Review the license change and `README` wording before committing.
 4. Commit locally, push to the real repository, and decide whether to create a
    new release for the compliance revision.

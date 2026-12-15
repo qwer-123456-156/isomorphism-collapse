@@ -17,7 +17,7 @@ The author asks that this work not be used for:
 
 The AGPL-3.0-or-later and CC BY 4.0 licenses do not contain field-of-use
 restrictions. If you need a use-specific license or contractual restriction,
-contact [AUTHOR] to discuss separate terms. Such terms are outside the
+contact 谢佳峻 to discuss separate terms. Such terms are outside the
 standard open-source licenses used by this repository.
 
 For questions about the research claims, open a GitHub issue. For copyright

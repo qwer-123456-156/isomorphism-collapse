@@ -3,8 +3,9 @@
 ### When does similarity reduce verification cost? A synthetic + real-data stress test
 
 **Project:** Isomorphism-Collapse (同构约束下的计算复杂度坍缩仿真)  
-**Author:** [AUTHOR]  
-**First completed:** [FIRST_COMPLETION_DATE]  
+**Author:** 谢佳峻  
+**Project start:** 2026-12-11  
+**First completed:** 2026-12-14  
 **Current version:** v0.3.1 (real-validation milestone; proposed tag `v3-real-validation`)  
 **Public release:** 2026-12-14
 
@@ -217,13 +218,13 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for acceptance criteria and five “good 
 
 ## Citation
 
-If you use this code or the negative result, cite the repository and the relevant report. A `CITATION.cff` is provided; replace the `[AUTHOR]` and date placeholders before publishing.
+If you use this code or the negative result, cite the repository and the relevant report. `CITATION.cff` records the author and release metadata; keep these consistent with the copyright notice.
 
 ---
 
 ## License and use
 
-Copyright (C) 2026 [AUTHOR]. Attribution must be preserved.
+Copyright (C) 2026 谢佳峻. Attribution must be preserved.
 
 - Code: **AGPL-3.0-or-later** (see [LICENSE](LICENSE)).
 - Documentation and reports: **CC BY 4.0** (see [LICENSE-DOCS](LICENSE-DOCS)).
