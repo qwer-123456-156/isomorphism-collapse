@@ -36,9 +36,9 @@
 
 ## One-sentence finding
 
-On 2,000 AG News texts embedded with `all-MiniLM-L6-v2`, only **0.0207%** of pairs exceed cosine **0.85**; a calibrated threshold of **0.685** reaches **85.4%** precision but only **0.28%** coverage; the real high-similarity graph is fragmented (GCC **2.5%**) and needs **~73%** translator nodes for 80% consensus.
+On 2,000 AG News texts embedded with `all-MiniLM-L6-v2`, only **0.0207%** of pairs (414/1,999,000) have cosine similarity **≥0.85**. A threshold of **0.685** calibrated on the 70% training split reaches **85.4%** precision on the 600-text holdout but only **0.28%** recall on same-topic pairs (140/49,734 = **0.2815%**); 164 pairs are accepted (0.091% of the 179,700 holdout pairs). In a simulated 2,000-node network (KMeans clusters plus random synthetic bridges), the interpolated translator density at which the mean largest connected component reaches 80% is **~73%**—not a measure of agreement or consensus.
 
-> **Similarity is not schema equivalence. High precision often means very low coverage. Thresholds must be calibrated, not borrowed.**
+> **Similarity is not schema equivalence. In this dataset, high precision comes with tiny recall on same-topic pairs. Thresholds must be calibrated, not borrowed.**
 
 ---
 
@@ -73,12 +73,12 @@ This repository is a testbed for those questions. It is deliberately small, repr
 | $P(s\geq0.85)$ | **35.40%** | **0.0207%** |
 | Calibrated threshold | 0.85 (model-derived) | **0.685** |
 | Precision at threshold | — | **85.37%** |
-| Coverage at threshold | — | **0.2815%** |
+| Recall on same-topic pairs (holdout) | — | **0.2815%** (140/49,734) |
 | Conditional false accept | — | **14.63%** |
 | Base GCC | 8.70% | **2.50%** |
-| Consensus threshold $q_c$ | 4.16% | **73.0%** |
+| Interpolated $q_c$ for mean GCC ≥80% (simulated) | 4.16% | **73.0%** |
 
-> Synthetic similarity statistics are from the V1 pair sample; synthetic GCC/$q_c$ are from the V3 1,000-agent network. Real statistics are from AG News + MiniLM. They are not a controlled head-to-head benchmark; see the reports for exact definitions.
+> Synthetic similarity statistics are from the V1 pair sample; synthetic GCC/$q_c$ are from the V3 1,000-agent network. Real similarity statistics (including 0.0207%) are over all 2,000 texts and 1,999,000 pairs. Real precision/recall are on the 600-text holdout (179,700 pairs; 49,734 same-topic). Real GCC/$q_c$ are over all 2,000 nodes in a 50-trial simulated network. They are not a controlled head-to-head benchmark; see REPORT_REAL.md §3 and §6 for definitions and denominators.
 
 See [REPORT_REAL.md](REPORT_REAL.md) for definitions and caveats.
 
@@ -86,9 +86,9 @@ See [REPORT_REAL.md](REPORT_REAL.md) for definitions and caveats.
 
 ### Additional real-data findings
 
-- **Dynamic random walk (5% relative noise)**: t=10 index invalidation **12.64%**; average cosine remains **0.9877**.
+- **Dynamic random walk (5% relative noise)**: t=10 joint index invalidation over the initial 2,072 indexed edges **12.64%**; mean cosine between 500 sampled perturbed vectors and their originals **0.9877**.
 - **Cross-dimensional linear translation**: at threshold **0.685**, coverage **0.0079%**, conditional conflict **4.35%**; at **0.45**, coverage **0.153%**, conditional conflict **19.92%**.
-- **Real percolation**: 0.685 threshold gives **2,107** edges, mean degree **2.11**, and base GCC **2.50%**; 80% consensus requires **q_c ≈ 73.0%** (about **1,460 / 2,000** translator nodes).
+- **Real percolation simulation**: at threshold 0.685 the graph has **2,107** edges, mean degree **2.11**, and base largest connected component **2.50%**; the interpolated $q_c$ at which mean GCC reaches 80% is **≈73.0%** (about **1,460 / 2,000** simulated translator nodes in a KMeans-20 + random-bridge network).
 
 ---
 
