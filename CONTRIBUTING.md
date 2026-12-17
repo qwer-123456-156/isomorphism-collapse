@@ -12,7 +12,7 @@ This project is a small, reproducible research testbed, not a product. Contribut
 
 ## Five good first issues
 
-**Not technical, or unsure where to start?** You can open an issue titled `Reader question: ...` and quote the sentence or number you did not understand. Asking what a term means is a contribution: if a newcomer cannot understand a claim, the problem is in the explanation. First-time readers do not need to propose code.
+**Not technical, or unsure where to start?** You can open an issue titled `Reader question: ...` and quote the sentence or number you did not understand. Reader questions help us rewrite the explanation. First-time readers do not need to propose code.
 
 ### 1. Add a second real dataset with task labels
 
