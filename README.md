@@ -8,10 +8,27 @@
 **First completed:** 2026-12-14  
 **Current version:** v0.3.1 (real-validation milestone; proposed tag `v3-real-validation`)  
 **Public release:** 2026-12-14
+**Reader guide update:** 2026-12-17 — a non-specialist guide was added; no experimental claims changed since v0.3.1.
 
 **Status**: research prototype `v0.3.1` · not a production system · not a proof of P=NP  
 **Language**: Python 3.10+ · NumPy · Matplotlib · optional PyTorch / sentence-transformers  
 **Reports**: [synthetic](REPORT.md) · [contaminated](REPORT_NOISE.md) · [dynamic/percolation](REPORT_V3.md) · [real-data validation](REPORT_REAL.md) · [education pilot simulation](REPORT_EDU_SIM.md)
+
+---
+
+## 非技术读者入口（先看这里）
+
+**这个仓库在问什么：** 当两件东西“看起来很像”时，能不能省掉逐一核验的成本？它用合成数据和 2,000 条公开新闻文本量了两件事：省了多少，以及会不会把不同的东西错当成同一个。
+
+**三件最该先知道的事：**
+
+- 合成数据里常用的 0.85 相似度门槛，换到真实文本上只覆盖约 **0.0207%** 的对；把它降到 0.685 后，精度约 **85.4%**，但覆盖率只有 **0.28%**，而所有“被接受”的里面仍有约 **14.6%** 是错收的。**“高精度”可能只是“几乎不敢用”。**
+- 这所有数字都限定在 AG News 文本 + MiniLM 嵌入 + 合成实验里；**不是**现实人群、学校、招聘或贷款的证据。
+- **它不是“证明 P=NP”，也不是“AI 会统治社会”的预测**；它没有部署、没有真实用户，也没有运营中的系统。
+
+**术语看不懂怎么办？** 先看 [中文一页纸](docs/ONE_PAGER.md) → [FAQ](docs/FAQ.md) → [LIMITATIONS](docs/LIMITATIONS.md)。也可以直接开一个 issue，写下“哪一句没看懂”；**不需要技术背景，看不懂不是你的问题。** 这里的 “translator node” 只是网络模型中的节点，不是对某种人的称呼或预测。
+
+**想帮一点：** 见 [CONTRIBUTING.md](CONTRIBUTING.md) 的五个起点；最缺的是第二份有真实任务标签的数据、第二个嵌入模型、真实协作网络、实测能耗，以及**一个失败的复现**。
 
 ---
 
