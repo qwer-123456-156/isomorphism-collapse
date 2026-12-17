@@ -155,4 +155,4 @@ python v3_real_validation.py
 - [`data/real/real_percolation_curve.csv`](data/real/real_percolation_curve.csv)
 - [`data/real/real_dynamic.csv`](data/real/real_dynamic.csv)
 
-> **结论**：真实数据验证没有推翻 V3 的机制，但推翻了它的“数值普适性”。同构坍缩在真实 embedding 上只发生在一个极窄、极高阈值的子集里；跨维翻译和网络共识的成本远高于合成数据。下一步应使用真实任务标签、两个真实 embedding 模型和真实协作网络，而不是继续调合成参数。
+> **结论**：真实数据验证没有推翻 V3 的机制，但推翻了它的“数值普适性”。同构坍缩在真实 embedding 上只发生在一个极窄、极高阈值的子集里；跨维翻译与模拟网络连通所需的桥接成本远高于合成数据。下一步应使用真实任务标签、两个真实 embedding 模型和真实协作网络，而不是继续调合成参数。
