@@ -18,15 +18,16 @@
 
 ## 非技术读者入口（先看这里）
 
-**这个仓库在问什么：** 当两段文字“看起来很像”时，能不能省掉逐一核验的成本？实际测的是：把 2,000 条新闻文本变成向量后，用相似度阈值筛选文本对，会命中多少同主题的文本对（覆盖率），以及被接受的文本对里有多少是不同主题的（错收率）。它**没有**把这些比例折算成省下的核验工时或算力。
+**这个仓库在问什么：** 当两段文字“看起来很像”时，能不能省掉逐一核验的成本？实际测的是：把 2,000 条新闻文本变成向量后，用相似度阈值筛选文本对，会命中多少同主题的文本对（同主题对召回率），以及被接受的文本对里有多少是不同主题的（错收率）。它**没有**把这些比例折算成省下的核验工时或算力。
 
 **先知道两个词：** 把每条新闻变成一串数字，叫**嵌入**（embedding）；比较两串数字的方向有多接近，叫**余弦相似度**（越接近 1 越像）。它不等于两段文字在任务上等价。
 
 **三件最该先知道的事：**
 
-- 在全部 2,000 条 AG News 文本两两组成的 1,999,000 个无序对中，余弦相似度 ≥0.85 的只占 **0.0207%**。在 70% 训练 / 30% 留出（600 条文本，179,700 对）的划分里，把阈值校准到 **0.685** 后，留出集精度 **85.37%**：164 对被接受，其中 140 对同主题、24 对不同主题，也就是被接受的对里 **14.63%** 是错收的；对按主题标签算作同主题的 49,734 对，只命中了 **0.2815%**（140 / 49,734）。**“精度高”可能只是“几乎什么都不要”。**
+- 在全部 2,000 条 AG News 文本两两组成的 1,999,000 个无序对中，余弦相似度 ≥0.85 的只占 **0.0207%**。在固定的一次 70% 训练 / 30% 留出（600 条文本，179,700 对；`random_state=42`）划分里，把阈值校准到 **0.685** 后，留出集精度 **85.37%**：164 对被接受，其中 140 对同主题、24 对不同主题，也就是被接受的对里 **14.63%** 是错收的；对按主题标签算作同主题的 49,734 对，只命中了 **0.2815%**（140 / 49,734）。**“精度高”可能只是“几乎什么都不要”。**
 - 这所有数字都限定在 AG News 文本 + MiniLM 嵌入 + 合成实验里；**不是**现实人群、学校、招聘或贷款的证据。这里“同主题”只是 AG News 的 4 个主题标签，是“同 Schema”的粗代理，不是严格的任务等价。
 - **它不是“证明 P=NP”，也不是“AI 会统治社会”的预测**；它没有部署、没有真实用户，也没有运营中的系统。
+- **0.685 不是稳定常数：** 换 21 个划分种子重做同样流程，阈值在 **0.58–0.73**，留出集精度 **72.25%–85.37%**，同主题对召回 **0.205%–0.581%**；21 次里 13 次留出精度低于 80%。同主题召回极低这个方向还在，但具体数字随划分而变。
 
 **术语或数字看不明白？** 先看 [这份中文读者指南](docs/READER_GUIDE_ZH.md)，再按 [中文一页纸](docs/ONE_PAGER.md) → [FAQ](docs/FAQ.md) → [LIMITATIONS](docs/LIMITATIONS.md) 读。哪一句不清楚，欢迎开一个 issue 引用原句——我们会补清楚；不需要技术背景。这里的 “translator node” 只是网络模型中的节点，不是对某种人的称呼或预测。
 
@@ -36,7 +37,7 @@
 
 ## One-sentence finding
 
-On 2,000 AG News texts embedded with `all-MiniLM-L6-v2`, only **0.0207%** of pairs (414/1,999,000) have cosine similarity **≥0.85**. A threshold of **0.685** calibrated on the 70% training split reaches **85.4%** precision on the 600-text holdout but only **0.28%** recall on same-topic pairs (140/49,734 = **0.2815%**); 164 pairs are accepted (0.091% of the 179,700 holdout pairs). In a simulated 2,000-node network (KMeans clusters plus random synthetic bridges), the interpolated translator density at which the mean largest connected component reaches 80% is **~73%**—not a measure of agreement or consensus.
+On 2,000 AG News texts embedded with `all-MiniLM-L6-v2`, only **0.0207%** of pairs (414/1,999,000) have cosine similarity **≥0.85**. A threshold of **0.685**, calibrated on one 70% training split (`random_state=42`), reaches **85.4%** precision on the 600-text holdout but only **0.28%** recall on same-topic pairs (140/49,734 = **0.2815%**); 164 pairs are accepted (0.091% of the 179,700 holdout pairs). Across 21 split seeds, thresholds were 0.58–0.73, holdout precision 72.25–85.37%, and same-topic recall 0.205–0.581%. In a simulated 2,000-node network (KMeans clusters plus random synthetic bridges), the interpolated translator density at which the mean largest connected component reaches 80% is **~73%**—not a measure of agreement or consensus.
 
 > **Similarity is not schema equivalence. In this dataset, high precision comes with tiny recall on same-topic pairs. Thresholds must be calibrated, not borrowed.**
 
