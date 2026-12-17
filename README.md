@@ -26,7 +26,7 @@
 - 这所有数字都限定在 AG News 文本 + MiniLM 嵌入 + 合成实验里；**不是**现实人群、学校、招聘或贷款的证据。
 - **它不是“证明 P=NP”，也不是“AI 会统治社会”的预测**；它没有部署、没有真实用户，也没有运营中的系统。
 
-**术语看不懂怎么办？** 先看 [中文一页纸](docs/ONE_PAGER.md) → [FAQ](docs/FAQ.md) → [LIMITATIONS](docs/LIMITATIONS.md)。也可以直接开一个 issue，写下“哪一句没看懂”；**不需要技术背景，看不懂不是你的问题。** 这里的 “translator node” 只是网络模型中的节点，不是对某种人的称呼或预测。
+**术语看不懂怎么办？** 先看 [这份中文读者指南](docs/READER_GUIDE_ZH.md)，再按 [中文一页纸](docs/ONE_PAGER.md) → [FAQ](docs/FAQ.md) → [LIMITATIONS](docs/LIMITATIONS.md) 读。也可以直接开一个 issue，写下“哪一句没看懂”；**不需要技术背景，看不懂不是你的问题。** 这里的 “translator node” 只是网络模型中的节点，不是对某种人的称呼或预测。
 
 **想帮一点：** 见 [CONTRIBUTING.md](CONTRIBUTING.md) 的五个起点；最缺的是第二份有真实任务标签的数据、第二个嵌入模型、真实协作网络、实测能耗，以及**一个失败的复现**。
 
