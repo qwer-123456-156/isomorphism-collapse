@@ -1,7 +1,7 @@
 # Release notes — v0.3.1 public
 
 **Date:** 2026-12-14  
-**Status:** research prototype; currently paused.
+**Status:** research prototype; no production service or deployment. Reader-guide update 2026-12-17; no experimental claims changed.
 
 > **License history:** v0.3.1 was released under MIT. The current main branch is AGPL-3.0-or-later for code; prior MIT permissions remain valid. See `EVIDENCE_LEDGER.md`.
 
