@@ -90,7 +90,7 @@
 - 公开演示站：https://qwer-123456-156.github.io/isomorphism-public/
 - 原研究仓库：https://github.com/qwer-123456-156/isomorphism-collapse
 - 公开镜像：https://github.com/qwer-123456-156/isomorphism-public
-- 项目总说明（第 2 版，2026-12-23，随仓库发布）
+- [项目总说明（第 2 版，2026-12-23）](docs/PROJECT_BRIEF_V2_20261223.pdf)（[可编辑文本](docs/PROJECT_BRIEF_V2_20261223.md)）
 
 ## 许可与引用
 
