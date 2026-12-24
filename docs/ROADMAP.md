@@ -2,9 +2,9 @@
 
 This roadmap follows `PROJECT_CHARTER.md`: measure first, no new synthetic layers before a real pilot.
 
-## Current status (2026-12-14)
+## Current status (2026-12-18)
 
-**Research prototype `v0.3.1`; development is currently paused.** The current cycle is packaging, not new experiments.
+**Research prototype `v0.3.1`; no new experiments in the 2026-12-17/18 documentation and audit revision cycle.** The current cycle is packaging and correction, not new experiments.
 
 - Do not start a new 2-week pilot in the current cycle. There is not enough time to finish, review, and hand off.
 - Do not ask a professor to supervise a 90-day project. Ask for one 15-minute critique and a short written note if appropriate.
@@ -13,7 +13,7 @@ This roadmap follows `PROJECT_CHARTER.md`: measure first, no new synthetic layer
 
 ## What is done
 
-- [x] Synthetic V1–V3 code and reports
+- [x] Synthetic V1-multiagent, V1-interface, V2 and V3 code and reports
 - [x] Real-data negative result: AG News + MiniLM
 - [x] Project charter
 - [x] Public README / license / citation / contribution guide

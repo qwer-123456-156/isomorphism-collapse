@@ -2,7 +2,7 @@
 
 This document describes the operational model behind the repository. It is a **simulation / evaluation testbed**, not a trained neural network and not a theory of society.
 
-## 1. Synthetic V1: verification-cost model
+## 1. Synthetic V1-multiagent: verification-cost model
 
 For agents $i,j$ with L2-normalized feature vectors $x_i,x_j$:
 

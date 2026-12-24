@@ -1,0 +1,65 @@
+{
+  "variant": "V3 true-schema graph 2026-12-24",
+  "changed_top_level": [
+    "percolation",
+    "percolation_curve",
+    "percolation_sweep"
+  ],
+  "equal_top_level": [
+    "config",
+    "population",
+    "translation",
+    "index",
+    "energy"
+  ],
+  "edges": {
+    "old": 21372,
+    "new": 20347
+  },
+  "gcc_pct": {
+    "old": 8.699999999999996,
+    "new": 8.300000000000002
+  },
+  "q_c_pct": {
+    "old": 4.163101174199777,
+    "new": 6.710247349823323
+  },
+  "q_c_ratio": 1.6118386436075873,
+  "q_c_pct_change": 61.18386436075873,
+  "components_new": 69,
+  "components_old": 20,
+  "cross_family_edges_new": 0,
+  "max_gcc_nodes_new": 83,
+  "bridge_success_sweep": [
+    {
+      "bridge_success": 0.5,
+      "old_q_c": 0.07906663339156478,
+      "new_q_c": 0.11465569510610656
+    },
+    {
+      "bridge_success": 0.6,
+      "old_q_c": 0.059353224610822826,
+      "new_q_c": 0.09542536115569826
+    },
+    {
+      "bridge_success": 0.7,
+      "old_q_c": 0.051287435075698974,
+      "new_q_c": 0.08837099811676083
+    },
+    {
+      "bridge_success": 0.8,
+      "old_q_c": 0.048550342646283606,
+      "new_q_c": 0.07295652173913048
+    },
+    {
+      "bridge_success": 0.9,
+      "old_q_c": 0.039880581516095526,
+      "new_q_c": 0.060950719581334536
+    },
+    {
+      "bridge_success": 1.0,
+      "old_q_c": 0.03596765957446808,
+      "new_q_c": 0.06556648682957791
+    }
+  ]
+}

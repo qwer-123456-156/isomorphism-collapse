@@ -1,0 +1,40 @@
+{
+  "method": "agent-cluster bootstrap: w~Multinomial(1000,1/1000), pair weight w_i*w_j; same w for A/B; percentile CI",
+  "B": 5000,
+  "seed": 20261224,
+  "n_agents": 1000,
+  "n_pairs_A": 1200,
+  "n_pairs_B": 1200,
+  "distinct_agents_in_AB": 981,
+  "point_mean_drop": 0.9817410044945134,
+  "point_median_drop": 0.9915030046939601,
+  "old_pair_bootstrap": {
+    "mean_drop": 0.9817410044945134,
+    "mean_drop_ci_low": 0.9766523529634255,
+    "mean_drop_ci_high": 0.986359591442469,
+    "median_drop": 0.9915030046939601,
+    "median_drop_ci_low": 0.9910076365546585,
+    "median_drop_ci_high": 0.9919800269050754,
+    "p_b_less_a": 0.9869131944444445
+  },
+  "cluster_mean_drop_ci": [
+    0.971226771669439,
+    0.9882752596210976
+  ],
+  "cluster_median_drop_ci": [
+    0.990625525873701,
+    0.9922819698165158
+  ],
+  "cluster_mean_drop_ci_pct": [
+    97.1226771669439,
+    98.82752596210976
+  ],
+  "cluster_median_drop_ci_pct": [
+    99.0625525873701,
+    99.22819698165158
+  ],
+  "bootstrap_mean_sd": 0.0043418970118075636,
+  "bootstrap_median_sd": 0.0004342946101600415,
+  "ci_width_old_mean_pp": 0.9707238479043534,
+  "ci_width_cluster_mean_pp": 1.7048487951658586
+}

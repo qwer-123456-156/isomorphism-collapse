@@ -1,10 +1,10 @@
 # Maintenance handoff
 
-**Status:** research prototype `v0.3.1`; development is currently paused. This file keeps the project resumable without losing the evidence trail.
+**Status:** research prototype `v0.3.1`; no new experiments in the 2026-12-17/18 documentation and audit revision cycle. This file keeps the project resumable without losing the evidence trail.
 
 ## What is done
 
-- Synthetic V1–V3 code and reports.
+- Synthetic V1-multiagent, V1-interface, V2 and V3 code and reports.
 - Real-data validation: AG News + MiniLM; negative result.
 - Public README, charter, one-pager, outreach emails, pilot options.
 - Education pilot proposal and theoretical mechanism simulation.

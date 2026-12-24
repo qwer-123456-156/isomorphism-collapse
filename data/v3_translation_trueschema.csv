@@ -1,0 +1,2 @@
+﻿coverage,conflict_all,conflict_high,precision,residual,mean_same,mean_diff,cost_per_pair_steps,calibration_steps,zero_pad_coverage,zero_pad_conflict,cross_pairs
+0.8578777641277642,0.0049583080143136855,0.09515711046323291,0.9048428895367671,0.00028232785951736654,0.813636744380156,0.013966298293725244,24.576,2457.6,0.0,0.0,250000

@@ -5,6 +5,7 @@
 **V3 升级**：[`REPORT_V3.md`](REPORT_V3.md) · [`isomorphism_collapse_v3.py`](isomorphism_collapse_v3.py)  
 **干净基线**：[`isomorphism_collapse.py`](isomorphism_collapse.py) · **原报告**：[`REPORT.md`](REPORT.md)  
 **数据**：[`data/noise_results.json`](data/noise_results.json) · [`data/noise_scenarios.csv`](data/noise_scenarios.csv) · [`data/noise_bins.csv`](data/noise_bins.csv)
+**2026-12-24 新误拒口径证据**：[`data/noise_false_reject_recalculated.csv`](data/noise_false_reject_recalculated.csv) · [`data/noise_false_reject_old_metric_checks.json`](data/noise_false_reject_old_metric_checks.json)。旧 `noise_results.json` 的 false_reject 字段是旧定义（仅历史）。
 
 ---
 
@@ -18,7 +19,7 @@
 
 **最重要的结论不是“性能下降了一点”，而是失效模式发生了切换：**
 
-- 在**朴素抖动**（$m=1$）下，超过 99% 的高同构候选被推到 0.85 以下：3,455 个样本中，观测 $s\geq0.85$ 的点从 **1,223 个降到 9 个（−99.3%）**；真实高同构组 B 的超时率从 **0.83% 升到 39.08%**。
+- 在**朴素抖动**（$m=1$）下，超过 99% 的高同构候选被推到 0.85 以下：沿用 V1-multiagent 的 3,455 个样本中，观测 $s\geq0.85$ 的点从 **1,223 个降到 9 个（−99.3%）**；真实高同构组 B 的超时率从 **0.83% 升到 39.08%**。
 - 此时**中位数只从 17,882 升到 39,734**，看起来“还能用”；但每次正确验证的成本从 **40,065 升到 1,766,193 步（约 44 倍）**。中位数掩盖了 39% 的超时。
 - **伪同构**在无抖动时造成 **3.67%** 的错误接受；在真实 $s\in[0.85,0.90)$ 区间，错误接受率高达 **12.70%**，精度降到 **84.4%**。
 - **时间平均**（$m=8$）能把超时率从 39.08% 拉回 **2.58%**，但单独平均不能消除伪同构：错误接受仍有 **3.25%**。
@@ -69,7 +70,9 @@ LLM/多智能体系统里最危险的错误不是“慢”，而是“便宜但�
 - **超时**：没有可用证书，搜索路径超过 $B=2\times10^6$ 步；
 - **错误接受（false accept）**：LSH 命中且证书检查通过，但双方真实 Schema 不同；
 - **正确接受**：命中且 Schema 相同；
-- **错误拒绝（false reject）**：Schema 相同但检查未通过，回退搜索；
+- **旧 `false_reject`（历史字段，已弃用此名）**：只算 `candidate & same_schema & ~accepted`——先有 LSH 候选、再检查未通过；分母是全体 1,200 而不同 schema 数。**无候选的同 schema 对不算。** 更正后改用下面两个指标（2026-12-24）：
+- **候选后检查失败率**：`(same_schema & candidate & ~accepted)/(same_schema & candidate)`；
+- **同 schema 总漏检率**：`(same_schema & ~accepted)/same_schema`，含无 LSH 候选（用户视角的真实漏检）。
 - **精度**：正确接受 / 所有接受；
 - **每次正确验证成本**：总成本 / 正确接受数。
 
@@ -92,7 +95,7 @@ $$
 | `avg_only` | 是 | 是 | 0.05 | 8 | 4 | 只做时间平均 |
 | `robust` | 是 | 是 | 0.05 | 8 | 12 | 平均 + 挑战式多检查 |
 
-- 每个场景 1,200 组随机配对（组 A）+ 1,200 组真实 $s\geq0.85$ 配对（组 B）+ 额外样本，共 3,455 个样本。
+- 每个场景 1,200 组随机配对（组 A）+ 1,200 组真实 $s\geq0.85$ 配对（组 B）+ 额外样本，共 3,455 个样本（样本来自 V1-multiagent，不是 V1-interface）。
 - 任务规模 $n\sim U[64,192]$，独立于同构度。
 - 成本模型沿用干净版，并加入控制开销：
 
@@ -107,6 +110,8 @@ $$
 ## 3. 结果
 
 ### 3.1 场景总表（组 B，真实 $s\geq0.85$）
+
+> **口径说明（2026-12-18）：** 下表是**原 Python 单种子存档**（seed=20261211），不是浏览器解析 LSH 的分布复制品。1000-seed 诊断见 [`round8_v2_naive_discrepancy_1000.md`](docs/round8_v2_naive_discrepancy_1000.md)：主要均值未见名义显著差异，但解析 LSH 会压低 seed 间方差；两实现是变体，**不可把 39.08% 与浏览器 35.08% 混当同一分布**，也不可用单种子差当稳定结论。
 
 | 场景 | 超时率 | 错误接受率 | 错误接受/已接受 | 正确接受率 | 中位成本 | 平均成本 | 每次正确验证成本 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -231,7 +236,7 @@ $$
 ### 5.3 挑战式多检查 + 自适应停止
 
 - 用 $k$ 个结构检查/挑战样本验证证书；
-- $k=12$ 把伪同构错误接受从 3.25%（仅平均）压到 0.17%，但真实映射错误拒绝从 0.92% 升到 2.08%，超时从 2.58% 升到 3.92%；
+- $k=12$ 把伪同构错误接受从 3.25%（仅平均）压到 0.17%，但同 schema **候选后检查失败率**从 1.018% 升到 2.313%，**同 schema 总漏检率**从 2.550% 升到 3.825%（旧口径 0.92%→2.08% 的分母/候选定义过窄，已弃用；naive 旧0.25%更掩盖46.084%总漏检），超时从 2.58% 升到 3.92%；
 - 推荐 **SPRT/序贯检查**：先做 2–4 个高信息量检查，置信度足够就停止，不够再加检查，避免固定 12 次带来的延迟。
 
 ### 5.4 不要用单一余弦阈值
@@ -304,6 +309,9 @@ python isomorphism_collapse.py --outdir .
 
 # 污染升级版
 python isomorphism_collapse_noisy.py --outdir .
+
+# 2026-12-24 false_reject 口径重算（输出 data/noise_false_reject_*）
+python noise_false_reject_recalc.py
 ```
 
 产物：

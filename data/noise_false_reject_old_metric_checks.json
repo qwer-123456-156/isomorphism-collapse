@@ -1,0 +1,32 @@
+[
+  {
+    "scenario": "clean",
+    "stored_old": 0.006666666666666667,
+    "recomputed_old": 0.006666666666666667,
+    "equal": true
+  },
+  {
+    "scenario": "tail_adv",
+    "stored_old": 0.005,
+    "recomputed_old": 0.005,
+    "equal": true
+  },
+  {
+    "scenario": "naive",
+    "stored_old": 0.0025,
+    "recomputed_old": 0.0025,
+    "equal": true
+  },
+  {
+    "scenario": "avg_only",
+    "stored_old": 0.009166666666666667,
+    "recomputed_old": 0.009166666666666667,
+    "equal": true
+  },
+  {
+    "scenario": "robust",
+    "stored_old": 0.020833333333333332,
+    "recomputed_old": 0.020833333333333332,
+    "equal": true
+  }
+]

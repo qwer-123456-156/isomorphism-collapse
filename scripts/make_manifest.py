@@ -135,11 +135,15 @@ def main() -> None:
 
     manifest = build_manifest(root, output)
     payload = json.dumps(manifest, ensure_ascii=False, indent=2) + "\n"
-    output.write_text(payload, encoding="utf-8")
+    # Write and hash the exact bytes. Text-mode write_text() on Windows
+    # translates LF to CRLF, so hashing the in-memory LF string produced a
+    # .sha256 that did not match the bytes on disk.
+    payload_bytes = payload.encode("utf-8")
+    output.write_bytes(payload_bytes)
 
-    digest = hashlib.sha256(payload.encode("utf-8")).hexdigest()
+    digest = hashlib.sha256(payload_bytes).hexdigest()
     sha_path = output.with_name(output.name + ".sha256")
-    sha_path.write_text(f"{digest}  {output.name}\n", encoding="utf-8")
+    sha_path.write_bytes(f"{digest}  {output.name}\n".encode("utf-8"))
 
     print(f"wrote {output} ({manifest['file_count']} files)")
     print(f"sha256 {digest}  {output.name}")

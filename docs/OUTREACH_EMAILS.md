@@ -10,11 +10,11 @@ Dear Professor [Last Name],
 
 I am an undergraduate in physics education at [University]. I built a simulation of similarity-based verification cost and tested it on AG News with MiniLM embeddings.
 
-The synthetic 0.85 threshold did not transfer: only 0.02% of real pairs exceed 0.85. A calibrated 0.685 threshold gives 85% precision but 0.28% coverage, with 14.63% conditional false acceptance. The real high-similarity graph has a giant component of 2.5% and needs about 73% translator nodes for 80% consensus.
+The synthetic 0.85 threshold did not transfer: only 0.02% of real pairs exceed 0.85. A calibrated 0.685 threshold gives 85% precision but 0.2815% same-topic recall (140/49,734), with 14.63% conditional false acceptance. The real high-similarity graph has a giant component of 2.5% and its simulated mean GCC only reaches 80% at about 73% translator-node density.
 
 I am not asking for endorsement. I would like to know whether the calibration/coverage analysis is methodologically sound, and which baseline or paper I should read next.
 
-I have attached a one-page summary and two figures; the code is here: [link].
+I have attached a one-page summary, a static CSV, and two figures; the code is here: [commit-pinned link].
 
 Would you be willing to give 20 minutes, or point me to the right person?
 
@@ -30,7 +30,7 @@ Best regards,
 > 主题：一个关于 0.85 余弦阈值的负结果，想请教 20 分钟  
 > 尊敬的 [姓] 老师：  
 > 我是 [学校] 物理师范专业本科生。我做了一个“相似度—验证成本”的仿真，并在 AG News + MiniLM 上做了真实数据验证。  
-> 合成模型的 0.85 阈值没有迁移到真实数据：真实样本中只有 0.02% 的对超过 0.85；校准到 0.685 后精度 85%，但覆盖率只有 0.28%，条件错误接受率 14.63%。真实高相似网络的基础 GCC 只有 2.5%，达到 80% 共识需要约 73% 的翻译节点。  
+> 合成模型的 0.85 阈值没有迁移到真实数据：真实样本中只有 0.02% 的对超过 0.85；校准到 0.685 后精度 85%，但同主题对召回只有 0.2815%（140/49,734），条件错误接受率 14.63%。真实高相似网络的基础 GCC 只有 2.5%，模拟的平均 GCC 达到 80% 需要约 73% 的翻译节点密度，不是“共识”。  
 > 我不是来求背书，而是想请教：这个“高精度/低覆盖”的校准分析，方法上是否站得住？我应该补哪个 baseline 或读哪篇文献？  
 > 附一页纸和两张图，代码链接在邮件里。若您方便，能否占用您 20 分钟；不方便的话，能否指点一个方向？  
 > 谢谢老师。
@@ -86,9 +86,17 @@ Use one of these as the second sentence, after “I am an undergraduate…”.
 
 ---
 
+## License and permanent pointer (read before sending)
+
+- v0.3.1 is historically **MIT**. Newly added code on current main is **AGPL-3.0-or-later**; docs are **CC BY 4.0**. The old MIT permissions cannot be revoked.
+- Use a **commit-pinned** link in external email, e.g. `https://github.com/qwer-123456-156/isomorphism-collapse/blob/0833cec23a58fd831973b5d58cd7ea9d25e0bde7/README.md` (commit `0833cec2`).
+- Attach a static one-page **PDF/CSV** package. Do not make a rotating localhost.run URL the only link or only source; a future commit must not silently change what was cited.
+
+---
+
 ## Attachments and links
 
-Attach **one PDF** (the one-pager) and **two figures**. Put the repository link in the body, not as a suspicious zip.
+Attach **one PDF** (the one-pager), a static CSV, and **two figures**. Put the commit-pinned repository link in the body, not as a suspicious zip.
 
 Suggested attachment names:
 

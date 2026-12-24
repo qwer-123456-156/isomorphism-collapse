@@ -5,7 +5,7 @@
 **代码**：[`isomorphism_collapse_v3.py`](isomorphism_collapse_v3.py)  
 **真实数据验证**：[`REPORT_REAL.md`](REPORT_REAL.md) · [`v3_real_validation.py`](v3_real_validation.py)  
 **上游模型**：[`isomorphism_collapse_noisy.py`](isomorphism_collapse_noisy.py) · [`REPORT_NOISE.md`](REPORT_NOISE.md)  
-**数据**：[`data/v3_results.json`](data/v3_results.json)
+**数据（2026-12-24 true-schema 版）**：[`data/v3_results_trueschema.json`](data/v3_results_trueschema.json)；旧定义结果 [`data/v3_results.json`](data/v3_results.json) 保留作历史。
 
 ---
 
@@ -15,7 +15,7 @@ V3 在 V2 的“5% 抖动 + 5% 伪同构 + 重尾”基础上，叠加了四项�
 
 1. **动态衰减**：1,000 个智能体的 24 维潜变量按相对随机游走演化 60 步；
 2. **跨维翻译**：A 组 96 维、B 组 128 维，用 100 对锚点拟合线性翻译，测量覆盖率、冲突率、残差与成本；
-3. **网络渗流**：在 1,000 节点的高同构网络上，寻找全局共识的临界翻译节点密度；
+3. **网络渗流**：在 1,000 节点的真 schema 图上，寻找最大连通分量（GCC）首次达到 80% 的临界翻译节点密度；
 4. **物理折算**：每步 0.1 J，按 0.581 kgCO₂/kWh 折算能耗与碳排。
 
 核心结果：
@@ -30,17 +30,17 @@ V3 在 V2 的“5% 抖动 + 5% 伪同构 + 重尾”基础上，叠加了四项�
 | 每对翻译成本 | **24.58 步** |
 | 索引失效率 $t=30$ / $t=60$（A 组） | **8.95% / 12.08%** |
 | 索引失效率 $t=30$ / $t=60$（B 组） | **6.55% / 10.52%** |
-| 无翻译节点时最大连通分量 GCC | **8.70%** |
-| 全局共识（GCC≥80%）的临界翻译节点密度 $q_c$ | **4.16%（约 42 个智能体）** |
+| 无翻译节点时最大连通分量 GCC | **8.30%**（83 节点，69 个连通分量） |
+| GCC 达到 80% 的临界翻译节点密度 $q_c$ | **6.71%（约 67 个智能体）** |
 | 干净系统能耗 / 碳排（1,200 任务） | **4.72 MJ / 0.762 kgCO₂** |
 | 污染朴素系统能耗 / 碳排 | **104.57 MJ / 16.877 kgCO₂** |
 | 鲁棒系统能耗 / 碳排 | **17.04 MJ / 2.750 kgCO₂** |
 
-> **Scope of the q_c result:** the 4.16% critical density is a synthetic result for the 1,000-node network with KMeans 20 clusters and 100% bridge success. The real-data validation in `REPORT_REAL.md` gives q_c≈73% under the AG News topic proxy; the two are not interchangeable.
+> **Scope of the q_c result (updated 2026-12-24, true-schema graph):** the **6.71%** critical density is a synthetic result for the 1,000-node graph with 20 Pareto-weighted latent families, all edges requiring the same latent family plus cosine ≥0.85, and `bridge_success=0.85` in the main curve. The previous observed-similarity graph (within-group cosine only) gave 4.16%, and is kept only as an old-definition reference. The real-data validation in `REPORT_REAL.md` gives q_c≈73% under the AG News topic proxy; the two are not interchangeable.
 
 一句话结论：
 
-> **在本次合成设定下，最稀缺的资源不是算力，而是“翻译节点”。** 没有翻译节点，网络只是 20 个互不相通的家族碎片（GCC 8.7%）；在 1,000 节点、KMeans 20 簇、100% 桥接成功率的条件下，约 **4.2%** 的智能体承担跨 Schema 翻译时，全局高同构共识才在 80% 覆盖阈值上出现；该数值不可外推。真实数据验证（阈值 0.685、AG News 主题代理）给出的 q_c 约为 **73%**，说明真实 embedding 网络更稀疏。翻译质量越差，合成网络中的临界密度越高：验证成功率 50% 时需要 **7.9%**，100% 时只需 **3.6%**。
+> **在本次合成设定下，最稀缺的资源不是算力，而是“翻译节点”。** 没有翻译桥时，真 schema 图有 69 个同 schema 连通分量、GCC **8.30%**（83 节点）；在 1,000 节点、20 个 Pareto 重尾 latent family、`bridge_success=0.85` 的条件下，约 **6.71%** 的智能体承担跨 family 翻译后，GCC 才达到 80%。这个数不可外推。真实数据验证（阈值 0.685、AG News 主题代理）给出的 q_c 约为 **73%**，说明真实 embedding 图在此模拟下需要更多翻译节点。翻译质量越差，合成网络中的临界密度越高：成功率 50% 时需 **11.47%**，100% 时需 **6.56%**（2026-12-24 true-schema 重算；旧同模态余弦图为 7.91%/3.60%）。
 
 ---
 
@@ -104,13 +104,13 @@ $$
 
 ### 1.4 网络渗流
 
-- 1,000 个节点，20 个 Schema 家族（Pareto 重尾，最大 87 个节点）。
+- 1,000 个节点，20 个 Pareto 重尾 latent family 的中心（无 KMeans；最大原始 family 87 个节点，但 true-schema 图最大连通分量是 83）。
 - 基础边：
-  - A-A、B-B 内：余弦 $s\geq0.85$；
-  - A-B 跨维：翻译后 $\hat{s}\geq0.85$ 且**真同 Schema**（真值图）。
-- 基础图在 q=0 时碎裂为 20 个家族，GCC=**8.70%**。
+  - A-A、B-B 内：余弦 $s\geq0.85$ 且**同一 latent family**（2026-12-24 true-schema 修订）；
+  - A-B 跨维：翻译后 $\hat{s}\geq0.85$ 且**同一 latent family**。
+- 基础图在 q=0 时有 **69 个连通分量**，最大 83 节点，GCC=**8.30%**；跨 family 边为 0，但同一 family 内也未必全连通（不能说“20 个家族碎片”）。
 - 翻译节点密度 $q$：随机选 $qN$ 个节点作为“翻译者”，每个翻译者向**相邻家族**（家族环）加一条**已验证的跨 Schema 边**，验证成功率 85%。
-- 共识判据：GCC ≥ **80%** 总节点。
+- GCC 判据：GCC ≥ **80%** 总节点（只是连通比例，不是共识/同意率）。
 - 临界密度 $q_c$：GCC 首次达到 80% 的 $q$。
 
 ### 1.5 物理折算
@@ -172,19 +172,19 @@ $$
 
 ---
 
-## 4. 网络渗流：全局共识需要“翻译节点”
+## 4. 网络渗流：GCC 达到 80% 需要“翻译节点”
 
-![图 7：网络渗流相变图](figures/fig7_percolation.png)
+![图 7：网络渗流相变图（true-schema 图）](figures/fig7_percolation_trueschema.png)
 
 | 指标 | 数值 |
 |---|---:|
-| q=0 时 GCC | **8.70%** |
-| 基础图连通分量数 | 20 个家族碎片 |
-| 共识阈值 | 80% |
-| 临界翻译节点密度 $q_c$ | **4.16%** |
-| 临界翻译节点数 | **约 42 个 / 1,000** |
-| q=5% 时 GCC | 88.7% |
-| q=10% 时 GCC | 100% |
+| q=0 时 GCC | **8.30%** |
+| 基础图连通分量数 | **69 个**（同 family 内也未必连通） |
+| GCC 阈值 | 80% |
+| 临界翻译节点密度 $q_c$ | **6.71%** |
+| 临界翻译节点数 | **约 67 个 / 1,000** |
+| q=5% 时 GCC | 63.30% |
+| q=10% 时 GCC | 93.21% |
 
 > These numbers are for the synthetic 1,000-node network. They are not a universal constant and should not be transferred to real embedding or collaboration networks without recalibration; see `REPORT_REAL.md`.
 
@@ -192,19 +192,19 @@ $$
 
 | 翻译验证成功率 | $q_c$ |
 |---:|---:|
-| 50% | **7.91%** |
-| 60% | 5.94% |
-| 70% | 5.13% |
-| 80% | 4.86% |
-| 90% | 3.99% |
-| 100% | **3.60%** |
+| 50% | **11.47%** |
+| 60% | 9.54% |
+| 70% | 8.84% |
+| 80% | 7.30% |
+| 90% | 6.10% |
+| 100% | **6.56%** |
 
 关键发现：
 
-1. **高同构本身不能带来全局共识**。q=0 时，网络只有 20 个家族碎片，GCC 8.7%；即使家族内部 100% 同构，跨家族仍然断裂。
-2. **全局共识是“翻译节点密度”的相变**，不是“相似度阈值”的相变。q 从 0 到 5%，GCC 从 8.7% 跳到 88.7%；这是典型的渗流跃迁。
-3. **翻译质量直接决定临界密度**：验证成功率从 100% 降到 50%，$q_c$ 从 3.6% 升到 7.9%，需要的翻译节点翻倍。
-4. 对系统设计：**不要把预算全花在“让所有人更像”，要花在“让少数人可翻译”**。42 个高质量翻译节点，比 1,000 个各自为战的“高同构孤岛”更能产生全局共识。
+1. **高同构本身不能带来全局连通**。q=0 时，true-schema 图有 69 个同 schema 连通分量，GCC 8.30%；跨 family 没有边，连通性卡在 family 断层。
+2. **GCC 的跳升取决于翻译节点密度**，不是“相似度阈值”的相变。q 从 0 到 5%，GCC 从 8.30% 到 63.30%；q=10% 到 93.21%；这是连通性模拟。
+3. **翻译质量直接决定临界密度**：验证成功率从 100% 降到 50%，$q_c$ 从 6.56% 升到 11.47%（此扫描的90%→100%有小幅非单调，属MC波动）。
+4. 对系统设计：**不要把预算全花在“让所有人更像”，要花在“让少数人可翻译”**。约 67 个高质量翻译节点，才可能把真 schema 图 GCC 推到 80%。
 
 ---
 
@@ -271,7 +271,7 @@ $$
 
 ### 7.3 渗流：投资“翻译节点”，而不是“全体同质化”
 
-- 全局共识的临界密度 $q_c\approx4.16\%$（仅限本合成网络与 KMeans/桥接设定；真实数据验证中约为 **73%**）；如果翻译成功率只有 50%，合成网络中的 $q_c$ 升到 **7.91%**。
+- GCC 达到80%的临界密度 $q_c\approx6.71\%$（仅限本 true-schema 合成网络与桥接设定；真实数据验证中约为 **73%**）；如果翻译成功率只有 50%，合成网络中的 $q_c$ 升到 **11.47%**。旧同模态余弦图4.16%仅作历史口径。
 - 建议把 5%–8% 的节点培养成**双语/跨 Schema 翻译节点**，并给它们更高的验证预算；
 - 监控 GCC、q、翻译成功率；当 q 接近 $q_c$ 时，系统对翻译节点故障极度敏感，需要冗余。
 
@@ -307,18 +307,21 @@ $$
 cd isomorphism_collapse
 pip install -r requirements.txt
 
-python isomorphism_collapse_v3.py --outdir .
+python isomorphism_collapse_v3_trueschema.py --outdir v3_trueschema_repro   # 新目录，避免覆盖旧定义 data/ 与图
 ```
 
 产物：
 
 - [`figures/fig5_index_invalidation.png`](figures/fig5_index_invalidation.png)
 - [`figures/fig6_3d_evolution.png`](figures/fig6_3d_evolution.png)
-- [`figures/fig7_percolation.png`](figures/fig7_percolation.png)
-- [`data/v3_results.json`](data/v3_results.json)
-- [`data/v3_translation.csv`](data/v3_translation.csv)
-- [`data/v3_index.csv`](data/v3_index.csv)
-- [`data/v3_percolation.csv`](data/v3_percolation.csv)
-- [`data/v3_energy.csv`](data/v3_energy.csv)
+- [`figures/fig7_percolation_trueschema.png`](figures/fig7_percolation_trueschema.png)
+- [`data/v3_results_trueschema.json`](data/v3_results_trueschema.json)
+- [`data/v3_translation_trueschema.csv`](data/v3_translation_trueschema.csv)
+- [`data/v3_index_trueschema.csv`](data/v3_index_trueschema.csv)
+- [`data/v3_percolation_trueschema.csv`](data/v3_percolation_trueschema.csv)
+- [`data/v3_energy_trueschema.csv`](data/v3_energy_trueschema.csv)
+- [`data/v3_trueschema_delta.json`](data/v3_trueschema_delta.json)（新旧对照）
 
-> **报告结论**：V3 的核心不是“更强的同构”，而是“更可翻译的同构”。动态漂移会持续侵蚀索引，跨维翻译会产生条件冲突，网络共识依赖少数翻译节点。把这三件事分开度量、分别治理，系统才有可审计的鲁棒性。
+> 旧原始文件（`data/v3_results.json`等）仍是旧定义，只作历史；这张表与图已按 2026-12-24 真 schema 图版本更新。源代码变体：`isomorphism_collapse_v3_trueschema.py`。
+
+> **报告结论**：V3 的核心不是“更强的同构”，而是“更可翻译的同构”。动态漂移会持续侵蚀索引，跨维翻译会产生条件冲突，真 schema 图的 GCC 达到80%依赖少数跨 family 翻译节点。把这三件事分开度量、分别治理，系统才有可审计的鲁棒性。

@@ -139,11 +139,14 @@ def calibrate_threshold(s: np.ndarray, y: np.ndarray,
         if chosen is None and precision >= target_precision and tp >= min_hits:
             chosen = float(th)
     if chosen is None:
-        chosen = 0.70
+        raise RuntimeError(
+            "No threshold satisfies target_precision and min_hits; "
+            "refusing the old silent fallback to 0.70."
+        )
     return chosen, curve
 
 
-def evaluate_at(s: np.ndarray, y: np.ndarray, th: float) -> dict[str, float]:
+def evaluate_at(s: np.ndarray, y: np.ndarray, th: float) -> dict[str, float | None]:
     pred = s >= th
     tp = int(np.sum(pred & y))
     fp = int(np.sum(pred & (~y)))
@@ -153,11 +156,12 @@ def evaluate_at(s: np.ndarray, y: np.ndarray, th: float) -> dict[str, float]:
         "threshold": float(th),
         "predictions": int(pred.sum()),
         "tp": tp, "fp": fp, "fn": fn, "tn": tn,
-        "precision": float(tp / max(tp + fp, 1)),
-        "recall_coverage": float(tp / max(tp + fn, 1)),
-        "false_accept_conditional": float(fp / max(tp + fp, 1)),
-        "false_accept_all": float(fp / max(fp + tn, 1)),
-        "false_reject_all": float(fn / max(fn + tp, 1)),
+        # Undefined ratios stay None; they are not 0%.
+        "precision": float(tp / (tp + fp)) if (tp + fp) else None,
+        "recall_coverage": float(tp / (tp + fn)) if (tp + fn) else None,
+        "false_accept_conditional": float(fp / (tp + fp)) if (tp + fp) else None,
+        "false_accept_all": float(fp / (fp + tn)) if (fp + tn) else None,
+        "false_reject_all": float(fn / (fn + tp)) if (fn + tp) else None,
     }
 
 

@@ -6,8 +6,8 @@ This repository distinguishes **derived metrics** from **raw third-party data**.
 
 Generated deterministically by the scripts:
 
-- `data/pairs.csv` — V1 pair-level sample
-- `data/results.json` — V1 summary
+- `data/pairs.csv` — V1-multiagent pair-level sample
+- `data/results.json` — V1-multiagent summary
 - `data/noise_*.csv` — V2 contamination experiments
 - `data/v3_*.csv` — V3 dynamics / percolation / energy
 - `data/real/real_results.json` — real-data metrics

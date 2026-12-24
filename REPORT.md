@@ -1,6 +1,6 @@
-# 同构约束下的计算坍缩：多智能体工程仿真报告
+# V1-multiagent 合成实验报告：同构约束下的计算坍缩（多智能体工程仿真）
 
-**实验代号**：Isomorphism-Collapse / IC-2026  
+**实验代号**：V1-multiagent（`isomorphism_collapse.py`）  
 **数据规模**：1,000 个智能体，96 维特征，3,455 个配对样本，1,200 组随机配对 vs 1,200 组高同构配对  
 **时间单位**：归一化“时间步/候选检查次数”，不是墙钟秒数  
 **代码**：[`isomorphism_collapse.py`](isomorphism_collapse.py) · **Notebook**：[`isomorphism_collapse.ipynb`](isomorphism_collapse.ipynb)  
@@ -22,7 +22,8 @@
 | 每次“成功验证”的摊销成本 | 83,664,062 | 34,602 | **−99.96%** |
 | 效应量 $P(T_B<T_A)$ | — | — | **0.9869** |
 
-均值下降的 95% bootstrap 置信区间为 **[97.67%, 98.64%]**；中位数下降的 95% 置信区间为 **[99.10%, 99.20%]**。  
+均值下降的 95% **agent-cluster bootstrap** 置信区间为 **[97.12%, 98.83%]**；中位数下降的 95% 置信区间为 **[99.06%, 99.23%]**（2026-12-24 按智能体重抽修订；旧 pair-bootstrap 的 97.67–98.64% / 99.10–99.20% 偏窄，仅作历史对照）。
+> **新版本证据：** [`data/v1_cluster_bootstrap_summary.json`](data/v1_cluster_bootstrap_summary.json) · [`data/v1_cluster_bootstrap_rounds.csv`](data/v1_cluster_bootstrap_rounds.csv)。旧 [`data/results.json`](data/results.json) 的 bootstrap 字段仍是 pair-level 历史值，没改。
 额外 4 个随机种子的复现结果为：均值下降 **98.10%–98.30%**，中位下降 **99.07%–99.10%**。
 
 **必须同时写明的限定**：这不是对形式化 $P\overset{?}{=}NP$ 的证明，也不主张“余弦相似度在数学上蕴含多项式可解”。它验证的是一个更窄、更工程的命题：
@@ -185,9 +186,9 @@ python isomorphism_collapse.py --outdir .
 
 - 组 A 平均 **1,882,441** 步，中位 **1,994,325** 步，97.75% 超时；
 - 组 B 平均 **34,371** 步，中位 **16,946** 步，仅 0.67% 超时；
-- 均值下降 **98.17%**，95% CI **[97.67%, 98.64%]**；
-- 中位下降 **99.15%**，95% CI **[99.10%, 99.20%]**；
-- $P(T_B<T_A)=0.9869$。
+- 均值下降 **98.17%**，95% CI **[97.12%, 98.83%]**（agent-cluster bootstrap；旧 pair CI 仅作历史）；
+- 中位下降 **99.15%**，95% CI **[99.06%, 99.23%]**（agent-cluster bootstrap）；
+- $P(T_B<T_A)=0.9869$（描述性概率，不是 p 值）。
 
 **组 B 的均值（34,371）明显高于中位数（16,946）**，这不是噪声，而是 1.5% 未命中映射的尾部：组 B 的 p99 为 294,733 步，是其中位数的 17.4 倍。这个尾部对生产 SLA 很重要，后文会展开。
 
@@ -446,11 +447,14 @@ $$
 | [`data/sensitivity.csv`](data/sensitivity.csv) | 参数敏感性 |
 | [`data/seed_robustness.csv`](data/seed_robustness.csv) | 5 个随机种子的复现结果 |
 | [`data/results.json`](data/results.json) | 汇总结果（机器可读） |
+| [`data/v1_cluster_bootstrap_summary.json`](data/v1_cluster_bootstrap_summary.json) | 2026-12-24 agent-cluster CI 汇总（新版本） |
+| [`data/v1_cluster_bootstrap_rounds.csv`](data/v1_cluster_bootstrap_rounds.csv) | 新 CI 的 5,000 轮 bootstrap 明细 |
 
 ```bash
 cd isomorphism_collapse
 pip install numpy matplotlib
 python isomorphism_collapse.py --outdir .
+python v1_cluster_bootstrap.py   # 2026-12-24 agent-cluster CI 新版本（输出 data/v1_cluster_bootstrap_*）
 ```
 
 > **最后再强调一次**：本报告支持的是“在共享映射证书可检索的模型里，在线验证成本会出现数量级坍缩”，而不是“P=NP 被工程实验证明”。前者只能作为受控仿真中的架构假说，仍需真实系统验证；后者仍是数学问题。把两者混为一谈，会在商业上导致对“无限免费算力”的错误预期。

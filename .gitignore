@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments / package managers
+.venv/
+venv/
+env/
+.deps/
+.v3deps/
+.vendor/
+.node_modules/
+
+# Local caches and temp files
+.hf/
+.mplconfig/
+.piptmp/
+.tmp/
+.wheels/
+*.log
+
+# Large/derived real-data artifacts
+# Keep the download script and metadata; do not redistribute raw text
+# unless the dataset license permits it.
+data/real/embeddings_384.npy
+data/real/anchor_embeddings_384.npy
+data/real/agnews_2000.csv
+data/real/agnews_anchors_100.csv
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
