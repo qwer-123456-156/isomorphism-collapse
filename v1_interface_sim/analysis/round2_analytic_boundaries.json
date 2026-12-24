@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-12-16T16:20:10+08:00",
+  "scope": "analytic consequences of V1 cost formulas; no new measurements; s=h, zero-noise",
+  "constants": {
+    "c0": 32.0,
+    "c1": 4.0,
+    "kappa": 0.25,
+    "H0": 0.35,
+    "k": 4,
+    "check_cost": 128.0,
+    "timeout_seconds": 60.0,
+    "steps_per_second": 1000000.0
+  },
+  "boundaries": [
+    {
+      "N": 16,
+      "s_cost_crossover": 0.7108366436487319,
+      "s_timeout_boundary": null
+    },
+    {
+      "N": 32,
+      "s_cost_crossover": 0.9466304985042888,
+      "s_timeout_boundary": null
+    },
+    {
+      "N": 64,
+      "s_cost_crossover": 0.9923040080107508,
+      "s_timeout_boundary": 0.38221195357232685
+    },
+    {
+      "N": 192,
+      "s_cost_crossover": 0.9997022997715259,
+      "s_timeout_boundary": 0.8412423373894604
+    }
+  ],
+  "k_tradeoff": [
+    {
+      "k": 4,
+      "p_pseudo_pass": 0.4096000000000001,
+      "p_true_pass": 0.992023968016,
+      "false_reject_rate_theory": 0.007976031983999987,
+      "overall_false_accept_rate_theory": 0.020480000000000005,
+      "conditional_false_accept_rate_theory": 0.021269021801842283
+    },
+    {
+      "k": 8,
+      "p_pseudo_pass": 0.1677721600000001,
+      "p_true_pass": 0.9841115531182097,
+      "false_reject_rate_theory": 0.015888446881790252,
+      "overall_false_accept_rate_theory": 0.008388608000000004,
+      "conditional_false_accept_rate_theory": 0.008892882612778485
+    },
+    {
+      "k": 12,
+      "p_pseudo_pass": 0.06871947673600004,
+      "p_true_pass": 0.976262247894715,
+      "false_reject_rate_theory": 0.02373775210528495,
+      "overall_false_accept_rate_theory": 0.0034359738368000023,
+      "conditional_false_accept_rate_theory": 0.0036910826076571412
+    },
+    {
+      "k": 14,
+      "p_pseudo_pass": 0.043980465111040035,
+      "p_true_pass": 0.9723611039521277,
+      "false_reject_rate_theory": 0.027638896047872286,
+      "overall_false_accept_rate_theory": 0.002199023255552002,
+      "conditional_false_accept_rate_theory": 0.0023749037029695296
+    },
+    {
+      "k": 18,
+      "p_pseudo_pass": 0.018014398509482003,
+      "p_true_pass": 0.964605520687008,
+      "false_reject_rate_theory": 0.035394479312992,
+      "overall_false_accept_rate_theory": 0.0009007199254741002,
+      "conditional_false_accept_rate_theory": 0.0009819508634877992
+    },
+    {
+      "k": 20,
+      "p_pseudo_pass": 0.011529215046068483,
+      "p_true_pass": 0.9607509570263427,
+      "false_reject_rate_theory": 0.03924904297365728,
+      "overall_false_accept_rate_theory": 0.0005764607523034242,
+      "conditional_false_accept_rate_theory": 0.0006311914445621668
+    }
+  ],
+  "min_k_negative_pass_le_5pct_for_p_pseudo_0_80": 14,
+  "consistency_with_archived_clean_grid": {
+    "clean_groups": 16,
+    "clean_completed_cost_signs_checked": 14,
+    "clean_timeout_signs_checked": 2,
+    "clean_completed_groups_checked": 14,
+    "mismatches": [],
+    "all_consistent": true
+  }
+}

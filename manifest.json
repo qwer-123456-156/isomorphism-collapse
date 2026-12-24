@@ -1,9 +1,9 @@
 {
   "project": "Isomorphism-Collapse",
   "algorithm": "sha256",
-  "generated_utc": "2026-12-24T12:17:53+00:00",
+  "generated_utc": "2026-12-24T14:16:02+00:00",
   "root": ".",
-  "file_count": 106,
+  "file_count": 127,
   "files": [
     {
       "path": ".gitignore",
@@ -57,8 +57,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 19195,
-      "sha256": "99d89390e880414138f00cbca1a2eb1c6dbb62d77a2755e344ed5ee1919a67ea"
+      "bytes": 19332,
+      "sha256": "67857a6bee5e79fcab695ba1cb83d21ed77ca1c01c8be8d4a363c1805b3bb275"
+    },
+    {
+      "path": "README_SUMMARY.md",
+      "bytes": 9241,
+      "sha256": "965c916976e78af514b3830603676ee830474a0ad20ad4f5a78fb8c58c4fcd41"
     },
     {
       "path": "RELEASE_NOTES.md",
@@ -529,6 +534,106 @@
       "path": "v1_cluster_bootstrap.py",
       "bytes": 4421,
       "sha256": "9c34db6404a3dd303a3726466de4c8f23beadd67009a6e4485ded652e9c873e8"
+    },
+    {
+      "path": "v1_interface_sim/analysis/round2_analytic_boundaries.json",
+      "bytes": 3025,
+      "sha256": "307bb18423dc0634843c70cc70e8b33f0c893e167aa2872759a55a44c62c17dd"
+    },
+    {
+      "path": "v1_interface_sim/analysis/round2_analytic_boundaries.md",
+      "bytes": 2148,
+      "sha256": "a5ec1590b850fb5eab87cec6e04c84b70dc78326d5a5b9bd1fecc8d87c7cb83f"
+    },
+    {
+      "path": "v1_interface_sim/analysis/v1_multiseed_browser.json",
+      "bytes": 3013461,
+      "sha256": "ab479cae4835920b22b784762cf0782a4899963a3ae17f7d0a1e4d316160bed4"
+    },
+    {
+      "path": "v1_interface_sim/analysis/v1_multiseed_calibration.md",
+      "bytes": 4038,
+      "sha256": "280e3bc1bfa85b8c6fee1656f75283b39df6f5104dfc8a77ccfa3ba3d57c8346"
+    },
+    {
+      "path": "v1_interface_sim/analysis/v1_multiseed_original.json",
+      "bytes": 3178019,
+      "sha256": "88a7f7e8d1d7b9c019079f7d10e269d0396923633a63b984b7b73d9d215a8bbb"
+    },
+    {
+      "path": "v1_interface_sim/analysis/v1_multiseed_summary.json",
+      "bytes": 10667,
+      "sha256": "dafe79500622127ab355460590c87880c4d0468af65697fd1929aaba507d4dd4"
+    },
+    {
+      "path": "v1_interface_sim/analyze_boundaries.py",
+      "bytes": 7733,
+      "sha256": "4f1282c49be6508629517ebf162438638b6560c8d0009d2422dfe138de8850b8"
+    },
+    {
+      "path": "v1_interface_sim/analyze_multiseed_calibration.py",
+      "bytes": 3099,
+      "sha256": "08cb33f0b939e900d9cdc278e3e24212ce18d19ffb22a93365c8b0c6426297b9"
+    },
+    {
+      "path": "v1_interface_sim/compare_multiseed_calibration.py",
+      "bytes": 9413,
+      "sha256": "5369e81a8fc90c4844afa8e56ab65d268d77ce65604d07c904581262def071b2"
+    },
+    {
+      "path": "v1_interface_sim/repo_core_hashes_after.sha256",
+      "bytes": 857,
+      "sha256": "04f8cc173cb4e9651754fedf06a352fbcfa76d0de915064529e1a803adc4aa42"
+    },
+    {
+      "path": "v1_interface_sim/repo_core_hashes_before.sha256",
+      "bytes": 857,
+      "sha256": "04f8cc173cb4e9651754fedf06a352fbcfa76d0de915064529e1a803adc4aa42"
+    },
+    {
+      "path": "v1_interface_sim/report_v1_interface.md",
+      "bytes": 17411,
+      "sha256": "9223c0fd765bc4fc10c0f550a1f366676e6f89e26e488009ec01480478c2f90a"
+    },
+    {
+      "path": "v1_interface_sim/results/v1_interface_attempts_sample.csv",
+      "bytes": 2889080,
+      "sha256": "0fe596c37831de4f9d32b96746192073735d4165c495f26435ddbd0375fa7083"
+    },
+    {
+      "path": "v1_interface_sim/results/v1_interface_cells.csv",
+      "bytes": 44388,
+      "sha256": "bd040e9d3e8c05a97f23b56984820f0811dd0c0d20a487caf91a0e4394b9f242"
+    },
+    {
+      "path": "v1_interface_sim/results/v1_interface_results.json",
+      "bytes": 182586,
+      "sha256": "fd17b1c38a23112afeace6780ff5efd12e60cf873a5440c0410031b95db32f55"
+    },
+    {
+      "path": "v1_interface_sim/results_internal_far/v1_interface_attempts_sample.csv",
+      "bytes": 2925047,
+      "sha256": "9fa2bf923dbb0700fe401eeb61e5b4dd4999639206c21a4f38a47b13889737e7"
+    },
+    {
+      "path": "v1_interface_sim/results_internal_far/v1_interface_cells.csv",
+      "bytes": 45161,
+      "sha256": "ba70dec25c34cee451fed51e0ac0369ae74cfa3c3bbb3a82e9bc8638da895c60"
+    },
+    {
+      "path": "v1_interface_sim/results_internal_far/v1_interface_results.json",
+      "bytes": 191808,
+      "sha256": "f805be4283b0776d7208e883bac6e97fffd73e976d3dbddd3dd40843d71b9f27"
+    },
+    {
+      "path": "v1_interface_sim/run_v1_interface_sim.py",
+      "bytes": 24148,
+      "sha256": "9fc1aef0610d6b4bf57ecfe027890b503a37900eb604c45809967f2b71e41085"
+    },
+    {
+      "path": "v1_interface_sim/run_v1_interface_sim_internal_far.py",
+      "bytes": 25890,
+      "sha256": "11315af529255df3ae03e0d6837133a548e7a8da651a9001f8ea2fd62d4b1500"
     },
     {
       "path": "v3_real_validation.py",

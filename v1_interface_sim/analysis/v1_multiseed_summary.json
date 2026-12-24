@@ -1,0 +1,349 @@
+{
+  "n_seeds": 40,
+  "n_groups": 64,
+  "n_method_cells": 5120,
+  "seed_rule": "base = SEED + 100000*k; generation seed = base + group_index; method seed = base + 1000 + group_index; k=0..39",
+  "comparison": {
+    "brute_force": {
+      "aggregate": {
+        "original": {
+          "attempted": 6244784,
+          "accepted": 6088062,
+          "false_accepts_reconstructed": 0,
+          "false_accept_rate": 0.0,
+          "conditional_false_accept_rate": 0.0,
+          "stop_counts": {
+            "None": 2000,
+            "single_timeout_gt_60s": 560
+          }
+        },
+        "browser": {
+          "attempted": 6249972,
+          "accepted": 6092638,
+          "false_accepts_reconstructed": 0,
+          "false_accept_rate": 0.0,
+          "conditional_false_accept_rate": 0.0,
+          "stop_counts": {
+            "None": 2000,
+            "single_timeout_gt_60s": 560
+          }
+        }
+      },
+      "stochastic_scale_comparisons": 146,
+      "z_mean": -0.010084337724804791,
+      "z_median": -0.18243717686868868,
+      "abs_z_gt_2_count": 9,
+      "max_abs_z": 2.617411053136499,
+      "largest_outliers": [
+        {
+          "group_index": 19,
+          "N": 32,
+          "h": 0.5,
+          "noise": 0.05,
+          "pseudo": 0.05,
+          "metric": "seconds_mean",
+          "py_mean": 0.0775790806181114,
+          "js_mean": 0.0772857634510553,
+          "py_sd": 0.0005571912024411603,
+          "js_sd": 0.0004380299628706962,
+          "z_mean_diff": -2.617411053136499
+        },
+        {
+          "group_index": 19,
+          "N": 32,
+          "h": 0.5,
+          "noise": 0.05,
+          "pseudo": 0.05,
+          "metric": "calls_mean",
+          "py_mean": 76.10374755859375,
+          "js_mean": 75.819189453125,
+          "py_sd": 0.545248744865118,
+          "js_sd": 0.4298141925832048,
+          "z_mean_diff": -2.592155340141476
+        },
+        {
+          "group_index": 42,
+          "N": 64,
+          "h": 0.95,
+          "noise": 0.05,
+          "pseudo": 0.0,
+          "metric": "seconds_mean",
+          "py_mean": 0.041975085392307925,
+          "js_mean": 0.04209684952933427,
+          "py_sd": 0.00021206247727210135,
+          "js_sd": 0.0002354827012209627,
+          "z_mean_diff": 2.4301532785550997
+        },
+        {
+          "group_index": 19,
+          "N": 32,
+          "h": 0.5,
+          "noise": 0.05,
+          "pseudo": 0.05,
+          "metric": "calls_median",
+          "py_mean": 72.275,
+          "js_mean": 71.95,
+          "py_sd": 0.6693854816747395,
+          "js_sd": 0.552384110133705,
+          "z_mean_diff": -2.3684091078459732
+        },
+        {
+          "group_index": 42,
+          "N": 64,
+          "h": 0.95,
+          "noise": 0.05,
+          "pseudo": 0.0,
+          "metric": "calls_mean",
+          "py_mean": 10.677752685546874,
+          "js_mean": 10.706787109375,
+          "py_sd": 0.05152016549063842,
+          "js_sd": 0.058249061272135846,
+          "z_mean_diff": 2.3613651405228344
+        },
+        {
+          "group_index": 63,
+          "N": 192,
+          "h": 0.99,
+          "noise": 0.05,
+          "pseudo": 0.05,
+          "metric": "accepted",
+          "py_mean": 172.075,
+          "js_mean": 298.85,
+          "py_sd": 164.92552903721463,
+          "js_sd": 297.0245219955192,
+          "z_mean_diff": 2.3600193325691805
+        },
+        {
+          "group_index": 63,
+          "N": 192,
+          "h": 0.99,
+          "noise": 0.05,
+          "pseudo": 0.05,
+          "metric": "attempted",
+          "py_mean": 182.35,
+          "js_mean": 315.125,
+          "py_sd": 173.49019775753533,
+          "js_sd": 312.3238118708506,
+          "z_mean_diff": 2.3504140861550478
+        },
+        {
+          "group_index": 5,
+          "N": 16,
+          "h": 0.8,
+          "noise": 0.0,
+          "pseudo": 0.05,
+          "metric": "accepted",
+          "py_mean": 971.975,
+          "js_mean": 975.025,
+          "py_sd": 5.833095233235953,
+          "js_sd": 6.772824657862762,
+          "z_mean_diff": 2.1580768123142677
+        },
+        {
+          "group_index": 11,
+          "N": 16,
+          "h": 0.95,
+          "noise": 0.05,
+          "pseudo": 0.05,
+          "metric": "calls_mean",
+          "py_mean": 2.0638427734375,
+          "js_mean": 2.0596923828125,
+          "py_sd": 0.009498261893754101,
+          "js_sd": 0.007866113053710549,
+          "z_mean_diff": -2.1284564316948225
+        }
+      ],
+      "max_relative_mean_diff_noise_zero_times_calls": 2.287488950310939e-13
+    },
+    "verifier_challenge": {
+      "aggregate": {
+        "original": {
+          "attempted": 12414188,
+          "accepted": 12134947,
+          "false_accepts_reconstructed": 127101,
+          "false_accept_rate": 0.010238365972869107,
+          "conditional_false_accept_rate": 0.010473964163172695,
+          "stop_counts": {
+            "None": 2554,
+            "false_accept_rate_gt_5pct": 6
+          }
+        },
+        "browser": {
+          "attempted": 12419248,
+          "accepted": 12138776,
+          "false_accepts_reconstructed": 127294,
+          "false_accept_rate": 0.010249734927589819,
+          "conditional_false_accept_rate": 0.010486559765169075,
+          "stop_counts": {
+            "None": 2554,
+            "false_accept_rate_gt_5pct": 6
+          }
+        }
+      },
+      "stochastic_scale_comparisons": 298,
+      "z_mean": 0.04592691376735482,
+      "z_median": 0.04185532142622065,
+      "abs_z_gt_2_count": 19,
+      "max_abs_z": 3.957404114809534,
+      "largest_outliers": [
+        {
+          "group_index": 50,
+          "N": 192,
+          "h": 0.5,
+          "noise": 0.05,
+          "pseudo": 0.0,
+          "metric": "accepted",
+          "py_mean": 12191.875,
+          "js_mean": 12184.775,
+          "py_sd": 8.573027170830317,
+          "js_sd": 7.433422443986971,
+          "z_mean_diff": -3.957404114809534
+        },
+        {
+          "group_index": 50,
+          "N": 192,
+          "h": 0.5,
+          "noise": 0.05,
+          "pseudo": 0.0,
+          "metric": "false_reject_rate",
+          "py_mean": 0.007822672526041666,
+          "js_mean": 0.008400472005208333,
+          "py_sd": 0.0006976747372094984,
+          "js_sd": 0.0006049334671213354,
+          "z_mean_diff": 3.957404114809332
+        },
+        {
+          "group_index": 29,
+          "N": 32,
+          "h": 0.99,
+          "noise": 0.0,
+          "pseudo": 0.05,
+          "metric": "false_accept_rate_among_invalid",
+          "py_mean": 0.42305924917556975,
+          "js_mean": 0.3914788466152423,
+          "py_sd": 0.03922891806883064,
+          "js_sd": 0.04283147659776018,
+          "z_mean_diff": -3.438831873337672
+        },
+        {
+          "group_index": 62,
+          "N": 192,
+          "h": 0.99,
+          "noise": 0.05,
+          "pseudo": 0.0,
+          "metric": "seconds_median",
+          "py_mean": 0.039184317950284535,
+          "js_mean": 0.03918553548760734,
+          "py_sd": 1.940808122748286e-06,
+          "js_sd": 1.921705440030666e-06,
+          "z_mean_diff": 2.8193691799461926
+        },
+        {
+          "group_index": 42,
+          "N": 64,
+          "h": 0.95,
+          "noise": 0.05,
+          "pseudo": 0.0,
+          "metric": "seconds_mean",
+          "py_mean": 0.005045704022023975,
+          "js_mean": 0.00504587731023585,
+          "py_sd": 2.9479254003464784e-07,
+          "js_sd": 3.3512425105486504e-07,
+          "z_mean_diff": 2.45551426502191
+        },
+        {
+          "group_index": 62,
+          "N": 192,
+          "h": 0.99,
+          "noise": 0.05,
+          "pseudo": 0.0,
+          "metric": "seconds_mean",
+          "py_mean": 0.039192280493764255,
+          "js_mean": 0.03919309687640694,
+          "py_sd": 1.508193303167545e-06,
+          "js_sd": 1.513446972209327e-06,
+          "z_mean_diff": 2.41654751604326
+        },
+        {
+          "group_index": 19,
+          "N": 32,
+          "h": 0.5,
+          "noise": 0.05,
+          "pseudo": 0.05,
+          "metric": "seconds_mean",
+          "py_mean": 0.001837044975965176,
+          "js_mean": 0.0018369346336214168,
+          "py_sd": 2.3207392133007034e-07,
+          "js_sd": 1.7921316560956567e-07,
+          "z_mean_diff": -2.3800409621124645
+        },
+        {
+          "group_index": 54,
+          "N": 192,
+          "h": 0.8,
+          "noise": 0.05,
+          "pseudo": 0.0,
+          "metric": "seconds_mean",
+          "py_mean": 0.040766675180890936,
+          "js_mean": 0.04076535298457874,
+          "py_sd": 2.338295956802718e-06,
+          "js_sd": 2.6899109580540017e-06,
+          "z_mean_diff": -2.3462189202730612
+        },
+        {
+          "group_index": 19,
+          "N": 32,
+          "h": 0.5,
+          "noise": 0.05,
+          "pseudo": 0.05,
+          "metric": "false_accept_rate_among_invalid",
+          "py_mean": 0.40284563106640875,
+          "js_mean": 0.4284650197316247,
+          "py_sd": 0.035091219057548355,
+          "js_sd": 0.05954696225187996,
+          "z_mean_diff": 2.3442854061570704
+        },
+        {
+          "group_index": 54,
+          "N": 192,
+          "h": 0.8,
+          "noise": 0.05,
+          "pseudo": 0.0,
+          "metric": "seconds_median",
+          "py_mean": 0.040759318610505496,
+          "js_mean": 0.04075771798119464,
+          "py_sd": 3.032034096344666e-06,
+          "js_sd": 3.404505415393813e-06,
+          "z_mean_diff": -2.2205336845806585
+        },
+        {
+          "group_index": 43,
+          "N": 64,
+          "h": 0.95,
+          "noise": 0.05,
+          "pseudo": 0.05,
+          "metric": "false_accept_rate_among_invalid",
+          "py_mean": 0.4211195904866059,
+          "js_mean": 0.3995933374819264,
+          "py_sd": 0.054850823436627345,
+          "js_sd": 0.02855655438217121,
+          "z_mean_diff": -2.201579662121889
+        },
+        {
+          "group_index": 10,
+          "N": 16,
+          "h": 0.95,
+          "noise": 0.05,
+          "pseudo": 0.0,
+          "metric": "accepted",
+          "py_mean": 1014.625,
+          "js_mean": 1016.075,
+          "py_sd": 3.325792752998514,
+          "js_sd": 2.6154128957747025,
+          "z_mean_diff": 2.1674841495371746
+        }
+      ],
+      "max_relative_mean_diff_noise_zero_times_calls": 3.077049681753857e-13
+    }
+  }
+}
