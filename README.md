@@ -15,6 +15,7 @@
 **Reports**: [synthetic](REPORT.md) · [contaminated](REPORT_NOISE.md) · [dynamic/percolation](REPORT_V3.md) · [real-data validation](REPORT_REAL.md) · [education pilot simulation](REPORT_EDU_SIM.md)
 
 **先看摘要：** [README_SUMMARY.md](README_SUMMARY.md) — 30 秒版、关键结果与边界，以及 5 分钟 V3 快验入口。
+**相关公开材料（2026-12-25）：** [OfficeBench `1-9/0` 金标复算与报告](https://github.com/zlwang-cs/OfficeBench/issues/15) — 作者在第三方 OfficeBench 小样本实操中复核并提交的金标问题记录；不属于本仓库 V1–V3 主实验。
 
 **名称口径（2026-12-18）：** **V1** 是总称，包含两个不同实验：**V1-multiagent** = 多智能体同构坍缩（1,000 agents、96 维、3,455 对；`isomorphism_collapse.py`、`REPORT.md`）；**V1-interface** = 接口层成本模型（N=64/h=.50、9.636268s vs 5.408ms；`v1_interface_sim/`、`LATEST_MODEL_RESULTS_20261216.md` 的接口表）。**V2、V3** 编号不变；**v0.3.1** 是项目发布版本名，不是 V1 的版本号。
 
