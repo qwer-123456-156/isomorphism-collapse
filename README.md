@@ -14,9 +14,9 @@
 **Language**: Python 3.10+ · NumPy · Matplotlib · optional PyTorch / sentence-transformers  
 **Reports**: [synthetic](REPORT.md) · [contaminated](REPORT_NOISE.md) · [dynamic/percolation](REPORT_V3.md) · [real-data validation](REPORT_REAL.md) · [education pilot simulation](REPORT_EDU_SIM.md)
 
-**先看摘要：** [README_SUMMARY.md](README_SUMMARY.md) — 30 秒版、关键结果与边界，以及 5 分钟 V3 快验入口。
+**2026-12-26 external-validation addendum:** [five follow-up studies + preregistrations](v3_external_validations_20261226/README.md) — across five embedders and two topic corpora, the original low same-topic recall / unstable 80%-threshold pattern persists, but Sci/Tech is **not** always the uniquely worst topic (mean-lowest on AG under all five embedders; TNEWS frequently has Business lowest). The review-budget "audit starvation" signal is weak and exploratory. No raw TNEWS text or embeddings are redistributed.
 
-**相关公开材料（2026-12-25）：** [OfficeBench `1-9/0` 金标复算与报告](https://github.com/zlwang-cs/OfficeBench/issues/15) — 作者在第三方 OfficeBench 小样本实操中复核并提交的金标问题记录；不属于本仓库 V1–V3 主实验。
+**先看摘要：** [README_SUMMARY.md](README_SUMMARY.md) — 30 秒版、关键结果与边界，以及 5 分钟 V3 快验入口。
 
 **名称口径（2026-12-18）：** **V1** 是总称，包含两个不同实验：**V1-multiagent** = 多智能体同构坍缩（1,000 agents、96 维、3,455 对；`isomorphism_collapse.py`、`REPORT.md`）；**V1-interface** = 接口层成本模型（N=64/h=.50、9.636268s vs 5.408ms；`v1_interface_sim/`、`LATEST_MODEL_RESULTS_20261216.md` 的接口表）。**V2、V3** 编号不变；**v0.3.1** 是项目发布版本名，不是 V1 的版本号。
 
@@ -26,7 +26,7 @@
 
 **这个仓库在问什么：** 当两段文字“看起来很像”时，能不能省掉逐一核验的成本？实际测的是：把 2,000 条新闻文本变成向量后，用相似度阈值筛选文本对，会命中多少同主题的文本对（同主题对召回率），以及被接受的文本对里有多少是不同主题的（错收率）。它**没有**把这些比例折算成省下的核验工时或算力。
 
-**先知道两个词：** 把每条新闻变成一串数字，叫**嵌入**（embedding）；比较两串数字的方向有多接近，叫**余弦相似度**（越接近 1 越像）。它不等于两段文字在任务上等价。
+**先知道两个词：** 把每条新闻变成一串数字，叫**嵌入**（embedding）；比较两串数字的方向有多接近，叫**余弦相似度**（越接近 1 越像）。它不等于两段文字在任务上等价。以下非技术入口中的数字是 **2026-12-24 的 AG News+MiniLM 基线**；2026-12-26 的多嵌入/中文补充见顶部 addendum。
 
 **三件最该先知道的事：**
 
@@ -39,7 +39,7 @@
 
 **术语或数字看不明白？** 先看 [这份中文读者指南](docs/READER_GUIDE_ZH.md)，再按 [中文一页纸](docs/ONE_PAGER.md) → [FAQ](docs/FAQ.md) → [LIMITATIONS](docs/LIMITATIONS.md) 读。哪一句不清楚，欢迎开一个 issue 引用原句——我们会补清楚；不需要技术背景。这里的 “translator node” 只是网络模型中的节点，不是对某种人的称呼或预测。
 
-**想帮一点：** 见 [CONTRIBUTING.md](CONTRIBUTING.md) 的五个起点；最缺的是第二份有真实任务标签的数据、第二个嵌入模型、真实协作网络、实测能耗，以及**一个失败的复现**。
+**想帮一点：** 见 [CONTRIBUTING.md](CONTRIBUTING.md) 的五个起点；2026-12-26 已补上第二套主题语料与五个嵌入的对照（见 addendum）——现在最缺的是**真实任务标签、真实 LLM 长链实验、人工复核、实测成本，以及独立复现/失败复现**。
 
 ---
 

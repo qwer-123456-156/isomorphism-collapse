@@ -1,9 +1,20 @@
 # Release notes — v0.3.1 public
 
 **Date:** 2026-12-14  
-**Status:** research prototype; no production service or deployment. Reader-guide update 2026-12-17; documentation/audit correction 2026-12-18; no experimental claims changed.
+**Status:** research prototype; no production service or deployment. Reader-guide update 2026-12-17; documentation/audit correction 2026-12-18; external-validation addendum 2026-12-26.
 
 > **License history:** v0.3.1 was released under MIT. The current main branch is AGPL-3.0-or-later for code; prior MIT permissions remain valid. See `EVIDENCE_LEDGER.md`.
+
+## 2026-12-26 — external-validation addendum (exploratory)
+
+Added `v3_external_validations_20261226/` with five reports, their preregistration records (where applicable), summary tables and frozen analysis scripts. No existing 12-24 claim was silently rewritten; new evidence qualifies its generality.
+
+- **Audit visibility**: with the seed-42 threshold protocol, same-topic recall is lowest for Sci/Tech in 21/21 original splits (mean 0.207%); it is still lowest in 19/20 new splits (43–62). Within-topic length standardisation leaves the topic gap unchanged. A heuristic review-budget simulation (lowest-cosine accepted pairs first) shows some type-level below-budget signals but is exploratory, not a proof of audit starvation.
+- **Chinese TNEWS + bge-small-zh**: only 17/21 splits calibrate (4 have no threshold meeting training precision≥0.80 and TP≥50). Among calibrated splits, mean held-out precision is 78.29% and same-topic recall 0.345%. Sci/Tech is not uniquely worst (Business 10, Sci/Tech 7 of 17); World/Sports are higher.
+- **Five-embedder synthesis**: under five embedders (MiniLM, BGE-zh, paraphrase-multilingual-MiniLM, E5-small, BGE-M3), AG News is calibratable on all 21 splits for every model and mean same-topic recall is only 0.333–0.514%. TNEWS calibrates for only three of five (17, 15, 10 splits). Sci/Tech has the lowest mean recall on AG under all five, but its seed-level "unique worst" status varies (21/21, 11/21, 19/21, 15/21, 16/21). On TNEWS, Business is most often worst (22 of 42 calibrated seed×model cells vs Sci/Tech 16). Sci/Tech is therefore not a cross-corpus universal.
+- **Limits recorded with the data**: E5 thresholds hit the pre-registered 0.90 grid ceiling in 1/21 AG and 7/15 TNEWS splits; BGE-M3 TNEWS has only 10 calibrated splits and 19.6 accepted pairs on average; E5-small adds the official `query: ` prefix to both sides; "multilingual" does not imply topic-discriminative. No raw TNEWS text, embeddings or model caches are redistributed (TNEWS is a public benchmark with unknown/no declared license).
+
+`manifest.json` and its `.sha256` were regenerated for this addendum. The initial audit-visibility screen was exploratory; the later seed-43–62, Chinese, 2×2 and multilingual checks have frozen pre-registration hashes in their subdirectories. They are post-hoc controls, not independent confirmatory trials.
 
 ## 2026-12-24 — audit corrections, versioned evidence added
 

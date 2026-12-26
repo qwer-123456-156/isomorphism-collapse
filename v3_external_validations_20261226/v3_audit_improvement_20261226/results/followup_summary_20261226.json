@@ -1,0 +1,422 @@
+{
+  "generated": "2026-12-26",
+  "preregistration_sha256": "d90ff705ebc362f800f7060fc25d6413b6565fe8b73026d9724a0b4d0205fec8",
+  "preregistration_file": "preregistration_new_seeds_43_62_20261226.md",
+  "new_seeds": [
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+  ],
+  "old_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    42
+  ],
+  "length_quartile_cutoffs_wordcount": [
+    32.5,
+    38.5,
+    45.0
+  ],
+  "length_weights_within_topic": {
+    "World": [
+      0.19517995877596322,
+      0.2191568451279883,
+      0.28709722882863836,
+      0.2985659672674101
+    ],
+    "Sports": [
+      0.214369743472688,
+      0.3022492230435622,
+      0.2604954962864116,
+      0.22288553719733817
+    ],
+    "Business": [
+      0.2482174688057041,
+      0.3186635833694657,
+      0.3004649034060799,
+      0.1326540444187503
+    ],
+    "Sci/Tech": [
+      0.3305768950098847,
+      0.2183689580596797,
+      0.19545834494288103,
+      0.25559580198755455
+    ]
+  },
+  "new20_seed_metrics": {
+    "threshold": {
+      "mean": 0.6545000000000001,
+      "min": 0.5750000000000001,
+      "max": 0.755,
+      "median": 0.6475,
+      "min_seed": 61,
+      "max_seed": 56
+    },
+    "precision": {
+      "mean": 0.7936937812694809,
+      "min": 0.6884816753926701,
+      "max": 0.8932038834951457,
+      "median": 0.8055752421450508,
+      "min_seed": 61,
+      "max_seed": 56
+    },
+    "recall_coverage": {
+      "mean": 0.003988217316121768,
+      "min": 0.0016889854023404512,
+      "max": 0.005770700124663208,
+      "median": 0.004041500784171794,
+      "min_seed": 59,
+      "max_seed": 46
+    },
+    "false_accept_conditional": {
+      "mean": 0.20630621873051913,
+      "min": 0.10679611650485436,
+      "max": 0.31151832460732987,
+      "median": 0.19442475785494923,
+      "min_seed": 56,
+      "max_seed": 61
+    },
+    "accepted": {
+      "mean": 254.2,
+      "min": 101.0,
+      "max": 382.0,
+      "median": 251.5,
+      "min_seed": 59,
+      "max_seed": 61
+    }
+  },
+  "new20_topic_recall_raw": {
+    "World": 0.0068354181030237365,
+    "Sports": 0.004891089108910891,
+    "Business": 0.007250433160069306,
+    "Sci/Tech": 0.001844383602190321
+  },
+  "new20_topic_recall_standardized": {
+    "World": 0.006997323028409494,
+    "Sports": 0.004810151352156072,
+    "Business": 0.007199998826735225,
+    "Sci/Tech": 0.0018425914251600155
+  },
+  "new20_worst_topic_counts": {
+    "Sci/Tech": 19,
+    "Sports": 1
+  },
+  "old21_cross_topic_unique_fp_pairs": {
+    "World-Sports": 229,
+    "World-Business": 168,
+    "World-Sci/Tech": 13,
+    "Sports-Business": 0,
+    "Sports-Sci/Tech": 0,
+    "Business-Sci/Tech": 207
+  },
+  "new20_cross_topic_unique_fp_pairs": {
+    "World-Sports": 233,
+    "World-Business": 165,
+    "World-Sci/Tech": 20,
+    "Sports-Business": 0,
+    "Sports-Sci/Tech": 0,
+    "Business-Sci/Tech": 186
+  },
+  "H1": {
+    "criterion": "Sci/Tech lowest-recall topic in >=16/20 new seeds; mean Sci/Tech < .60*mean World and <.60*mean Business",
+    "sci_lowest_count": 19,
+    "mean_sci": 0.001844383602190321,
+    "mean_world": 0.0068354181030237365,
+    "mean_business": 0.007250433160069306,
+    "count_ok": true,
+    "ratio_ok": true,
+    "supported": true
+  },
+  "H2": {
+    "criterion": "After direct standardization to within-topic global length-quartile weights on new20 seeds, mean Sci/Tech < mean World and < mean Business",
+    "std_means": {
+      "World": 0.006997323028409494,
+      "Sports": 0.004810151352156072,
+      "Business": 0.007199998826735225,
+      "Sci/Tech": 0.0018425914251600155
+    },
+    "raw_means": {
+      "World": 0.0068354181030237365,
+      "Sports": 0.004891089108910891,
+      "Business": 0.007250433160069306,
+      "Sci/Tech": 0.001844383602190321
+    },
+    "mean_std_minus_raw_SciTech": -1.7921770303055452e-06,
+    "supported": true
+  },
+  "H3": {
+    "criterion_pre_registered": "At B=10% new seeds pooled: overall audit recall>10%, World-Sci/Tech D<10%, events>=12",
+    "events_World_SciTech": 36,
+    "D_World_SciTech": 0.08333333333333333,
+    "overall_audit_recall": 0.11190689346463742,
+    "status": "supported"
+  },
+  "review_budget_new20_pooled": {
+    "0.05": {
+      "total_fp": 1117,
+      "audited_fp": 63,
+      "overall_audit_recall": 0.05640107430617726,
+      "per_seed_audit_recall_min": 0.0,
+      "per_seed_audit_recall_max": 0.08333333333333333,
+      "per_seed_n_below_B": 7,
+      "types": {
+        "World-Sports": {
+          "fp": 470,
+          "audited": 21,
+          "D": 0.04468085106382979,
+          "random_expected_D": 0.05
+        },
+        "World-Business": {
+          "fp": 291,
+          "audited": 16,
+          "D": 0.054982817869415807,
+          "random_expected_D": 0.05
+        },
+        "World-Sci/Tech": {
+          "fp": 36,
+          "audited": 1,
+          "D": 0.027777777777777776,
+          "random_expected_D": 0.05
+        },
+        "Sports-Business": {
+          "fp": 0,
+          "audited": 0,
+          "D": null,
+          "random_expected_D": 0.05
+        },
+        "Sports-Sci/Tech": {
+          "fp": 0,
+          "audited": 0,
+          "D": null,
+          "random_expected_D": 0.05
+        },
+        "Business-Sci/Tech": {
+          "fp": 320,
+          "audited": 25,
+          "D": 0.078125,
+          "random_expected_D": 0.05
+        }
+      }
+    },
+    "0.1": {
+      "total_fp": 1117,
+      "audited_fp": 125,
+      "overall_audit_recall": 0.11190689346463742,
+      "per_seed_audit_recall_min": 0.0,
+      "per_seed_audit_recall_max": 0.16981132075471697,
+      "per_seed_n_below_B": 8,
+      "types": {
+        "World-Sports": {
+          "fp": 470,
+          "audited": 50,
+          "D": 0.10638297872340426,
+          "random_expected_D": 0.1
+        },
+        "World-Business": {
+          "fp": 291,
+          "audited": 34,
+          "D": 0.11683848797250859,
+          "random_expected_D": 0.1
+        },
+        "World-Sci/Tech": {
+          "fp": 36,
+          "audited": 3,
+          "D": 0.08333333333333333,
+          "random_expected_D": 0.1
+        },
+        "Sports-Business": {
+          "fp": 0,
+          "audited": 0,
+          "D": null,
+          "random_expected_D": 0.1
+        },
+        "Sports-Sci/Tech": {
+          "fp": 0,
+          "audited": 0,
+          "D": null,
+          "random_expected_D": 0.1
+        },
+        "Business-Sci/Tech": {
+          "fp": 320,
+          "audited": 38,
+          "D": 0.11875,
+          "random_expected_D": 0.1
+        }
+      }
+    },
+    "0.2": {
+      "total_fp": 1117,
+      "audited_fp": 275,
+      "overall_audit_recall": 0.24619516562220234,
+      "per_seed_audit_recall_min": 0.11764705882352941,
+      "per_seed_audit_recall_max": 0.43243243243243246,
+      "per_seed_n_below_B": 4,
+      "types": {
+        "World-Sports": {
+          "fp": 470,
+          "audited": 105,
+          "D": 0.22340425531914893,
+          "random_expected_D": 0.2
+        },
+        "World-Business": {
+          "fp": 291,
+          "audited": 70,
+          "D": 0.24054982817869416,
+          "random_expected_D": 0.2
+        },
+        "World-Sci/Tech": {
+          "fp": 36,
+          "audited": 8,
+          "D": 0.2222222222222222,
+          "random_expected_D": 0.2
+        },
+        "Sports-Business": {
+          "fp": 0,
+          "audited": 0,
+          "D": null,
+          "random_expected_D": 0.2
+        },
+        "Sports-Sci/Tech": {
+          "fp": 0,
+          "audited": 0,
+          "D": null,
+          "random_expected_D": 0.2
+        },
+        "Business-Sci/Tech": {
+          "fp": 320,
+          "audited": 92,
+          "D": 0.2875,
+          "random_expected_D": 0.2
+        }
+      }
+    },
+    "0.3": {
+      "total_fp": 1117,
+      "audited_fp": 400,
+      "overall_audit_recall": 0.35810205908683973,
+      "per_seed_audit_recall_min": 0.16,
+      "per_seed_audit_recall_max": 0.4864864864864865,
+      "per_seed_n_below_B": 4,
+      "types": {
+        "World-Sports": {
+          "fp": 470,
+          "audited": 161,
+          "D": 0.3425531914893617,
+          "random_expected_D": 0.3
+        },
+        "World-Business": {
+          "fp": 291,
+          "audited": 98,
+          "D": 0.33676975945017185,
+          "random_expected_D": 0.3
+        },
+        "World-Sci/Tech": {
+          "fp": 36,
+          "audited": 8,
+          "D": 0.2222222222222222,
+          "random_expected_D": 0.3
+        },
+        "Sports-Business": {
+          "fp": 0,
+          "audited": 0,
+          "D": null,
+          "random_expected_D": 0.3
+        },
+        "Sports-Sci/Tech": {
+          "fp": 0,
+          "audited": 0,
+          "D": null,
+          "random_expected_D": 0.3
+        },
+        "Business-Sci/Tech": {
+          "fp": 320,
+          "audited": 133,
+          "D": 0.415625,
+          "random_expected_D": 0.3
+        }
+      }
+    },
+    "0.5": {
+      "total_fp": 1117,
+      "audited_fp": 621,
+      "overall_audit_recall": 0.5559534467323187,
+      "per_seed_audit_recall_min": 0.36,
+      "per_seed_audit_recall_max": 0.7027027027027027,
+      "per_seed_n_below_B": 5,
+      "types": {
+        "World-Sports": {
+          "fp": 470,
+          "audited": 259,
+          "D": 0.551063829787234,
+          "random_expected_D": 0.5
+        },
+        "World-Business": {
+          "fp": 291,
+          "audited": 145,
+          "D": 0.49828178694158076,
+          "random_expected_D": 0.5
+        },
+        "World-Sci/Tech": {
+          "fp": 36,
+          "audited": 9,
+          "D": 0.25,
+          "random_expected_D": 0.5
+        },
+        "Sports-Business": {
+          "fp": 0,
+          "audited": 0,
+          "D": null,
+          "random_expected_D": 0.5
+        },
+        "Sports-Sci/Tech": {
+          "fp": 0,
+          "audited": 0,
+          "D": null,
+          "random_expected_D": 0.5
+        },
+        "Business-Sci/Tech": {
+          "fp": 320,
+          "audited": 208,
+          "D": 0.65,
+          "random_expected_D": 0.5
+        }
+      }
+    }
+  },
+  "note": "Same dataset, new split seeds; not external validation. Overlapping holdouts dependent. Only accepted pairs; heuristic lowest-cosine-first; descriptive, no p-values."
+}

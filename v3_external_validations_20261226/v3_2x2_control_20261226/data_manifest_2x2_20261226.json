@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-26",
+  "prereg_sha256": "5a746b7e846313ab6078d927d6f178522626522e60b664d34da6a4715128672d",
+  "AG_news_csv_sha256": "4ea0abef40c7e7907a2d48ac7af218364d63c7b72baef72893be361db19f893c",
+  "TNEWS_sample_csv_sha256": "80972a99c0a767179bce10a94313089edfd47804e87ae3c7dbff2d614a5906d2",
+  "embedding_files_sha256": {
+    "AG_MiniLM": "b2dc50c72a269b8f8348fc18c0d7c5a7cf1283483594c088711a0310a5eb094f",
+    "AG_BGE": "c09f565a5a478d82530865a4671a04f4dcee479563adc8cb7c34340bc0a867c0",
+    "TNEWS_BGE": "c12120ce0b21ddf86ceda951cd2b59d2ef844b370ba992a150b10e5adf166b1e",
+    "TNEWS_MiniLM": "565c9fbd08a96cfe04936b1f4f4006034a8e0a8ca4450f812c14214749aee8e5"
+  },
+  "models": {
+    "MiniLM": {
+      "name": "sentence-transformers/all-MiniLM-L6-v2",
+      "commit": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "safetensors_sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db"
+    },
+    "BGE": {
+      "name": "BAAI/bge-small-zh-v1.5",
+      "commit": "7999e1d3359715c523056ef9478215996d62a620",
+      "safetensors_sha256": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026"
+    }
+  },
+  "cells": [
+    "AG_MiniLM",
+    "AG_BGE",
+    "TNEWS_MiniLM",
+    "TNEWS_BGE"
+  ],
+  "note": "post-hoc 2x2; two cells reused from prior analyses. BGE-zh on English AG and MiniLM on Chinese TNEWS are cross-lingual mismatches, not pure model comparisons."
+}

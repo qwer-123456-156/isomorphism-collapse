@@ -1,0 +1,574 @@
+{
+  "generated": "2026-12-26",
+  "prereg_sha256": "5a746b7e846313ab6078d927d6f178522626522e60b664d34da6a4715128672d",
+  "common_calibrated_seeds": [],
+  "common_seed_summary": {},
+  "cells": {
+    "AG_MiniLM": {
+      "data": "AG",
+      "model": "MiniLM",
+      "n_calibrated": 21,
+      "calibrated_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        42
+      ],
+      "failed": [],
+      "seed_metrics": {
+        "threshold": {
+          "mean": 0.6404761904761905,
+          "min": 0.5800000000000001,
+          "max": 0.7300000000000001,
+          "median": 0.63
+        },
+        "precision": {
+          "mean": 0.7858501385793282,
+          "min": 0.7225,
+          "max": 0.8536585365853658,
+          "median": 0.7928802588996764
+        },
+        "recall_coverage": {
+          "mean": 0.004101821691398238,
+          "min": 0.002050910845699119,
+          "max": 0.005810914062814172,
+          "median": 0.00412192866047372
+        },
+        "false_accept_conditional": {
+          "mean": 0.21414986142067186,
+          "min": 0.14634146341463414,
+          "max": 0.2775,
+          "median": 0.20711974110032363
+        },
+        "accepted": {
+          "mean": 262.4761904761905,
+          "min": 122.0,
+          "max": 400.0,
+          "median": 266.0
+        }
+      },
+      "n_precision_below_80": 13,
+      "topic_recall_raw_mean": {
+        "World": 0.0071712325233451975,
+        "Sports": 0.0044884488448844895,
+        "Business": 0.007013067788757513,
+        "Sci/Tech": 0.002068401728013982
+      },
+      "topic_recall_std_mean": {
+        "World": 0.00712343537067883,
+        "Sports": 0.00447815630545631,
+        "Business": 0.007098221721761717,
+        "Sci/Tech": 0.002091081626633891
+      },
+      "worst_topic_counts": {
+        "Sci/Tech": 21
+      },
+      "topic_recall_raw_range": {
+        "World": [
+          0.004038215305820939,
+          0.012705604254900029
+        ],
+        "Sports": [
+          0.001386138613861386,
+          0.008316831683168317
+        ],
+        "Business": [
+          0.0027988804478208716,
+          0.0117286418765827
+        ],
+        "Sci/Tech": [
+          0.0009619653692467072,
+          0.0029968921118839723
+        ]
+      },
+      "length_q_mean_recall": {
+        "Q1": 0.002087808245573086,
+        "Q2": 0.0038040162781149225,
+        "Q3": 0.005291271869869147,
+        "Q4": 0.0057295129022650205
+      },
+      "length_q_far_mean": {
+        "Q1": 0.0001399711375842566,
+        "Q2": 0.00025517200571528585,
+        "Q3": 0.0004555197335858525,
+        "Q4": 0.0010102298429238942
+      },
+      "length_quartile_cutoffs": [
+        32.5,
+        38.5,
+        45.0
+      ],
+      "length_unit": "word_count"
+    },
+    "AG_BGE": {
+      "data": "AG",
+      "model": "BGE",
+      "n_calibrated": 21,
+      "calibrated_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        42
+      ],
+      "failed": [],
+      "seed_metrics": {
+        "threshold": {
+          "mean": 0.8364285714285715,
+          "min": 0.78,
+          "max": 0.8650000000000001,
+          "median": 0.8350000000000001
+        },
+        "precision": {
+          "mean": 0.7898510088729781,
+          "min": 0.7318611987381703,
+          "max": 0.8818181818181818,
+          "median": 0.7766990291262136
+        },
+        "recall_coverage": {
+          "mean": 0.0033272246446332584,
+          "min": 0.001749306309566896,
+          "max": 0.007137974021795955,
+          "median": 0.0032774359593034947
+        },
+        "false_accept_conditional": {
+          "mean": 0.21014899112702198,
+          "min": 0.11818181818181818,
+          "max": 0.26813880126182965,
+          "median": 0.22330097087378642
+        },
+        "accepted": {
+          "mean": 214.38095238095238,
+          "min": 102.0,
+          "max": 485.0,
+          "median": 208.0
+        }
+      },
+      "n_precision_below_80": 13,
+      "topic_recall_raw_mean": {
+        "World": 0.004146088653130907,
+        "Sports": 0.002272512965582273,
+        "Business": 0.008606081376973022,
+        "Sci/Tech": 0.0017512702876029793
+      },
+      "topic_recall_std_mean": {
+        "World": 0.004080539954649337,
+        "Sports": 0.002269724920204322,
+        "Business": 0.008711105157511442,
+        "Sci/Tech": 0.0017702408224698329
+      },
+      "worst_topic_counts": {
+        "Sci/Tech": 11,
+        "Sports": 10
+      },
+      "topic_recall_raw_range": {
+        "World": [
+          0.0019698611247907023,
+          0.010341770905151187
+        ],
+        "Sports": [
+          0.000594059405940594,
+          0.005940594059405941
+        ],
+        "Business": [
+          0.0037318405970944955,
+          0.018525922964147675
+        ],
+        "Sci/Tech": [
+          0.000813970697054906,
+          0.003292881456267574
+        ]
+      },
+      "length_q_mean_recall": {
+        "Q1": 0.001502483880215234,
+        "Q2": 0.003025203383925085,
+        "Q3": 0.004742921546868203,
+        "Q4": 0.00449935267062158
+      },
+      "length_q_far_mean": {
+        "Q1": 8.462243614898206e-05,
+        "Q2": 0.00019957271141193614,
+        "Q3": 0.0004103610705780471,
+        "Q4": 0.0008682400670211222
+      },
+      "length_quartile_cutoffs": [
+        32.5,
+        38.5,
+        45.0
+      ],
+      "length_unit": "word_count"
+    },
+    "TNEWS_MiniLM": {
+      "data": "TNEWS",
+      "model": "MiniLM",
+      "n_calibrated": 0,
+      "calibrated_seeds": [],
+      "failed": [
+        {
+          "seed": 0,
+          "max_train_precision_tp50": [
+            0.4255469301340861,
+            0.8150000000000001
+          ]
+        },
+        {
+          "seed": 1,
+          "max_train_precision_tp50": [
+            0.4179608372721134,
+            0.8150000000000001
+          ]
+        },
+        {
+          "seed": 2,
+          "max_train_precision_tp50": [
+            0.4127955493741307,
+            0.78
+          ]
+        },
+        {
+          "seed": 3,
+          "max_train_precision_tp50": [
+            0.40423728813559323,
+            0.8250000000000001
+          ]
+        },
+        {
+          "seed": 4,
+          "max_train_precision_tp50": [
+            0.42168674698795183,
+            0.8350000000000001
+          ]
+        },
+        {
+          "seed": 5,
+          "max_train_precision_tp50": [
+            0.39436619718309857,
+            0.8250000000000001
+          ]
+        },
+        {
+          "seed": 6,
+          "max_train_precision_tp50": [
+            0.4037647058823529,
+            0.8
+          ]
+        },
+        {
+          "seed": 7,
+          "max_train_precision_tp50": [
+            0.42872340425531913,
+            0.8300000000000001
+          ]
+        },
+        {
+          "seed": 8,
+          "max_train_precision_tp50": [
+            0.40286298568507156,
+            0.8150000000000001
+          ]
+        },
+        {
+          "seed": 9,
+          "max_train_precision_tp50": [
+            0.39823008849557523,
+            0.8150000000000001
+          ]
+        },
+        {
+          "seed": 10,
+          "max_train_precision_tp50": [
+            0.3959007551240561,
+            0.805
+          ]
+        },
+        {
+          "seed": 11,
+          "max_train_precision_tp50": [
+            0.4190347316193054,
+            0.8
+          ]
+        },
+        {
+          "seed": 12,
+          "max_train_precision_tp50": [
+            0.3942591810890671,
+            0.8
+          ]
+        },
+        {
+          "seed": 13,
+          "max_train_precision_tp50": [
+            0.4166666666666667,
+            0.8250000000000001
+          ]
+        },
+        {
+          "seed": 14,
+          "max_train_precision_tp50": [
+            0.4129353233830846,
+            0.8150000000000001
+          ]
+        },
+        {
+          "seed": 15,
+          "max_train_precision_tp50": [
+            0.42012987012987013,
+            0.8150000000000001
+          ]
+        },
+        {
+          "seed": 16,
+          "max_train_precision_tp50": [
+            0.405688622754491,
+            0.805
+          ]
+        },
+        {
+          "seed": 17,
+          "max_train_precision_tp50": [
+            0.3897577430236124,
+            0.785
+          ]
+        },
+        {
+          "seed": 18,
+          "max_train_precision_tp50": [
+            0.4151047409040794,
+            0.81
+          ]
+        },
+        {
+          "seed": 19,
+          "max_train_precision_tp50": [
+            0.43418259023354566,
+            0.8300000000000001
+          ]
+        },
+        {
+          "seed": 42,
+          "max_train_precision_tp50": [
+            0.4066914498141264,
+            0.8150000000000001
+          ]
+        }
+      ],
+      "note": "0/21 seeds met training precision>=0.80 with TP>=50; no primary metrics computed (rule unchanged).",
+      "seed_metrics": null,
+      "topic_recall_raw_mean": null,
+      "topic_recall_std_mean": null,
+      "worst_topic_counts": {},
+      "length_q_mean_recall": null,
+      "length_q_far_mean": null,
+      "length_quartile_cutoffs": [
+        19.0,
+        22.5,
+        26.0
+      ],
+      "length_unit": "char_count"
+    },
+    "TNEWS_BGE": {
+      "data": "TNEWS",
+      "model": "BGE",
+      "n_calibrated": 17,
+      "calibrated_seeds": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        42
+      ],
+      "failed": [
+        {
+          "seed": 3,
+          "max_train_precision_tp50": [
+            0.7666666666666667,
+            0.5700000000000001
+          ]
+        },
+        {
+          "seed": 6,
+          "max_train_precision_tp50": [
+            0.7918088737201365,
+            0.645
+          ]
+        },
+        {
+          "seed": 12,
+          "max_train_precision_tp50": [
+            0.7987421383647799,
+            0.68
+          ]
+        },
+        {
+          "seed": 14,
+          "max_train_precision_tp50": [
+            0.769059955588453,
+            0.5750000000000001
+          ]
+        }
+      ],
+      "seed_metrics": {
+        "threshold": {
+          "mean": 0.5932352941176471,
+          "min": 0.56,
+          "max": 0.68,
+          "median": 0.5750000000000001
+        },
+        "precision": {
+          "mean": 0.7828827577590105,
+          "min": 0.7032258064516129,
+          "max": 0.8888888888888888,
+          "median": 0.7753623188405797
+        },
+        "recall_coverage": {
+          "mean": 0.003454401894986182,
+          "min": 0.0003579418344519016,
+          "max": 0.005615212527964206,
+          "median": 0.0036241610738255033
+        },
+        "false_accept_conditional": {
+          "mean": 0.2171172422409895,
+          "min": 0.1111111111111111,
+          "max": 0.2967741935483871,
+          "median": 0.2246376811594203
+        },
+        "accepted": {
+          "mean": 202.05882352941177,
+          "min": 18.0,
+          "max": 327.0,
+          "median": 215.0
+        }
+      },
+      "n_precision_below_80": 11,
+      "topic_recall_raw_mean": {
+        "World": 0.004621660744834846,
+        "Sports": 0.004526911435715226,
+        "Business": 0.002400315831030399,
+        "Sci/Tech": 0.002268719568364258
+      },
+      "topic_recall_std_mean": {
+        "World": 0.0045751432405594095,
+        "Sports": 0.0047214229655656035,
+        "Business": 0.0024011219378593054,
+        "Sci/Tech": 0.0022807304014828295
+      },
+      "worst_topic_counts": {
+        "Business": 10,
+        "Sci/Tech": 7
+      },
+      "topic_recall_raw_range": {
+        "World": [
+          0.0005369127516778523,
+          0.009932885906040268
+        ],
+        "Sports": [
+          0.0006263982102908277,
+          0.00912751677852349
+        ],
+        "Business": [
+          0.0,
+          0.005011185682326622
+        ],
+        "Sci/Tech": [
+          0.0001789709172259508,
+          0.003937360178970917
+        ]
+      },
+      "length_q_mean_recall": {
+        "Q1": 0.0016857341830876682,
+        "Q2": 0.0023250340266956025,
+        "Q3": 0.003723105091624903,
+        "Q4": 0.0063916152507011315
+      },
+      "length_q_far_mean": {
+        "Q1": 0.00031388434613991583,
+        "Q2": 0.00036346768079065396,
+        "Q3": 0.000393322008853072,
+        "Q4": 0.00034524928236191965
+      },
+      "length_quartile_cutoffs": [
+        19.0,
+        22.5,
+        26.0
+      ],
+      "length_unit": "char_count"
+    }
+  },
+  "manifest": {
+    "date": "2026-12-26",
+    "prereg_sha256": "5a746b7e846313ab6078d927d6f178522626522e60b664d34da6a4715128672d",
+    "AG_news_csv_sha256": "4ea0abef40c7e7907a2d48ac7af218364d63c7b72baef72893be361db19f893c",
+    "TNEWS_sample_csv_sha256": "80972a99c0a767179bce10a94313089edfd47804e87ae3c7dbff2d614a5906d2",
+    "embedding_files_sha256": {
+      "AG_MiniLM": "b2dc50c72a269b8f8348fc18c0d7c5a7cf1283483594c088711a0310a5eb094f",
+      "AG_BGE": "c09f565a5a478d82530865a4671a04f4dcee479563adc8cb7c34340bc0a867c0",
+      "TNEWS_BGE": "c12120ce0b21ddf86ceda951cd2b59d2ef844b370ba992a150b10e5adf166b1e",
+      "TNEWS_MiniLM": "565c9fbd08a96cfe04936b1f4f4006034a8e0a8ca4450f812c14214749aee8e5"
+    },
+    "models": {
+      "MiniLM": {
+        "name": "sentence-transformers/all-MiniLM-L6-v2",
+        "commit": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "safetensors_sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db"
+      },
+      "BGE": {
+        "name": "BAAI/bge-small-zh-v1.5",
+        "commit": "7999e1d3359715c523056ef9478215996d62a620",
+        "safetensors_sha256": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026"
+      }
+    },
+    "cells": [
+      "AG_MiniLM",
+      "AG_BGE",
+      "TNEWS_MiniLM",
+      "TNEWS_BGE"
+    ],
+    "note": "post-hoc 2x2; two cells reused from prior analyses. BGE-zh on English AG and MiniLM on Chinese TNEWS are cross-lingual mismatches, not pure model comparisons."
+  },
+  "notes": "Post-hoc 2x2; all means over each cell's calibrated seeds. Common-seed summary uses only seeds calibrated in all 4 cells. No p-values, overlapping splits, joint language/model mismatch."
+}

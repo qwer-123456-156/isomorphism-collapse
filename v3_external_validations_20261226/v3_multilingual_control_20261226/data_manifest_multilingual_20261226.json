@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-26",
+  "prereg_sha256": "f5412c87315af04bf60507b13488dcb912045780998880a10363febb54432491",
+  "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "model_commit": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "model_license": "Apache-2.0",
+  "model_safetensors_sha256": "eaa086f0ffee582aeb45b36e34cdd1fe2d6de2bef61f8a559a1bbc9bd955917b",
+  "model_safetensors_bytes": 470641600,
+  "embedding_dim": 384,
+  "embedding_files_sha256": {
+    "AG": "d562737c95c1066d1973e35e811c696df08720d11b01df535a15ee2cda1b9ef8",
+    "TNEWS": "c776b1ffa54c0cd7cd3ce2576895100d576402c0389be54e229d4ed95f411e75"
+  },
+  "data_files_sha256": {
+    "AG": "4ea0abef40c7e7907a2d48ac7af218364d63c7b72baef72893be361db19f893c",
+    "TNEWS": "80972a99c0a767179bce10a94313089edfd47804e87ae3c7dbff2d614a5906d2"
+  },
+  "encoding_seconds": 36.549,
+  "vocab_note": "default SentenceTransformer encode; normalize_embeddings=True; no query/passage prompts; CPU; batch_size=64."
+}

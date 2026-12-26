@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-26",
+  "prereg_sha256": "ab07a1f9e97e4bbfba902c647182131bc1a44c12fe6e388f59915ee388acdce2",
+  "candidates": {
+    "e5small": {
+      "id": "intfloat/multilingual-e5-small",
+      "commit": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "license": "MIT",
+      "prefix": "query: ",
+      "weights_file": "v3_chinese_validation_20261226\\hf_cache\\models--intfloat--multilingual-e5-small\\snapshots\\614241f622f53c4eeff9890bdc4f31cfecc418b3\\model.safetensors",
+      "weights_sha256": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477",
+      "embedding_dim": 384,
+      "embedding_files_sha256": {
+        "AG": "e54bd3f203fd2a7473a9b58e7e1f28b70a3d0be78ffa90305909203a46e398ca",
+        "TNEWS": "5e438de504972f45dcfacb6d7af61e17b2f44ab7f0a5a367ad112dc0bff16604"
+      },
+      "encoding_seconds": 217.4
+    },
+    "bgem3": {
+      "id": "BAAI/bge-m3",
+      "commit": "5617a9f61b028005a4858fdac845db406aefb181",
+      "license": "MIT",
+      "prefix": "",
+      "weights_file": "v3_chinese_validation_20261226\\hf_cache\\models--BAAI--bge-m3\\snapshots\\5617a9f61b028005a4858fdac845db406aefb181\\pytorch_model.bin",
+      "weights_sha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+      "embedding_dim": 1024,
+      "embedding_files_sha256": {
+        "AG": "c132a0d9daf2ca28e274a9074ce36a9f826406fdca7830fa8bc199d39af92e63",
+        "TNEWS": "8043e74d5d1415b7eed45a5d9440a7cd45da5886c7ee2099c0f350327a7d8aa5"
+      },
+      "encoding_seconds": 373.5
+    }
+  }
+}
