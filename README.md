@@ -14,7 +14,7 @@
 **Language**: Python 3.10+ · NumPy · Matplotlib · optional PyTorch / sentence-transformers  
 **Reports**: [synthetic](REPORT.md) · [contaminated](REPORT_NOISE.md) · [dynamic/percolation](REPORT_V3.md) · [real-data validation](REPORT_REAL.md) · [education pilot simulation](REPORT_EDU_SIM.md)
 
-**2026-12-26 external-validation addendum:** [five follow-up studies + preregistrations](v3_external_validations_20261226/README.md) — across five embedders and two topic corpora, the original low same-topic recall / unstable 80%-threshold pattern persists, but Sci/Tech is **not** always the uniquely worst topic (mean-lowest on AG under all five embedders; TNEWS frequently has Business lowest). The review-budget "audit starvation" signal is weak and exploratory. No raw TNEWS text or embeddings are redistributed.
+**2026-12-26 external-validation addendum:** [five follow-up studies + preregistrations](v3_external_validations_20261226/README.md) — across five embedders and two topic corpora, the original low same-topic recall / unstable 80%-threshold pattern persists, but Sci/Tech is **not** always the uniquely worst topic (mean-lowest on AG under all five embedders; TNEWS frequently has Business lowest). The review-budget "audit starvation" signal is weak and exploratory. No raw TNEWS text or embeddings are redistributed. [Data access, model commits and reconstruction steps](v3_external_validations_20261226/DATA_ACCESS.md).
 
 **先看摘要：** [README_SUMMARY.md](README_SUMMARY.md) — 30 秒版、关键结果与边界，以及 5 分钟 V3 快验入口。
 

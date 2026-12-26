@@ -129,7 +129,7 @@ def main():
         "model_safetensors_sha256": sha256(snap / "model.safetensors"),
         "tnews_train_rows": len(raw),
         "unique_normalized_train_rows": len(set(r["norm"] for r in raw)),
-        "duplicate_groups": sum(1 for v in Counter(counts.values()).items() if v[0] > 1),
+        "duplicate_groups": sum(1 for v in counts.values() if v > 1),
         "model_load_evidence": "snapshot + safetensors hash recorded",
     }
     (HERE / "data_manifest_20261226.json").write_text(

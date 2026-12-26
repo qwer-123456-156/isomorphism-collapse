@@ -1,9 +1,9 @@
 {
   "project": "Isomorphism-Collapse",
   "algorithm": "sha256",
-  "generated_utc": "2026-12-26T03:42:30+00:00",
+  "generated_utc": "2026-12-26T03:49:58+00:00",
   "root": ".",
-  "file_count": 197,
+  "file_count": 199,
   "files": [
     {
       "path": ".gitignore",
@@ -57,18 +57,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 20066,
-      "sha256": "30db6b1a7a5a4a50f7e562ac63b2dc651f38f8fef2aea590864d58a4cc84f743"
+      "bytes": 20170,
+      "sha256": "ba0b1603e88c102f6ce7fe3514a793ddb770769b20e851566369647000188afc"
     },
     {
       "path": "README_SUMMARY.md",
-      "bytes": 10978,
-      "sha256": "76e8da03459d3825bd27c1829146761104ab2f5ebaabe4c0580f65bbe555bd5f"
+      "bytes": 11053,
+      "sha256": "44531467e02bacf6f30d21a0c6418c6302ffa014477851dae488e0082779a7c2"
     },
     {
       "path": "RELEASE_NOTES.md",
-      "bytes": 5940,
-      "sha256": "605616b69dd814b5f7a8457a3f553bba8dd9244ff3e1df9c2b4ac082a226bca1"
+      "bytes": 6358,
+      "sha256": "6207927e9bb21a75c15910f68692db0a701278db6fc3746fc191c77021db6a23"
     },
     {
       "path": "REPORT.md",
@@ -636,9 +636,14 @@
       "sha256": "11315af529255df3ae03e0d6837133a548e7a8da651a9001f8ea2fd62d4b1500"
     },
     {
+      "path": "v3_external_validations_20261226/DATA_ACCESS.md",
+      "bytes": 11440,
+      "sha256": "af57b332b81f941514dd6beedb7c6971f71e0b4a291d91568f1dd22527632932"
+    },
+    {
       "path": "v3_external_validations_20261226/README.md",
-      "bytes": 5927,
-      "sha256": "885359d58ea0bdef9e349d4439ba3002da8aba6ee7f7a241423aded56f1c8b68"
+      "bytes": 6184,
+      "sha256": "8a464a6f9f5908bfd12bb0931d8e26431b7096a05043a7c6ab085fa234aef80b"
     },
     {
       "path": "v3_external_validations_20261226/v3_2x2_control_20261226/README.md",
@@ -802,8 +807,8 @@
     },
     {
       "path": "v3_external_validations_20261226/v3_chinese_validation_20261226/data_manifest_20261226.json",
-      "bytes": 1377,
-      "sha256": "0eb207117ad3016b27414de788a182e8d93063f776ab0464ad28d4ff87be7956"
+      "bytes": 1379,
+      "sha256": "d4d18c2bdaf8947e1132784a5be2a65e393d09b17b6a24ea63b455fd953397f9"
     },
     {
       "path": "v3_external_validations_20261226/v3_chinese_validation_20261226/preregistration_chinese_sha256.txt",
@@ -814,6 +819,11 @@
       "path": "v3_external_validations_20261226/v3_chinese_validation_20261226/preregistration_chinese_tnews_bge_20261226.md",
       "bytes": 5609,
       "sha256": "466529a442e6516ddb64ce5cf9c076e978d691dc69f553a7960a10176ef8995b"
+    },
+    {
+      "path": "v3_external_validations_20261226/v3_chinese_validation_20261226/recreate_tnews_sample.py",
+      "bytes": 3811,
+      "sha256": "57215d071ed93d8623f17ef67ce3ecec651ed92ea85e366e320b14a94c54ee77"
     },
     {
       "path": "v3_external_validations_20261226/v3_chinese_validation_20261226/results/zh_review_budget_by_seed_20261226.csv",
@@ -832,8 +842,8 @@
     },
     {
       "path": "v3_external_validations_20261226/v3_chinese_validation_20261226/results/zh_summary_20261226.json",
-      "bytes": 13942,
-      "sha256": "2da44773214e1d2f2077aafa9fba157bbb3903af01fec62c9ac7f40e7a857d14"
+      "bytes": 13944,
+      "sha256": "17a5f01f290155bcd733a9ca898e0a6ec8021531b0b71bab54b15f1f7c95960e"
     },
     {
       "path": "v3_external_validations_20261226/v3_chinese_validation_20261226/results/zh_topic_recall_std_by_seed_20261226.csv",
@@ -847,8 +857,8 @@
     },
     {
       "path": "v3_external_validations_20261226/v3_chinese_validation_20261226/run_chinese_validation.py",
-      "bytes": 18527,
-      "sha256": "f224511bb41516ae7dd2ad5d486b848167b28a29d6c6072c7eaeeabe31346115"
+      "bytes": 18507,
+      "sha256": "961932e3862363d830b79cc4904353d06ccf4a224ae2c288ce2d7839f346a73a"
     },
     {
       "path": "v3_external_validations_20261226/v3_chinese_validation_20261226/v3_chinese_validation_report_20261226.md",

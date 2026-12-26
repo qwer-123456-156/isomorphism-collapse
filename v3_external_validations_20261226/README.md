@@ -47,6 +47,7 @@ v3_multilingual_candidates_20261226/  # E5-small、BGE-M3 + 五嵌入综合
 
 ## 预注册与复现范围（很重要）
 
+- **数据/模型的官方来源、独立重建脚本与 SHA-256 清单：[DATA_ACCESS.md](DATA_ACCESS.md)。** TNEWS 样本可用 `v3_chinese_validation_20261226/recreate_tnews_sample.py` 从官方包重建并自动校验 SHA；本仓库不重发原文。
 - 第一份审计可见性（21 seeds）是探索性；之后的 **seeds 43–62**、中文 TNEWS、2×2、多语言、E5/BGE-M3 都有运行前写好的预注册与哈希（在该子目录）。它们是事后对照/复核，不是独立确认性试验。
 - 预注册哈希与实际运行文件一致；但分析输入/模型和脚本在本地工作区运行，**没有提供一键环境**。
 - **没有分发原始 TNEWS 文本/嵌入或模型缓存**：TNEWS 是 CLUE 公开研究基准，TFDS 标注“no known license”，包内 README 无许可证；所以本仓库只收聚合指标与代码。AG News/原始嵌入原本就不随公开仓库分发。详见各 `data_manifest` 和报告。
