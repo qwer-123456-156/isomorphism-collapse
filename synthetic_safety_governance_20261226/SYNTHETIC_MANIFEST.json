@@ -1,0 +1,136 @@
+{
+  "project": "Isomorphism-Collapse synthetic safety governance addendum",
+  "status": "SYNTHETIC / SIMULATION ONLY / NOT FOR PRODUCTION",
+  "not_replacing_frozen_root_manifest": true,
+  "root_manifest_not_extended": true,
+  "generated_utc": "2026-12-26T12:22:19.919500+00:00",
+  "algorithm": "sha256",
+  "file_count": 24,
+  "files": [
+    {
+      "path": "action_side_effects/action_risk_schema.json",
+      "bytes": 4424,
+      "sha256": "62ec7365c34f00ed154d42afa39e61d458d52c6662f147882aa44e92751f4398"
+    },
+    {
+      "path": "action_side_effects/build_synthetic_action_cases.py",
+      "bytes": 25529,
+      "sha256": "35d8cc68a8acb3a73318e44507e4590a1c05bf16126c77c5419dabd1cbe455a5"
+    },
+    {
+      "path": "action_side_effects/risk_tiers.csv",
+      "bytes": 1570,
+      "sha256": "c10ab660f63c26d4bfb89bdc05a72f93223f9d28c6f3d3c1947727c99b21c286"
+    },
+    {
+      "path": "action_side_effects/synthetic_action_envelopes.json",
+      "bytes": 25096,
+      "sha256": "1c79981342c331bdf94ce771c750cb5acbd046fdff206774adb86ff28b54107e"
+    },
+    {
+      "path": "action_side_effects/synthetic_badcases.csv",
+      "bytes": 13678,
+      "sha256": "af075be9477fcbbbf3b7314fad3f1f4b1e34bc9183414c5cd476727a703e0ca3"
+    },
+    {
+      "path": "action_side_effects/THREE_DENOMINATORS.md",
+      "bytes": 3237,
+      "sha256": "e3282d50d3ce138a33222a93c01ad2e3edcbeeb0ec2574944bea7cb66b54a1ff"
+    },
+    {
+      "path": "action_side_effects/validate_action_module.py",
+      "bytes": 5649,
+      "sha256": "4fb9dbab7f4bc32293caeab5f0c05d1854bb4d55f480099e1ae7074413123aa6"
+    },
+    {
+      "path": "action_side_effects/validation_report.json",
+      "bytes": 3519,
+      "sha256": "68ff74d27bc061be412f7d9db1095cfb429e62102072b4701fc95403a379c763"
+    },
+    {
+      "path": "adversarial_audit/audit_independence_checklist.md",
+      "bytes": 5425,
+      "sha256": "8b7cdec8c3ed6903105efddd5e72a0f85eabd3d88eba5f42b7bf466efb4c8fd0"
+    },
+    {
+      "path": "adversarial_audit/build_adversarial_module.py",
+      "bytes": 16044,
+      "sha256": "b59a8410437fc043a2b8d3e9b7f99d8f1ddadba35cbebf164a3760fcb330d5d6"
+    },
+    {
+      "path": "adversarial_audit/metric_gaming_report.json",
+      "bytes": 958,
+      "sha256": "fe2840e0a5fb052a2d3679644b673403966d249a0b041a79550f8bf163022c78"
+    },
+    {
+      "path": "adversarial_audit/metric_gaming_sim.py",
+      "bytes": 1893,
+      "sha256": "6e4b8f32eb814f574906671bfadb2602f173c7c0c63242cc7dcb159943d7c724"
+    },
+    {
+      "path": "adversarial_audit/synthetic_adversarial_ood_cases.csv",
+      "bytes": 7908,
+      "sha256": "b02feb370b69261347dc01648e3e7f4ff97f4160938f339bcd4fd6fa767ac27c"
+    },
+    {
+      "path": "adversarial_audit/synthetic_metric_gaming_cases.csv",
+      "bytes": 3051,
+      "sha256": "176c805f3f2bd6300db3c2b01bb7ec0c749c4c4a69ec78528d55b9c4c6cc33df"
+    },
+    {
+      "path": "adversarial_audit/synthetic_metric_scenarios.json",
+      "bytes": 909,
+      "sha256": "4fc72a8390993403b1e7ab22bda4dbce0cca8193a777c70209ddb3c6f65c1efd"
+    },
+    {
+      "path": "adversarial_audit/validate_adversarial_module.py",
+      "bytes": 3458,
+      "sha256": "4bb0cd67c980ce2080d565b82da7dee07edcce50f34598a321a8ef23995c61f7"
+    },
+    {
+      "path": "adversarial_audit/validation_report.json",
+      "bytes": 2288,
+      "sha256": "bf969df532faf1e45c1c8814be79dd906e09360f36c97d09200512bcaf35f512"
+    },
+    {
+      "path": "AUTHOR_5Q_HONEST_TEMPLATE.md",
+      "bytes": 4703,
+      "sha256": "03c3da768ed51651dc2209dbaed9b3326c3e36039e98f51978e8fe04373dbbf9"
+    },
+    {
+      "path": "build_synthetic_manifest.py",
+      "bytes": 1499,
+      "sha256": "a68317fe59b4cb0bb17fe57ee1d2f742f1e7b2ec0dc19aa18950a7febc511b81"
+    },
+    {
+      "path": "core_integrity/core_integrity_report.json",
+      "bytes": 1503,
+      "sha256": "bb6f11703eb70dd7b3328eec94183f00bd07ccedeeb1f791c29a031b5a248b36"
+    },
+    {
+      "path": "core_integrity/frozen_core_baseline.json",
+      "bytes": 893,
+      "sha256": "4eb15419ccc2ede8247bef84bb863f46480375ee9c78c0c5cee9af2d418dead1"
+    },
+    {
+      "path": "core_integrity/verify_frozen_core.py",
+      "bytes": 3886,
+      "sha256": "2944074a86da097a3d540e30eb82a5604c66dc56bf4bcda6f7d8459921cf9ca7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9090,
+      "sha256": "1055a3c2de19954163b927c7a0c3095df9a2985e0ea251131c57455fcb4545df"
+    },
+    {
+      "path": "run_all.py",
+      "bytes": 1000,
+      "sha256": "baf32516f3de50cb447d5e3273aef8329828813fd94a421b7e98382609e73080"
+    }
+  ],
+  "excluded": [
+    "SYNTHETIC_MANIFEST.json",
+    "SYNTHETIC_MANIFEST.sha256",
+    "__pycache__"
+  ]
+}

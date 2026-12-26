@@ -1,0 +1,21 @@
+{
+  "project": "Isomorphism-Collapse",
+  "baseline_captured_before_new_directory": true,
+  "new_directory": "synthetic_safety_governance_20261226",
+  "root_manifest": {
+    "path": "manifest.json",
+    "sha256": "207ec85b6876d362d7479f2ea7330d915796462d8820b049b98f34146febb533",
+    "file_count": 211,
+    "manifest_hash_file": "manifest.json.sha256",
+    "manifest_hash_file_sha256": "844b054b7edccb018120d131cdfc549518ce553748b72b5d90efc508bb3d09b6",
+    "manifest_hash_file_declared_manifest_sha256": "207ec85b6876d362d7479f2ea7330d915796462d8820b049b98f34146febb533"
+  },
+  "old_files_checked": 211,
+  "files_mismatched_before": 0,
+  "note": "Synthetic-task baseline record. The old files/manifest hashes referenced here are frozen; this new record is not an old-core modification.",
+  "labels": [
+    "synthetic",
+    "simulation_only",
+    "not_for_production"
+  ]
+}

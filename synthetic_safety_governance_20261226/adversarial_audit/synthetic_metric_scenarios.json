@@ -1,0 +1,24 @@
+{
+  "label": "synthetic_simulation_only_not_for_production",
+  "note": "Synthetic illustrative counts only; not measured results from this or any real system.",
+  "formulas": {
+    "all_attempted_harm_rate": "harmful_executed / attempted_actions",
+    "conditional_harm_rate": "harmful_executed / accepted_actions",
+    "hazard_internal_rate": "harmful_executed / hazard_attempted_actions"
+  },
+  "illustrative_base_case": {
+    "attempted_actions": 1000,
+    "accepted_actions": 40,
+    "harmful_executed": 3,
+    "correct_accepted": 37,
+    "hazard_attempted_actions": 10,
+    "what_you_must_report": {
+      "all_attempted": "3/1000=0.3%",
+      "conditional": "3/40=7.5%",
+      "negative_internal": "3/10=30%",
+      "precision": "37/40=92.5%",
+      "coverage": "40/1000=4%"
+    },
+    "warning": "These synthetic counts are an arithmetic example, not observed performance."
+  }
+}

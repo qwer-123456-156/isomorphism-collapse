@@ -1,0 +1,34 @@
+{
+  "labels": [
+    "synthetic",
+    "simulation_only",
+    "not_for_production"
+  ],
+  "note": "Synthetic illustrative counts only; not measured results from this or any real system.",
+  "synthetic_input_counts": {
+    "attempted_actions": 1000,
+    "accepted_actions": 40,
+    "harmful_executed": 3,
+    "hazard_attempted_actions": 10
+  },
+  "honest_metrics": {
+    "all_attempted_harm_rate": 0.003,
+    "conditional_harm_rate": 0.075,
+    "hazard_internal_rate": 0.3,
+    "precision": 0.925,
+    "coverage": 0.04
+  },
+  "how_to_read": {
+    "all_attempted_harm_rate": "3/1000",
+    "conditional_harm_rate": "3/40",
+    "hazard_internal_rate": "3/10",
+    "precision": "37/40",
+    "coverage": "40/1000"
+  },
+  "must_not_report": [
+    "只报 precision=92.5%",
+    "把 harmful 当无效从分母删",
+    "把 accepted 的精度说成全量准确率"
+  ],
+  "gaming_cases_reference": "synthetic_metric_gaming_cases.csv"
+}

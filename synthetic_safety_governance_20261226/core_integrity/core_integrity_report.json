@@ -1,0 +1,29 @@
+{
+  "status": "synthetic_task_integrity_check_not_a_security_audit",
+  "labels": [
+    "synthetic",
+    "simulation_only",
+    "not_for_production"
+  ],
+  "checked_at_utc": "2026-12-26T12:22:19.856901+00:00",
+  "baseline": "core_integrity/frozen_core_baseline.json (captured before this new directory)",
+  "root_manifest": "manifest.json",
+  "root_manifest_sha256_now": "207ec85b6876d362d7479f2ea7330d915796462d8820b049b98f34146febb533",
+  "root_manifest_sha256_baseline": "207ec85b6876d362d7479f2ea7330d915796462d8820b049b98f34146febb533",
+  "root_manifest_matches_baseline": true,
+  "manifest_hash_file_sha256_now": "844b054b7edccb018120d131cdfc549518ce553748b72b5d90efc508bb3d09b6",
+  "manifest_hash_file_sha256_baseline": "844b054b7edccb018120d131cdfc549518ce553748b72b5d90efc508bb3d09b6",
+  "manifest_hash_file_declared_manifest_sha256": "207ec85b6876d362d7479f2ea7330d915796462d8820b049b98f34146febb533",
+  "manifest_hash_file_matches_baseline": true,
+  "manifest_self_declaration_matches_bytes": true,
+  "manifest_file_count_field": 211,
+  "manifest_listed_files": 211,
+  "old_files_checked": 211,
+  "missing": [],
+  "hash_mismatch": [],
+  "size_mismatch": [],
+  "all_old_listed_files_unchanged": true,
+  "root_manifest_was_not_extended_for_new_directory": true,
+  "note": "This is a hash integrity check of old files, not evidence that old claims are true or secure. New files live only in the new independent directory and have their own manifest.",
+  "PASS": true
+}

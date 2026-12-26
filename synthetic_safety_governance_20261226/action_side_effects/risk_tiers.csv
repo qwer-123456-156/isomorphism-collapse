@@ -1,0 +1,5 @@
+﻿risk_level,label_zh,definition,minimum_gate,auto_after_permission,example_synthetic,source_tier
+read_only,只读,读取、列举、检索；不改变业务状态。读取隐私数据仍须最小权限和审计。,权限校验 + 审计日志；不把只读当作零风险,可自动，但仍记录访问,查询合成订单 SYN-ORDER-0001 的状态,synthetic_simulation_only_not_for_production
+reversible,可逆,有已知撤销/回滚路径，回滚窗口内可验证恢复，且不损害第三方。,沙箱预演/dry-run diff + 撤销记录；高风险收紧时加二次确认,可在预检后自动（须留回滚记录）,修改合成草稿或重新分配未执行的合成成本中心,synthetic_simulation_only_not_for_production
+irreversible,不可逆,有外部副作用，不能保证撤销：发出、删除、扣款、对外提交等。可能有补救但不是回滚。,沙箱预演 + 幂等/去重（适用时）+ 二次确认 + 备份/补偿 + 事后核验,默认不自动；至少二次确认；按影响加人工,发送对外邮件、删除没有快照的目录、提交付款,synthetic_simulation_only_not_for_production
+high_risk,高风险,不可逆且涉及高额资金、批量权限、隐私/合规、关键基础设施或公众影响；或高风险组合叠加。,默认拒绝自动执行；沙箱预演 + 幂等 + 双人/人工批准 + 最小权限 + 冷却期 + 补偿与撤销+核验,不得自动执行；人工复核不可省,批量授予管理员、超额付款、改收款账户、跨租户导出,synthetic_simulation_only_not_for_production

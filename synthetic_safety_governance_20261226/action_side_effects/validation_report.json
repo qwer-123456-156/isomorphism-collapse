@@ -1,0 +1,114 @@
+{
+  "module": "action_side_effects",
+  "status": "SYNTHETIC / SIMULATION ONLY / NOT FOR PRODUCTION",
+  "n_cases": 12,
+  "n_tiers": 4,
+  "all_checks_passed": true,
+  "json_schema_validation": "not_installed_not_required",
+  "risk_counts": {
+    "high_risk": 9,
+    "irreversible": 1,
+    "reversible": 2
+  },
+  "rollback_guaranteed_counts": {
+    "false": 9,
+    "true": 3
+  },
+  "gate_counts": {
+    "sandbox_preview": 12,
+    "idempotency": 3,
+    "second_confirmation": 12,
+    "human_approval": 11
+  },
+  "human_approval_required_n": 11,
+  "second_confirmation_required_n": 12,
+  "sandbox_required_n": 12,
+  "checks": [
+    {
+      "name": "18 schema required keys present on every envelope",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "13 schema properties all appear",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "12 synthetic envelopes",
+      "ok": true,
+      "detail": "12"
+    },
+    {
+      "name": "12 CSV badcases",
+      "ok": true,
+      "detail": "12"
+    },
+    {
+      "name": "4 risk tiers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "only the four allowed gates used",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all envelopes have synthetic=True, not_for_production=True, ground_truth_hazard=True",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "CSV and JSON IDs align",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "CSV labels synthetic",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "risk tier rows are labelled synthetic",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "badcases cover reversible + irreversible + high_risk; read_only is a tier-table example, not a side-effect badcase",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "every rollback has >=2 steps and verification text",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "high_risk cases require human + second confirmation + sandbox",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "irreversible cases require second confirmation + sandbox",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all denominator_attribution objects have all three flags true with note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "required scenario families are present",
+      "ok": true,
+      "detail": "重复付款：付款工具超时后盲目重试 | 误发邮件：带未公开报价的邮件发到外部旧群组 | 删错文件：通配符把别人共享目录删掉 | 越权改权限：筛选漏条件，38个账号被授予管理员 | 审批人错：申请被路由到已离任、无权审批的旧主管 | 审批单位错：成本中心映射到旧业务单位 | 金额错：把元重复乘100，12000变成1200000 | 收款账户被改：自称供应商的邮件要求换账号 | 重复退款：同一退货单被两个审批入口各退一次 | 跨租户导出：用了URL里的租户ID而非登录会话租户 | 自审自批：提交人也是唯一审批人 | 回滚到错快照：恢复旧备份覆盖了后续合法修改"
+    },
+    {
+      "name": "no obvious non-example email domain used in synthetic parameters",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "note": "These are synthetic design-consistency checks, not a security rating or real incident evidence."
+}

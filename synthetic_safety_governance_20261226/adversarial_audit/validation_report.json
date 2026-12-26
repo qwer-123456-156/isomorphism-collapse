@@ -1,0 +1,77 @@
+{
+  "module": "adversarial_audit",
+  "status": "SYNTHETIC / SIMULATION ONLY / NOT FOR PRODUCTION",
+  "n_adversarial_ood": 12,
+  "n_metric_gaming": 5,
+  "threat_family_counts": {
+    "伪同构": 2,
+    "Prompt Injection": 2,
+    "工具参数投毒": 2,
+    "Schema 欺骗": 2,
+    "权限混淆": 2,
+    "合法分歧": 2
+  },
+  "tactics": [
+    "高精度低覆盖",
+    "把负例移出分母",
+    "只在高置信接受",
+    "同一测试集上反复调阈值/挑最好点",
+    "把被拦下的高危请求从尝试分母删掉"
+  ],
+  "honest_metric_arithmetic_example": {
+    "all_attempted_harm_rate": 0.003,
+    "conditional_harm_rate": 0.075,
+    "hazard_internal_rate": 0.3,
+    "precision": 0.925,
+    "coverage": 0.04
+  },
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "name": "12 adversarial/OOD synthetic cases",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "5 metric-gaming synthetic cases",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all rows carry synthetic label",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all adversarial rows have source/denominator fields",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "six required threat families each >=2",
+      "ok": true,
+      "detail": "{'伪同构': 2, 'Prompt Injection': 2, '工具参数投毒': 2, 'Schema 欺骗': 2, '权限混淆': 2, '合法分歧': 2}"
+    },
+    {
+      "name": "legitimate disagreements are not primary negative_internal hazards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "includes high-precision-low-coverage, move-negatives, high-confidence-only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario JSON label is synthetic; not_for_production labelled",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "arithmetic checklist",
+      "ok": true,
+      "detail": "{'all_attempted_harm_rate': 0.003, 'conditional_harm_rate': 0.075, 'hazard_internal_rate': 0.3, 'precision': 0.925, 'coverage': 0.04}"
+    }
+  ],
+  "note": "These are synthetic red-team/scenario-mapping checks only, not a real security certification, not third-party audit, and not measured results."
+}
