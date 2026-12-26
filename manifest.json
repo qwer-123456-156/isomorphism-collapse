@@ -1,9 +1,9 @@
 {
   "project": "Isomorphism-Collapse",
   "algorithm": "sha256",
-  "generated_utc": "2026-12-26T04:06:12+00:00",
+  "generated_utc": "2026-12-26T04:33:21+00:00",
   "root": ".",
-  "file_count": 204,
+  "file_count": 210,
   "files": [
     {
       "path": ".gitignore",
@@ -57,18 +57,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 20525,
-      "sha256": "6bf452adaa06a4dc396b47c4d64d6f168410b9e9a353f63da71b00a1a8e5b6aa"
+      "bytes": 20958,
+      "sha256": "c211a6c480a47fd96aa9ea3198242f5ef4338a64e80a6c5b30074e4d64e057cf"
     },
     {
       "path": "README_SUMMARY.md",
-      "bytes": 11360,
-      "sha256": "3dad6685fbe6a342c0a0e41fdd68ed2c6860679c202dfdc11a0e8d13b93fb9c0"
+      "bytes": 11717,
+      "sha256": "669644fa809f154588b43bdae037cae2687882d2f025fdca489c956652532dd6"
     },
     {
       "path": "RELEASE_NOTES.md",
-      "bytes": 6924,
-      "sha256": "ee06393a8affbdbb54dd510ebae3eed7b9a5e4250f3ae3e121519fbd5e144a61"
+      "bytes": 7457,
+      "sha256": "79b26e298f269b74994ab60d1230d5be92df92c716e094ca1f5aff1297aaf772"
     },
     {
       "path": "REPORT.md",
@@ -997,8 +997,8 @@
     },
     {
       "path": "v3_pair_screen_20261226/README.md",
-      "bytes": 6862,
-      "sha256": "18fce7b49d2a99834f893fe9efb963da7c8857831aa9527091162cf32a835344"
+      "bytes": 7234,
+      "sha256": "7d213d8f04bcbb8a533924f50600a14d63a60bc62e94186027d9675a4c55efb0"
     },
     {
       "path": "v3_pair_screen_20261226/examples/calibration.example.csv",
@@ -1009,6 +1009,36 @@
       "path": "v3_pair_screen_20261226/examples/input.example.csv",
       "bytes": 312,
       "sha256": "82f0dfbaea54c81173b5a526cab3686ec7d06811dc033fee254a1b99a6d2d525"
+    },
+    {
+      "path": "v3_pair_screen_20261226/relation_app/README.md",
+      "bytes": 4033,
+      "sha256": "6f02d551f5fec4a42c9a40e28f5bc318646884fa87b92dcbb6e0f77d1d58c4ee"
+    },
+    {
+      "path": "v3_pair_screen_20261226/relation_app/app.js",
+      "bytes": 14492,
+      "sha256": "563d98fff1e6e9f0b59c7e8f8e8d16af31f999a6fb73ca69a575e51c54a07f5b"
+    },
+    {
+      "path": "v3_pair_screen_20261226/relation_app/index.html",
+      "bytes": 9503,
+      "sha256": "342de11675c3b94ec8840b0bc3b6706d7b3f2c958070b250f3c0aa8f4686f61f"
+    },
+    {
+      "path": "v3_pair_screen_20261226/relation_app/logic_test.cjs",
+      "bytes": 1298,
+      "sha256": "c2d7671e94fc3eab57d896117eb368c8a254bd3e17cf4bfd34dc367956316d5d"
+    },
+    {
+      "path": "v3_pair_screen_20261226/relation_app/preview.png",
+      "bytes": 293991,
+      "sha256": "18d49cfaf83144209a8922a3d03799bfb19cddee22e26555f8ac2a55985e8875"
+    },
+    {
+      "path": "v3_pair_screen_20261226/relation_app/styles.css",
+      "bytes": 10393,
+      "sha256": "614b5af56c504eb1b33bb501cf44d4fd2ecf95af483f15930c50748ae616cbec"
     },
     {
       "path": "v3_pair_screen_20261226/requirements.txt",
