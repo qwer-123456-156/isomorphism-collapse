@@ -85,7 +85,7 @@ $py = 'C:\Users\21182\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\
 | adversarial_audit | [metric_gaming_sim.py](adversarial_audit/metric_gaming_sim.py) / [metric_gaming_report.json](adversarial_audit/metric_gaming_report.json) | 三口径/精度/覆盖算术示意 |
 | adversarial_audit | [audit_independence_checklist.md](adversarial_audit/audit_independence_checklist.md) | 独立审计清单（未审计） |
 | adversarial_audit | [build_adversarial_module.py](adversarial_audit/build_adversarial_module.py) / [validate_adversarial_module.py](adversarial_audit/validate_adversarial_module.py) / [validation_report.json](adversarial_audit/validation_report.json) | 生成/验证/报告 |
-| core_integrity | [frozen_core_baseline.json](core_integrity/frozen_core_baseline.json) / [verify_frozen_core.py](core_integrity/verify_frozen_core.py) / [core_integrity_report.json](core_integrity/core_integrity_report.json) | 旧哈希未改核对 |
+| core_integrity | [frozen_core_baseline.json](core_integrity/frozen_core_baseline.json) / [verify_frozen_core.py](core_integrity/verify_frozen_core.py) / [core_integrity_report.json](core_integrity/core_integrity_report.json) | 旧哈希核对 + README 修订披露 |
 | 根 | `SYNTHETIC_MANIFEST.json` / `SYNTHETIC_MANIFEST.sha256` | 仅本目录文件哈希，**不替代**根 manifest |
 
 **再次声明：合成/模拟，不用真实数据，不是生产系统，不是安全认证或第三方审计。**

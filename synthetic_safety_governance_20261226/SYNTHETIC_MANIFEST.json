@@ -3,7 +3,7 @@
   "status": "SYNTHETIC / SIMULATION ONLY / NOT FOR PRODUCTION",
   "not_replacing_frozen_root_manifest": true,
   "root_manifest_not_extended": true,
-  "generated_utc": "2026-12-26T13:58:09.089248+00:00",
+  "generated_utc": "2026-12-26T14:03:11.084365+00:00",
   "algorithm": "sha256",
   "file_count": 26,
   "files": [
@@ -105,7 +105,7 @@
     {
       "path": "core_integrity/core_integrity_report.json",
       "bytes": 1987,
-      "sha256": "11d893fae0fde8dd5b2eee4da06d9eff02068a00e2382e7639d638aef01be38f"
+      "sha256": "b35dc087c855d088baa1e5ec5bd2569f59ace286adc124b7ec1acc0a1ccad62b"
     },
     {
       "path": "core_integrity/core_integrity_report_before_navigation_20261226.json",
@@ -120,7 +120,7 @@
     {
       "path": "core_integrity/navigation_amendment_20261226.json",
       "bytes": 1382,
-      "sha256": "277db9083429a838ef044fa8fefbaea359364492e910230e939f81a3590d2242"
+      "sha256": "d3421cf7074d853abe376de86ede67243e585b5235d75f8913503d3d97eef284"
     },
     {
       "path": "core_integrity/verify_frozen_core.py",
@@ -129,8 +129,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10151,
-      "sha256": "1f449b03a159b5bff4f91a57c0531c76b5e6f78050ddcddcd2743cbd9ef22f66"
+      "bytes": 10167,
+      "sha256": "dfb3a8b87958ca6541e2096ee2f67bf97045746da84fa060f047572c0d6ee8f7"
     },
     {
       "path": "run_all.py",
