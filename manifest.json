@@ -1,9 +1,9 @@
 {
   "project": "Isomorphism-Collapse",
   "algorithm": "sha256",
-  "generated_utc": "2026-12-26T03:49:58+00:00",
+  "generated_utc": "2026-12-26T04:06:12+00:00",
   "root": ".",
-  "file_count": 199,
+  "file_count": 204,
   "files": [
     {
       "path": ".gitignore",
@@ -57,18 +57,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 20170,
-      "sha256": "ba0b1603e88c102f6ce7fe3514a793ddb770769b20e851566369647000188afc"
+      "bytes": 20525,
+      "sha256": "6bf452adaa06a4dc396b47c4d64d6f168410b9e9a353f63da71b00a1a8e5b6aa"
     },
     {
       "path": "README_SUMMARY.md",
-      "bytes": 11053,
-      "sha256": "44531467e02bacf6f30d21a0c6418c6302ffa014477851dae488e0082779a7c2"
+      "bytes": 11360,
+      "sha256": "3dad6685fbe6a342c0a0e41fdd68ed2c6860679c202dfdc11a0e8d13b93fb9c0"
     },
     {
       "path": "RELEASE_NOTES.md",
-      "bytes": 6358,
-      "sha256": "6207927e9bb21a75c15910f68692db0a701278db6fc3746fc191c77021db6a23"
+      "bytes": 6924,
+      "sha256": "ee06393a8affbdbb54dd510ebae3eed7b9a5e4250f3ae3e121519fbd5e144a61"
     },
     {
       "path": "REPORT.md",
@@ -642,8 +642,8 @@
     },
     {
       "path": "v3_external_validations_20261226/README.md",
-      "bytes": 6184,
-      "sha256": "8a464a6f9f5908bfd12bb0931d8e26431b7096a05043a7c6ab085fa234aef80b"
+      "bytes": 6456,
+      "sha256": "b666227898386cc96a03ed7d58face981b5305c4f66db1dd0292d81fb25caeab"
     },
     {
       "path": "v3_external_validations_20261226/v3_2x2_control_20261226/README.md",
@@ -994,6 +994,31 @@
       "path": "v3_external_validations_20261226/v3_multilingual_control_20261226/v3_multilingual_control_report_20261226.md",
       "bytes": 5376,
       "sha256": "ca68e3c09e61b681827a42242eb56ddab80e54bee7a0d426a01a52de8ffca0e0"
+    },
+    {
+      "path": "v3_pair_screen_20261226/README.md",
+      "bytes": 6862,
+      "sha256": "18fce7b49d2a99834f893fe9efb963da7c8857831aa9527091162cf32a835344"
+    },
+    {
+      "path": "v3_pair_screen_20261226/examples/calibration.example.csv",
+      "bytes": 805,
+      "sha256": "57cafc7bd0ebfb80a6c1e514e36ad252197ac0b3a17acafd9067c70016e3dbb3"
+    },
+    {
+      "path": "v3_pair_screen_20261226/examples/input.example.csv",
+      "bytes": 312,
+      "sha256": "82f0dfbaea54c81173b5a526cab3686ec7d06811dc033fee254a1b99a6d2d525"
+    },
+    {
+      "path": "v3_pair_screen_20261226/requirements.txt",
+      "bytes": 39,
+      "sha256": "9c1492b2b1acfff1f20baf5c2d7d17d213c250c1be169d14f92a02bff6967094"
+    },
+    {
+      "path": "v3_pair_screen_20261226/screen.py",
+      "bytes": 14003,
+      "sha256": "aca2a4fde0ad4cc925b65ba922c5d85b28ac4858bd065d7befa1c06688816b33"
     },
     {
       "path": "v3_real_validation.py",

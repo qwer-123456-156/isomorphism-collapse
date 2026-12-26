@@ -16,6 +16,8 @@
 
 **2026-12-26 external-validation addendum:** [five follow-up studies + preregistrations](v3_external_validations_20261226/README.md) — across five embedders and two topic corpora, the original low same-topic recall / unstable 80%-threshold pattern persists, but Sci/Tech is **not** always the uniquely worst topic (mean-lowest on AG under all five embedders; TNEWS frequently has Business lowest). The review-budget "audit starvation" signal is weak and exploratory. No raw TNEWS text or embeddings are redistributed. [Data access, model commits and reconstruction steps](v3_external_validations_20261226/DATA_ACCESS.md).
 
+**Try it with your own data:** [minimal pair-screening CLI](v3_pair_screen_20261226/README.md) — a calibrated cosine screening demo that outputs accept/review/reject from your own labeled calibration pairs + unlabeled input pairs. It is a screening heuristic, **not truth checking or the full V3/V4 pipeline**; a labeled calibration set is required.
+
 **先看摘要：** [README_SUMMARY.md](README_SUMMARY.md) — 30 秒版、关键结果与边界，以及 5 分钟 V3 快验入口。
 
 **名称口径（2026-12-18）：** **V1** 是总称，包含两个不同实验：**V1-multiagent** = 多智能体同构坍缩（1,000 agents、96 维、3,455 对；`isomorphism_collapse.py`、`REPORT.md`）；**V1-interface** = 接口层成本模型（N=64/h=.50、9.636268s vs 5.408ms；`v1_interface_sim/`、`LATEST_MODEL_RESULTS_20261216.md` 的接口表）。**V2、V3** 编号不变；**v0.3.1** 是项目发布版本名，不是 V1 的版本号。
