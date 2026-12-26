@@ -1,7 +1,7 @@
 {
   "project": "Isomorphism-Collapse",
   "algorithm": "sha256",
-  "generated_utc": "2026-12-26T08:17:38+00:00",
+  "generated_utc": "2026-12-26T09:01:31+00:00",
   "root": ".",
   "file_count": 211,
   "files": [
@@ -67,8 +67,8 @@
     },
     {
       "path": "RELATION_STUDY_20261226.md",
-      "bytes": 5686,
-      "sha256": "8e06074d6cd6277ddecc2f4acd61e66d30132b8e9a1e1b5150a07bf60225ac26"
+      "bytes": 7282,
+      "sha256": "ee6ce7870fbf51b5393e2b34f8d531260b90ce480b9b7a64bfd834c1630345b7"
     },
     {
       "path": "RELEASE_NOTES.md",
