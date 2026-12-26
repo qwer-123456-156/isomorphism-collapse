@@ -39,6 +39,10 @@ python run_all.py
 
 它依次：生成 action 数据 → 验证 action 模块 → 生成对抗/套利数据 → 算术模拟 → 验证对抗模块 → 验证冻结核心 → 生成本目录的 `SYNTHETIC_MANIFEST.json`。只需要 Python 标准库，不联网、不访问真实服务。单独脚本也可读：见上方各文件与其 docstring/README。
 
+**可选的完整 JSON Schema 校验（开源库，不是第三方审计）：** 安装 `jsonschema`（本次在 workspace 的 `.deps_jsonschema`，版本4.26.0），让 `validate_action_module.py` 能 import 它，然后运行 `run_all.py`。有该库时报告写 `json_schema_validation: validated_with_4.26.0`，并先做 `Draft202012Validator.check_schema` 再逐条校验12个信封；没装时只跑自定义必填/类型检查并写 `not_installed_not_required`，不会冒充完整schema验证。
+
+本机示例：`$env:PYTHONPATH = "C:\Users\21182\Documents\deepseek-harness\default-workspace\.deps_jsonschema"; python run_all.py`。此依赖只做规范校验，不提供独立审计或安全认证。
+
 本环境已验证命令：
 
 ```powershell

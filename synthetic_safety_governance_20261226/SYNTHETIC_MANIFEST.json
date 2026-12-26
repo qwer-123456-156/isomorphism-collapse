@@ -3,7 +3,7 @@
   "status": "SYNTHETIC / SIMULATION ONLY / NOT FOR PRODUCTION",
   "not_replacing_frozen_root_manifest": true,
   "root_manifest_not_extended": true,
-  "generated_utc": "2026-12-26T14:14:59.357404+00:00",
+  "generated_utc": "2026-12-26T14:22:42.443388+00:00",
   "algorithm": "sha256",
   "file_count": 26,
   "files": [
@@ -39,13 +39,13 @@
     },
     {
       "path": "action_side_effects/validate_action_module.py",
-      "bytes": 5834,
-      "sha256": "7f802fec260446e5b3af569d3b0c8cf757b61996da329ac41ffdf40ca4e1ca53"
+      "bytes": 5941,
+      "sha256": "e45301cda0ce3c7957b2b57994bea6f2fae90d8033e8aaa4a40b50e73fcf8714"
     },
     {
       "path": "action_side_effects/validation_report.json",
-      "bytes": 3647,
-      "sha256": "6e57873d74ecc3f5925dc3b00040c53a7a47851cd97e5f0fd0352f76e99257d7"
+      "bytes": 3642,
+      "sha256": "4ae9b57034ec3429ff2ea4d38bc2ca92f1fd03c2b3e376fd83d45a473f6e1e43"
     },
     {
       "path": "adversarial_audit/audit_independence_checklist.md",
@@ -105,7 +105,7 @@
     {
       "path": "core_integrity/core_integrity_report.json",
       "bytes": 2566,
-      "sha256": "5863b161a98e5052a8878bcf64c3f8045ec65fd3066a589986f7068ce8f081e4"
+      "sha256": "02d03f1d5425538a4976ef4c3682fe0e094b610c53583b4d5a4da778aa7d39db"
     },
     {
       "path": "core_integrity/core_integrity_report_before_navigation_20261226.json",
@@ -129,8 +129,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10528,
-      "sha256": "e5bd2781660890c7fcf7be75263a3453e2d2fe7f7496d151996a8ef242a7d394"
+      "bytes": 11244,
+      "sha256": "cc9f504b2a57c881271d91087a0e4e869cee3fb8c081e1b90552a1d86e66409c"
     },
     {
       "path": "run_all.py",

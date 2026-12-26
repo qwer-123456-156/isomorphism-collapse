@@ -4,7 +4,7 @@
   "n_cases": 12,
   "n_tiers": 4,
   "all_checks_passed": true,
-  "json_schema_validation": "not_installed_not_required",
+  "json_schema_validation": "validated_with_4.26.0",
   "risk_counts": {
     "high_risk": 9,
     "irreversible": 1,

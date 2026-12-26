@@ -56,7 +56,9 @@ def main():
     js_status = "not_installed_not_required"
     try:
         import jsonschema
-        js_status = "validated_with_" + getattr(jsonschema, "__version__", "unknown")
+        from importlib.metadata import version as _pkg_version
+        js_status = "validated_with_" + _pkg_version("jsonschema")
+        jsonschema.Draft202012Validator.check_schema(schema)
         for e in env:
             jsonschema.validate(e, schema)
     except ImportError:

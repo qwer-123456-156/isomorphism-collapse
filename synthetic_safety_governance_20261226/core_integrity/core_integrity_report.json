@@ -5,7 +5,7 @@
     "simulation_only",
     "not_for_production"
   ],
-  "checked_at_utc": "2026-12-26T14:14:59.293113+00:00",
+  "checked_at_utc": "2026-12-26T14:22:42.367533+00:00",
   "baseline": "core_integrity/frozen_core_baseline.json (captured before this new directory)",
   "amendment": "core_integrity/navigation_amendment_20261226.json (documentation-only, README.md)",
   "root_manifest": "manifest.json",
