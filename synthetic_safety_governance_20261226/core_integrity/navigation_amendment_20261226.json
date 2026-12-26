@@ -1,0 +1,27 @@
+{
+  "status": "documented_documentation_only_amendment",
+  "labels": [
+    "synthetic_task_metadata",
+    "not_a_security_audit"
+  ],
+  "date": "2026-12-26",
+  "context": "After the synthetic module and its initial hash snapshot were published, the user explicitly approved a GitHub first-visit README navigation update. This record discloses the only changed old file; the frozen root manifest is intentionally left at its original 211-file snapshot.",
+  "authorized_by_user": true,
+  "allowed_changes": [
+    {
+      "path": "README.md",
+      "kind": "documentation_navigation_only",
+      "old_sha256": "ccdede4af4631c4e723725706f969ff4af0ca726144a109e94baa6237757a22d",
+      "old_bytes": 21787,
+      "new_sha256": "8676257ebc2ffa546ac6dc1b2eacb1553b3cb527c4b52d2f56bdfed9ec485bdb",
+      "new_bytes": 25060,
+      "reason": "First-visit GitHub README: top-level atlas link, four-layer map, status notice; old metadata and addenda preserved under details."
+    }
+  ],
+  "changed_old_files_count": 1,
+  "unchanged_old_files_count": 210,
+  "old_manifest_file_count": 211,
+  "root_manifest_unchanged": true,
+  "root_manifest_note": "manifest.json and manifest.json.sha256 remain the original 211-file pre-amendment snapshot by design; do not regenerate or overwrite them for this documentation update.",
+  "core_code_data_result_files_unchanged": true
+}

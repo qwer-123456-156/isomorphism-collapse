@@ -27,7 +27,7 @@
 - 对抗/OOD模块：**12** 条，六类威胁各2条；**5** 条指标套利。
 - 算术示意（不是实测）：attempted=1000, accepted=40, harmful_executed=3, hazard_attempts=10 → 全尝试 0.3%、条件已接受 7.5%、负例内部 30%，precision 92.5%、coverage 4%——必须一起报。
 - 合成验证：两份 `validation_report.json` 的 checks 全通过（只验证字段/标签/算术一致性）。
-- 核心哈希：根 `manifest.json` 及 211 个旧文件逐个不变；`core_integrity_report.json` 显示 PASS。
+- 核心哈希：原211个旧文件在合成任务初始核对时逐个一致；**之后经用户批准仅改动 `README.md` 一份导航文档**，其余210个旧文件不变。见 [导航修订](core_integrity/navigation_amendment_20261226.json) 与 [当前核对报告](core_integrity/core_integrity_report.json)（PASS；记录 `documented_changes=[README.md]`）。
 
 ## 复现
 
@@ -46,17 +46,19 @@ $py = 'C:\Users\21182\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\
 & $py 'isomorphism_collapse\synthetic_safety_governance_20261226\run_all.py'
 ```
 
-## 旧核心 / 旧哈希没有改
+## 旧核心 / 旧哈希：原核对 + 之后的导航文档修订
 
-任务前取的基线在 [frozen_core_baseline.json](core_integrity/frozen_core_baseline.json)，校验脚本在 [verify_frozen_core.py](core_integrity/verify_frozen_core.py)，逐项结果在 [core_integrity_report.json](core_integrity/core_integrity_report.json)。
+**合成任务当时**的基线在 [frozen_core_baseline.json](core_integrity/frozen_core_baseline.json)，当时的逐项 PASS 报告另存为 [core_integrity_report_before_navigation_20261226.json](core_integrity/core_integrity_report_before_navigation_20261226.json)。
 
-- 根 `manifest.json` SHA-256：`207ec85b6876d362d7479f2ea7330d915796462d8820b049b98f34146febb533`
+- 根 `manifest.json` SHA-256（从未改动，仍是原211文件快照）：`207ec85b6876d362d7479f2ea7330d915796462d8820b049b98f34146febb533`
 - 根 `manifest.json.sha256` 文件 SHA-256：`844b054b7edccb018120d131cdfc549518ce553748b72b5d90efc508bb3d09b6`
-- 根 manifest 的 **211** 个旧文件：逐个 sha256 与字节数全部匹配（missing=0, mismatch=0）。
-- 本次没有改根 README、旧核心脚本、旧报告、根 manifest；**也没有把本目录追加进根 manifest**（那是冻结哈希，不回头改）。所以本目录有自己的 `SYNTHETIC_MANIFEST.json` / `.sha256`。
-- 原始 `v1_interface_sim/report_v1_interface.md` 只作为“三口径”的只读定义来源；没有改它。
+- **任务当时**：211个旧文件的sha256与字节数全部匹配（missing=0, mismatch=0）。
+- **之后的文档修订（2026-12-26，用户批准 GitHub 首访入口优化）**：只改了1个旧文件 `README.md`：`ccdede4af4631c4e…` → `8676257ebc2ffa54…`（旧21787字节→新25060字节）。其余 **210** 个旧文件哈希与字节数仍一致。明文见 [navigation_amendment_20261226.json](core_integrity/navigation_amendment_20261226.json)。
+- 鉴权与边界：新的 `verify_frozen_core.py` 仍会列出原始 `hash_mismatch=["README.md"]`（不抹事实）；只有旧/新哈希和大小都符合 amendment 才记为 `documented_changes`；其它任何旧文件变化 → FAIL。根 manifest 有意保持旧快照，不重录、也不追加本合成目录。
+- `core_integrity_report.json` 现在为 **PASS（包含1条 documented change）**；`run_all.py` 也已采用这套核对。
+- 原始 `v1_interface_sim/report_v1_interface.md` 只作为“三口径”的只读定义来源；没有改它。合成目录有自己的 `SYNTHETIC_MANIFEST.json` / `.sha256`。
 
-> 哈希不变只说明冻结文件未被本任务改动，不说明旧结论更正确或本合成模块更安全。可复算 `core_integrity_report.json`。
+> 哈希核对只说明文件是否被改动，不说明旧结论更正确或本合成模块更安全。可复算当前 `core_integrity_report.json`。
 
 ## 标签说明与边界
 

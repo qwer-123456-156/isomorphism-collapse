@@ -26,7 +26,7 @@ def main():
     run("adversarial_audit/validate_adversarial_module.py")
     run("core_integrity/verify_frozen_core.py")
     run("build_synthetic_manifest.py")
-    print("\nALL_SYNTHETIC_REPRO_CHECKS_PASS (this is not a real security validation)")
+    print("\nALL_SYNTHETIC_REPRO_CHECKS_PASS (includes documented README-only navigation amendment; not a real security validation)")
 
 
 if __name__ == "__main__":
