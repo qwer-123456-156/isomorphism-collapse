@@ -20,6 +20,8 @@
 
 **点击式网页判断卡（新关系逻辑）：** [同题，未必同角](v3_pair_screen_20261226/relation_app/README.md) — an offline single-page app that separates “same angle, different wording” from “same issue, different angle” using three user-answered questions (no model call; by hand). Five outcomes: same-angle paraphrase / same-angle conflict / same-issue different-angle / different-issue / cannot judge.
 
+**2026-12-26 real-dialogue addendum (exploratory):** [同题，未必同角：从“同主题”到关系判断的探索记录](RELATION_STUDY_20261226.md) — a follow-up on real discourse: 3 public videos / 31 top-level comments and 2 private-chat threads / 177 message bubbles (not redistributed). It separates “same question, different angle” from “same theme, another question”, adds dialogue moves such as credential interrogations and polite deflection, and reports human/AI relabelling disagreements. **Exploratory method and prototype work, not a validated classifier; heuristic categories, not laws.**
+
 **先看摘要：** [README_SUMMARY.md](README_SUMMARY.md) — 30 秒版、关键结果与边界，以及 5 分钟 V3 快验入口。
 
 **名称口径（2026-12-18）：** **V1** 是总称，包含两个不同实验：**V1-multiagent** = 多智能体同构坍缩（1,000 agents、96 维、3,455 对；`isomorphism_collapse.py`、`REPORT.md`）；**V1-interface** = 接口层成本模型（N=64/h=.50、9.636268s vs 5.408ms；`v1_interface_sim/`、`LATEST_MODEL_RESULTS_20261216.md` 的接口表）。**V2、V3** 编号不变；**v0.3.1** 是项目发布版本名，不是 V1 的版本号。
