@@ -81,6 +81,8 @@ def main():
         "all_old_files_unchanged_except_documented_amendment": not missing and not unexpected_hash and not unexpected_size,
         "root_manifest_was_not_extended_for_new_directory": len(data["files"]) == base["old_files_checked"],
         "note": "This is a hash integrity check of old files, not evidence that old claims are true or secure. The original 211-file manifest is a pre-navigation snapshot. README.md is the only changed old file and is explicitly listed in the amendment; its old/new hashes are checked. Other new files live only in the separate synthetic directory.",
+        "verification_scope": "Only the 211 paths listed in the frozen root manifest are enumerated. It does not enumerate arbitrary untracked/extra files or excluded directories; the intentionally new synthetic directory is outside this manifest.",
+        "trust_boundary": "NOT TAMPER-EVIDENT: verifier, baseline, amendment, and root manifest all live in the same writable repository and can be altered together. This records transparent normal changes only; use public Git commit history or an external signed hash as a trust anchor, and have a separate reviewer for real assurance.",
     }
     report["PASS"] = bool(report["root_manifest_matches_baseline"] and report["manifest_hash_file_matches_baseline"] and report["manifest_self_declaration_matches_bytes"] and report["root_manifest_was_not_extended_for_new_directory"] and report["all_old_files_unchanged_except_documented_amendment"] and set(documented) == set(allowed))
     (HERE / "core_integrity_report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")

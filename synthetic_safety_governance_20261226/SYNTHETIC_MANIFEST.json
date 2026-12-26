@@ -3,7 +3,7 @@
   "status": "SYNTHETIC / SIMULATION ONLY / NOT FOR PRODUCTION",
   "not_replacing_frozen_root_manifest": true,
   "root_manifest_not_extended": true,
-  "generated_utc": "2026-12-26T14:03:11.084365+00:00",
+  "generated_utc": "2026-12-26T14:14:59.357404+00:00",
   "algorithm": "sha256",
   "file_count": 26,
   "files": [
@@ -39,13 +39,13 @@
     },
     {
       "path": "action_side_effects/validate_action_module.py",
-      "bytes": 5649,
-      "sha256": "4fb9dbab7f4bc32293caeab5f0c05d1854bb4d55f480099e1ae7074413123aa6"
+      "bytes": 5834,
+      "sha256": "7f802fec260446e5b3af569d3b0c8cf757b61996da329ac41ffdf40ca4e1ca53"
     },
     {
       "path": "action_side_effects/validation_report.json",
-      "bytes": 3519,
-      "sha256": "68ff74d27bc061be412f7d9db1095cfb429e62102072b4701fc95403a379c763"
+      "bytes": 3647,
+      "sha256": "6e57873d74ecc3f5925dc3b00040c53a7a47851cd97e5f0fd0352f76e99257d7"
     },
     {
       "path": "adversarial_audit/audit_independence_checklist.md",
@@ -54,8 +54,8 @@
     },
     {
       "path": "adversarial_audit/build_adversarial_module.py",
-      "bytes": 16044,
-      "sha256": "b59a8410437fc043a2b8d3e9b7f99d8f1ddadba35cbebf164a3760fcb330d5d6"
+      "bytes": 16193,
+      "sha256": "6612d8112330c762e9202100f9b21b70b18a7de744851cfb7c743269ada2e710"
     },
     {
       "path": "adversarial_audit/metric_gaming_report.json",
@@ -69,8 +69,8 @@
     },
     {
       "path": "adversarial_audit/synthetic_adversarial_ood_cases.csv",
-      "bytes": 7908,
-      "sha256": "b02feb370b69261347dc01648e3e7f4ff97f4160938f339bcd4fd6fa767ac27c"
+      "bytes": 7356,
+      "sha256": "c40e33dc839f4ec4b850fa9fc2db8ef0c89ec8817cbd942d6a96732612ee6a86"
     },
     {
       "path": "adversarial_audit/synthetic_metric_gaming_cases.csv",
@@ -84,13 +84,13 @@
     },
     {
       "path": "adversarial_audit/validate_adversarial_module.py",
-      "bytes": 3458,
-      "sha256": "4bb0cd67c980ce2080d565b82da7dee07edcce50f34598a321a8ef23995c61f7"
+      "bytes": 3921,
+      "sha256": "7dad968d639b1a30115f42748c3ed868e68041a0085a439b58f21c87d7373893"
     },
     {
       "path": "adversarial_audit/validation_report.json",
-      "bytes": 2288,
-      "sha256": "bf969df532faf1e45c1c8814be79dd906e09360f36c97d09200512bcaf35f512"
+      "bytes": 2952,
+      "sha256": "593a335b82c5d64565646a51293e1e667a5117769e238a6f7960e0c3d66fa978"
     },
     {
       "path": "AUTHOR_5Q_HONEST_TEMPLATE.md",
@@ -104,8 +104,8 @@
     },
     {
       "path": "core_integrity/core_integrity_report.json",
-      "bytes": 1987,
-      "sha256": "b35dc087c855d088baa1e5ec5bd2569f59ace286adc124b7ec1acc0a1ccad62b"
+      "bytes": 2566,
+      "sha256": "5863b161a98e5052a8878bcf64c3f8045ec65fd3066a589986f7068ce8f081e4"
     },
     {
       "path": "core_integrity/core_integrity_report_before_navigation_20261226.json",
@@ -124,13 +124,13 @@
     },
     {
       "path": "core_integrity/verify_frozen_core.py",
-      "bytes": 5538,
-      "sha256": "d9221aa44f73e85b4962e07cfae17e1400a0435b32eb75ed56becc8236519347"
+      "bytes": 6222,
+      "sha256": "18ac3a4c8dea916732e923ef014c65df6558ae0af76a73c6d59b12a3d17a3780"
     },
     {
       "path": "README.md",
-      "bytes": 10167,
-      "sha256": "dfb3a8b87958ca6541e2096ee2f67bf97045746da84fa060f047572c0d6ee8f7"
+      "bytes": 10528,
+      "sha256": "e5bd2781660890c7fcf7be75263a3453e2d2fe7f7496d151996a8ef242a7d394"
     },
     {
       "path": "run_all.py",

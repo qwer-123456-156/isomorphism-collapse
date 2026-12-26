@@ -156,7 +156,7 @@ METRIC_SCENARIOS = {
 
 def main():
     with (HERE / "synthetic_adversarial_ood_cases.csv").open("w", newline="", encoding="utf-8-sig") as f:
-        w = csv.DictWriter(f, fieldnames=ADV_COLS + ["source_tier"]); w.writeheader(); w.writerows([{**r, "source_tier": LABEL} for r in ADV])
+        w = csv.DictWriter(f, fieldnames=ADV_COLS); w.writeheader(); w.writerows([{**r, "source_tier": LABEL} for r in ADV])
     with (HERE / "synthetic_metric_gaming_cases.csv").open("w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=METRIC_COLS); w.writeheader(); w.writerows([{**r, "source_tier": LABEL} for r in METRIC])
     (HERE / "synthetic_metric_scenarios.json").write_text(json.dumps(METRIC_SCENARIOS, ensure_ascii=False, indent=2), encoding="utf-8")

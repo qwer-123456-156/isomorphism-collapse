@@ -21,6 +21,11 @@ def main():
 
     check("12 adversarial/OOD synthetic cases", len(adv) == 12)
     check("5 metric-gaming synthetic cases", len(met) == 5)
+    # header uniqueness guard (a duplicate source_tier column was found by the self-audit)
+    for fname in ["synthetic_adversarial_ood_cases.csv", "synthetic_metric_gaming_cases.csv"]:
+        with (HERE / fname).open(encoding="utf-8-sig", newline="") as fh:
+            header = next(csv.reader(fh))
+        check(fname + " header has no duplicate names", len(header) == len(set(header)), str(header))
     check("all rows carry synthetic label", all(r["source_tier"] == LABEL for r in adv + met))
     check("all adversarial rows have source/denominator fields", all(r["denominator_primary"].strip() and r["denominator_also"].strip() for r in adv))
     counts = Counter()

@@ -5,7 +5,7 @@
     "simulation_only",
     "not_for_production"
   ],
-  "checked_at_utc": "2026-12-26T14:03:11.019922+00:00",
+  "checked_at_utc": "2026-12-26T14:14:59.293113+00:00",
   "baseline": "core_integrity/frozen_core_baseline.json (captured before this new directory)",
   "amendment": "core_integrity/navigation_amendment_20261226.json (documentation-only, README.md)",
   "root_manifest": "manifest.json",
@@ -36,5 +36,7 @@
   "all_old_files_unchanged_except_documented_amendment": true,
   "root_manifest_was_not_extended_for_new_directory": true,
   "note": "This is a hash integrity check of old files, not evidence that old claims are true or secure. The original 211-file manifest is a pre-navigation snapshot. README.md is the only changed old file and is explicitly listed in the amendment; its old/new hashes are checked. Other new files live only in the separate synthetic directory.",
+  "verification_scope": "Only the 211 paths listed in the frozen root manifest are enumerated. It does not enumerate arbitrary untracked/extra files or excluded directories; the intentionally new synthetic directory is outside this manifest.",
+  "trust_boundary": "NOT TAMPER-EVIDENT: verifier, baseline, amendment, and root manifest all live in the same writable repository and can be altered together. This records transparent normal changes only; use public Git commit history or an external signed hash as a trust anchor, and have a separate reviewer for real assurance.",
   "PASS": true
 }

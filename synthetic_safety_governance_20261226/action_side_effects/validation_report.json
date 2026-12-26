@@ -25,12 +25,17 @@
   "sandbox_required_n": 12,
   "checks": [
     {
-      "name": "18 schema required keys present on every envelope",
+      "name": "19 schema required keys present on every envelope",
       "ok": true,
       "detail": "[]"
     },
     {
-      "name": "13 schema properties all appear",
+      "name": "19 schema properties all appear",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "envelopes contain no fields outside the declared schema",
       "ok": true,
       "detail": ""
     },

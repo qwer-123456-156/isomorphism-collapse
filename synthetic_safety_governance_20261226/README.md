@@ -53,7 +53,7 @@ $py = 'C:\Users\21182\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\
 - 根 `manifest.json` SHA-256（从未改动，仍是原211文件快照）：`207ec85b6876d362d7479f2ea7330d915796462d8820b049b98f34146febb533`
 - 根 `manifest.json.sha256` 文件 SHA-256：`844b054b7edccb018120d131cdfc549518ce553748b72b5d90efc508bb3d09b6`
 - **任务当时**：211个旧文件的sha256与字节数全部匹配（missing=0, mismatch=0）。
-- **之后的文档修订（2026-12-26，用户批准 GitHub 首访入口优化）**：只改了1个旧文件 `README.md`：`ccdede4af4631c4e…` → `8676257ebc2ffa54…`（旧21787字节→新25060字节）。其余 **210** 个旧文件哈希与字节数仍一致。明文见 [navigation_amendment_20261226.json](core_integrity/navigation_amendment_20261226.json)。
+- **之后的文档修订（2026-12-26，用户批准 GitHub 首访入口优化）**：只改了1个旧文件 `README.md`：`ccdede4af4631c4e…` → `225c8a734a031c02…`（旧21787字节→新25448字节）。其余 **210** 个旧文件哈希与字节数仍一致。明文见 [navigation_amendment_20261226.json](core_integrity/navigation_amendment_20261226.json)。 **信任边界：**核验器、baseline、amendment 和根 manifest 都在同一个可写仓库里，防不了协同篡改；它只是让正常变更显式可查，不是防篡改证明。外部可参照公开 Git 历史/提交哈希；独立保证需要另请人复核。它只枚举 manifest 里的211条路径，不枚举任意新增文件或排除目录。
 - 鉴权与边界：新的 `verify_frozen_core.py` 仍会列出原始 `hash_mismatch=["README.md"]`（不抹事实）；只有旧/新哈希和大小都符合 amendment 才记为 `documented_changes`；其它任何旧文件变化 → FAIL。根 manifest 有意保持旧快照，不重录、也不追加本合成目录。
 - `core_integrity_report.json` 现在为 **PASS（包含1条 documented change）**；`run_all.py` 也已采用这套核对。
 - 原始 `v1_interface_sim/report_v1_interface.md` 只作为“三口径”的只读定义来源；没有改它。合成目录有自己的 `SYNTHETIC_MANIFEST.json` / `.sha256`。

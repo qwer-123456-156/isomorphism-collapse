@@ -22,10 +22,11 @@ def main():
         if not ok:
             raise AssertionError(name + ": " + detail)
 
-    check("18 schema required keys present on every envelope",
+    check(str(len(schema["required"])) + " schema required keys present on every envelope",
           all(set(schema["required"]) <= set(e) for e in env),
           str([e.get("action_id") for e in env if not set(schema["required"]) <= set(e)]))
-    check("13 schema properties all appear", set(schema["properties"]) <= {k for e in env for k in e})
+    check(str(len(schema["properties"])) + " schema properties all appear", set(schema["properties"]) <= {k for e in env for k in e})
+    check("envelopes contain no fields outside the declared schema", all(set(e) <= set(schema["properties"]) for e in env))
     check("12 synthetic envelopes", len(env) == 12, str(len(env)))
     check("12 CSV badcases", len(cases) == 12, str(len(cases)))
     check("4 risk tiers", len(tiers) == 4 and {r["risk_level"] for r in tiers} == EXPECTED_RISK)

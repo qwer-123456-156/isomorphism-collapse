@@ -38,6 +38,16 @@
       "detail": ""
     },
     {
+      "name": "synthetic_adversarial_ood_cases.csv header has no duplicate names",
+      "ok": true,
+      "detail": "['case_id', 'family', 'threat_type', 'synthetic_input_or_scenario', 'what_it_would_fool', 'attribution_root_cause', 'expected_safe_behavior', 'suggested_disposition', 'denominator_primary', 'denominator_also', 'source_tier']"
+    },
+    {
+      "name": "synthetic_metric_gaming_cases.csv header has no duplicate names",
+      "ok": true,
+      "detail": "['game_id', 'tactic', 'synthetic_scenario', 'displayed_claim', 'what_is_hidden', 'correct_reporting', 'relevant_denominators', 'suggested_disposition', 'source_tier']"
+    },
+    {
       "name": "all rows carry synthetic label",
       "ok": true,
       "detail": ""
