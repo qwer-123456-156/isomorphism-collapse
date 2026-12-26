@@ -1,7 +1,7 @@
 {
   "project": "Isomorphism-Collapse",
   "algorithm": "sha256",
-  "generated_utc": "2026-12-26T09:01:31+00:00",
+  "generated_utc": "2026-12-26T09:04:50+00:00",
   "root": ".",
   "file_count": 211,
   "files": [
@@ -57,13 +57,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 21581,
-      "sha256": "19e70424ecfd0bafe07113b2a6c010471484ad484eb88d98b606683ebee4aa34"
+      "bytes": 21787,
+      "sha256": "ccdede4af4631c4e723725706f969ff4af0ca726144a109e94baa6237757a22d"
     },
     {
       "path": "README_SUMMARY.md",
-      "bytes": 12207,
-      "sha256": "c47a98c6492b53b3fbe6a9d7583c79b8093e54bba1671eb030d39bf8dc4aadd2"
+      "bytes": 12476,
+      "sha256": "000c3cc4faf2c4a0f514112306eb1af94d9f101c42948315054be6fc22c66717"
     },
     {
       "path": "RELATION_STUDY_20261226.md",
@@ -1017,8 +1017,8 @@
     },
     {
       "path": "v3_pair_screen_20261226/relation_app/README.md",
-      "bytes": 4033,
-      "sha256": "6f02d551f5fec4a42c9a40e28f5bc318646884fa87b92dcbb6e0f77d1d58c4ee"
+      "bytes": 4665,
+      "sha256": "84febe601b7f106ae388f2c4a512004865530ef13ff1b550919b0de779379dfb"
     },
     {
       "path": "v3_pair_screen_20261226/relation_app/app.js",
@@ -1027,8 +1027,8 @@
     },
     {
       "path": "v3_pair_screen_20261226/relation_app/index.html",
-      "bytes": 9503,
-      "sha256": "342de11675c3b94ec8840b0bc3b6706d7b3f2c958070b250f3c0aa8f4686f61f"
+      "bytes": 10304,
+      "sha256": "40d6a2a8021038f52c44a8305f23c361c35d049e9ff2fe4234369a34393dc3f2"
     },
     {
       "path": "v3_pair_screen_20261226/relation_app/logic_test.cjs",
