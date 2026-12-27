@@ -12,7 +12,7 @@
     "public_site_20261219/site_manifest.json": "70db2e50956670b012c6cecf3ed74aaae3849193f84853664d0c796eb0813ead",
     "isomorphism_collapse/synthetic_safety_governance_20261226/SYNTHETIC_MANIFEST.json": "c9cd82e26acdfd39232eb4e11809820a55a3680a17b033adf3c092d9aa964a5d",
     "isomorphism_collapse/synthetic_safety_governance_20261226/SYNTHETIC_MANIFEST.sha256": "a4f2d1b45cef70276d9ba54e653f1f5d9fc553c1880e26097420230219f0becb",
-    "isomorphism_collapse/synthetic_safety_governance_20261226/core_integrity/core_integrity_report.json": "a18a524758da4b3bfb0bcc9c006240dff86b4524731cc358dd4a57a07f465344",
+    "isomorphism_collapse/synthetic_safety_governance_20261226/core_integrity/core_integrity_report.json": "11a08ab106f246d7629629580fa59cafd4dab347009ca083605a95981d899b78",
     "isomorphism_collapse/synthetic_safety_governance_20261226/core_integrity/verify_frozen_core.py": "18c905b635183acd2adf1c7dec1a894353bad33ec4d7214aac09157968606c52",
     "isomorphism_collapse/synthetic_safety_governance_20261226/run_all.py": "273cabbe74566563008c72f932f6df78a9c33d7f96f6bb74b04b69970de2ea4f"
   }

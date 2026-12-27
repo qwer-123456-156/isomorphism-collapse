@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-27",
+  "prefix": "新闻标题：",
+  "n": 2000,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    42
+  ],
+  "n_seeds_with_both": 15,
+  "protocol": "same 70/30 stratified seed split; calibrate threshold target_precision=.80 min_hits=50 on train; evaluate test; same bge-small-zh-v1.5 snapshot",
+  "not": "only format prefix; not paraphrase; not pre-registered; not a new external validation",
+  "baseline_embedding_file": "TNEWS_DATA_DIR/tnews_zh_2000_bge_small_zh.npy (data not redistributed)",
+  "prefix_embedding_file": "results/tnews_zh_2000_prefix_embedded.npy",
+  "hash": {
+    "tnews_csv": "80972a99c0a767179bce10a94313089edfd47804e87ae3c7dbff2d614a5906d2",
+    "original_embedding": "c12120ce0b21ddf86ceda951cd2b59d2ef844b370ba992a150b10e5adf166b1e",
+    "prefix_script": "444afba7ee1b22ba82dcb00d5e741831457df6fd1bb0862d1e05ef33fe11f7c0"
+  },
+  "means_baseline": {
+    "threshold": {
+      "n": 15,
+      "mean": 0.5896666666666667,
+      "median": 0.5750000000000001,
+      "min": 0.56,
+      "max": 0.68
+    },
+    "accepted": {
+      "n": 15,
+      "mean": 213.53333333333333,
+      "median": 215.0,
+      "min": 18.0,
+      "max": 327.0
+    },
+    "precision": {
+      "n": 15,
+      "mean": 0.7767264243312756,
+      "median": 0.7675840978593272,
+      "min": 0.7032258064516129,
+      "max": 0.8888888888888888
+    },
+    "false_accept_conditional": {
+      "n": 15,
+      "mean": 0.22327357566872452,
+      "median": 0.2324159021406728,
+      "min": 0.1111111111111111,
+      "max": 0.2967741935483871
+    },
+    "recall_coverage": {
+      "n": 15,
+      "mean": 0.0036360924683072333,
+      "median": 0.003668903803131991,
+      "min": 0.0003579418344519016,
+      "max": 0.005615212527964206
+    },
+    "worst_topic_recall": {
+      "n": 15,
+      "mean": 0.002064131245339299,
+      "median": 0.0019686800894854585,
+      "min": 0.0,
+      "max": 0.00348993288590604
+    }
+  },
+  "means_prefix": {
+    "threshold": {
+      "n": 15,
+      "mean": 0.65,
+      "median": 0.64,
+      "min": 0.5900000000000001,
+      "max": 0.7200000000000001
+    },
+    "accepted": {
+      "n": 15,
+      "mean": 79.06666666666666,
+      "median": 70.0,
+      "min": 9.0,
+      "max": 205.0
+    },
+    "precision": {
+      "n": 15,
+      "mean": 0.7556068031332308,
+      "median": 0.7611940298507462,
+      "min": 0.6682926829268293,
+      "max": 0.8428571428571429
+    },
+    "false_accept_conditional": {
+      "n": 15,
+      "mean": 0.2443931968667691,
+      "median": 0.23880597014925373,
+      "min": 0.15714285714285714,
+      "max": 0.33170731707317075
+    },
+    "recall_coverage": {
+      "n": 15,
+      "mean": 0.0013154362416107383,
+      "median": 0.001319910514541387,
+      "min": 0.00015659955257270693,
+      "max": 0.0030648769574944073
+    },
+    "worst_topic_recall": {
+      "n": 15,
+      "mean": 0.0007755406413124532,
+      "median": 0.0005369127516778523,
+      "min": 0.0,
+      "max": 0.0022371364653243847
+    }
+  },
+  "delta_means": {
+    "threshold": 0.060333333333333336,
+    "accepted": -134.46666666666667,
+    "precision": -0.021119621198044617,
+    "false_accept_conditional": 0.021119621198044624,
+    "recall_coverage": -0.0023206562266964944,
+    "worst_topic_recall": -0.0012885906040268455
+  },
+  "n_delta_positive": {
+    "threshold": 15,
+    "accepted": 0,
+    "precision": 4,
+    "false_accept_conditional": 11,
+    "recall_coverage": 0,
+    "worst_topic_recall": 0
+  },
+  "n_worst_topic_changed": 5,
+  "topics": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ]
+}
