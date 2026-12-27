@@ -30,8 +30,8 @@
     {
       "path": "public_site_20261219/atlas_20261226/index.html",
       "before_sha256": "05e57f1471ac14bee840fb9477e3b2424b0e121340397905c955165b571568de",
-      "after_sha256": "edf134dbbf83320fdb6d87036321c676da9f108e4c3b3b07c54e3ac3a7f4c119",
-      "after_bytes": 65242
+      "after_sha256": "3bd64b57fe8205e5b42880147600fb199bbf6ae693c1bdf41084203c4b5df87d",
+      "after_bytes": 66575
     },
     {
       "path": "public_site_20261219/trial_relation_20261226/index.html",
@@ -42,8 +42,8 @@
     {
       "path": "project_atlas_20261226/atlas_template.html",
       "before_sha256": "bd79faefce190d8f781d1d231b9f730fa235f034ad7beaf67f4cf3c8e91cfae1",
-      "after_sha256": "f9cc1ae5a9db08051675a8fcfe6cfeb5393338af211ea4052a9215ac87af0642",
-      "after_bytes": 44337
+      "after_sha256": "bbf7ef31c6dcbceee884e65b59426e5c5afd657a4736e3f4e532a709d705a484",
+      "after_bytes": 45670
     },
     {
       "path": "douyin_pilot_20261226/human_review_v0_5_trial.html",
@@ -60,7 +60,7 @@
     {
       "path": "public_site_20261219/site_manifest.json",
       "before_sha256": "d98962fce7bf283e7c3b6e876afd073ee0988d16c16e2311a2d6e0977412a4d5",
-      "after_sha256": "61ddf067f290fea735a980be040ab771354acca79e62cf43114ec9262f59645f",
+      "after_sha256": "70db2e50956670b012c6cecf3ed74aaae3849193f84853664d0c796eb0813ead",
       "after_bytes": 4223
     },
     {
@@ -78,7 +78,7 @@
     {
       "path": "isomorphism_collapse/synthetic_safety_governance_20261226/core_integrity/core_integrity_report.json",
       "before_sha256": "02d03f1d5425538a4976ef4c3682fe0e094b610c53583b4d5a4da778aa7d39db",
-      "after_sha256": "8f0ba48233119bd94c3ac6f069dc72ac4f5545e31586230bea85998df0bde76b",
+      "after_sha256": "a18a524758da4b3bfb0bcc9c006240dff86b4524731cc358dd4a57a07f465344",
       "after_bytes": 2760
     },
     {

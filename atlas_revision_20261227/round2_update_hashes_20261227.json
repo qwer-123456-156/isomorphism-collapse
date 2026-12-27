@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-27",
+  "note": "round2 response edits after e406d832 main / b3d81462 site",
+  "changed_files": {
+    "project_atlas_20261226/atlas_template.html": "bbf7ef31c6dcbceee884e65b59426e5c5afd657a4736e3f4e532a709d705a484",
+    "public_site_20261219/atlas_20261226/index.html": "3bd64b57fe8205e5b42880147600fb199bbf6ae693c1bdf41084203c4b5df87d",
+    "public_site_20261219/site_manifest.json": "70db2e50956670b012c6cecf3ed74aaae3849193f84853664d0c796eb0813ead",
+    "atlas_revision_20261227/README.md": "ded8baad09874499d2645fee8ea1f5bbfcfe5efbc789cec0e3fe528b6c683255"
+  }
+}

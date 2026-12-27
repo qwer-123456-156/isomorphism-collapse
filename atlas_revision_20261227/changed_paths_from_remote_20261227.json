@@ -11,7 +11,17 @@
     "synthetic_safety_governance_20261226/core_integrity/verify_frozen_core.py",
     "synthetic_safety_governance_20261226/run_all.py"
   ],
-  "main_new_revision_files_18": [
+  "main_new_amendment_1": [
+    "synthetic_safety_governance_20261226/core_integrity/atlas_review_amendment_20261227.json"
+  ],
+  "public_changed_4": [
+    "atlas_20261226/index.html",
+    "index.html",
+    "site_manifest.json",
+    "trial_relation_20261226/index.html"
+  ],
+  "note": "Only these 27 main-repo paths were sent. Other files exist locally as non-repo working copies and were not part of the push.",
+  "main_new_revision_files_now": [
     "atlas_revision_20261227/README.md",
     "atlas_revision_20261227/after_hashes_20261227.json",
     "atlas_revision_20261227/author_5q_public_standard_20261227.md",
@@ -29,16 +39,10 @@
     "atlas_revision_20261227/relation_evidence_20261227/v0_4_title_anchors_metrics.json",
     "atlas_revision_20261227/relation_evidence_20261227/v0_5_actual_anchors_metrics.json",
     "atlas_revision_20261227/reviewer_materials_comparison.md",
+    "atlas_revision_20261227/round2_reviews/comparison.md",
+    "atlas_revision_20261227/round2_reviews/review_1.md",
+    "atlas_revision_20261227/round2_reviews/review_2.md",
     "atlas_revision_20261227/unverifiable_20261227.md"
   ],
-  "main_new_amendment_1": [
-    "synthetic_safety_governance_20261226/core_integrity/atlas_review_amendment_20261227.json"
-  ],
-  "public_changed_4": [
-    "atlas_20261226/index.html",
-    "index.html",
-    "site_manifest.json",
-    "trial_relation_20261226/index.html"
-  ],
-  "note": "Only these 27 main-repo paths were sent. Other files exist locally as non-repo working copies and were not part of the push."
+  "main_first_round_new_revision_files_18": "see git history (round1 b1fce72e added 18 revision files incl 4 round1; round2 adds round2_reviews/)"
 }
