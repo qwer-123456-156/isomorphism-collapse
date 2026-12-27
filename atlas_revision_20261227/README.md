@@ -2,7 +2,8 @@
 
 **范围：** 只改文档/说明 + 最小合成分析；未改冻结核心算法、种子、旧结果 JSON/CSV。  
 **基线：** 主仓库 `c5896b9d424b13b63b19d2a99863639ec2fb59fb`；公开站 `28ddfdc80c7becb6d108cc47d93bf79bd4070c9b`。  
-**本次报告所在目录：** `isomorphism_collapse/atlas_revision_20261227/`。
+**本次报告所在目录：** `isomorphism_collapse/atlas_revision_20261227/`。  
+**本次修订 commit：** 主仓库 `b1fce72e810e71efedab8615e86f3266232cdbe3`；公开站 `b3d8146210b94b0de51611ac222a8a614239dac7`。
 
 ## 先看两份评审材料的区别
 
