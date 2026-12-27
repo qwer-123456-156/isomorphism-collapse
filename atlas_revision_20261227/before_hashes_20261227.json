@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-27",
+  "note": "Before Atlas independent-review revision; SHA-256 of files about to be edited. Not an old-core baseline; old root manifest snapshot remains 207ec...",
+  "files": {
+    "isomorphism_collapse/README.md": "225c8a734a031c02d0785ec94ec00a3ffef7521b325edc8ebeb9e8d716c0b4d4",
+    "isomorphism_collapse/RELATION_STUDY_20261226.md": "ee6ce7870fbf51b5393e2b34f8d531260b90ce480b9b7a64bfd834c1630345b7",
+    "isomorphism_collapse/synthetic_safety_governance_20261226/README.md": "cc9f504b2a57c881271d91087a0e4e869cee3fb8c081e1b90552a1d86e66409c",
+    "isomorphism_collapse/synthetic_safety_governance_20261226/AUTHOR_5Q_HONEST_TEMPLATE.md": "03c3da768ed51651dc2209dbaed9b3326c3e36039e98f51978e8fe04373dbbf9",
+    "isomorphism_collapse/synthetic_safety_governance_20261226/adversarial_audit/audit_independence_checklist.md": "8b7cdec8c3ed6903105efddd5e72a0f85eabd3d88eba5f42b7bf466efb4c8fd0",
+    "public_site_20261219/index.html": "b4150b3c8628a9bac7ba487ac342942beead0888ae82b53bc5e84ad45e8aae08",
+    "public_site_20261219/atlas_20261226/index.html": "05e57f1471ac14bee840fb9477e3b2424b0e121340397905c955165b571568de",
+    "public_site_20261219/trial_relation_20261226/index.html": "4ae68d6b8d9f6d89842102d5098eb9484f92e6886567b2661d4e7bedf0e662d9",
+    "project_atlas_20261226/atlas_template.html": "bd79faefce190d8f781d1d231b9f730fa235f034ad7beaf67f4cf3c8e91cfae1",
+    "project_atlas_20261226/build_atlas.py": "85f757d46ea93d11a4782800192e8ff6383c51bd8d4c759a192e65a3b9b06aa1",
+    "douyin_pilot_20261226/human_review_v0_5_trial.html": "4ae68d6b8d9f6d89842102d5098eb9484f92e6886567b2661d4e7bedf0e662d9",
+    "douyin_pilot_20261226/human_review_v0_5.html": "447b58a1a4022fc59e825e705087e41f3f3bc2653afcbe93211a0fb301368793",
+    "public_site_20261219/site_manifest.json": "d98962fce7bf283e7c3b6e876afd073ee0988d16c16e2311a2d6e0977412a4d5",
+    "project_atlas_20261226/test_atlas.cjs": "b6ba8b347ccd503a7d1e113ca1ee10c8b14302c54e5d5b1e3881fb53521a7593",
+    "douyin_pilot_20261226/review_ui_test_v0_5_trial.cjs": "e73f4f45fd476af3fd24e74b1483e4e05d368a85770e9ccfc79bc4fcab8ad088",
+    "project_atlas_20261226/atlas_preview.html": "0b135c8c3b5bdc70183661612c699dc8d1ccb77a2b6012bae56e3d1d5a5c07ce",
+    "isomorphism_collapse/synthetic_safety_governance_20261226/SYNTHETIC_MANIFEST.json": "2625478962ae9e9a7dd2e211c2eaf2e3fab685afca0a035a884f0e62ad66d28f",
+    "isomorphism_collapse/synthetic_safety_governance_20261226/SYNTHETIC_MANIFEST.sha256": "acf6756d25f508e6dd24dade9e6a0eba5929acc965c00a8578f0d09fe25de9e9",
+    "isomorphism_collapse/synthetic_safety_governance_20261226/core_integrity/core_integrity_report.json": "02d03f1d5425538a4976ef4c3682fe0e094b610c53583b4d5a4da778aa7d39db",
+    "isomorphism_collapse/synthetic_safety_governance_20261226/core_integrity/verify_frozen_core.py": "18ac3a4c8dea916732e923ef014c65df6558ae0af76a73c6d59b12a3d17a3780",
+    "isomorphism_collapse/synthetic_safety_governance_20261226/run_all.py": "084a5c661e1c9d3baf6c36b63142d5f5b0b5230c6a08b0db1e3724f3ad52b522"
+  }
+}

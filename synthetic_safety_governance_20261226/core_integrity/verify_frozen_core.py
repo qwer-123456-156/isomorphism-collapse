@@ -2,9 +2,9 @@
 """Supporting verification for the SYNTHETIC governance add-on.
 
 Checks the original 211-file root manifest against the current tree. The root manifest is
-left frozen at its pre-navigation snapshot. One documented amendment is allowed:
-README.md was intentionally changed on 2026-12-26 for GitHub first-visit navigation
-(see navigation_amendment_20261226.json). Any other mismatch is unexpected and FAILS.
+left frozen at its pre-navigation snapshot. Documented documentation-only amendments are chained:
+2026-12-26 README navigation, then 2026-12-27 README + RELATION_STUDY evidence-text revision.
+Any other mismatch is unexpected and FAILS.
 
 Run from anywhere:
     python isomorphism_collapse/synthetic_safety_governance_20261226/core_integrity/verify_frozen_core.py
@@ -26,9 +26,12 @@ def sha(p: Path) -> str:
 
 def main():
     base = json.loads((HERE / "frozen_core_baseline.json").read_text(encoding="utf-8"))
-    am_path = HERE / "navigation_amendment_20261226.json"
-    amendment = json.loads(am_path.read_text(encoding="utf-8")) if am_path.exists() else {}
-    allowed = {x["path"]: x for x in amendment.get("allowed_changes", [])}
+    am_paths = [HERE / "navigation_amendment_20261226.json", HERE / "atlas_review_amendment_20261227.json"]
+    amendments = [json.loads(pth.read_text(encoding="utf-8")) for pth in am_paths if pth.exists()]
+    allowed = {}
+    for amendment in amendments:
+        for x in amendment.get("allowed_changes", []):
+            allowed.setdefault(x["path"], []).append(x)
     man = ROOT / "manifest.json"
     man_sha = sha(man)
     declared = (ROOT / "manifest.json.sha256").read_text(encoding="utf-8").strip().split()[0]
@@ -42,15 +45,18 @@ def main():
         h = sha(p)
         if h != rec["sha256"]:
             mismatch.append(rec["path"])
-            a = allowed.get(rec["path"])
-            if a and rec["sha256"] == a["old_sha256"] and h == a["new_sha256"] and p.stat().st_size == a["new_bytes"]:
+            steps = allowed.get(rec["path"], [])
+            cur, cur_bytes = rec["sha256"], rec["bytes"]
+            for a in steps:  # chronological chain, e.g. original -> 12-26 README -> 12-27 docs
+                if a["old_sha256"] == cur and a["old_bytes"] == cur_bytes:
+                    cur, cur_bytes = a["new_sha256"], a["new_bytes"]
+            if h == cur and p.stat().st_size == cur_bytes:
                 documented.append(rec["path"])
             else:
                 unexpected_hash.append(rec["path"])
         if p.stat().st_size != rec["bytes"]:
             size_mismatch.append(rec["path"])
-            a = allowed.get(rec["path"])
-            if not (rec["path"] in documented and p.stat().st_size == a["new_bytes"]):
+            if rec["path"] not in documented:
                 unexpected_size.append(rec["path"])
     expect_manifest_sha = base["root_manifest"]["sha256"]
     report = {
@@ -58,7 +64,7 @@ def main():
         "labels": ["synthetic", "simulation_only", "not_for_production"],
         "checked_at_utc": datetime.now(timezone.utc).isoformat(),
         "baseline": "core_integrity/frozen_core_baseline.json (captured before this new directory)",
-        "amendment": "core_integrity/navigation_amendment_20261226.json (documentation-only, README.md)",
+        "amendments": [pth.name for pth in am_paths if pth.exists()],
         "root_manifest": str(man.relative_to(ROOT)),
         "root_manifest_sha256_now": man_sha,
         "root_manifest_sha256_baseline": expect_manifest_sha,
@@ -80,7 +86,7 @@ def main():
         "all_old_listed_files_unchanged": not missing and not mismatch and not size_mismatch,
         "all_old_files_unchanged_except_documented_amendment": not missing and not unexpected_hash and not unexpected_size,
         "root_manifest_was_not_extended_for_new_directory": len(data["files"]) == base["old_files_checked"],
-        "note": "This is a hash integrity check of old files, not evidence that old claims are true or secure. The original 211-file manifest is a pre-navigation snapshot. README.md is the only changed old file and is explicitly listed in the amendment; its old/new hashes are checked. Other new files live only in the separate synthetic directory.",
+        "note": "This is a hash integrity check of old files, not evidence that old claims are true or secure. The original 211-file manifest is a pre-navigation snapshot. Two documented documentation-only amendments are chained: 2026-12-26 README navigation, and 2026-12-27 README + RELATION_STUDY text revision. Old algorithm, seeds, result JSON/CSV were not changed. Other new files live in the separate revision directory.",
         "verification_scope": "Only the 211 paths listed in the frozen root manifest are enumerated. It does not enumerate arbitrary untracked/extra files or excluded directories; the intentionally new synthetic directory is outside this manifest.",
         "trust_boundary": "NOT TAMPER-EVIDENT: verifier, baseline, amendment, and root manifest all live in the same writable repository and can be altered together. This records transparent normal changes only; use public Git commit history or an external signed hash as a trust anchor, and have a separate reviewer for real assurance.",
     }

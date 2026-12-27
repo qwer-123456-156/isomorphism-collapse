@@ -4,7 +4,7 @@
 > **[合成/模拟] [待作者复述] [需真实系统/人工/机构复核]**  
 > 2026-12-26 · 独立增补目录，不属于 Isomorphism-Collapse 的冻结核心。
 
-这是为 Isomorphism-Collapse 新写的一组**纯合成**教学/设计原型。它没有使用真实公司、用户、付款、邮件、文件或权限数据，没有做任何真实线上操作，没有接入生产系统，不是安全认证，不是第三方审计，也没有实测拦截率/准确率。所有示例均为纸面场景；所有 `SYN-` 标识、`example.test` 邮箱、ID与金额都是虚构的。
+这是为 Isomorphism-Collapse 新写的一组**纯合成**教学/设计原型。它没有使用真实公司、用户、付款、邮件、文件或权限数据，没有做任何真实线上操作，没有接入生产系统，不是安全认证，不是第三方审计，也没有实测拦截率/准确率。**本修订采用方案A：不跑最小对照实验，只当纯合成设计规格/字段演练，不是实测治理效果。**所有示例均为纸面场景；所有 `SYN-` 标识、`example.test` 邮箱、ID与金额都是虚构的。
 
 ## 一句话
 
@@ -27,7 +27,7 @@
 - 对抗/OOD模块：**12** 条，六类威胁各2条；**5** 条指标套利。
 - 算术示意（不是实测）：attempted=1000, accepted=40, harmful_executed=3, hazard_attempts=10 → 全尝试 0.3%、条件已接受 7.5%、负例内部 30%，precision 92.5%、coverage 4%——必须一起报。
 - 合成验证：两份 `validation_report.json` 的 checks 全通过（只验证字段/标签/算术一致性）。
-- 核心哈希：原211个旧文件在合成任务初始核对时逐个一致；**之后经用户批准仅改动 `README.md` 一份导航文档**，其余210个旧文件不变。见 [导航修订](core_integrity/navigation_amendment_20261226.json) 与 [当前核对报告](core_integrity/core_integrity_report.json)（PASS；记录 `documented_changes=[README.md]`）。
+- 核心哈希：原211个旧文件在合成任务初始核对时逐个一致；此后**只改文档**：2026-12-26 README导航修订；2026-12-27 README+RELATION_STUDY证据分级修订。旧算法/种子/结果JSON/CSV未改。见 [导航修订](core_integrity/navigation_amendment_20261226.json)、[2026-12-27修订](core_integrity/atlas_review_amendment_20261227.json) 与 [当前核对报告](core_integrity/core_integrity_report.json)（PASS；记录 `documented_changes=[README.md, RELATION_STUDY_20261226.md]`）。其余209个原始旧文件不变。
 
 ## 复现
 
@@ -58,7 +58,7 @@ $py = 'C:\Users\21182\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\
 - 根 `manifest.json.sha256` 文件 SHA-256：`844b054b7edccb018120d131cdfc549518ce553748b72b5d90efc508bb3d09b6`
 - **任务当时**：211个旧文件的sha256与字节数全部匹配（missing=0, mismatch=0）。
 - **之后的文档修订（2026-12-26，用户批准 GitHub 首访入口优化）**：只改了1个旧文件 `README.md`：`ccdede4af4631c4e…` → `225c8a734a031c02…`（旧21787字节→新25448字节）。其余 **210** 个旧文件哈希与字节数仍一致。明文见 [navigation_amendment_20261226.json](core_integrity/navigation_amendment_20261226.json)。 **信任边界：**核验器、baseline、amendment 和根 manifest 都在同一个可写仓库里，防不了协同篡改；它只是让正常变更显式可查，不是防篡改证明。外部可参照公开 Git 历史/提交哈希；独立保证需要另请人复核。它只枚举 manifest 里的211条路径，不枚举任意新增文件或排除目录。
-- 鉴权与边界：新的 `verify_frozen_core.py` 仍会列出原始 `hash_mismatch=["README.md"]`（不抹事实）；只有旧/新哈希和大小都符合 amendment 才记为 `documented_changes`；其它任何旧文件变化 → FAIL。根 manifest 有意保持旧快照，不重录、也不追加本合成目录。
+- 信任边界：`verify_frozen_core.py` 会原样列出 `hash_mismatch=["README.md","RELATION_STUDY_20261226.md"]`（不抹事实）；只有按时间顺序的旧/新哈希与字节数都与两份 amendment 对上，才记为 `documented_changes`；其它任何旧文件变化 → FAIL。根 manifest 有意保持旧快照，不重录、也不追加本合成目录。
 - `core_integrity_report.json` 现在为 **PASS（包含1条 documented change）**；`run_all.py` 也已采用这套核对。
 - 原始 `v1_interface_sim/report_v1_interface.md` 只作为“三口径”的只读定义来源；没有改它。合成目录有自己的 `SYNTHETIC_MANIFEST.json` / `.sha256`。
 

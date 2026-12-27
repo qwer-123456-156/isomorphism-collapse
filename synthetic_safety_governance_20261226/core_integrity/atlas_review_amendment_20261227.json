@@ -1,0 +1,36 @@
+{
+  "status": "documented_documentation_only_amendment_20261227",
+  "date": "2026-12-27",
+  "context": "User-supplied independent review revision on Atlas_20261226: evidence grading, κ/comparability wording, downgrade claims. Only documentation text edited in old files; old algorithm/seeds/results JSON/CSV untouched. Supersedes the new-hash target of the 2026-12-26 navigation amendment for README; both amendments chain.",
+  "authorized_by_user": true,
+  "previous_amendment": "navigation_amendment_20261226.json",
+  "allowed_changes": [
+    {
+      "path": "README.md",
+      "kind": "documentation_text_only_20261227_review_revision",
+      "old_sha256": "225c8a734a031c02d0785ec94ec00a3ffef7521b325edc8ebeb9e8d716c0b4d4",
+      "old_bytes": 25448,
+      "new_sha256": "77af86f7313e87beeda0ccece6c173c44c5d6c532f62f2a91b0edfab6dc2edb5",
+      "new_bytes": 26831,
+      "reason": "五个并列项（非端到端）与证据分层修订入口"
+    },
+    {
+      "path": "RELATION_STUDY_20261226.md",
+      "kind": "documentation_text_only_20261227_review_revision",
+      "old_sha256": "ee6ce7870fbf51b5393e2b34f8d531260b90ce480b9b7a64bfd834c1630345b7",
+      "old_bytes": 7282,
+      "new_sha256": "5a5b7b06bbf91024a6009603964d87c277464adc022796e36639d1faa02e9f64",
+      "new_bytes": 8195,
+      "reason": "实际内容锚点改派生材料锚点；κ跨类别数不可比的边界说明"
+    }
+  ],
+  "old_manifest_file_count": 211,
+  "documented_changed_old_files": [
+    "README.md",
+    "RELATION_STUDY_20261226.md"
+  ],
+  "unchanged_original_old_files_count": 209,
+  "root_manifest_unchanged": true,
+  "core_code_seed_result_json_csv_unchanged": true,
+  "note": "The root manifest and its sha256 remain unchanged at the pre-navigation snapshot. Path-by-path documentation changes require the amendment chain to match old and new sha256/bytes. This is not a tamper-evident proof."
+}

@@ -3,9 +3,9 @@
   "status": "SYNTHETIC / SIMULATION ONLY / NOT FOR PRODUCTION",
   "not_replacing_frozen_root_manifest": true,
   "root_manifest_not_extended": true,
-  "generated_utc": "2026-12-26T14:22:42.443388+00:00",
+  "generated_utc": "2026-12-27T04:07:29.035495+00:00",
   "algorithm": "sha256",
-  "file_count": 26,
+  "file_count": 27,
   "files": [
     {
       "path": "action_side_effects/action_risk_schema.json",
@@ -103,9 +103,14 @@
       "sha256": "a68317fe59b4cb0bb17fe57ee1d2f742f1e7b2ec0dc19aa18950a7febc511b81"
     },
     {
+      "path": "core_integrity/atlas_review_amendment_20261227.json",
+      "bytes": 1928,
+      "sha256": "30210884fdcaf187ccc54aaba6c39df5691ac5c40fb862255685be49d96300f9"
+    },
+    {
       "path": "core_integrity/core_integrity_report.json",
-      "bytes": 2566,
-      "sha256": "02d03f1d5425538a4976ef4c3682fe0e094b610c53583b4d5a4da778aa7d39db"
+      "bytes": 2760,
+      "sha256": "8f0ba48233119bd94c3ac6f069dc72ac4f5545e31586230bea85998df0bde76b"
     },
     {
       "path": "core_integrity/core_integrity_report_before_navigation_20261226.json",
@@ -124,18 +129,18 @@
     },
     {
       "path": "core_integrity/verify_frozen_core.py",
-      "bytes": 6222,
-      "sha256": "18ac3a4c8dea916732e923ef014c65df6558ae0af76a73c6d59b12a3d17a3780"
+      "bytes": 6561,
+      "sha256": "18c905b635183acd2adf1c7dec1a894353bad33ec4d7214aac09157968606c52"
     },
     {
       "path": "README.md",
-      "bytes": 11244,
-      "sha256": "cc9f504b2a57c881271d91087a0e4e869cee3fb8c081e1b90552a1d86e66409c"
+      "bytes": 11609,
+      "sha256": "f9d23cec8c64badbd2d0d026af4baa75d141304646fd57533b916ec5c63e98ad"
     },
     {
       "path": "run_all.py",
-      "bytes": 1079,
-      "sha256": "084a5c661e1c9d3baf6c36b63142d5f5b0b5230c6a08b0db1e3724f3ad52b522"
+      "bytes": 1076,
+      "sha256": "273cabbe74566563008c72f932f6df78a9c33d7f96f6bb74b04b69970de2ea4f"
     }
   ],
   "excluded": [

@@ -1,0 +1,24 @@
+{
+  "v0_2_old_five_class": {
+    "agreement_n": 9,
+    "n": 31,
+    "agreement_pct": 29.03,
+    "kappa": 0.1411,
+    "source": "douyin_pilot_20261226/human_validation_round1.json",
+    "ci": "not computed: raw 5-class per-item labels not re-published in this evidence pack",
+    "comparable_with_v0_4": false,
+    "reason": "five classes vs six classes; codebook split 同主题·异问 out of 同题·异角; human relabeled"
+  },
+  "v0_4_six_class_title_anchors": {
+    "agreement_n": 14,
+    "n": 31,
+    "agreement_pct": 45.16,
+    "kappa": 0.2973
+  },
+  "v0_5_six_class_actual_anchor_AI_recheck": {
+    "agreement_n": 14,
+    "n": 31,
+    "agreement_pct": 45.16,
+    "kappa": 0.3182
+  }
+}

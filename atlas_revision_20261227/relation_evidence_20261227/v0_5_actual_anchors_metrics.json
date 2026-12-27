@@ -1,0 +1,178 @@
+{
+  "round": "v0_5_actual_anchors",
+  "n": 31,
+  "agreement_n": 14,
+  "agreement_pct": 45.16,
+  "cohen_kappa": 0.3182,
+  "kappa_interpretation": "descriptive only, not accuracy",
+  "bootstrap": {
+    "reps": 20000,
+    "seed": 20261227,
+    "agreement_95pct_percentile": {
+      "low": 0.2903,
+      "high": 0.6129
+    },
+    "kappa_95pct_percentile": {
+      "low": 0.0988,
+      "high": 0.5284
+    }
+  },
+  "human_class_counts": {
+    "同题·异角": 3,
+    "同主题·异问": 11,
+    "同角度·同向": 5,
+    "同角度·反向": 3,
+    "不同问题": 6,
+    "判不了": 3
+  },
+  "ai_class_counts": {
+    "同主题·异问": 9,
+    "同角度·同向": 7,
+    "同题·异角": 5,
+    "同角度·反向": 4,
+    "不同问题": 3,
+    "判不了": 3
+  },
+  "confusion_rows_human_cols_ai": {
+    "同角度·同向": {
+      "同角度·同向": 4,
+      "同角度·反向": 0,
+      "同题·异角": 1,
+      "同主题·异问": 0,
+      "不同问题": 0,
+      "判不了": 0
+    },
+    "同角度·反向": {
+      "同角度·同向": 0,
+      "同角度·反向": 2,
+      "同题·异角": 0,
+      "同主题·异问": 1,
+      "不同问题": 0,
+      "判不了": 0
+    },
+    "同题·异角": {
+      "同角度·同向": 1,
+      "同角度·反向": 0,
+      "同题·异角": 1,
+      "同主题·异问": 1,
+      "不同问题": 0,
+      "判不了": 0
+    },
+    "同主题·异问": {
+      "同角度·同向": 2,
+      "同角度·反向": 0,
+      "同题·异角": 3,
+      "同主题·异问": 4,
+      "不同问题": 0,
+      "判不了": 2
+    },
+    "不同问题": {
+      "同角度·同向": 0,
+      "同角度·反向": 1,
+      "同题·异角": 0,
+      "同主题·异问": 3,
+      "不同问题": 2,
+      "判不了": 0
+    },
+    "判不了": {
+      "同角度·同向": 0,
+      "同角度·反向": 1,
+      "同题·异角": 0,
+      "同主题·异问": 0,
+      "不同问题": 1,
+      "判不了": 1
+    }
+  },
+  "disagreements": [
+    {
+      "comment_id": "C01",
+      "human": "同题·异角",
+      "ai": "同主题·异问"
+    },
+    {
+      "comment_id": "C02",
+      "human": "同主题·异问",
+      "ai": "同角度·同向"
+    },
+    {
+      "comment_id": "C04",
+      "human": "同题·异角",
+      "ai": "同角度·同向"
+    },
+    {
+      "comment_id": "C05",
+      "human": "同主题·异问",
+      "ai": "同角度·同向"
+    },
+    {
+      "comment_id": "C06",
+      "human": "同主题·异问",
+      "ai": "同题·异角"
+    },
+    {
+      "comment_id": "S02",
+      "human": "同角度·反向",
+      "ai": "同主题·异问"
+    },
+    {
+      "comment_id": "S03",
+      "human": "同主题·异问",
+      "ai": "同题·异角"
+    },
+    {
+      "comment_id": "S04",
+      "human": "不同问题",
+      "ai": "同主题·异问"
+    },
+    {
+      "comment_id": "S05",
+      "human": "判不了",
+      "ai": "不同问题"
+    },
+    {
+      "comment_id": "S10",
+      "human": "同主题·异问",
+      "ai": "判不了"
+    },
+    {
+      "comment_id": "D02",
+      "human": "同主题·异问",
+      "ai": "同题·异角"
+    },
+    {
+      "comment_id": "D04",
+      "human": "同主题·异问",
+      "ai": "判不了"
+    },
+    {
+      "comment_id": "D06",
+      "human": "判不了",
+      "ai": "同角度·反向"
+    },
+    {
+      "comment_id": "D07",
+      "human": "不同问题",
+      "ai": "同角度·反向"
+    },
+    {
+      "comment_id": "D08",
+      "human": "不同问题",
+      "ai": "同主题·异问"
+    },
+    {
+      "comment_id": "D09",
+      "human": "不同问题",
+      "ai": "同主题·异问"
+    },
+    {
+      "comment_id": "D10",
+      "human": "同角度·同向",
+      "ai": "同题·异角"
+    }
+  ],
+  "notes": [
+    "single human convenience sample, n=31, not population inference",
+    "bootstrap percentile CI is descriptive, not a pre-registered inference; kappa categories differ across v0.2(5 classes) and v0.4(6 classes), so cannot compare across classes",
+    "AI model names/versions were not recorded in original result files; prompt versions and per-item rationales are linked in README"
+  ]
+}

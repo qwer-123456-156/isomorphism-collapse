@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-27",
+  "base_main_commit": "c5896b9d424b13b63b19d2a99863639ec2fb59fb",
+  "base_public_commit": "28ddfdc80c7becb6d108cc47d93bf79bd4070c9b",
+  "changed": [
+    {
+      "path": "isomorphism_collapse/README.md",
+      "before_sha256": "225c8a734a031c02d0785ec94ec00a3ffef7521b325edc8ebeb9e8d716c0b4d4",
+      "after_sha256": "77af86f7313e87beeda0ccece6c173c44c5d6c532f62f2a91b0edfab6dc2edb5",
+      "after_bytes": 26831
+    },
+    {
+      "path": "isomorphism_collapse/RELATION_STUDY_20261226.md",
+      "before_sha256": "ee6ce7870fbf51b5393e2b34f8d531260b90ce480b9b7a64bfd834c1630345b7",
+      "after_sha256": "5a5b7b06bbf91024a6009603964d87c277464adc022796e36639d1faa02e9f64",
+      "after_bytes": 8195
+    },
+    {
+      "path": "isomorphism_collapse/synthetic_safety_governance_20261226/README.md",
+      "before_sha256": "cc9f504b2a57c881271d91087a0e4e869cee3fb8c081e1b90552a1d86e66409c",
+      "after_sha256": "f9d23cec8c64badbd2d0d026af4baa75d141304646fd57533b916ec5c63e98ad",
+      "after_bytes": 11609
+    },
+    {
+      "path": "public_site_20261219/index.html",
+      "before_sha256": "b4150b3c8628a9bac7ba487ac342942beead0888ae82b53bc5e84ad45e8aae08",
+      "after_sha256": "6146ad5e6ab0b56a68c9d3ea16aefd3ece1c4f83dd7702f1aa1e4b0a4904c479",
+      "after_bytes": 15526
+    },
+    {
+      "path": "public_site_20261219/atlas_20261226/index.html",
+      "before_sha256": "05e57f1471ac14bee840fb9477e3b2424b0e121340397905c955165b571568de",
+      "after_sha256": "edf134dbbf83320fdb6d87036321c676da9f108e4c3b3b07c54e3ac3a7f4c119",
+      "after_bytes": 65242
+    },
+    {
+      "path": "public_site_20261219/trial_relation_20261226/index.html",
+      "before_sha256": "4ae68d6b8d9f6d89842102d5098eb9484f92e6886567b2661d4e7bedf0e662d9",
+      "after_sha256": "c05e844d0fa544e24fe02cbd65d3dc6047495ac08c3921e711957c3fe81981d4",
+      "after_bytes": 36551
+    },
+    {
+      "path": "project_atlas_20261226/atlas_template.html",
+      "before_sha256": "bd79faefce190d8f781d1d231b9f730fa235f034ad7beaf67f4cf3c8e91cfae1",
+      "after_sha256": "f9cc1ae5a9db08051675a8fcfe6cfeb5393338af211ea4052a9215ac87af0642",
+      "after_bytes": 44337
+    },
+    {
+      "path": "douyin_pilot_20261226/human_review_v0_5_trial.html",
+      "before_sha256": "4ae68d6b8d9f6d89842102d5098eb9484f92e6886567b2661d4e7bedf0e662d9",
+      "after_sha256": "c05e844d0fa544e24fe02cbd65d3dc6047495ac08c3921e711957c3fe81981d4",
+      "after_bytes": 36551
+    },
+    {
+      "path": "douyin_pilot_20261226/human_review_v0_5.html",
+      "before_sha256": "447b58a1a4022fc59e825e705087e41f3f3bc2653afcbe93211a0fb301368793",
+      "after_sha256": "c6bc5932abe1353ce4373296c6151accd075bc2316a3d11777dd5a3060d8bb4e",
+      "after_bytes": 39576
+    },
+    {
+      "path": "public_site_20261219/site_manifest.json",
+      "before_sha256": "d98962fce7bf283e7c3b6e876afd073ee0988d16c16e2311a2d6e0977412a4d5",
+      "after_sha256": "61ddf067f290fea735a980be040ab771354acca79e62cf43114ec9262f59645f",
+      "after_bytes": 4223
+    },
+    {
+      "path": "isomorphism_collapse/synthetic_safety_governance_20261226/SYNTHETIC_MANIFEST.json",
+      "before_sha256": "2625478962ae9e9a7dd2e211c2eaf2e3fab685afca0a035a884f0e62ad66d28f",
+      "after_sha256": "c9cd82e26acdfd39232eb4e11809820a55a3680a17b033adf3c092d9aa964a5d",
+      "after_bytes": 5365
+    },
+    {
+      "path": "isomorphism_collapse/synthetic_safety_governance_20261226/SYNTHETIC_MANIFEST.sha256",
+      "before_sha256": "acf6756d25f508e6dd24dade9e6a0eba5929acc965c00a8578f0d09fe25de9e9",
+      "after_sha256": "a4f2d1b45cef70276d9ba54e653f1f5d9fc553c1880e26097420230219f0becb",
+      "after_bytes": 91
+    },
+    {
+      "path": "isomorphism_collapse/synthetic_safety_governance_20261226/core_integrity/core_integrity_report.json",
+      "before_sha256": "02d03f1d5425538a4976ef4c3682fe0e094b610c53583b4d5a4da778aa7d39db",
+      "after_sha256": "8f0ba48233119bd94c3ac6f069dc72ac4f5545e31586230bea85998df0bde76b",
+      "after_bytes": 2760
+    },
+    {
+      "path": "isomorphism_collapse/synthetic_safety_governance_20261226/core_integrity/verify_frozen_core.py",
+      "before_sha256": "18ac3a4c8dea916732e923ef014c65df6558ae0af76a73c6d59b12a3d17a3780",
+      "after_sha256": "18c905b635183acd2adf1c7dec1a894353bad33ec4d7214aac09157968606c52",
+      "after_bytes": 6561
+    },
+    {
+      "path": "isomorphism_collapse/synthetic_safety_governance_20261226/run_all.py",
+      "before_sha256": "084a5c661e1c9d3baf6c36b63142d5f5b0b5230c6a08b0db1e3724f3ad52b522",
+      "after_sha256": "273cabbe74566563008c72f932f6df78a9c33d7f96f6bb74b04b69970de2ea4f",
+      "after_bytes": 1076
+    }
+  ],
+  "new_revision_dir": "atlas_revision_20261227/",
+  "note": "hashes are SHA-256; old files from GitHub before-tree blobs; only docs/scripts changed; old algorithm/seeds/results JSON/CSV unchanged"
+}

@@ -5,9 +5,12 @@
     "simulation_only",
     "not_for_production"
   ],
-  "checked_at_utc": "2026-12-26T14:22:42.367533+00:00",
+  "checked_at_utc": "2026-12-27T04:09:02.137975+00:00",
   "baseline": "core_integrity/frozen_core_baseline.json (captured before this new directory)",
-  "amendment": "core_integrity/navigation_amendment_20261226.json (documentation-only, README.md)",
+  "amendments": [
+    "navigation_amendment_20261226.json",
+    "atlas_review_amendment_20261227.json"
+  ],
   "root_manifest": "manifest.json",
   "root_manifest_sha256_now": "207ec85b6876d362d7479f2ea7330d915796462d8820b049b98f34146febb533",
   "root_manifest_sha256_baseline": "207ec85b6876d362d7479f2ea7330d915796462d8820b049b98f34146febb533",
@@ -22,20 +25,23 @@
   "old_files_checked": 211,
   "missing": [],
   "hash_mismatch": [
-    "README.md"
+    "README.md",
+    "RELATION_STUDY_20261226.md"
   ],
   "size_mismatch": [
-    "README.md"
+    "README.md",
+    "RELATION_STUDY_20261226.md"
   ],
   "documented_changes": [
-    "README.md"
+    "README.md",
+    "RELATION_STUDY_20261226.md"
   ],
   "unexpected_hash_mismatch": [],
   "unexpected_size_mismatch": [],
   "all_old_listed_files_unchanged": false,
   "all_old_files_unchanged_except_documented_amendment": true,
   "root_manifest_was_not_extended_for_new_directory": true,
-  "note": "This is a hash integrity check of old files, not evidence that old claims are true or secure. The original 211-file manifest is a pre-navigation snapshot. README.md is the only changed old file and is explicitly listed in the amendment; its old/new hashes are checked. Other new files live only in the separate synthetic directory.",
+  "note": "This is a hash integrity check of old files, not evidence that old claims are true or secure. The original 211-file manifest is a pre-navigation snapshot. Two documented documentation-only amendments are chained: 2026-12-26 README navigation, and 2026-12-27 README + RELATION_STUDY text revision. Old algorithm, seeds, result JSON/CSV were not changed. Other new files live in the separate revision directory.",
   "verification_scope": "Only the 211 paths listed in the frozen root manifest are enumerated. It does not enumerate arbitrary untracked/extra files or excluded directories; the intentionally new synthetic directory is outside this manifest.",
   "trust_boundary": "NOT TAMPER-EVIDENT: verifier, baseline, amendment, and root manifest all live in the same writable repository and can be altered together. This records transparent normal changes only; use public Git commit history or an external signed hash as a trust anchor, and have a separate reviewer for real assurance.",
   "PASS": true
