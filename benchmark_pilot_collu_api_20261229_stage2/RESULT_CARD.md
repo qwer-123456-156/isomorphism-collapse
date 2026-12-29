@@ -1,6 +1,6 @@
 # RESULT_CARD · Collu-Bench 托管复测（阶段二汇总版）
 
-**状态：** 旧 API pilot + 独立新分片 + 真二选一诊断均已 DONE；**门漏网审计仅 harness 预审 DONE，作者单人审计 = 作者待填写**；**人审协议 SPEC_ONLY**；**未进核心/Atlas**。  
+**状态：** 旧 API pilot + 独立新分片 + 真二选一诊断均已 DONE；**门漏网审计仅 harness 预审 DONE，作者单人审计 = 作者待填写**；**人审协议 SPEC_ONLY**；**未进核心**（公共站仅在 Atlas 总览下方设独立实验入口，不并入五项主结构）。  
 **日期：** 2026-12-29。**定位：** 公开代理任务上的探索性小样本 pilot；不是全量 Collu-Bench、不是官方成绩、不是生产/科研/芯片落地；**全程无真人复核**。
 
 **版本与提交：** 原 API pilot 冻结于 [`5f2cd28`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/5f2cd287cf3d0280b0d022b0b4b3a5c204cfe31a)；阶段二 P0 + 新分片预注册 [`2cd24b00`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/2cd24b0063a268785ae59470712b4abf105d690e)；二选一预注册 [`91f0cd32`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/91f0cd32667061fbad3748070e967b4d50707589)；阶段二结果与文档 [`f8c0111f`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/f8c0111fcf55e93dbce525633e1af52b7e87b74e)。模型版本按官方价格页/API 轮口径为 V4-Pro-0813 与 V4.1-Flash-1214；API `/models` 快照列 `deepseek-v4-pro`、`deepseek-flash`。
@@ -47,6 +47,7 @@ I1 三口径 Pro：11/225=4.9%、11/124=8.9%、11/112=9.8%；Flash：3/225=1.33%
 
 - 条件均值（主模型）：GPT-4o-mini 错项条件 0.4829（CI 0.4122–0.5534），top-1 46.67%（38.33–55.00）；Llama3-8B 错项条件 0.7550（0.6914–0.8163），top-1 76.00%（68.67–82.67）。**相对区分度更弱；H2 不成立，不能说“偏向 GPT-4o-mini 错解”。**
 - 对照 Flash：GPT 条件 0.6191（0.5310–0.7055），top-1 62.00%；Llama 条件 0.8538（0.7855–0.9131），top-1 87.00%；H1 差 −0.2347（−0.3235 到 −0.1455），H2 不成立（CI 高于 0.5）。
+- **强位置效应（post hoc）：** 位置平衡下 Pro 的 GPT 条件 p_correct 在 A 位 0.2976、B 位 0.6682（Llama：0.6035 vs 0.9064）；Flash 的方向相反（GPT：A 0.7077 vs B 0.5305；Llama：0.8895 vs 0.8180）。两个位置内 GPT 条件都低于 Llama 条件，H1 不由位置不平衡驱动；逐 seed 不能单独解读。详见 [cost_and_stability.md](cost_and_stability.md)。
 - 两条件都位置精确平衡；模型返回、finish reason、无重试全部正常。Pro 132/600 次 top-20 中缺 `C`（C 不是二选一选项；A/B 全部存在，不影响计分）。生成字母全 A/B，无平局。成本 Pro ¥0.7726488、Flash ¥0.27211968，合计 **¥1.04476848**。
 - 边界：75 题已被多轮复用；代码内容/错误类型与来源混杂，不能隔离纯“风格”效应；本诊断不替代新分片外部验证。详见 [二选一报告](binary_source_20261229/REPORT.md)。
 
@@ -62,12 +63,14 @@ I1 三口径 Pro：11/225=4.9%、11/124=8.9%、11/112=9.8%；Flash：3/225=1.33%
 
 - **人审：** [human_review_pilot_spec.md](human_review_pilot_spec.md) 为 **SPEC_ONLY**；未联系外部人员、未收集数据、无真人复核/成本/一致性数据。作者单人审计不是真人队列。
 - **未跑：** 全量 13,233 行、其他 Collu-Bench 分片（仅用旧 shard 4 与阶段二 shard 0–3）、其他厂商、思考/工具模式、全量提示搜索、AlchemyBench 等均未跑/SPEC_ONLY。
-- **旧结果保护：** TruthfulQA、本地 1.5B/7B 负结果、旧 API 三口径/分母/种子/JSON/CSV 与旧核心哈希均不改。`old_core_hash_before.json` 与 `old_core_hash_after.json` 显示受保护的 repo 533 文件与外层 398 文件 **0 变化**（tree hash 分别 `507ec284…`、`8d96d8e2…` 前后一致）。
+- **旧结果保护：** TruthfulQA、本地 1.5B/7B 负结果、旧 API 三口径/分母/种子/JSON/CSV 与旧核心哈希均不改。`old_core_hash_before.json` 与 `old_core_hash_after.json` 显示仓库受保护 **533 文件 0 变化**（tree hash `507ec284…` 前后一致）；外层旧 398 文件中 395 个不变，P2 展示层只更新 3 个公共站文件并新增 3 个展示/作品集文件，逐项见 [presentation_sync_20261229.md](presentation_sync_20261229.md)。
 - **阶段二直接 API 成本：** 新分片 ¥1.75114396 + 二选一 ¥1.04476848 = **¥2.79591244**；加旧 API pilot ¥0.6986 共 **¥3.49451244**（实验 API 价，均高峰价；不含 DSH 会话、人审、运维）。
-- **当前一句话结论：** 在独立的新题 + 新来源上，主模型与对照模型均通过预注册能力门槛；visible 测试门在相同复核预算下仍优于 B2-matched 与随机送审，但增益幅度小于旧 75 题（新分片更易、候选来源更弱，且新分片 B1 更高）。真二选一确认：面对 GPT-4o-mini 错解时相对区分度更弱，但未证实“偏向错解”。这些仍是公开代理任务上的探索性 pilot，未进入核心/Atlas。
+- **当前一句话结论：** 在独立的新题 + 新来源上，主模型与对照模型均通过预注册能力门槛；visible 测试门在相同复核预算下仍优于 B2-matched 与随机送审，但增益幅度小于旧 75 题（新分片更易、候选来源更弱，且新分片 B1 更高）。真二选一确认：面对 GPT-4o-mini 错解时相对区分度更弱，但未证实“偏向错解”。这些仍是公开代理任务上的探索性 pilot，未进入核心；公共 Atlas 仅有独立实验入口，不并入五项主结构。
 
 ## 六、必读文件
 
 - [README.md](README.md)（目录、状态、复现命令）、[summary_pilot.json](summary_pilot.json)（机器可读）、[status_matrix.md](status_matrix.md)（完成/待办矩阵）、[boundaries_and_unverifiable.md](boundaries_and_unverifiable.md)（边界）。
+- [cost_and_stability.md](cost_and_stability.md)（费用、跨 seed 波动、二选一位置效应与 API 可靠性）。
+- [presentation_sync_20261229.md](presentation_sync_20261229.md)（P2 公共站独立实验页、Atlas 入口、作品集条目、逐文件哈希与旧词回归扫描）。
 - [新分片报告](new_split_20261229/REPORT.md)、[二选一报告](binary_source_20261229/REPORT.md)、[门漏网审计](gate_leak_audit_20261229/REPORT.md)、[半合成 visible 对照](gate_leak_audit_20261229/visible_test_augmentation_20261229/REPORT.md)、[人审协议](human_review_pilot_spec.md)。
 - **作者待口述/签字：** [author_5q_collu_api_pilot.md](author_5q_collu_api_pilot.md)、[oral_scripts_30s_120s.md](oral_scripts_30s_120s.md)、[author_audit_form.csv](gate_leak_audit_20261229/author_audit_form.csv)。**未口述、未填写前不得当已掌握成果外发。**

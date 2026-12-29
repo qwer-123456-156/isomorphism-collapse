@@ -1,6 +1,6 @@
 {
   "experiment": "benchmark_pilot_collu_api_20261229_stage2",
-  "taken_at_beijing": "2026-12-29T15:22:05+08:00",
+  "taken_at_beijing": "2026-12-29T15:51:19+08:00",
   "baseline_git_commit": "5f2cd287cf3d0280b0d022b0b4b3a5c204cfe31a",
   "scope": {
     "repo": "isomorphism_collapse/ excluding benchmark_pilot_collu_api_20261229_stage2/ and cache files",
@@ -547,8 +547,8 @@
     }
   },
   "external": {
-    "file_count": 398,
-    "tree_sha256": "8d96d8e2accdab3a3b8b154afedac39b8971b4df73f8a70a3f8b67481cc239a5",
+    "file_count": 401,
+    "tree_sha256": "2a3a56f2f29fbd6404baef65c3b9f488f3fb84f95fa81c8638bbeb3a31bcbb67",
     "files": {
       "ACCESS.md": "69ade75b20d797be5cb10b1986f6cb54b875f049fb259484aab17b3f0b7a68fa",
       "AUDIT_AND_REPRO_20261217.md": "87220e5e017675049bde1a63f745ec19fc5387c381eb6af435c5172d73d4c87e",
@@ -709,10 +709,10 @@
       "public_site_20261219/.nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "public_site_20261219/404.html": "3c656dfede59d3c2c006cc6728a9d9e85ca99a97e5c3849d4b271c376d94c79a",
       "public_site_20261219/index.html": "6146ad5e6ab0b56a68c9d3ea16aefd3ece1c4f83dd7702f1aa1e4b0a4904c479",
-      "public_site_20261219/README.md": "ba55e89a941b862b4b522f08adac71d6235d5dff2cba390f93f98840a0b1ac8c",
+      "public_site_20261219/README.md": "b168c03d91c7b49961b7a1a1b454a743d5f7b83dd70b590812a6d0e32931c30f",
       "public_site_20261219/robots.txt": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95",
-      "public_site_20261219/site_manifest.json": "70db2e50956670b012c6cecf3ed74aaae3849193f84853664d0c796eb0813ead",
-      "public_site_20261219/atlas_20261226/index.html": "3bd64b57fe8205e5b42880147600fb199bbf6ae693c1bdf41084203c4b5df87d",
+      "public_site_20261219/site_manifest.json": "7589e54f82857dca37322dc9a1c015b040f65b66abd316e6b3036d7ef801cd85",
+      "public_site_20261219/atlas_20261226/index.html": "b114c65a931dde4d7f8b0e7d606f18907f6777f7de4d374c7e91507c5a766365",
       "public_site_20261219/downloads/iso_public_viewer_20261219.zip": "1e45df1711529fae289ff4dd5f5adc8657ad75acf35eadc22ac5a5f5995fd49b",
       "public_site_20261219/lab/app.js": "8b9b150c83581f73224f130f8e40a7dc5885ee317462400016cad400cdbb00f4",
       "public_site_20261219/lab/favicon.svg": "deff242b2aa97b7cfa56b837a51effb38109b7b1922eb9b091c5194018f9dbc7",
@@ -727,6 +727,7 @@
       "public_site_20261219/review/index.html": "14704efacdac684721c287e9baea135c10a6a107526399440d80df27d3ea5c36",
       "public_site_20261219/trial/index.html": "fee5cc87e1675667b482c7402b464dce24072aec82f847b4ec2311699c435f0c",
       "public_site_20261219/trial_relation_20261226/index.html": "c05e844d0fa544e24fe02cbd65d3dc6047495ac08c3921e711957c3fe81981d4",
+      "public_site_20261219/experiments/collu_api_stage2/index.html": "09305dc52b14ca1a4699eed1cc85f99ff749a46b81b64846cd605858d5528b35",
       "public_site_20261219/lab/data/bundle.js": "2d4f9129ba6c145bce736f700fef9cc13049cb3805e6ab076a3ed317ee9c1bb5",
       "public_site_20261219/lab/data/core_hash_after.json": "84917cedea6b312ceefdf3befe795419e27eaf3f71e2d89eb41495f75da2b5ec",
       "public_site_20261219/lab/data/core_hash_before.json": "84917cedea6b312ceefdf3befe795419e27eaf3f71e2d89eb41495f75da2b5ec",
@@ -761,6 +762,7 @@
       "portfolio_deepseek_ext/10_COLLABORATION_GROWTH_FRAMEWORK.docx": "1b3251201aae1ebde83e1db12bf9904d4de1254ddc3c768315ed43995764190a",
       "portfolio_deepseek_ext/10_COLLABORATION_GROWTH_FRAMEWORK.md": "826f0c81568a6b8a81640d17bb045c4d83962fe80edbb7721acd0b7dad44dffb",
       "portfolio_deepseek_ext/10_COLLABORATION_GROWTH_FRAMEWORK.pdf": "2be6cf4ed12d49bed1797f8268c49f448b05167312098878d649516262243b1c",
+      "portfolio_deepseek_ext/11_INDEPENDENT_PILOT_20261229.md": "6a595e8d4e850236c40ae796ba8057397f5bf3e695a258b34b8141e377559f7c",
       "portfolio_deepseek_ext/99_INDEX_AND_VERIFY_REPORT.md": "bfe6b4e0baad34bea5a2ae7a66b0077a2cd8b4dadad5395f7679cfdf463ce26d",
       "portfolio_deepseek_ext/verify_portfolio.ps1": "c49185db1b30b5c1ce4b6acb854532df4f7d949b363c606072cef12f288548e9",
       "portfolio_deepseek_ext/verify_portfolio.sh": "c96add909144b0642bfbdfb6ba83aa384fd97b3fb8cdaa7963a7105f20b79e35",
@@ -928,6 +930,7 @@
       "application_materials_deepseek_20261225/20261226_update/deepseek_followup_update_20261226.txt": "8d75de8aa442411b09ca8fbeea0dff055908be4d2d7c9143913c44fb93ce78c5",
       "application_materials_deepseek_20261225/20261226_update/interview_talking_points_20261226.md": "e0f7090509cb78e968a9aa66757033bff8104e4068b57dc951e3120dc37bf29c",
       "application_materials_deepseek_20261225/20261226_update/portfolio_resume_bullets_20261226.md": "f8df1559cb09b32e415211b461f91552c50965fdae6799155f88d4d4e4b3d448",
+      "application_materials_deepseek_20261225/20261229_update/portfolio_one_liner.md": "87df5a14173ec2b8abe26e4bc13542b52a0fc77238fdf5e78286b5129108946c",
       "post_review_experiments_20261227/README.md": "9db2b69f39db2c1310e4be4afc0848dfee2f4f5306cd24ccaac980c1f4f9d489",
       "review_feedback/first_feedback_20261217.md": "d26cc0d807de6d420eba7fe7eddc56968a6d00fbbb92f3ec44065f6f8b0dd064",
       "review_feedback/keepalive.log": "dbd03c335e337279f33e1c0a34b46960d10ad93b9b95ee06a2853fc55c3ee72a",
@@ -956,16 +959,24 @@
       "file_count_after": 533,
       "tree_sha_unchanged": true,
       "changed_files": [],
-      "missing": [],
-      "added": []
+      "missing_files": [],
+      "added_files": []
     },
     "external": {
       "file_count_before": 398,
-      "file_count_after": 398,
-      "tree_sha_unchanged": true,
-      "changed_files": [],
-      "missing": [],
-      "added": []
+      "file_count_after": 401,
+      "tree_sha_unchanged": false,
+      "changed_files": [
+        "public_site_20261219/README.md",
+        "public_site_20261219/site_manifest.json",
+        "public_site_20261219/atlas_20261226/index.html"
+      ],
+      "missing_files": [],
+      "added_files": [
+        "public_site_20261219/experiments/collu_api_stage2/index.html",
+        "portfolio_deepseek_ext/11_INDEPENDENT_PILOT_20261229.md",
+        "application_materials_deepseek_20261225/20261229_update/portfolio_one_liner.md"
+      ]
     }
   }
 }

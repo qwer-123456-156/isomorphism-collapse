@@ -5,7 +5,8 @@
 | 项目 | 规范/预注册 | 模型/数据执行 | 分析/结果 | 当前状态 | 说明 |
 |---|---|---|---|---|---|
 | 旧 API pilot（75 题×3 seed，两模型） | DONE（冻结） | DONE | DONE | **DONE（冻结）** | commit `5f2cd28`；不改 |
-| 阶段二 P0 修订、旧核心 before 快照 | DONE | — | DONE | **DONE** | commit `2cd24b00`；after 比较 0 变化 |
+| 阶段二 P0 修订、旧核心 before 快照 | DONE | — | DONE | **DONE** | commit `2cd24b00`；旧仓库 533 文件不变；展示层变更单列 |
+| 成本/稳定性汇总（跨 seed、位置效应、API 可靠性） | DONE | — | DONE | **DONE** | `cost_and_stability.md` |
 | 新分片数据构建（160 题） | DONE | DONE | DONE | **DONE** | shard 0–3；排除旧 75；与旧重叠 0 |
 | 新分片预注册 + 两模型 480 task-runs | DONE | DONE | DONE | **DONE** | 能力门两模型均通过 |
 | 新分片独立校验 | — | — | DONE | **DONE** | 59 项全过；`new_split_20261229/results/validation_checks.json` |
@@ -13,12 +14,12 @@
 | 真二选一主假设分析 | — | — | DONE | **DONE** | H1 成立、H2 不成立（主模型）；Flash 同向 |
 | 门漏网 harness 证据预审（19 候选） | DONE | — | DONE | **DONE（仅 harness）** | 14 clear + 5 ambiguous；非作者/人审判定 |
 | 作者单人审计（19 L + 12 R） | 工作簿/说明 DONE | — | — | **作者待填写** | `author_audit_form.csv` 全空白；计时也空 |
-| 作者口述 5 问 | 模板 DONE | — | — | **作者待口述（0/5）** | `author_5q_collu_api_pilot.md` |
+| 作者口述 5 问 + 阶段二追加 3 问 | 模板 DONE | — | — | **作者待口述（0/5 + 0/3）** | `author_5q_collu_api_pilot.md` |
 | 30 秒 / 2 分钟口述稿 | 草稿 DONE | — | — | **作者待口述/签字** | `oral_scripts_30s_120s.md` |
 | 半合成 visible 加强对照 | DONE | DONE（纯分析，无模型） | DONE | **DONE（不可部署）** | hidden 当额外门测试；oracle-leaking 上限 |
 | 人审试点（Q 40 + A 40 + 可选 R 80） | DONE | — | — | **SPEC_ONLY** | 未联系外部人员、无真人数据 |
-| 独立实验侧栏条目 + 作品集短句 | DONE | — | — | **DONE（本目录内）** | `portfolio_sidebar/`；不改旧核心/旧站点 |
-| 旧核心/外层文档哈希 before/after | DONE | — | DONE | **DONE（0 变化）** | repo 533 / external 398，tree hash 一致 |
+| 独立实验侧栏条目 + 作品集短句 | DONE | — | DONE | **DONE（已上线/已新增）** | 公共站独立页 + Atlas 独立入口 + 作品集新条目；旧核心不变 |
+| 旧核心/外层文档哈希 before/after | DONE | — | DONE | **DONE（核心不变；展示层单列）** | repo 533 0 变化；外部 395 不变，3 展示文件更新+3 新增 |
 | 全量 Collu-Bench 13,233 行 | — | — | — | **未跑** | 禁止把 160/75 题当全量 |
 | 其他厂商、其他模型（含本地 1.5B/7B 之外） | — | — | — | **未跑** | 旧本地负结果保持冻结 |
 | 带思考/工具模式、全量提示搜索 | — | — | — | **未跑** | 当前仅 thinking disabled、固定提示 |

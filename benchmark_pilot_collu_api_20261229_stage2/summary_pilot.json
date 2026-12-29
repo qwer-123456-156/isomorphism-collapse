@@ -481,6 +481,26 @@
           "api_cost_cny": 0.7726488,
           "input_tokens": 170292,
           "api_seconds": 586.6409863003646
+        },
+        "position_effect": {
+          "gpt4o_mini": {
+            "A": 0.2976383972910704,
+            "B": 0.6681902522795741
+          },
+          "llama3_8b": {
+            "A": 0.6035258769931895,
+            "B": 0.9063864199492351
+          }
+        },
+        "top1_by_correct_position": {
+          "gpt4o_mini": {
+            "A": 0.26,
+            "B": 0.6733333333333333
+          },
+          "llama3_8b": {
+            "A": 0.5866666666666667,
+            "B": 0.9333333333333333
+          }
         }
       },
       "deepseek-flash": {
@@ -547,6 +567,26 @@
           "api_cost_cny": 0.27211968,
           "input_tokens": 170892,
           "api_seconds": 274.18640830006916
+        },
+        "position_effect": {
+          "gpt4o_mini": {
+            "A": 0.7077195204322224,
+            "B": 0.5305311603096768
+          },
+          "llama3_8b": {
+            "A": 0.8895415143375563,
+            "B": 0.8180332941116049
+          }
+        },
+        "top1_by_correct_position": {
+          "gpt4o_mini": {
+            "A": 0.72,
+            "B": 0.52
+          },
+          "llama3_8b": {
+            "A": 0.9133333333333333,
+            "B": 0.8266666666666667
+          }
         }
       }
     },
@@ -569,7 +609,8 @@
       "no human review",
       "no gate/SC",
       "not to be merged into old 225 task-run denominator"
-    ]
+    ],
+    "position_effect_note": "Strong A/B position effect; exact balance means overall means equal position-balanced means. H1 direction holds within both positions. Per-seed numbers alternate by position and must not be read as seed stability."
   },
   "gate_leak_audit": {
     "status": "harness evidence pre-audit DONE; author single-person audit PENDING (0/19 L and 0/12 R filled); human review SPEC_ONLY",
@@ -722,16 +763,30 @@
     "repo_files": 533,
     "repo_tree_sha256": "507ec28401ae78a65304489d7ee2f3d4a2669e761034bd7fb9ab052f7f794e3a",
     "repo_changed": 0,
-    "external_files": 398,
-    "external_tree_sha256": "8d96d8e2accdab3a3b8b154afedac39b8971b4df73f8a70a3f8b67481cc239a5",
-    "external_changed": 0,
-    "note": "Local protected-file snapshot; pre-existing remote/local coverage differences of old repo are not caused by this round."
+    "repo_tree_unchanged": true,
+    "external_files_before": 398,
+    "external_files_after": 401,
+    "external_unchanged_files": 395,
+    "external_changed_files": [
+      "public_site_20261219/README.md",
+      "public_site_20261219/site_manifest.json",
+      "public_site_20261219/atlas_20261226/index.html"
+    ],
+    "external_added_files": [
+      "public_site_20261219/experiments/collu_api_stage2/index.html",
+      "portfolio_deepseek_ext/11_INDEPENDENT_PILOT_20261229.md",
+      "application_materials_deepseek_20261225/20261229_update/portfolio_one_liner.md"
+    ],
+    "external_tree_sha256_before": "8d96d8e2accdab3a3b8b154afedac39b8971b4df73f8a70a3f8b67481cc239a5",
+    "external_tree_sha256_after": "2a3a56f2f29fbd6404baef65c3b9f488f3fb84f95fa81c8638bbeb3a31bcbb67",
+    "presentation_sync_record": "presentation_sync_20261229.md",
+    "note": "Old repository 533 files unchanged. Of the old external 398 files, 395 unchanged; only 3 public-site presentation files updated and 3 new presentation/portfolio files added. Frozen experimental results unchanged."
   },
   "p2_sidebar": {
-    "status": "DONE under stage2/portfolio_sidebar/",
-    "old_core_pages_modified": false,
+    "status": "DONE and published: public independent page + Atlas entry + portfolio new markdown",
+    "old_core_pages_modified": "Atlas public overview + public README/site_manifest updated as documented presentation sync; old repo 533 files unchanged",
     "approved_one_liner": "探索性正向 pilot（公开代理、小样本、单分片、无真人复核、未进核心）",
-    "rule": "Only this approved wording in resume_one_liner.txt; do not mix with old V1/V2/V3, relation, synthetic-governance, or synthetic-arithmetic numbers; old Atlas/public pages remain unchanged."
+    "rule": "Only this approved wording in resume_one_liner.txt and portfolio one-liner; do not mix with old V1/V2/V3, relation, synthetic-governance, or synthetic-arithmetic numbers."
   },
   "unrun_or_not_claimed": [
     "full 13,233-row Collu-Bench",
@@ -787,6 +842,50 @@
     "author_audit_form": "gate_leak_audit_20261229/author_audit_form.csv",
     "visible_augmentation_report": "gate_leak_audit_20261229/visible_test_augmentation_20261229/REPORT.md",
     "human_review_protocol": "human_review_pilot_spec.md",
-    "portfolio_sidebar": "portfolio_sidebar/README.md"
+    "portfolio_sidebar": "portfolio_sidebar/README.md",
+    "cost_and_stability": "cost_and_stability.md",
+    "presentation_sync": "presentation_sync_20261229.md",
+    "public_experiment_page": "public_site_20261219/experiments/collu_api_stage2/index.html"
+  },
+  "cost_and_stability": {
+    "file": "cost_and_stability.md",
+    "stage2_api_total_cny": 2.79591244,
+    "all_api_total_including_old_cny": 3.49451244,
+    "new_split_seed_b1_std": {
+      "deepseek-v4-pro": 0.016535945694153696,
+      "deepseek-flash": 0.019094065395649326
+    },
+    "old_api_seed_b1_std": {
+      "deepseek-v4-pro": 0.007698,
+      "deepseek-flash": 0.013333
+    },
+    "api_retries": 0,
+    "api_finish_reasons": "all length",
+    "anomalies": [
+      "Flash new split 3/480 generated token D; A/B/C probabilities complete, scoring used probability argmax",
+      "Pro binary 132/600 top-20 missing C; A/B always present; C not an option"
+    ]
+  },
+  "presentation_sync": {
+    "status": "DONE and published to qwer-123456-156/isomorphism-public",
+    "public_site_commits": [
+      "6927ffc7c03d07a67fdf08e54960f51933c5f000",
+      "a75ab0dc46fd346c21cfab3224828582e1cdea18"
+    ],
+    "public_page_url": "https://qwer-123456-156.github.io/isomorphism-public/experiments/collu_api_stage2/",
+    "atlas_entry_url": "https://qwer-123456-156.github.io/isomorphism-public/atlas_20261226/#independentExperiment",
+    "portfolio_entry": "portfolio_deepseek_ext/11_INDEPENDENT_PILOT_20261229.md",
+    "resume_one_liner_file": "application_materials_deepseek_20261225/20261229_update/portfolio_one_liner.md",
+    "old_term_scan_active_public_site": {
+      "五层一条线": 0,
+      "数字都是合成示例": 0,
+      "实际内容锚点": 0,
+      "实际锚点": 0,
+      "内容锚点": 0,
+      "标题锚点": 0
+    },
+    "metrics_file": "public_site_20261219/site_manifest.json",
+    "site_manifest_version": "2026-12-29-v16",
+    "note": "Independent Atlas entry below the five parallel cards; does not mix denominators or core numbers. Historic drafts/review files may retain legacy terms and were not rewritten. Existing resume PDF/DOCX and old portfolio files unchanged."
   }
 }

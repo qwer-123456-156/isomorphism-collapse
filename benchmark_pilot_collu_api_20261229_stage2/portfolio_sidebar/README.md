@@ -1,6 +1,13 @@
 # 独立实验侧栏 / 作品集短句（阶段二）
 
-**原则：** 新 pilot 单独放“独立实验（未进核心）”一类，不与旧 V1/V2/V3、关系判断、合成治理/对抗、合成算术数字混排或共享分母。旧核心/旧 Atlas/旧站点实际文件不改（见 [../old_core_hash_after.json](../old_core_hash_after.json)）。
+**原则：** 新 pilot 单独放“独立实验（未进核心）”一类，不与旧 V1/V2/V3、关系判断、合成治理/对抗、合成算术数字混排或共享分母。旧实验核心、旧结果/旧作品集文件不改；P2 展示层同步只修改公共 Atlas 总览入口、公共站 README/manifest 并新增独立页与作品集条目，逐文件哈希和允许改动记录见 [../presentation_sync_20261229.md](../presentation_sync_20261229.md) 与 [../old_core_hash_after.json](../old_core_hash_after.json)。
+
+## 已落地入口
+
+- **公开实验页：** <https://qwer-123456-156.github.io/isomorphism-public/experiments/collu_api_stage2/>（独立页面，不调用模型；只展示阶段二冻结结果）。
+- **Atlas 独立入口：** <https://qwer-123456-156.github.io/isomorphism-public/atlas_20261226/#independentExperiment>（全景总览五项卡片下方的独立实验卡，明确“未进核心、不与五项并列、不混用数字”）。
+- **作品集独立条目：** [portfolio_deepseek_ext/11_INDEPENDENT_PILOT_20261229.md](../../../portfolio_deepseek_ext/11_INDEPENDENT_PILOT_20261229.md)（新增文件，不替换 00 一页纸主证）。
+- **简历一句话素材：** [application_materials_deepseek_20261225/20261229_update/portfolio_one_liner.md](../../../application_materials_deepseek_20261225/20261229_update/portfolio_one_liner.md)（逐字使用批准短语；既有 PDF/DOCX 未改）。
 
 ## 侧栏条目
 
@@ -21,11 +28,11 @@
 探索性正向 pilot（公开代理、小样本、单分片、无真人复核、未进核心）
 ```
 
-**不直接改二进制简历/PDF：** 现有 `.pdf` / `.docx` 与旧作品集文件冻结（见 [../old_core_hash_after.json](../old_core_hash_after.json)，外层 398 文件 0 变化）。需要写入简历时，由作者把这句已批准短语并入自己的简历源文件并重新导出；本目录只提供可核对的口径与素材。若要把“阶段二 160 题独立复验”加入简历，另写一句并保留“探索性/无真人复核/未进核心”限定，不得覆盖上面的批准短语或改动旧核心。
+**不直接改二进制简历/PDF：** 现有 `.pdf` / `.docx` 保持原样；新增作品集条目与一句话素材，不覆盖旧文件。需要写入简历时，由作者把这句已批准短语并入自己的简历源文件并重新导出；本目录只提供可核对的口径与素材。若要把“阶段二 160 题独立复验”加入简历，另写一句并保留“探索性/无真人复核/未进核心”限定，不得覆盖上面的批准短语或改动旧核心。
 
 ## 不能混用
 
-- 不写“五层一条线 / 彼此扣在一起”“数字都是合成示例”“实际内容锚点”等过期说法（旧核心/旧站点审计显示页面当前为 0 命中，见 `atlas_revision_20261227/` 与旧核心哈希快照）。
+- 不写“五层一条线 / 彼此扣在一起”“数字都是合成示例”“实际内容锚点”等过期说法；P2 已重扫当前公共站，三项命中均为 0（见 presentation_sync 记录与 `atlas_revision_20261227/`）。
 - 不把新 pilot 的 75/160 题、480/600 次调用与旧 V1/V2/V3、关系判断 31 条评论、合成治理/对抗、合成算术示例放在同一张分母表里。
 - 不给新 pilot 用“已进核心/已上 Atlas/已生产验证/真人复核”等标签。
 - 不把新分片 Flash 点估计更高写成“Flash 全面更强”；旧 75 题模型差 CI 跨 0，主模型预注册仍是 V4-Pro。

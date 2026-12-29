@@ -1,8 +1,8 @@
 # Collu-Bench 托管 API pilot · 阶段二（独立新分片 + 真二选一 + 门漏网审计）
 
-**日期：** 2026-12-29。**性质：** 公开代理任务上的探索性小样本 pilot；不是 Collu-Bench 官方成绩、不是全量 13,233 行、不是生产/科研结论；**无真人复核**；**未进核心/Atlas**。
+**日期：** 2026-12-29。**性质：** 公开代理任务上的探索性小样本 pilot；不是 Collu-Bench 官方成绩、不是全量 13,233 行、不是生产/科研结论；**无真人复核**；**未进核心**（公共站只在 Atlas 总览下方设独立实验入口，不并入五项主结构、不混用数字）。
 
-本目录是旧冻结 API pilot（`../benchmark_pilot_collu_api_20261229/`，commit `5f2cd28`）之后的阶段二。旧文件、旧 JSON/CSV/分母/种子、TruthfulQA 与本地 1.5B/7B 负结果均不改；阶段二新内容全部在本目录。受保护旧核心的 before/after 哈希比较见 [old_core_hash_after.json](old_core_hash_after.json)（repo 533 文件、外层 398 文件均 0 变化）。
+本目录是旧冻结 API pilot（`../benchmark_pilot_collu_api_20261229/`，commit `5f2cd28`）之后的阶段二。旧文件、旧 JSON/CSV/分母/种子、TruthfulQA 与本地 1.5B/7B 负结果均不改。受保护旧核心的 before/after 哈希比较见 [old_core_hash_after.json](old_core_hash_after.json)：旧仓库 533 文件 **0 变化**；旧外层 398 文件中 395 个不变，P2 只更新了 3 个公共站展示文件并新增 3 个展示/作品集文件，逐项记录见 [presentation_sync_20261229.md](presentation_sync_20261229.md)。
 
 ## 一句话结果
 
@@ -15,16 +15,18 @@
 | 路径 | 内容 | 状态 |
 |---|---|---|
 | [RESULT_CARD.md](RESULT_CARD.md) | 阶段二一页结果卡（含旧轮 recap、修正后的示例） | DONE |
+| [cost_and_stability.md](cost_and_stability.md) | 直接 API 成本、跨 seed 波动、二选一位置效应、API 可靠性/异常 | DONE |
 | [summary_pilot.json](summary_pilot.json) | 机器可读汇总：结论、分母、CI、版本、限制、复现命令 | DONE |
 | [status_matrix.md](status_matrix.md) | 完成 / SPEC_ONLY / 待作者矩阵 | DONE |
 | [boundaries_and_unverifiable.md](boundaries_and_unverifiable.md) | 边界与不可验证项 | DONE |
-| [old_core_hash_before.json](old_core_hash_before.json) / [old_core_hash_after.json](old_core_hash_after.json) | 受保护旧核心与外层文档/站点的前后哈希 | DONE，0 变化 |
+| [old_core_hash_before.json](old_core_hash_before.json) / [old_core_hash_after.json](old_core_hash_after.json) | 受保护旧核心与外层文档/站点的前后哈希 | DONE；repo 533 不变；展示层改动已列明 |
+| [presentation_sync_20261229.md](presentation_sync_20261229.md) | P2 Atlas/公共站/作品集展示层同步记录、逐文件哈希、旧词回归检查 | DONE |
 | [new_split_20261229/](new_split_20261229/) | 数据构建、预注册、两模型 480 task-runs、诊断、校验、报告 | DONE（[REPORT.md](new_split_20261229/REPORT.md)） |
 | [binary_source_20261229/](binary_source_20261229/) | 真实 A/B 二选一预注册、两模型各 600 次、题级 bootstrap | DONE（[REPORT.md](binary_source_20261229/REPORT.md)） |
 | [gate_leak_audit_20261229/](gate_leak_audit_20261229/) | 19 个漏网证据、harness 预审、半盲作者证据包与空白表、12 条复核队列样本、visible 加强对照 | harness DONE；**作者待填写**（[REPORT.md](gate_leak_audit_20261229/REPORT.md)） |
 | [human_review_pilot_spec.md](human_review_pilot_spec.md) | 人审试点协议（Q 40 + A 40 + 可选 R 80） | **SPEC_ONLY**，未执行 |
 | [author_5q_collu_api_pilot.md](author_5q_collu_api_pilot.md) / [oral_scripts_30s_120s.md](oral_scripts_30s_120s.md) | 作者 5 问 + 30 秒/2 分钟口述稿 | **作者待口述** |
-| [portfolio_sidebar/](portfolio_sidebar/) | 独立实验侧栏条目与作品集短句（不改旧核心） | DONE（见 [README](portfolio_sidebar/README.md)） |
+| [portfolio_sidebar/](portfolio_sidebar/) | 独立实验侧栏条目与作品集短句；线上独立页/Atlas 入口与作品集新条目 | DONE（见 [README](portfolio_sidebar/README.md)） |
 
 ## 预注册与提交
 
@@ -84,4 +86,4 @@ python visible_test_augmentation_20261229/run_visible_augmentation.py
 - 门漏网审计的作者表未填；人审协议未执行；无真人时长、一致性、纠正率数据。
 - 未跑：全量 13,233 行、其他厂商、思考/工具模式、全量提示搜索、AlchemyBench 等。
 - 旧 API pilot 的结果与负结果是冻结历史，不改分母；新分片 480 task-runs 和真二选一 600 次调用不并入旧 225 task-runs。
-- 本目录未进入 core/Atlas；P2 侧栏/作品集文字在 [portfolio_sidebar/](portfolio_sidebar/)，不修改旧核心/旧站点的实际文件（其哈希保持 0 变化）。
+- 本目录未进入核心；展示层只在公共 Atlas 总览下方加独立实验入口并新增独立页/作品集条目，不并入五项主结构；旧仓库 533 个受保护文件 0 变化，展示层变更见 [presentation_sync_20261229.md](presentation_sync_20261229.md)。
