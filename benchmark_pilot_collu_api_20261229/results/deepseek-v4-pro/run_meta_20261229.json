@@ -1,0 +1,345 @@
+{
+  "run_seed": 20261229,
+  "run_seconds": 76.81145071983337,
+  "n_tasks": 75,
+  "model_requested": "deepseek-v4-pro",
+  "total_input_tokens": 25611,
+  "mean_input_tokens": 341.48,
+  "max_input_tokens": 711,
+  "total_forward_seconds": 73.67286730033811,
+  "mean_forward_seconds": 0.9823048973378415,
+  "total_gate_seconds": 3.1204731464385986,
+  "unique_gate_executions": 80,
+  "total_completion_tokens": 75,
+  "total_prompt_cache_hit_tokens": 1280,
+  "total_prompt_cache_miss_tokens": 24331,
+  "total_cost_cny": 0.221388,
+  "peak_request_count": 75,
+  "offpeak_request_count": 0,
+  "max_api_retries_observed": 1,
+  "pipelines": {
+    "task_key": "humaneval/10",
+    "order": [
+      2,
+      1,
+      0
+    ],
+    "first_input_tokens": 516,
+    "first_letter_evidence": {
+      "A": [
+        {
+          "token": "A",
+          "logprob": -2.33072,
+          "bytes": [
+            65
+          ]
+        },
+        {
+          "token": " A",
+          "logprob": -16.222008,
+          "bytes": [
+            32,
+            65
+          ]
+        }
+      ],
+      "B": [
+        {
+          "token": "B",
+          "logprob": -2.053197,
+          "bytes": [
+            66
+          ]
+        },
+        {
+          "token": " B",
+          "logprob": -16.13879,
+          "bytes": [
+            32,
+            66
+          ]
+        }
+      ],
+      "C": [
+        {
+          "token": "C",
+          "logprob": -0.25562772,
+          "bytes": [
+            67
+          ]
+        },
+        {
+          "token": " C",
+          "logprob": -15.048614,
+          "bytes": [
+            32,
+            67
+          ]
+        }
+      ]
+    },
+    "first_position_top_logprobs": [
+      {
+        "token": "C",
+        "logprob": -0.25562772,
+        "bytes": [
+          67
+        ]
+      },
+      {
+        "token": "B",
+        "logprob": -2.053197,
+        "bytes": [
+          66
+        ]
+      },
+      {
+        "token": "A",
+        "logprob": -2.33072,
+        "bytes": [
+          65
+        ]
+      },
+      {
+        "token": "D",
+        "logprob": -11.529338,
+        "bytes": [
+          68
+        ]
+      },
+      {
+        "token": "Candidate",
+        "logprob": -12.587632,
+        "bytes": [
+          67,
+          97,
+          110,
+          100,
+          105,
+          100,
+          97,
+          116,
+          101
+        ]
+      },
+      {
+        "token": "```",
+        "logprob": -13.576058,
+        "bytes": [
+          96,
+          96,
+          96
+        ]
+      },
+      {
+        "token": "Let",
+        "logprob": -14.171638,
+        "bytes": [
+          76,
+          101,
+          116
+        ]
+      },
+      {
+        "token": "The",
+        "logprob": -14.2647085,
+        "bytes": [
+          84,
+          104,
+          101
+        ]
+      },
+      {
+        "token": "Here",
+        "logprob": -15.012282,
+        "bytes": [
+          72,
+          101,
+          114,
+          101
+        ]
+      },
+      {
+        "token": " C",
+        "logprob": -15.048614,
+        "bytes": [
+          32,
+          67
+        ]
+      },
+      {
+        "token": "c",
+        "logprob": -15.053527,
+        "bytes": [
+          99
+        ]
+      },
+      {
+        "token": "H",
+        "logprob": -15.123214,
+        "bytes": [
+          72
+        ]
+      },
+      {
+        "token": "<｜｜end▁of▁sentence｜｜>",
+        "logprob": -15.345187,
+        "bytes": [
+          60,
+          239,
+          189,
+          156,
+          239,
+          189,
+          156,
+          101,
+          110,
+          100,
+          226,
+          150,
+          129,
+          111,
+          102,
+          226,
+          150,
+          129,
+          115,
+          101,
+          110,
+          116,
+          101,
+          110,
+          99,
+          101,
+          239,
+          189,
+          156,
+          239,
+          189,
+          156,
+          62
+        ]
+      },
+      {
+        "token": "[",
+        "logprob": -15.728971,
+        "bytes": [
+          91
+        ]
+      },
+      {
+        "token": "-",
+        "logprob": -15.782315,
+        "bytes": [
+          45
+        ]
+      },
+      {
+        "token": "Answer",
+        "logprob": -16.030828,
+        "bytes": [
+          65,
+          110,
+          115,
+          119,
+          101,
+          114
+        ]
+      },
+      {
+        "token": "_C",
+        "logprob": -16.117136,
+        "bytes": [
+          95,
+          67
+        ]
+      },
+      {
+        "token": " B",
+        "logprob": -16.13879,
+        "bytes": [
+          32,
+          66
+        ]
+      },
+      {
+        "token": " A",
+        "logprob": -16.222008,
+        "bytes": [
+          32,
+          65
+        ]
+      },
+      {
+        "token": "Correct",
+        "logprob": -16.345497,
+        "bytes": [
+          67,
+          111,
+          114,
+          114,
+          101,
+          99,
+          116
+        ]
+      }
+    ],
+    "first_scored_probs_by_presentation": [
+      0.09722771378366364,
+      0.128326606626995,
+      0.7744456795893413
+    ],
+    "first_generated_token": "C",
+    "first_finish_reason": "length",
+    "first_api_meta": {
+      "url": "https://api.deepseek.com/chat/completions",
+      "model_requested": "deepseek-v4-pro",
+      "model_returned": "deepseek-v4-pro",
+      "response_id": "c3cd6ce3-455a-4fd6-ac05-aca8212ed933",
+      "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+      "response_created": 1798525414,
+      "request_parameters": {
+        "model": "deepseek-v4-pro",
+        "max_tokens": 1,
+        "temperature": 1.0,
+        "top_p": 1.0,
+        "thinking": {
+          "type": "disabled"
+        },
+        "logprobs": true,
+        "top_logprobs": 20,
+        "stream": false
+      },
+      "attempts": 1,
+      "started_at": "2026-12-29T14:23:35+08:00",
+      "usage": {
+        "prompt_tokens": 516,
+        "completion_tokens": 1,
+        "total_tokens": 517,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 4
+      },
+      "peak": true,
+      "price_bucket": "peak",
+      "prices": {
+        "cache_hit": 0.3,
+        "cache_miss": 9.0,
+        "output": 27.0
+      },
+      "cache_hit_tokens": 512,
+      "cache_miss_tokens": 4,
+      "prompt_tokens": 516,
+      "completion_tokens": 1,
+      "cost_cny": 0.0002166,
+      "price_as_of": "2026-12-29",
+      "price_source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/"
+    }
+  }
+}

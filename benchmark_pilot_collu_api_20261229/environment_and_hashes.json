@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-29",
+  "experiment": "benchmark_pilot_collu_api_20261229",
+  "created_at_beijing": "2026-12-29T14:38:11+08:00",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.14",
+  "dsh_version": "0.4.0-rc.1",
+  "packages": {
+    "torch": "2.5.1+cpu",
+    "transformers": "4.46.3",
+    "accelerate": "1.1.1",
+    "safetensors": "0.8.0",
+    "huggingface-hub": "0.36.2",
+    "pyarrow": "26.0.1",
+    "numpy": "2.5.5",
+    "matplotlib": "3.10.0",
+    "diskcache": "5.6.4"
+  },
+  "dataset": {
+    "name": "lt-asset/collu-bench",
+    "hf_revision": "886c68053c5f4f63dfd41d9162b5b91e227e94c3",
+    "license": "BSD-3-Clause-Clear",
+    "source": "https://huggingface.co/datasets/lt-asset/collu-bench",
+    "selected_tasks": 75,
+    "options_per_task": 3,
+    "selected_data_sha256": "44a563659d47efcb0c7337e85e440c1b290a4cb6d346730187a9c0d15d40e9df"
+  },
+  "api": {
+    "provider": "DeepSeek API",
+    "base_url": "https://api.deepseek.com",
+    "endpoint": "https://api.deepseek.com/chat/completions",
+    "auth_mode_used": "deepseek-account DSH login token via x-dsh-auth-token; token not stored in this directory",
+    "request_parameters": {
+      "thinking": {
+        "type": "disabled"
+      },
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1,
+      "logprobs": true,
+      "top_logprobs": 20,
+      "stream": false
+    },
+    "measurement_note": "First-position top_logprobs at temperature 1.0; temperature 0 was found to return one-hot logprobs and was amended before full run.",
+    "models": {
+      "deepseek-v4-pro": {
+        "api_display_name": "DeepSeek-V4-Pro",
+        "pricing_page_version": "DeepSeek-V4-Pro-0813",
+        "role": "preregistered primary",
+        "context_window": 1048576,
+        "max_output_tokens": 393216,
+        "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+        "requests": 225,
+        "returned_model_ids": [
+          "deepseek-v4-pro"
+        ]
+      },
+      "deepseek-flash": {
+        "api_display_name": "DeepSeek-V4.1-Flash",
+        "pricing_page_version": "DeepSeek-V4.1-Flash-1214",
+        "role": "preregistered control",
+        "context_window": 1048576,
+        "max_output_tokens": 393216,
+        "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "requests": 225,
+        "returned_model_ids": [
+          "deepseek-flash"
+        ]
+      }
+    }
+  },
+  "preregistration": {
+    "commit": "a9622e8d436a1aaf8bb5fd50e27b455f07c9aeb3",
+    "commit_time_beijing": "2026-12-29T14:23:23+08:00",
+    "first_full_run_api_request": "2026-12-29T14:23:35+08:00",
+    "spec_files": [
+      "experiment_spec.md",
+      "experiment_spec_amendment_01.md",
+      "preregistration_manifest_before_full_run.json"
+    ]
+  },
+  "run_seeds": [
+    20261229,
+    20261230,
+    20261231
+  ],
+  "run_window": {
+    "deepseek-v4-pro": {
+      "first_api_request": "2026-12-29T14:23:35+08:00",
+      "last_api_request": "2026-12-29T14:27:51+08:00"
+    },
+    "deepseek-flash": {
+      "first_api_request": "2026-12-29T14:23:36+08:00",
+      "last_api_request": "2026-12-29T14:25:19+08:00"
+    }
+  },
+  "pricing": {
+    "as_of": "2026-12-29",
+    "source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+    "currency": "CNY",
+    "price_table_per_million_tokens": {
+      "deepseek-flash": {
+        "offpeak": {
+          "cache_hit": 0.02,
+          "cache_miss": 1.0,
+          "output": 4.0
+        },
+        "peak": {
+          "cache_hit": 0.04,
+          "cache_miss": 2.0,
+          "output": 8.0
+        }
+      },
+      "deepseek-v4-pro": {
+        "offpeak": {
+          "cache_hit": 0.15,
+          "cache_miss": 4.5,
+          "output": 13.5
+        },
+        "peak": {
+          "cache_hit": 0.3,
+          "cache_miss": 9.0,
+          "output": 27.0
+        }
+      }
+    },
+    "experiment_total_cost_cny": 0.69856584,
+    "budget_cap_cny": 5.0
+  },
+  "validation": {
+    "checks_total": 56,
+    "checks_passed": 56,
+    "checks_failed": 0,
+    "token_leak_scan_hits": 0,
+    "validation_file": "validation_checks.json"
+  },
+  "old_core_integrity": {
+    "old_files_unchanged": true,
+    "old_total_file_count": 473,
+    "file": "old_core_integrity.json"
+  },
+  "file_count_hashed": 59,
+  "file_sha256": {
+    "AUDIT_BENCH_PILOT_REPORT.md": "eb782b9b53c20c11be2ba53a56903299df165ba84cc687b2f5ea5d87a899db0f",
+    "author_5q_collu_api_pilot.md": "8e9a1ee667f7f50170674e5748ed458901ace8234f04135b6d1bb5739946bfa6",
+    "badcases_collu_api_20261229.md": "0e984adda63dbe122f4bf3eb5cfacc2a78e6c7fe284d5a6fba2307cbe21f71e1",
+    "boundary_and_unverifiable.md": "9d61c2535bf0d3a6aa3e141c6a1617291f9ec7793d45c48b6860188aaeb0ced2",
+    "collu_common.py": "d730ee3b2d77461d5e0355a1398f575e31e98d8d7adc16aa726feff1772af424",
+    "data/collu_selected_tasks.json": "44a563659d47efcb0c7337e85e440c1b290a4cb6d346730187a9c0d15d40e9df",
+    "DATA_LICENSE_NOTE.md": "1d5e945ed641285b739952e190aae0d2c05a3e279202fd31d5f6bbe49c9d07b0",
+    "experiment_spec.md": "b04d00aaa04fa437f966ceeb29e3a1d32ae847d6909b8944bff6c4b110d509e4",
+    "experiment_spec_amendment_01.md": "f400662304baa24cd9ef6e55c9c00835ae7e3eacc12b80e6e115a1cd440d13ed",
+    "figures/fig1_capability_and_gate.png": "9b3b9248a98ae649f1a7a9c84c79520ed195247911a175d79016e86388c209cb",
+    "figures/fig2_calibration_and_sources.png": "4c471236ee2044c7f665f041d95c1078d37743bee0429a94c6cd101bd7f78b0d",
+    "make_figures_collu_api.py": "6da5c90e5c6462a4204969e9685d7ba6fe084e6ca6e1387f535eafa9c1022438",
+    "old_core_integrity.json": "6f7df5e726645bde67c21f8ef83e3491b67f22242956632a2e8358a7ac265430",
+    "posthoc_collu_api_diagnostics.py": "7b8a31db4076f1d294e7c82289aedbcb9724c6e6207ffd364c4bb50c11e209b4",
+    "preregistration_manifest_before_full_run.json": "bfcad92b1fd542e7c8ad0b1f3f1c468c2baecae52611c90bdfe627299737ccd8",
+    "README.md": "21842dcfd3b81cb29b4498718183983a37fe1548f6b47eb295e7bb664622f253",
+    "requirements_versions.txt": "7f3279c8e84a1749870c8ad0aee6ce2f6f858aa57e4c49ded8cd853d303b4e84",
+    "RESULT_CARD.md": "5ef3c3249aa30507f86d06779fa7679c9e37d274c2de2d31aee66cb72b612a1c",
+    "results/api_cost_summary.json": "f42e7753e7f6a79a48d3c021f00367e1e6821161146319e6793bf5af8a63fcfb",
+    "results/api_cross_model_diagnostics.json": "0be22a6540ce1c329c10c6dfe04847927dd97bdb1c2ecda633f867535f3cf309",
+    "results/deepseek-flash/api_audit.json": "b3612f16827bc41fd8bce5b581c972977abfba88ada36ceab4f649fecb93736b",
+    "results/deepseek-flash/cost.json": "f6af1803486a898235d27ef708a1f5398aeb2c3191f28c406174abf71f4ba09b",
+    "results/deepseek-flash/gate_audit.json": "0e0417add24b2b54ca4206fa16dac4d79f785559fa3d9001d8f477d2779e694e",
+    "results/deepseek-flash/model_diagnostics.json": "558a11c926779c7526186f34e91b7603ae4dea49cfd83b888d071dede4a6cbd5",
+    "results/deepseek-flash/pooled_metrics.csv": "2a025ae03c6bd8004bf3aa840a35d4331eb4d364a422343c8805def400ceb58d",
+    "results/deepseek-flash/posthoc_diagnostics.json": "6636d591ea976dc498bf4bec78b1fc0ec513c9a59c055f8af251d78ed5e54f77",
+    "results/deepseek-flash/predictions.csv": "eca53e16f315a67da85469a156c9c5307751d88b7d9a657d6a75b200e30a8179",
+    "results/deepseek-flash/records_all.json": "e1be60e866ad7225262762c24eeddd6bf06f1f777c0dbcbb94a553ef976e2d03",
+    "results/deepseek-flash/run_log_raw.txt": "cc1b62c886065eb7bc9994942638a6acd0f539b3d65487c80c25248d9d0100d5",
+    "results/deepseek-flash/run_meta_20261229.json": "15091f273ccaebb7d1cf6c0053c95309e99736a0a920f0c517b392ad70757d7c",
+    "results/deepseek-flash/run_meta_20261230.json": "fe8247c9eec3d97027102f15bcf351120788a3ad632d6ff452eed9d698cb94a8",
+    "results/deepseek-flash/run_meta_20261231.json": "7430161f22cbf586040d3394ddc18cc589c1367d4c530a714821777e17885ef6",
+    "results/deepseek-flash/run_metrics.csv": "8fec7a56e3dbd712b0a89f31ef2b1ff3c0c05370c566a1c3adc93988244cc86e",
+    "results/deepseek-flash/run_records_20261229.json": "334e1073f3f7f57b811c0d2f74971af381053a3ea4e86d625eec1c9b69a5263b",
+    "results/deepseek-flash/run_records_20261230.json": "1e2eb049e30bd641deb408b8ec3cbb99fba296d3af9829cc2d9cb7c7bfd8bb9a",
+    "results/deepseek-flash/run_records_20261231.json": "771dc616a6d1c87ba33db6f6c8efa5334d25c71cba26c537621e5ff381a2cdd7",
+    "results/deepseek-flash/summary_metrics.json": "745b639a721cdc17f2330646c17d22ffcaf4255cb0e20d132b99514420c2a23a",
+    "results/deepseek-flash/threshold_sensitivity.csv": "ba5c3cc1a3dae88304033a756a9f5a67163f8d92507bd3b2ef758e66bd3e07b7",
+    "results/deepseek-v4-pro/api_audit.json": "5abb3e62631dc4b596e43ea2c001120a272b0f43479a7069a8ade7bd05c39cc5",
+    "results/deepseek-v4-pro/cost.json": "be2e6bbd98f15ec22ecd9ea427b8709851f63e0a8de3c78aec41825cfab1c6ee",
+    "results/deepseek-v4-pro/gate_audit.json": "93c30b8a194d73549f672f0d6f27732f6ed36b1de9b76430304624526b2121e9",
+    "results/deepseek-v4-pro/model_diagnostics.json": "5f07a883ea94ce74afb5190717dda2794de49a09a0b03c3a3a038451de9024cd",
+    "results/deepseek-v4-pro/pooled_metrics.csv": "ded30c12825e829bc956a7bde7ada33561bd03d05d37f0a1786e7b48d237a796",
+    "results/deepseek-v4-pro/posthoc_diagnostics.json": "916ef82115e51f137f7321d300eef6fae618e34446cf32fffb5edc30fa7b5f34",
+    "results/deepseek-v4-pro/predictions.csv": "2e5617f0a01517e0cade82eb37807ac21615d78a408c95720de79ba547755a07",
+    "results/deepseek-v4-pro/records_all.json": "6a13148b172194d358b386a04dcfbb70e1c5b7883ce17df76d7c885f08276769",
+    "results/deepseek-v4-pro/run_log_raw.txt": "1e699f47454bed4559cb55c444dadb909f5df395300f49939a20577221305d3c",
+    "results/deepseek-v4-pro/run_meta_20261229.json": "bdfb534fd5c3a7151758e80dfbf7d1af2b5819db1f663c2111b297850969a52c",
+    "results/deepseek-v4-pro/run_meta_20261230.json": "9d89721be404e023532e5727de2bf063863c349d1de2890b5fffd9a151eaab66",
+    "results/deepseek-v4-pro/run_meta_20261231.json": "c5b71ce80abf7e7316c1acf4f530d63b97e1f237084c0c17975d29b68f4e7dc8",
+    "results/deepseek-v4-pro/run_metrics.csv": "b6d2be19dd4adb4738a94d53bd2f54e64f54dad1bb3d438cca260d9e63737b3a",
+    "results/deepseek-v4-pro/run_records_20261229.json": "60ca9a994a112053a800c6d45227a011dfd98a2200438172358f17817d567511",
+    "results/deepseek-v4-pro/run_records_20261230.json": "d024ec97c100a64eb097b7354e5da010a334afc7d5131ad7b85d1601fb7c4c93",
+    "results/deepseek-v4-pro/run_records_20261231.json": "9defb6254099422baf802881daa3712777fc06723ff18f8f3a7953eead0399b8",
+    "results/deepseek-v4-pro/summary_metrics.json": "9bbb652bfea6549ef33d0be707051952a0e5919483d94d633f9ee74a7060cbdd",
+    "results/deepseek-v4-pro/threshold_sensitivity.csv": "9a35290fe9b9d0da22e99151808312388936cc0048f244258ced58fd4b2db2c9",
+    "run_collu_api_pilot.py": "146d5a7b9b3515652908655b2367bc872f1573eb6fa5fbe44e2acc83952a150a",
+    "validate_collu_api.py": "6a060f4d5090f589b6ad0f942e6ce75712e7c57fb0fbf0c77003582bb3399788",
+    "validation_checks.json": "b47ca4f265b702e9fcefa74e51f5f6f6c291de89ecd2c976f416c3501b6055b2"
+  },
+  "note": "This file is excluded from its own file_sha256 map. API access token and DSH credentials are not included."
+}

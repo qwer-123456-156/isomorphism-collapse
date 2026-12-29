@@ -1,0 +1,37 @@
+{
+  "experiment": "benchmark_pilot_collu_api_20261229",
+  "price_as_of": "2026-12-29",
+  "price_source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "currency": "CNY",
+  "budget_cap_cny": 5.0,
+  "models": {
+    "deepseek-v4-pro": {
+      "requests": 225,
+      "prompt_tokens": 76833,
+      "completion_tokens": 225,
+      "cache_hit_tokens": 15616,
+      "cache_miss_tokens": 61217,
+      "peak_requests": 225,
+      "offpeak_requests": 0,
+      "retries": 0,
+      "api_seconds": 247.22,
+      "gate_seconds": 9.6,
+      "cost_cny": 0.5617128
+    },
+    "deepseek-flash": {
+      "requests": 225,
+      "prompt_tokens": 77058,
+      "completion_tokens": 225,
+      "cache_hit_tokens": 9726,
+      "cache_miss_tokens": 67332,
+      "peak_requests": 225,
+      "offpeak_requests": 0,
+      "retries": 0,
+      "api_seconds": 94.46,
+      "gate_seconds": 9.42,
+      "cost_cny": 0.13685304
+    }
+  },
+  "total_cost_cny": 0.69856584,
+  "note": "Computed from each API response usage and official list price for its Beijing-time bucket. Excludes the interactive DSH session, local gate compute and any human review."
+}

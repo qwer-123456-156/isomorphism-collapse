@@ -1,0 +1,26 @@
+{
+  "experiment": "benchmark_pilot_collu_api_20261229",
+  "checked_at_beijing": "2026-12-29T14:36:58+08:00",
+  "claim": "All local files that existed before this API round (outside benchmark_pilot_collu_api_20261229/) are byte-identical at the end of the round.",
+  "baseline": {
+    "previous_local_manifest": "benchmark_pilot_collu_7b_20261229/core_hash_after.json",
+    "previous_local_file_count": 439,
+    "previous_local_aggregate_sha256": "3bfa3524df8c8f09fea253664cdec724c1264f754c3c7023ec6e5ab6b0fc4ceb",
+    "changed_prior_files": [],
+    "missing_prior_files": [],
+    "new_files_outside_7b_and_api_before_this_round": [],
+    "all_439_prior_manifest_files_unchanged": true
+  },
+  "seven_b_vs_previous_github_commit": {
+    "baseline_commit": "7e2e55b0bc96871c5e16a86b63a9e5760338b88b",
+    "remote_7b_file_count": 34,
+    "local_7b_file_count": 34,
+    "missing_local": [],
+    "extra_local": [],
+    "hash_mismatch": [],
+    "all_34_7b_files_match_commit": true
+  },
+  "old_total_file_count": 473,
+  "old_files_unchanged": true,
+  "preexisting_remote_local_difference_note": "The 7B commit tree contains two docs/ files not in this local snapshot, and 100 local files (mostly v0.3.1 release artifacts) are not in that commit tree. This pre-dates the API round; the local 439-file manifest and the 7B 34-file folder are the relevant before/after comparison here. Do not infer that those preexisting differences were caused by this round."
+}

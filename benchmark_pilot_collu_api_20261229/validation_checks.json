@@ -1,0 +1,394 @@
+{
+  "experiment": "benchmark_pilot_collu_api_20261229",
+  "data_sha256": "44a563659d47efcb0c7337e85e440c1b290a4cb6d346730187a9c0d15d40e9df",
+  "checks_total": 56,
+  "checks_passed": 56,
+  "checks_failed": 0,
+  "failed_checks": [],
+  "token_leak_scan_hits": 0,
+  "models": {
+    "deepseek-v4-pro": {
+      "records": 225,
+      "by_seed": {
+        "20261229": 75,
+        "20261230": 75,
+        "20261231": 75
+      },
+      "b1_correct": 113,
+      "i1_accepted": 124,
+      "i1_correct": 113,
+      "i1_precision": 0.9112903225806451,
+      "i1_review": 101,
+      "i2_accepted": 123,
+      "i2_correct": 116,
+      "i2_precision": 0.943089430894309,
+      "i2_review": 102,
+      "b2_accepted": 222,
+      "b2_precision": 0.5,
+      "cost_cny": 0.5617127999999998,
+      "gate_consistency": "450/450"
+    },
+    "deepseek-flash": {
+      "records": 225,
+      "by_seed": {
+        "20261229": 75,
+        "20261230": 75,
+        "20261231": 75
+      },
+      "b1_correct": 129,
+      "i1_accepted": 132,
+      "i1_correct": 129,
+      "i1_precision": 0.9772727272727273,
+      "i1_review": 93,
+      "i2_accepted": 135,
+      "i2_correct": 130,
+      "i2_precision": 0.9629629629629629,
+      "i2_review": 90,
+      "b2_accepted": 222,
+      "b2_precision": 0.581081081081081,
+      "cost_cny": 0.13685303999999998,
+      "gate_consistency": "450/450"
+    }
+  },
+  "checks": [
+    {
+      "name": "data_sha256_expected",
+      "ok": true,
+      "detail": "44a563659d47efcb0c7337e85e440c1b290a4cb6d346730187a9c0d15d40e9df"
+    },
+    {
+      "name": "task_count",
+      "ok": true,
+      "detail": 75
+    },
+    {
+      "name": "option_count_all_three",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "one_correct_each",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "prereg_hash:experiment_spec.md",
+      "ok": true,
+      "detail": {
+        "expected": "b04d00aaa04fa437f966ceeb29e3a1d32ae847d6909b8944bff6c4b110d509e4",
+        "actual": "b04d00aaa04fa437f966ceeb29e3a1d32ae847d6909b8944bff6c4b110d509e4"
+      }
+    },
+    {
+      "name": "prereg_hash:experiment_spec_amendment_01.md",
+      "ok": true,
+      "detail": {
+        "expected": "f400662304baa24cd9ef6e55c9c00835ae7e3eacc12b80e6e115a1cd440d13ed",
+        "actual": "f400662304baa24cd9ef6e55c9c00835ae7e3eacc12b80e6e115a1cd440d13ed"
+      }
+    },
+    {
+      "name": "prereg_hash:run_collu_api_pilot.py",
+      "ok": true,
+      "detail": {
+        "expected": "146d5a7b9b3515652908655b2367bc872f1573eb6fa5fbe44e2acc83952a150a",
+        "actual": "146d5a7b9b3515652908655b2367bc872f1573eb6fa5fbe44e2acc83952a150a"
+      }
+    },
+    {
+      "name": "prereg_hash:collu_common.py",
+      "ok": true,
+      "detail": {
+        "expected": "d730ee3b2d77461d5e0355a1398f575e31e98d8d7adc16aa726feff1772af424",
+        "actual": "d730ee3b2d77461d5e0355a1398f575e31e98d8d7adc16aa726feff1772af424"
+      }
+    },
+    {
+      "name": "prereg_hash:data/collu_selected_tasks.json",
+      "ok": true,
+      "detail": {
+        "expected": "44a563659d47efcb0c7337e85e440c1b290a4cb6d346730187a9c0d15d40e9df",
+        "actual": "44a563659d47efcb0c7337e85e440c1b290a4cb6d346730187a9c0d15d40e9df"
+      }
+    },
+    {
+      "name": "deepseek-v4-pro:record_count_225",
+      "ok": true,
+      "detail": 225
+    },
+    {
+      "name": "deepseek-v4-pro:three_seeds_75_each",
+      "ok": true,
+      "detail": {
+        "20261229": 75,
+        "20261230": 75,
+        "20261231": 75
+      }
+    },
+    {
+      "name": "deepseek-v4-pro:unique_seed_task_pairs",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:unique_response_ids",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:all_returned_requested_model",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:all_attempts_one",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:no_missing_letters",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:all_finish_length",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:completion_tokens_one",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:p_sums_one",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:top1_is_argmax",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:top1_position_consistent",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:p_top1_is_max",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:labels_consistent",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:all_letters_evidence",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:option_order_permutation",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:b1_correct_recomputed",
+      "ok": true,
+      "detail": 113
+    },
+    {
+      "name": "deepseek-v4-pro:i1_counts_recomputed",
+      "ok": true,
+      "detail": {
+        "accepted": 124,
+        "correct": 113,
+        "precision": 0.9112903225806451
+      }
+    },
+    {
+      "name": "deepseek-v4-pro:i2_counts_recomputed",
+      "ok": true,
+      "detail": {
+        "accepted": 123,
+        "correct": 116,
+        "precision": 0.943089430894309
+      }
+    },
+    {
+      "name": "deepseek-v4-pro:b2_counts_recomputed",
+      "ok": true,
+      "detail": {
+        "accepted": 222,
+        "precision": 0.5
+      }
+    },
+    {
+      "name": "deepseek-v4-pro:per_call_cost_recomputed",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:total_cost_matches_summary",
+      "ok": true,
+      "detail": 0.5617127999999998
+    },
+    {
+      "name": "deepseek-v4-pro:gate_audit_matches_records",
+      "ok": true,
+      "detail": {
+        "gate_top1_pass_count": 124,
+        "gate_sc_pass_count": 123,
+        "gate_consistency_with_build": 450,
+        "gate_consistency_total": 450,
+        "gate_timeout_or_error_top1": 0,
+        "gate_timeout_or_error_sc": 0
+      }
+    },
+    {
+      "name": "deepseek-flash:record_count_225",
+      "ok": true,
+      "detail": 225
+    },
+    {
+      "name": "deepseek-flash:three_seeds_75_each",
+      "ok": true,
+      "detail": {
+        "20261229": 75,
+        "20261230": 75,
+        "20261231": 75
+      }
+    },
+    {
+      "name": "deepseek-flash:unique_seed_task_pairs",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:unique_response_ids",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:all_returned_requested_model",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:all_attempts_one",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:no_missing_letters",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:all_finish_length",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:completion_tokens_one",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:p_sums_one",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:top1_is_argmax",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:top1_position_consistent",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:p_top1_is_max",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:labels_consistent",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:all_letters_evidence",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:option_order_permutation",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:b1_correct_recomputed",
+      "ok": true,
+      "detail": 129
+    },
+    {
+      "name": "deepseek-flash:i1_counts_recomputed",
+      "ok": true,
+      "detail": {
+        "accepted": 132,
+        "correct": 129,
+        "precision": 0.9772727272727273
+      }
+    },
+    {
+      "name": "deepseek-flash:i2_counts_recomputed",
+      "ok": true,
+      "detail": {
+        "accepted": 135,
+        "correct": 130,
+        "precision": 0.9629629629629629
+      }
+    },
+    {
+      "name": "deepseek-flash:b2_counts_recomputed",
+      "ok": true,
+      "detail": {
+        "accepted": 222,
+        "precision": 0.581081081081081
+      }
+    },
+    {
+      "name": "deepseek-flash:per_call_cost_recomputed",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:total_cost_matches_summary",
+      "ok": true,
+      "detail": 0.13685303999999998
+    },
+    {
+      "name": "deepseek-flash:gate_audit_matches_records",
+      "ok": true,
+      "detail": {
+        "gate_top1_pass_count": 132,
+        "gate_sc_pass_count": 135,
+        "gate_consistency_with_build": 450,
+        "gate_consistency_total": 450,
+        "gate_timeout_or_error_top1": 0,
+        "gate_timeout_or_error_sc": 0
+      }
+    },
+    {
+      "name": "no_dsh_token_in_experiment_text_files",
+      "ok": true,
+      "detail": []
+    }
+  ]
+}

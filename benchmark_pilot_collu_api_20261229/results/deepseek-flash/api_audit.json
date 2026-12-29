@@ -1,0 +1,35 @@
+{
+  "n_requests": 225,
+  "model_returned_counts": {
+    "deepseek-flash": 225
+  },
+  "finish_reason_counts": {
+    "length": 225
+  },
+  "missing_letters_counts": {
+    "[]": 225
+  },
+  "letter_token_variants": {
+    "A": {
+      "A": 225,
+      " A": 46
+    },
+    "B": {
+      "B": 225,
+      " B": 41
+    },
+    "C": {
+      "C": 225,
+      " C": 70,
+      "\tC": 1
+    }
+  },
+  "total_cost_cny": 0.13685304,
+  "total_prompt_tokens": 77058,
+  "total_completion_tokens": 225,
+  "total_cache_hit_tokens": 9726,
+  "total_cache_miss_tokens": 67332,
+  "peak_requests": 225,
+  "offpeak_requests": 0,
+  "max_retry_attempts": 1
+}

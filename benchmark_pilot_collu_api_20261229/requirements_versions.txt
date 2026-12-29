@@ -1,0 +1,11 @@
+python==3.12.14
+torch==2.5.1+cpu
+transformers==4.46.3
+accelerate==1.1.1
+safetensors==0.8.0
+huggingface_hub==0.36.2
+pyarrow==26.0.1
+numpy==2.5.5
+matplotlib==3.10.0
+# llama-cpp-python is not used in this API round; local models are not loaded.
+# HTTP scoring uses Python standard library urllib; the frozen prompt/metric module imports torch/transformers.

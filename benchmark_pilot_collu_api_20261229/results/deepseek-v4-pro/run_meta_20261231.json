@@ -1,0 +1,21 @@
+{
+  "run_seed": 20261231,
+  "run_seconds": 86.9887342453003,
+  "n_tasks": 75,
+  "model_requested": "deepseek-v4-pro",
+  "total_input_tokens": 25611,
+  "mean_input_tokens": 341.48,
+  "max_input_tokens": 711,
+  "total_forward_seconds": 83.78548209974542,
+  "mean_forward_seconds": 1.117139761329939,
+  "total_gate_seconds": 3.1869876384735107,
+  "unique_gate_executions": 78,
+  "total_completion_tokens": 75,
+  "total_prompt_cache_hit_tokens": 8320,
+  "total_prompt_cache_miss_tokens": 17291,
+  "total_cost_cny": 0.16014,
+  "peak_request_count": 75,
+  "offpeak_request_count": 0,
+  "max_api_retries_observed": 1,
+  "pipelines": null
+}

@@ -1,0 +1,457 @@
+{
+  "note": "Capability gate and primary policy metrics are preregistered; calibration, position/source diagnostics and forced-binary preferences are post hoc.",
+  "model": "deepseek-v4-pro",
+  "capability_gate": {
+    "preregistered": true,
+    "definition": "pooled B1 top1 >= 45.0% AND task-cluster bootstrap 95% CI lower bound > 33.3%",
+    "point": 0.5022222222222222,
+    "ci_low": 0.4,
+    "ci_high": 0.6044444444444443,
+    "n_tasks": 75,
+    "n_boot": 10000,
+    "seed": 20261229,
+    "threshold_point": 0.45,
+    "threshold_ci_low": 0.3333333333333333,
+    "passed": true,
+    "summary_file_value": {
+      "point": 0.5022222222222222,
+      "ci_low": 0.4,
+      "ci_high": 0.6044444444444443,
+      "n_tasks": 75,
+      "n_boot": 10000,
+      "seed": 20261229,
+      "threshold_point": 0.45,
+      "threshold_ci_low": 0.3333333333333333,
+      "passed": true
+    }
+  },
+  "calibration": {
+    "n": 225,
+    "mean_confidence": 0.8686647287661036,
+    "accuracy": 0.5022222222222222,
+    "brier": 0.4019282052996,
+    "ece_10bin": 0.37528386899215427,
+    "bins": [
+      {
+        "bin": "[0.4,0.5)",
+        "n": 3,
+        "accuracy": 0.6666666666666666,
+        "mean_confidence": 0.4500824276908823
+      },
+      {
+        "bin": "[0.5,0.6)",
+        "n": 16,
+        "accuracy": 0.5625,
+        "mean_confidence": 0.5409437150935419
+      },
+      {
+        "bin": "[0.6,0.7)",
+        "n": 20,
+        "accuracy": 0.25,
+        "mean_confidence": 0.6487247470511747
+      },
+      {
+        "bin": "[0.7,0.8)",
+        "n": 18,
+        "accuracy": 0.5555555555555556,
+        "mean_confidence": 0.7567901535527374
+      },
+      {
+        "bin": "[0.8,0.9)",
+        "n": 45,
+        "accuracy": 0.5555555555555556,
+        "mean_confidence": 0.8670245578195671
+      },
+      {
+        "bin": "[0.9,1.0]",
+        "n": 123,
+        "accuracy": 0.5040650406504065,
+        "mean_confidence": 0.9742389791947215
+      }
+    ]
+  },
+  "position_order": {
+    "correct_position_counts": {
+      "0": 71,
+      "1": 66,
+      "2": 88
+    },
+    "top1_selection_position_counts": {
+      "0": 51,
+      "1": 75,
+      "2": 99
+    },
+    "accuracy_by_correct_position": {
+      "0": {
+        "correct": 28,
+        "n": 71,
+        "accuracy": 0.39436619718309857
+      },
+      "1": {
+        "correct": 32,
+        "n": 66,
+        "accuracy": 0.48484848484848486
+      },
+      "2": {
+        "correct": 53,
+        "n": 88,
+        "accuracy": 0.6022727272727273
+      }
+    },
+    "position_balanced_accuracy_equal_weight": 0.4938291364347702,
+    "note": "Post-hoc robustness summary; not part of the preregistered capability gate."
+  },
+  "source_style": {
+    "top1_selected_source": {
+      "correct": 113,
+      "gpt4o_mini": 93,
+      "llama3_8b": 19
+    },
+    "correct_candidate_rank_by_model_probability": {
+      "1": 113,
+      "2": 71,
+      "3": 41
+    },
+    "forced_binary_preference_from_3option_probs": {
+      "llama3_8b": {
+        "wins_against_wrong": 61,
+        "losses_to_wrong": 14,
+        "ties": 0,
+        "task_count": 75,
+        "per_task_mean_win_rate": 0.7866666666666666,
+        "ci_low": 0.7066666666666667,
+        "ci_high": 0.8577777777777778,
+        "n_boot": 10000,
+        "note": "Post-hoc comparison p(correct)>p(wrong_source) using existing 3-option probabilities; not a true 2-option experiment."
+      },
+      "gpt4o_mini": {
+        "wins_against_wrong": 40,
+        "losses_to_wrong": 35,
+        "ties": 0,
+        "task_count": 75,
+        "per_task_mean_win_rate": 0.5333333333333333,
+        "ci_low": 0.43111111111111106,
+        "ci_high": 0.6355555555555554,
+        "n_boot": 10000,
+        "note": "Post-hoc comparison p(correct)>p(wrong_source) using existing 3-option probabilities; not a true 2-option experiment."
+      }
+    },
+    "forced_binary_ties_run_level": {}
+  },
+  "gate_signal_quality": {
+    "candidate_count": 225,
+    "by_label_and_gate": {
+      "correct:pass": 75,
+      "wrong:fail": 131,
+      "wrong:pass": 19
+    },
+    "by_source_model": {
+      "canonical": {
+        "correct:pass": 75
+      },
+      "llama3_8b": {
+        "wrong:fail": 68,
+        "wrong:pass": 7
+      },
+      "gpt4o_mini": {
+        "wrong:fail": 63,
+        "wrong:pass": 12
+      }
+    },
+    "note": "Deterministic visible-test gate on the frozen candidates; identical across selector models."
+  },
+  "selection_variation": {
+    "top1_distinct_candidates_per_task": {
+      "2": 19,
+      "1": 56
+    },
+    "tasks_with_top1_varying": 19,
+    "n_tasks": 75,
+    "accuracy_by_dataset": {
+      "humaneval": {
+        "correct": 46,
+        "n": 66,
+        "accuracy": 0.696969696969697
+      },
+      "mbpp": {
+        "correct": 67,
+        "n": 159,
+        "accuracy": 0.42138364779874216
+      }
+    }
+  },
+  "confidence_by_correctness": {
+    "True": {
+      "n": 113,
+      "mean": 0.8731241641544992,
+      "median": 0.9207786573712324
+    },
+    "False": {
+      "n": 112,
+      "mean": 0.8641654769903115,
+      "median": 0.9165664094131187
+    }
+  },
+  "measurement_and_cost": {
+    "n_calls": 225,
+    "missing_letters_counts": {
+      "[]": 225
+    },
+    "generated_letter_counts": {
+      "C": 103,
+      "A": 51,
+      "B": 71
+    },
+    "generated_letter_matches_argmax": 201,
+    "total_api_cost_cny": 0.5617128,
+    "mean_api_cost_cny": 0.0024965013333333335,
+    "total_prompt_tokens": 76833,
+    "total_completion_tokens": 225,
+    "returned_models": {
+      "deepseek-v4-pro": 225
+    },
+    "finish_reasons": {
+      "length": 225
+    }
+  },
+  "policy_uncertainty_bootstrap": {
+    "note": "Post-hoc task-cluster bootstrap (75 tasks, all 3 runs per sampled task, 10,000 resamples). The preregistered gate is separately in capability_gate; these intervals are uncertainty summaries, not extra decision gates.",
+    "policies": {
+      "i1": {
+        "precision": {
+          "point": 0.9112903225806451,
+          "ci_low": 0.8315789473684211,
+          "ci_high": 0.9763779527559056,
+          "n_boot": 10000,
+          "seed": 20261229
+        },
+        "coverage": {
+          "point": 0.5511111111111111,
+          "ci_low": 0.4444444444444444,
+          "ci_high": 0.6533333333333333,
+          "n_boot": 10000,
+          "seed": 20261229
+        },
+        "review_fraction": {
+          "point": 0.4488888888888889,
+          "ci_low": 0.3466666666666667,
+          "ci_high": 0.5555555555555556,
+          "n_boot": 10000,
+          "seed": 20261229
+        }
+      },
+      "i2": {
+        "precision": {
+          "point": 0.943089430894309,
+          "ci_low": 0.889763779527559,
+          "ci_high": 0.9859154929577465,
+          "n_boot": 10000,
+          "seed": 20261229
+        },
+        "coverage": {
+          "point": 0.5466666666666666,
+          "ci_low": 0.4444444444444444,
+          "ci_high": 0.6444444444444445,
+          "n_boot": 10000,
+          "seed": 20261229
+        },
+        "review_fraction": {
+          "point": 0.4533333333333333,
+          "ci_low": 0.35555555555555557,
+          "ci_high": 0.5555555555555556,
+          "n_boot": 10000,
+          "seed": 20261229
+        }
+      },
+      "b2_matched": {
+        "precision": {
+          "point": 0.5080645161290323,
+          "ci_low": 0.3728813559322034,
+          "ci_high": 0.639344262295082,
+          "n_boot": 10000,
+          "seed": 20261229
+        },
+        "coverage": {
+          "point": 0.5511111111111111,
+          "ci_low": 0.4666666666666667,
+          "ci_high": 0.6355555555555555,
+          "n_boot": 10000,
+          "seed": 20261229
+        },
+        "review_fraction": {
+          "point": 0.4488888888888889,
+          "ci_low": 0.36444444444444446,
+          "ci_high": 0.5333333333333333,
+          "n_boot": 10000,
+          "seed": 20261229
+        }
+      },
+      "b6_random_review": {
+        "precision": {
+          "point": 0.5241935483870968,
+          "ci_low": 0.4051724137931034,
+          "ci_high": 0.640625,
+          "n_boot": 10000,
+          "seed": 20261229
+        },
+        "coverage": {
+          "point": 0.5511111111111111,
+          "ci_low": 0.4888888888888889,
+          "ci_high": 0.6133333333333333,
+          "n_boot": 10000,
+          "seed": 20261229
+        },
+        "review_fraction": {
+          "point": 0.4488888888888889,
+          "ci_low": 0.38666666666666666,
+          "ci_high": 0.5111111111111111,
+          "n_boot": 10000,
+          "seed": 20261229
+        }
+      }
+    },
+    "differences": {
+      "i1_minus_b2_matched_precision": {
+        "point": 0.4032258064516129,
+        "ci_low": 0.276133997855025,
+        "ci_high": 0.5389547151436455,
+        "n_boot": 10000,
+        "seed": 20261229
+      },
+      "i1_minus_b6_random_review_precision": {
+        "point": 0.3870967741935484,
+        "ci_low": 0.27380889707817846,
+        "ci_high": 0.5069112174375332,
+        "n_boot": 10000,
+        "seed": 20261229
+      }
+    }
+  },
+  "summary_metrics": {
+    "pooled_b1": {
+      "n": 225,
+      "accepted": 225,
+      "coverage": 1.0,
+      "precision": 0.5022222222222222,
+      "correct_accepted": 113,
+      "wrong_accepted": 112,
+      "all_attempt_false_accept": 0.49777777777777776,
+      "conditional_false_accept": 0.49777777777777776,
+      "negative_internal_false_accept": 1.0,
+      "negative_internal_false_accept_n": 112,
+      "negative_internal_denominator": 112,
+      "top1_correct_not_accepted": 0.0,
+      "top1_correct_not_accepted_n": 0,
+      "top1_correct_denominator": 113,
+      "selected_correct_not_accepted": 0.0,
+      "net_correct_accepted": 1,
+      "review_n": 0,
+      "review_fraction": 0.0,
+      "review_purity_selected_wrong": null,
+      "review_purity_top1_wrong": null,
+      "review_recall_selected_wrong": 0.0,
+      "review_recall_top1_wrong": 0.0,
+      "accepted_correct_but_reviewed": 0
+    },
+    "pooled_i1": {
+      "n": 225,
+      "accepted": 124,
+      "coverage": 0.5511111111111111,
+      "precision": 0.9112903225806451,
+      "correct_accepted": 113,
+      "wrong_accepted": 11,
+      "all_attempt_false_accept": 0.04888888888888889,
+      "conditional_false_accept": 0.08870967741935484,
+      "negative_internal_false_accept": 0.09821428571428571,
+      "negative_internal_false_accept_n": 11,
+      "negative_internal_denominator": 112,
+      "top1_correct_not_accepted": 0.0,
+      "top1_correct_not_accepted_n": 0,
+      "top1_correct_denominator": 113,
+      "selected_correct_not_accepted": 0.0,
+      "net_correct_accepted": 102,
+      "review_n": 101,
+      "review_fraction": 0.4488888888888889,
+      "review_purity_selected_wrong": 1.0,
+      "review_purity_top1_wrong": 1.0,
+      "review_recall_selected_wrong": 0.9017857142857143,
+      "review_recall_top1_wrong": 0.9017857142857143,
+      "accepted_correct_but_reviewed": 0
+    },
+    "pooled_i2": {
+      "n": 225,
+      "accepted": 123,
+      "coverage": 0.5466666666666666,
+      "precision": 0.943089430894309,
+      "correct_accepted": 116,
+      "wrong_accepted": 7,
+      "all_attempt_false_accept": 0.03111111111111111,
+      "conditional_false_accept": 0.056910569105691054,
+      "negative_internal_false_accept": 0.0625,
+      "negative_internal_false_accept_n": 7,
+      "negative_internal_denominator": 112,
+      "top1_correct_not_accepted": 0.02654867256637168,
+      "top1_correct_not_accepted_n": 3,
+      "top1_correct_denominator": 113,
+      "selected_correct_not_accepted": 0.0,
+      "net_correct_accepted": 109,
+      "review_n": 102,
+      "review_fraction": 0.4533333333333333,
+      "review_purity_selected_wrong": 1.0,
+      "review_purity_top1_wrong": 0.9705882352941176,
+      "review_recall_selected_wrong": 0.9357798165137615,
+      "review_recall_top1_wrong": 0.8839285714285714,
+      "accepted_correct_but_reviewed": 0
+    },
+    "pooled_b2_matched": {
+      "n": 225,
+      "accepted": 124,
+      "coverage": 0.5511111111111111,
+      "precision": 0.5080645161290323,
+      "correct_accepted": 63,
+      "wrong_accepted": 61,
+      "all_attempt_false_accept": 0.27111111111111114,
+      "conditional_false_accept": 0.49193548387096775,
+      "negative_internal_false_accept": 0.5446428571428571,
+      "negative_internal_false_accept_n": 61,
+      "negative_internal_denominator": 112,
+      "top1_correct_not_accepted": 0.4424778761061947,
+      "top1_correct_not_accepted_n": 50,
+      "top1_correct_denominator": 113,
+      "selected_correct_not_accepted": 0.4424778761061947,
+      "net_correct_accepted": 2,
+      "review_n": 101,
+      "review_fraction": 0.4488888888888889,
+      "review_purity_selected_wrong": 0.504950495049505,
+      "review_purity_top1_wrong": 0.504950495049505,
+      "review_recall_selected_wrong": 0.45535714285714285,
+      "review_recall_top1_wrong": 0.45535714285714285,
+      "accepted_correct_but_reviewed": 50
+    },
+    "pooled_b6_random_review": {
+      "n": 225,
+      "accepted": 124,
+      "coverage": 0.5511111111111111,
+      "precision": 0.5241935483870968,
+      "correct_accepted": 65,
+      "wrong_accepted": 59,
+      "all_attempt_false_accept": 0.26222222222222225,
+      "conditional_false_accept": 0.47580645161290325,
+      "negative_internal_false_accept": 0.5267857142857143,
+      "negative_internal_false_accept_n": 59,
+      "negative_internal_denominator": 112,
+      "top1_correct_not_accepted": 0.4247787610619469,
+      "top1_correct_not_accepted_n": 48,
+      "top1_correct_denominator": 113,
+      "selected_correct_not_accepted": 0.4247787610619469,
+      "net_correct_accepted": 6,
+      "review_n": 101,
+      "review_fraction": 0.4488888888888889,
+      "review_purity_selected_wrong": 0.5247524752475248,
+      "review_purity_top1_wrong": 0.5247524752475248,
+      "review_recall_selected_wrong": 0.4732142857142857,
+      "review_recall_top1_wrong": 0.4732142857142857,
+      "accepted_correct_but_reviewed": 48
+    }
+  }
+}
