@@ -3,7 +3,7 @@
 **状态：** 旧 API pilot + 独立新分片 + 真二选一诊断均已 DONE；**门漏网审计仅 harness 预审 DONE，作者单人审计 = 作者待填写**；**人审协议 SPEC_ONLY**；**未进核心**（公共站仅在 Atlas 总览下方设独立实验入口，不并入五项主结构）。  
 **日期：** 2026-12-29。**定位：** 公开代理任务上的探索性小样本 pilot；不是全量 Collu-Bench、不是官方成绩、不是生产/科研/芯片落地；**全程无真人复核**。
 
-**版本与提交：** 原 API pilot 冻结于 [`5f2cd28`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/5f2cd287cf3d0280b0d022b0b4b3a5c204cfe31a)；阶段二 P0 + 新分片预注册 [`2cd24b00`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/2cd24b0063a268785ae59470712b4abf105d690e)；二选一预注册 [`91f0cd32`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/91f0cd32667061fbad3748070e967b4d50707589)；阶段二结果与文档 [`f8c0111f`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/f8c0111fcf55e93dbce525633e1af52b7e87b74e)。模型版本按官方价格页/API 轮口径为 V4-Pro-0813 与 V4.1-Flash-1214；API `/models` 快照列 `deepseek-v4-pro`、`deepseek-flash`。
+**版本与提交：** 原 API pilot 冻结于 [`5f2cd28`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/5f2cd287cf3d0280b0d022b0b4b3a5c204cfe31a)；阶段二 P0 + 新分片预注册 [`2cd24b00`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/2cd24b0063a268785ae59470712b4abf105d690e)；二选一预注册 [`91f0cd32`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/91f0cd32667061fbad3748070e967b4d50707589)；阶段二结果与文档 [`f8c0111f`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/f8c0111fcf55e93dbce525633e1af52b7e87b74e)；P2 成本/稳定性与展示同步 [`c1463aab`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/c1463aabc80ed6a7e3083abf72b934553686223f)。模型版本按官方价格页/API 轮口径为 V4-Pro-0813 与 V4.1-Flash-1214；API `/models` 快照列 `deepseek-v4-pro`、`deepseek-flash`。
 
 ## 一、旧 API pilot（冻结，不改）
 

@@ -34,6 +34,7 @@
 - 真二选一预注册：commit [`91f0cd32667061fbad3748070e967b4d50707589`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/91f0cd32667061fbad3748070e967b4d50707589)。冻结 75 题数据 SHA-256 `44a563659d47efcb0c7337e85e440c1b290a4cb6d346730187a9c0d15d40e9df`。
 - 旧 API pilot 冻结：commit [`5f2cd287cf3d0280b0d022b0b4b3a5c204cfe31a`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/5f2cd287cf3d0280b0d022b0b4b3a5c204cfe31a)。
 - 阶段二结果与文档：commit [`f8c0111fcf55e93dbce525633e1af52b7e87b74e`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/f8c0111fcf55e93dbce525633e1af52b7e87b74e)（新分片、二选一、门漏网预审、半合成对照、全部报告与侧栏条目）。
+- P2 成本/稳定性与展示同步：commit [`c1463aabc80ed6a7e3083abf72b934553686223f`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/c1463aabc80ed6a7e3083abf72b934553686223f)；公共站独立实验页/Atlas 入口已推送至 `isomorphism-public`（公共站记录见 [presentation_sync_20261229.md](presentation_sync_20261229.md)）。
 
 ## 关键数字
 

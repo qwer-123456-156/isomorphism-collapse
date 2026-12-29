@@ -7,7 +7,8 @@
   "old_frozen_commits": {
     "old_api_pilot": "5f2cd287cf3d0280b0d022b0b4b3a5c204cfe31a",
     "stage2_p0_and_new_split_prereg": "2cd24b0063a268785ae59470712b4abf105d690e",
-    "binary_source_prereg": "91f0cd32667061fbad3748070e967b4d50707589"
+    "binary_source_prereg": "91f0cd32667061fbad3748070e967b4d50707589",
+    "stage2_p2_cost_presentation": "c1463aabc80ed6a7e3083abf72b934553686223f"
   },
   "models": {
     "primary": "deepseek-v4-pro",
@@ -887,5 +888,6 @@
     "metrics_file": "public_site_20261219/site_manifest.json",
     "site_manifest_version": "2026-12-29-v16",
     "note": "Independent Atlas entry below the five parallel cards; does not mix denominators or core numbers. Historic drafts/review files may retain legacy terms and were not rewritten. Existing resume PDF/DOCX and old portfolio files unchanged."
-  }
+  },
+  "stage2_p2_commit": "c1463aabc80ed6a7e3083abf72b934553686223f"
 }

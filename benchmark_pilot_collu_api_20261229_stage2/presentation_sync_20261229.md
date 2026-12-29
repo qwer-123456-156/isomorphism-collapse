@@ -35,7 +35,7 @@
   - `6927ffc7c03d07a67fdf08e54960f51933c5f000` — 新增独立页、Atlas 入口、公共站 README/manifest v16；
   - `a75ab0dc46fd346c21cfab3224828582e1cdea18` — Atlas 旧词“实际锚点”改“派生材料锚点”，刷新 manifest 哈希。
   - 两次提交记录在工作区 `github_update_20261227/public_collu_api_stage2_20261229.json`。
-- 主仓库 `qwer-123456-156/isomorphism-collapse`：本文件、`cost_and_stability.md`、二选一位置效应与 stage2 文档更新将在本轮提交（commit 见最终回答/README）。
+- 主仓库 `qwer-123456-156/isomorphism-collapse`：本文件、`cost_and_stability.md`、二选一位置效应与 stage2 文档更新提交为 `c1463aabc80ed6a7e3083abf72b934553686223f`。
 
 ## 3. 旧说法回归检查
 
