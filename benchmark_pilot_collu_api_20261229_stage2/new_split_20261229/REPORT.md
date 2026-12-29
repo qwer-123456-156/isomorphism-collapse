@@ -1,6 +1,6 @@
 # 独立新分片复验报告（Collu-Bench shards 0–3，160 题）
 
-**状态：** DONE（两模型各 480 task-runs；探索性外部复验）。**日期：** 2026-12-29。**未进核心/Atlas。**
+**状态：** DONE（两模型各 480 task-runs；探索性外部复验）。**日期：** 2026-12-29。**未进核心；公共 Atlas 仅有独立实验入口。**
 **预注册：** commit `2cd24b0063a268785ae59470712b4abf105d690e`，运行前提交；数据 SHA-256 `39758cdfe8d7624ff4d717d3a6e851feece751a25898f0ab61247e74b23adb4d`。
 
 ## 1. 设计一句话
@@ -36,7 +36,7 @@ I1 = top-1 候选经 visible 单元测试，门失败才送审。precision 分�
 | Flash | I2（SC+门，仅对照） | 99.07% | 89.17% | 52 | +420 |
 
 **同复核预算增益（post hoc）：**
-- I1 − B2 matched precision：Pro **+11.22pp**（CI +6.84 到 +16.02）；Flash **+5.36pp**（CI +2.65 到 +8.50）。
+- I1 − B2 matched precision：Pro **+11.22pp**（CI +6.84 到 +16.02）；Flash **+5.36pp**（CI +2.64 到 +8.50）。
 - I1 − 随机送审 precision：Pro **+15.46pp**（CI +10.88 到 +20.30）；Flash **+10.49pp**（CI +6.55 到 +14.74）。
 
 **I1 三口径：**

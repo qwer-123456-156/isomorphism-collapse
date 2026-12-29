@@ -2,8 +2,8 @@
   "experiment_family": "Collu-Bench hosted-API selector pilot, stage 2",
   "date_beijing": "2026-12-29",
   "stage2_results_commit": "f8c0111fcf55e93dbce525633e1af52b7e87b74e",
-  "status": "stage2 model experiments DONE; harness pre-audit DONE; author audit/5Q/oral PENDING; human review SPEC_ONLY; not in core/Atlas",
-  "positioning": "Exploratory small-sample pilot on a public proxy task; not full Collu-Bench, not an official score, not production/research/chip validation, no human review, not in core/Atlas.",
+  "status": "stage2 model experiments DONE; harness pre-audit DONE; author audit/5Q/oral PENDING; human review SPEC_ONLY; not in core (public Atlas has an independent experiment entry only)",
+  "positioning": "Exploratory small-sample pilot on a public proxy task; not full Collu-Bench, not an official score, not production/research/chip validation, no human review, not in core; public Atlas has an independent experiment entry only and does not mix it with the five parallel prototypes.",
   "old_frozen_commits": {
     "old_api_pilot": "5f2cd287cf3d0280b0d022b0b4b3a5c204cfe31a",
     "stage2_p0_and_new_split_prereg": "2cd24b0063a268785ae59470712b4abf105d690e",
@@ -747,7 +747,7 @@
     "rule": "Do not claim mastered until author retells in own words; unanswered items cannot be sent as mastered."
   },
   "costs_cny": {
-    "old_api_pilot": 0.6986,
+    "old_api_pilot": 0.69856584,
     "new_split_v4pro": 1.4213622,
     "new_split_flash": 0.32978176,
     "new_split_total": 1.75114396,
@@ -755,8 +755,9 @@
     "binary_flash": 0.27211968,
     "binary_total": 1.04476848,
     "stage2_api_total": 2.79591244,
-    "all_api_total_including_old": 3.49451244,
-    "note": "API usage-priced compute; all peak-price; excludes DSH chat session, human review, dev/ops, storage, and failed runs."
+    "all_api_total_including_old": 3.49447828,
+    "note": "API usage-priced compute; all peak-price; excludes DSH chat session, human review, dev/ops, storage, and failed runs.",
+    "old_api_pilot_reported_rounded": 0.6986
   },
   "old_core_integrity": {
     "before": "old_core_hash_before.json",
@@ -779,9 +780,28 @@
       "application_materials_deepseek_20261225/20261229_update/portfolio_one_liner.md"
     ],
     "external_tree_sha256_before": "8d96d8e2accdab3a3b8b154afedac39b8971b4df73f8a70a3f8b67481cc239a5",
-    "external_tree_sha256_after": "2a3a56f2f29fbd6404baef65c3b9f488f3fb84f95fa81c8638bbeb3a31bcbb67",
+    "external_tree_sha256_after": "c9f0dcf32488a65ef57a12a386eeafc26bce463fa57bff37aacf540da8837672",
     "presentation_sync_record": "presentation_sync_20261229.md",
-    "note": "Old repository 533 files unchanged. Of the old external 398 files, 395 unchanged; only 3 public-site presentation files updated and 3 new presentation/portfolio files added. Frozen experimental results unchanged."
+    "note": "Old repository 533 files unchanged. Of the old external 398 files, 395 unchanged; only 3 public-site presentation files updated and 3 new presentation/portfolio files added. Frozen experimental results unchanged.",
+    "external_changed_file_hashes": {
+      "public_site_20261219/README.md": {
+        "before": "ba55e89a941b862b4b522f08adac71d6235d5dff2cba390f93f98840a0b1ac8c",
+        "after": "89f947ad0a99e944bbe6ba32f6b7883f0b0e83d046f286904aadaef0490bf376"
+      },
+      "public_site_20261219/site_manifest.json": {
+        "before": "70db2e50956670b012c6cecf3ed74aaae3849193f84853664d0c796eb0813ead",
+        "after": "16521272dfba965a2ad7764f80771cc9a10781ba05067d56293297b4d92012ce"
+      },
+      "public_site_20261219/atlas_20261226/index.html": {
+        "before": "3bd64b57fe8205e5b42880147600fb199bbf6ae693c1bdf41084203c4b5df87d",
+        "after": "b114c65a931dde4d7f8b0e7d606f18907f6777f7de4d374c7e91507c5a766365"
+      }
+    },
+    "external_added_file_hashes": {
+      "public_site_20261219/experiments/collu_api_stage2/index.html": "299cc3087ac8ee4b72984bb8108b971ef9d5a96ec08857c17370424c74b012fd",
+      "portfolio_deepseek_ext/11_INDEPENDENT_PILOT_20261229.md": "6a595e8d4e850236c40ae796ba8057397f5bf3e695a258b34b8141e377559f7c",
+      "application_materials_deepseek_20261225/20261229_update/portfolio_one_liner.md": "87df5a14173ec2b8abe26e4bc13542b52a0fc77238fdf5e78286b5129108946c"
+    }
   },
   "p2_sidebar": {
     "status": "DONE and published: public independent page + Atlas entry + portfolio new markdown",
@@ -851,27 +871,29 @@
   "cost_and_stability": {
     "file": "cost_and_stability.md",
     "stage2_api_total_cny": 2.79591244,
-    "all_api_total_including_old_cny": 3.49451244,
+    "all_api_total_including_old_cny": 3.49447828,
     "new_split_seed_b1_std": {
       "deepseek-v4-pro": 0.016535945694153696,
       "deepseek-flash": 0.019094065395649326
     },
     "old_api_seed_b1_std": {
-      "deepseek-v4-pro": 0.007698,
-      "deepseek-flash": 0.013333
+      "deepseek-v4-pro": 0.007698003589195028,
+      "deepseek-flash": 0.013333333333333308
     },
     "api_retries": 0,
     "api_finish_reasons": "all length",
     "anomalies": [
       "Flash new split 3/480 generated token D; A/B/C probabilities complete, scoring used probability argmax",
       "Pro binary 132/600 top-20 missing C; A/B always present; C not an option"
-    ]
+    ],
+    "old_api_total_cny": 0.69856584
   },
   "presentation_sync": {
     "status": "DONE and published to qwer-123456-156/isomorphism-public",
     "public_site_commits": [
       "6927ffc7c03d07a67fdf08e54960f51933c5f000",
-      "a75ab0dc46fd346c21cfab3224828582e1cdea18"
+      "a75ab0dc46fd346c21cfab3224828582e1cdea18",
+      "9dfdfbca1d7de0e58888fbc9462eaa095717dfc9"
     ],
     "public_page_url": "https://qwer-123456-156.github.io/isomorphism-public/experiments/collu_api_stage2/",
     "atlas_entry_url": "https://qwer-123456-156.github.io/isomorphism-public/atlas_20261226/#independentExperiment",
@@ -886,8 +908,14 @@
       "标题锚点": 0
     },
     "metrics_file": "public_site_20261219/site_manifest.json",
-    "site_manifest_version": "2026-12-29-v16",
-    "note": "Independent Atlas entry below the five parallel cards; does not mix denominators or core numbers. Historic drafts/review files may retain legacy terms and were not rewritten. Existing resume PDF/DOCX and old portfolio files unchanged."
+    "site_manifest_version": "2026-12-29-v17",
+    "note": "Independent Atlas entry below the five parallel cards; does not mix denominators or core numbers. Historic drafts/review files may retain legacy terms and were not rewritten. Existing resume PDF/DOCX and old portfolio files unchanged. The hash-locked new_split experiment_spec retains the original pre-entry wording 未进核心/Atlas; its prereg hashes are unchanged and the later public Atlas entry is independent-only, not a core change.",
+    "selfcheck_corrections": [
+      "Flash I1-B2matched CI lower bound corrected to +2.64pp (was +2.65)",
+      "Old API exact total cost 0.69856584 CNY; all-in exact total 3.49447828 CNY",
+      "Distinguish I1 wrong accepts from candidate-level visible gate leaks on public page",
+      "Public site manifest version 2026-12-29-v17"
+    ]
   },
   "stage2_p2_commit": "c1463aabc80ed6a7e3083abf72b934553686223f"
 }
