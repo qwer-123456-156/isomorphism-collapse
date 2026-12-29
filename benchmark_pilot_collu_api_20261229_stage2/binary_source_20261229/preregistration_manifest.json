@@ -1,0 +1,27 @@
+{
+  "experiment": "benchmark_pilot_collu_binary_source_20261229",
+  "created_at_beijing": "2026-12-29T15:04:36+08:00",
+  "full_run_started": false,
+  "seeds": [
+    20261229,
+    20261230,
+    20261231,
+    20261232
+  ],
+  "design": "2 conditions (correct vs gpt4o_mini wrong; correct vs llama3_8b wrong), 75 tasks, 4 seeds; exact position balance: seeds [20261229,20261231] correct at A, [20261230,20261232] correct at B",
+  "calls_per_model": 600,
+  "budget_cap_cny_per_model": 5.0,
+  "hypotheses": {
+    "H1": "mean p_correct(GPT4o) - mean p_correct(Llama) < 0",
+    "H2": "mean p_correct(GPT4o) < 0.5"
+  },
+  "files_sha256": {
+    "experiment_spec.md": "bd5164361d017d389d9419d5f28eb7c91f233ecfd4a50d27ad86438980c9958b",
+    "run_binary_source_pilot.py": "f65d494cc65674dcc71fbd10bb53a28dc7906240a4a021213afda876385ede2e",
+    "api_model_snapshot_before_run.json": "2dfedb5606a85e27273bf6e2e744f1dd9829f88e55894090b98dfdc483ca85a5",
+    "data/collu_selected_tasks.json": "44a563659d47efcb0c7337e85e440c1b290a4cb6d346730187a9c0d15d40e9df",
+    "referenced_runner/run_collu_api_pilot.py": "146d5a7b9b3515652908655b2367bc872f1573eb6fa5fbe44e2acc83952a150a",
+    "referenced_metrics/run_collu_acceptance_pilot.py": "caafd2195b071d518835126156fed7bb109e82b8ff47edd2d988e7972f189486",
+    "referenced_common/collu_common.py": "d730ee3b2d77461d5e0355a1398f575e31e98d8d7adc16aa726feff1772af424"
+  }
+}
