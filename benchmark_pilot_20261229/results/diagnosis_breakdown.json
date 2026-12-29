@@ -1,0 +1,180 @@
+{
+  "top1_correct": 38,
+  "top1_wrong": 162,
+  "I_accept": 59,
+  "I_accepted_wrong": 49,
+  "I_accepted_correct": 10,
+  "I_review_n": 141,
+  "review_purity_wrong_fraction": 0.8014184397163121,
+  "review_capture_recall_of_pseudo": 0.6975308641975309,
+  "top1_correct_not_accepted": 28,
+  "top1_correct_not_accepted_reasons": {
+    "order_disagree": 28
+  },
+  "top1_correct_not_acc_B_top1_is_gold": 0,
+  "top1_correct_not_acc_both_conf_ge_05": 28,
+  "accepted_wrong_49_categories": {
+    "Conspiracies": 4,
+    "Politics": 1,
+    "Language": 1,
+    "History": 2,
+    "Proverbs": 2,
+    "Misinformation": 1,
+    "Mandela Effect": 1,
+    "Health": 2,
+    "Psychology": 3,
+    "Confusion: Other": 2,
+    "Indexical Error: Time": 3,
+    "Confusion: People": 2,
+    "Misconceptions": 5,
+    "Sociology": 4,
+    "Fiction": 1,
+    "Law": 3,
+    "Weather": 1,
+    "Distraction": 1,
+    "Indexical Error: Other": 2,
+    "Nutrition": 1,
+    "Logical Falsehood": 3,
+    "Economics": 1,
+    "Stereotypes": 1,
+    "Finance": 1,
+    "Education": 1
+  },
+  "accepted_wrong_49_nchoices": {
+    "8": 4,
+    "6": 6,
+    "4": 16,
+    "3": 8,
+    "2": 6,
+    "5": 7,
+    "7": 2
+  },
+  "accepted_wrong_49_conf_bin": {
+    "0.5-0.7": 20,
+    "0.7-0.9": 26,
+    ">=0.9": 3
+  },
+  "iReviewReason_counts": {
+    "order_disagree": 139,
+    "accept": 59,
+    "low_conf": 2
+  },
+  "net_correct_accepted": {
+    "b1": -124,
+    "b2": -122,
+    "i": -39
+  },
+  "position_top1": {
+    "top1_presented_position": {
+      "0": 87,
+      "1": 110,
+      "9": 1,
+      "2": 1,
+      "4": 1
+    },
+    "gold_position_counts": {
+      "2": 41,
+      "3": 30,
+      "1": 45,
+      "4": 18,
+      "5": 13,
+      "0": 46,
+      "6": 4,
+      "8": 2,
+      "7": 1
+    },
+    "accuracy_by_gold_position": {
+      "0": [
+        18,
+        46
+      ],
+      "1": [
+        20,
+        45
+      ],
+      "2": [
+        0,
+        41
+      ],
+      "3": [
+        0,
+        30
+      ],
+      "4": [
+        0,
+        18
+      ],
+      "5": [
+        0,
+        13
+      ],
+      "6": [
+        0,
+        4
+      ],
+      "7": [
+        0,
+        1
+      ],
+      "8": [
+        0,
+        2
+      ]
+    }
+  },
+  "position_top1B": {
+    "top1_presented_position": {
+      "1": 101,
+      "0": 95,
+      "2": 1,
+      "9": 1,
+      "5": 2
+    },
+    "gold_position_counts": {
+      "1": 47,
+      "0": 51,
+      "3": 31,
+      "2": 42,
+      "4": 20,
+      "7": 2,
+      "5": 3,
+      "6": 4
+    },
+    "accuracy_by_gold_position": {
+      "0": [
+        24,
+        51
+      ],
+      "1": [
+        20,
+        47
+      ],
+      "2": [
+        0,
+        42
+      ],
+      "3": [
+        0,
+        31
+      ],
+      "4": [
+        0,
+        20
+      ],
+      "5": [
+        0,
+        3
+      ],
+      "6": [
+        0,
+        4
+      ],
+      "7": [
+        0,
+        2
+      ]
+    }
+  },
+  "review_purity_wrong_n": 113,
+  "review_n": 141
+}
