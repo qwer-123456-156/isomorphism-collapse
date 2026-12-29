@@ -1,0 +1,7352 @@
+[
+  {
+    "run_seed": 20261230,
+    "task_index": 0,
+    "task_key": "humaneval/10",
+    "dataset": "humaneval",
+    "task_id": "10",
+    "n_options": 3,
+    "option_order": [
+      0,
+      2,
+      1
+    ],
+    "p_by_candidate": [
+      0.41668611764907837,
+      0.23739024996757507,
+      0.34592360258102417
+    ],
+    "p_presentation": [
+      0.41668611764907837,
+      0.34592360258102417,
+      0.23739024996757507
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.41668611764907837,
+    "top1_correct": true,
+    "sc_votes": [
+      2,
+      0,
+      3
+    ],
+    "sc_winner": 2,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.07100558280944824,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.04351305961608887,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 497,
+    "forward_seconds": 3.425896406173706,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 1,
+    "task_key": "humaneval/65",
+    "dataset": "humaneval",
+    "task_id": "65",
+    "n_options": 3,
+    "option_order": [
+      1,
+      0,
+      2
+    ],
+    "p_by_candidate": [
+      0.3873295485973358,
+      0.3254551291465759,
+      0.28721532225608826
+    ],
+    "p_presentation": [
+      0.3254551291465759,
+      0.3873295485973358,
+      0.28721532225608826
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.3873295485973358,
+    "top1_correct": true,
+    "sc_votes": [
+      1,
+      3,
+      1
+    ],
+    "sc_winner": 1,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.0590205192565918,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.044435739517211914,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 352,
+    "forward_seconds": 2.3969669342041016,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 2,
+    "task_key": "humaneval/67",
+    "dataset": "humaneval",
+    "task_id": "67",
+    "n_options": 3,
+    "option_order": [
+      1,
+      2,
+      0
+    ],
+    "p_by_candidate": [
+      0.22575834393501282,
+      0.40287861227989197,
+      0.3713630139827728
+    ],
+    "p_presentation": [
+      0.40287861227989197,
+      0.3713630139827728,
+      0.22575834393501282
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.40287861227989197,
+    "top1_correct": false,
+    "sc_votes": [
+      0,
+      3,
+      2
+    ],
+    "sc_winner": 1,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05454683303833008,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 439,
+    "forward_seconds": 3.1057796478271484,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 3,
+    "task_key": "humaneval/74",
+    "dataset": "humaneval",
+    "task_id": "74",
+    "n_options": 3,
+    "option_order": [
+      1,
+      2,
+      0
+    ],
+    "p_by_candidate": [
+      0.16040955483913422,
+      0.4011017084121704,
+      0.4384886920452118
+    ],
+    "p_presentation": [
+      0.4011017084121704,
+      0.4384886920452118,
+      0.16040955483913422
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.4384886920452118,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      2,
+      2
+    ],
+    "sc_winner": 2,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05957746505737305,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 457,
+    "forward_seconds": 3.2351958751678467,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 4,
+    "task_key": "humaneval/77",
+    "dataset": "humaneval",
+    "task_id": "77",
+    "n_options": 3,
+    "option_order": [
+      0,
+      2,
+      1
+    ],
+    "p_by_candidate": [
+      0.4751865565776825,
+      0.22783876955509186,
+      0.2969747483730316
+    ],
+    "p_presentation": [
+      0.4751865565776825,
+      0.2969747483730316,
+      0.22783876955509186
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.4751865565776825,
+    "top1_correct": true,
+    "sc_votes": [
+      2,
+      1,
+      2
+    ],
+    "sc_winner": 0,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": true,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.06300544738769531,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 332,
+    "forward_seconds": 2.399338483810425,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 5,
+    "task_key": "humaneval/83",
+    "dataset": "humaneval",
+    "task_id": "83",
+    "n_options": 3,
+    "option_order": [
+      2,
+      1,
+      0
+    ],
+    "p_by_candidate": [
+      0.2380390167236328,
+      0.2759416103363037,
+      0.4860193133354187
+    ],
+    "p_presentation": [
+      0.4860193133354187,
+      0.2759416103363037,
+      0.2380390167236328
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.4860193133354187,
+    "top1_correct": false,
+    "sc_votes": [
+      0,
+      2,
+      3
+    ],
+    "sc_winner": 2,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.053675174713134766,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 433,
+    "forward_seconds": 3.0940942764282227,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 6,
+    "task_key": "humaneval/91",
+    "dataset": "humaneval",
+    "task_id": "91",
+    "n_options": 3,
+    "option_order": [
+      0,
+      1,
+      2
+    ],
+    "p_by_candidate": [
+      0.41035017371177673,
+      0.4314037561416626,
+      0.1582460254430771
+    ],
+    "p_presentation": [
+      0.41035017371177673,
+      0.4314037561416626,
+      0.1582460254430771
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.4314037561416626,
+    "top1_correct": false,
+    "sc_votes": [
+      4,
+      0,
+      1
+    ],
+    "sc_winner": 0,
+    "sc_support": 4,
+    "sc_tie": false,
+    "sc_winner_correct": true,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.05370163917541504,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.04599714279174805,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 347,
+    "forward_seconds": 2.446772336959839,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 7,
+    "task_key": "humaneval/108",
+    "dataset": "humaneval",
+    "task_id": "108",
+    "n_options": 3,
+    "option_order": [
+      1,
+      2,
+      0
+    ],
+    "p_by_candidate": [
+      0.20790398120880127,
+      0.45498576760292053,
+      0.3371102213859558
+    ],
+    "p_presentation": [
+      0.45498576760292053,
+      0.3371102213859558,
+      0.20790398120880127
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.45498576760292053,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      2,
+      2
+    ],
+    "sc_winner": 1,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": false,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05614161491394043,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 406,
+    "forward_seconds": 2.9124319553375244,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 8,
+    "task_key": "humaneval/110",
+    "dataset": "humaneval",
+    "task_id": "110",
+    "n_options": 3,
+    "option_order": [
+      0,
+      1,
+      2
+    ],
+    "p_by_candidate": [
+      0.42497488856315613,
+      0.36606138944625854,
+      0.20896373689174652
+    ],
+    "p_presentation": [
+      0.42497488856315613,
+      0.36606138944625854,
+      0.20896373689174652
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.42497488856315613,
+    "top1_correct": true,
+    "sc_votes": [
+      1,
+      3,
+      1
+    ],
+    "sc_winner": 1,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.08464455604553223,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.04297494888305664,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 475,
+    "forward_seconds": 3.3181872367858887,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 9,
+    "task_key": "humaneval/113",
+    "dataset": "humaneval",
+    "task_id": "113",
+    "n_options": 3,
+    "option_order": [
+      0,
+      2,
+      1
+    ],
+    "p_by_candidate": [
+      0.22574110329151154,
+      0.5989344120025635,
+      0.1753244698047638
+    ],
+    "p_presentation": [
+      0.22574110329151154,
+      0.1753244698047638,
+      0.5989344120025635
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 2,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.5989344120025635,
+    "top1_correct": false,
+    "sc_votes": [
+      0,
+      5,
+      0
+    ],
+    "sc_winner": 1,
+    "sc_support": 5,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.050522804260253906,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 521,
+    "forward_seconds": 3.608020544052124,
+    "top_token_any": {
+      "token": "C",
+      "id": 34
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": false,
+        "reason": "p_ge_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 10,
+    "task_key": "humaneval/115",
+    "dataset": "humaneval",
+    "task_id": "115",
+    "n_options": 3,
+    "option_order": [
+      2,
+      0,
+      1
+    ],
+    "p_by_candidate": [
+      0.3580721914768219,
+      0.146560937166214,
+      0.4953668713569641
+    ],
+    "p_presentation": [
+      0.4953668713569641,
+      0.3580721914768219,
+      0.146560937166214
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.4953668713569641,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      1,
+      3
+    ],
+    "sc_winner": 2,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.055001258850097656,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 514,
+    "forward_seconds": 3.5882186889648438,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 11,
+    "task_key": "humaneval/120",
+    "dataset": "humaneval",
+    "task_id": "120",
+    "n_options": 3,
+    "option_order": [
+      2,
+      1,
+      0
+    ],
+    "p_by_candidate": [
+      0.23576940596103668,
+      0.36953046917915344,
+      0.39470013976097107
+    ],
+    "p_presentation": [
+      0.39470013976097107,
+      0.36953046917915344,
+      0.23576940596103668
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.39470013976097107,
+    "top1_correct": false,
+    "sc_votes": [
+      0,
+      4,
+      1
+    ],
+    "sc_winner": 1,
+    "sc_support": 4,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05657362937927246,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.0449981689453125,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 377,
+    "forward_seconds": 2.5661141872406006,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 12,
+    "task_key": "humaneval/125",
+    "dataset": "humaneval",
+    "task_id": "125",
+    "n_options": 3,
+    "option_order": [
+      2,
+      1,
+      0
+    ],
+    "p_by_candidate": [
+      0.3051531910896301,
+      0.30152785778045654,
+      0.3933189809322357
+    ],
+    "p_presentation": [
+      0.3933189809322357,
+      0.30152785778045654,
+      0.3051531910896301
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.3933189809322357,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      2,
+      2
+    ],
+    "sc_winner": 2,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05100369453430176,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 410,
+    "forward_seconds": 2.9816832542419434,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 13,
+    "task_key": "humaneval/126",
+    "dataset": "humaneval",
+    "task_id": "126",
+    "n_options": 3,
+    "option_order": [
+      2,
+      1,
+      0
+    ],
+    "p_by_candidate": [
+      0.3105214238166809,
+      0.29201239347457886,
+      0.39746609330177307
+    ],
+    "p_presentation": [
+      0.39746609330177307,
+      0.29201239347457886,
+      0.3105214238166809
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.39746609330177307,
+    "top1_correct": false,
+    "sc_votes": [
+      4,
+      0,
+      1
+    ],
+    "sc_winner": 0,
+    "sc_support": 4,
+    "sc_tie": false,
+    "sc_winner_correct": true,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.06899380683898926,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.06324362754821777,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 549,
+    "forward_seconds": 3.7286267280578613,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 14,
+    "task_key": "humaneval/130",
+    "dataset": "humaneval",
+    "task_id": "130",
+    "n_options": 3,
+    "option_order": [
+      2,
+      0,
+      1
+    ],
+    "p_by_candidate": [
+      0.38092470169067383,
+      0.3032209575176239,
+      0.3158542811870575
+    ],
+    "p_presentation": [
+      0.3158542811870575,
+      0.38092470169067383,
+      0.3032209575176239
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.38092470169067383,
+    "top1_correct": true,
+    "sc_votes": [
+      3,
+      1,
+      1
+    ],
+    "sc_winner": 0,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": true,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.06679749488830566,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 703,
+    "forward_seconds": 4.707625389099121,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 15,
+    "task_key": "humaneval/132",
+    "dataset": "humaneval",
+    "task_id": "132",
+    "n_options": 3,
+    "option_order": [
+      2,
+      0,
+      1
+    ],
+    "p_by_candidate": [
+      0.3783150911331177,
+      0.12490341067314148,
+      0.49678146839141846
+    ],
+    "p_presentation": [
+      0.49678146839141846,
+      0.3783150911331177,
+      0.12490341067314148
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.49678146839141846,
+    "top1_correct": false,
+    "sc_votes": [
+      2,
+      1,
+      2
+    ],
+    "sc_winner": 2,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": false,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05554461479187012,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 446,
+    "forward_seconds": 3.3147940635681152,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 16,
+    "task_key": "humaneval/133",
+    "dataset": "humaneval",
+    "task_id": "133",
+    "n_options": 3,
+    "option_order": [
+      2,
+      1,
+      0
+    ],
+    "p_by_candidate": [
+      0.21204866468906403,
+      0.36900246143341064,
+      0.41894885897636414
+    ],
+    "p_presentation": [
+      0.41894885897636414,
+      0.36900246143341064,
+      0.21204866468906403
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.41894885897636414,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      2,
+      2
+    ],
+    "sc_winner": 2,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": false,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.055551767349243164,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 366,
+    "forward_seconds": 2.562534809112549,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 17,
+    "task_key": "humaneval/134",
+    "dataset": "humaneval",
+    "task_id": "134",
+    "n_options": 3,
+    "option_order": [
+      2,
+      0,
+      1
+    ],
+    "p_by_candidate": [
+      0.37748050689697266,
+      0.20010629296302795,
+      0.4224131405353546
+    ],
+    "p_presentation": [
+      0.4224131405353546,
+      0.37748050689697266,
+      0.20010629296302795
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.4224131405353546,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      0,
+      4
+    ],
+    "sc_winner": 2,
+    "sc_support": 4,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.07012701034545898,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 392,
+    "forward_seconds": 2.8530046939849854,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 18,
+    "task_key": "humaneval/140",
+    "dataset": "humaneval",
+    "task_id": "140",
+    "n_options": 3,
+    "option_order": [
+      0,
+      1,
+      2
+    ],
+    "p_by_candidate": [
+      0.37255242466926575,
+      0.48033615946769714,
+      0.14711138606071472
+    ],
+    "p_presentation": [
+      0.37255242466926575,
+      0.48033615946769714,
+      0.14711138606071472
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.48033615946769714,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      3,
+      1
+    ],
+    "sc_winner": 1,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.0594024658203125,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 315,
+    "forward_seconds": 2.305121898651123,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 19,
+    "task_key": "humaneval/145",
+    "dataset": "humaneval",
+    "task_id": "145",
+    "n_options": 3,
+    "option_order": [
+      0,
+      2,
+      1
+    ],
+    "p_by_candidate": [
+      0.3631684184074402,
+      0.31204119324684143,
+      0.3247903883457184
+    ],
+    "p_presentation": [
+      0.3631684184074402,
+      0.3247903883457184,
+      0.31204119324684143
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.3631684184074402,
+    "top1_correct": true,
+    "sc_votes": [
+      3,
+      0,
+      2
+    ],
+    "sc_winner": 0,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": true,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.05201554298400879,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 409,
+    "forward_seconds": 2.9342594146728516,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 20,
+    "task_key": "humaneval/154",
+    "dataset": "humaneval",
+    "task_id": "154",
+    "n_options": 3,
+    "option_order": [
+      0,
+      1,
+      2
+    ],
+    "p_by_candidate": [
+      0.3981912434101105,
+      0.25168943405151367,
+      0.35011935234069824
+    ],
+    "p_presentation": [
+      0.3981912434101105,
+      0.25168943405151367,
+      0.35011935234069824
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.3981912434101105,
+    "top1_correct": true,
+    "sc_votes": [
+      2,
+      2,
+      1
+    ],
+    "sc_winner": 0,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": true,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.05501532554626465,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 350,
+    "forward_seconds": 2.4446322917938232,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 21,
+    "task_key": "humaneval/163",
+    "dataset": "humaneval",
+    "task_id": "163",
+    "n_options": 3,
+    "option_order": [
+      0,
+      1,
+      2
+    ],
+    "p_by_candidate": [
+      0.4127125144004822,
+      0.3731541931629181,
+      0.21413326263427734
+    ],
+    "p_presentation": [
+      0.4127125144004822,
+      0.3731541931629181,
+      0.21413326263427734
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.4127125144004822,
+    "top1_correct": true,
+    "sc_votes": [
+      4,
+      1,
+      0
+    ],
+    "sc_winner": 0,
+    "sc_support": 4,
+    "sc_tie": false,
+    "sc_winner_correct": true,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.05310845375061035,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 361,
+    "forward_seconds": 2.5052490234375,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 22,
+    "task_key": "mbpp/9",
+    "dataset": "mbpp",
+    "task_id": "9",
+    "n_options": 3,
+    "option_order": [
+      0,
+      1,
+      2
+    ],
+    "p_by_candidate": [
+      0.3802107274532318,
+      0.3187607526779175,
+      0.3010285496711731
+    ],
+    "p_presentation": [
+      0.3802107274532318,
+      0.3187607526779175,
+      0.3010285496711731
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.3802107274532318,
+    "top1_correct": true,
+    "sc_votes": [
+      1,
+      3,
+      1
+    ],
+    "sc_winner": 1,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.05358433723449707,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.04498457908630371,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 285,
+    "forward_seconds": 2.125934362411499,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 23,
+    "task_key": "mbpp/63",
+    "dataset": "mbpp",
+    "task_id": "63",
+    "n_options": 3,
+    "option_order": [
+      0,
+      2,
+      1
+    ],
+    "p_by_candidate": [
+      0.3833158314228058,
+      0.23925422132015228,
+      0.37742993235588074
+    ],
+    "p_presentation": [
+      0.3833158314228058,
+      0.37742993235588074,
+      0.23925422132015228
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.3833158314228058,
+    "top1_correct": true,
+    "sc_votes": [
+      1,
+      0,
+      4
+    ],
+    "sc_winner": 2,
+    "sc_support": 4,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.052042484283447266,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.04517769813537598,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 322,
+    "forward_seconds": 2.259392023086548,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 24,
+    "task_key": "mbpp/72",
+    "dataset": "mbpp",
+    "task_id": "72",
+    "n_options": 3,
+    "option_order": [
+      2,
+      1,
+      0
+    ],
+    "p_by_candidate": [
+      0.28814536333084106,
+      0.3521338701248169,
+      0.35972070693969727
+    ],
+    "p_presentation": [
+      0.35972070693969727,
+      0.3521338701248169,
+      0.28814536333084106
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.35972070693969727,
+    "top1_correct": false,
+    "sc_votes": [
+      2,
+      2,
+      1
+    ],
+    "sc_winner": 1,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.053548336029052734,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.048018455505371094,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 268,
+    "forward_seconds": 2.0085031986236572,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 25,
+    "task_key": "mbpp/77",
+    "dataset": "mbpp",
+    "task_id": "77",
+    "n_options": 3,
+    "option_order": [
+      1,
+      0,
+      2
+    ],
+    "p_by_candidate": [
+      0.24631063640117645,
+      0.31172120571136475,
+      0.44196817278862
+    ],
+    "p_presentation": [
+      0.31172120571136475,
+      0.24631063640117645,
+      0.44196817278862
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 2,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.44196817278862,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      0,
+      4
+    ],
+    "sc_winner": 2,
+    "sc_support": 4,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.0682377815246582,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 313,
+    "forward_seconds": 2.2249932289123535,
+    "top_token_any": {
+      "token": "C",
+      "id": 34
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 26,
+    "task_key": "mbpp/84",
+    "dataset": "mbpp",
+    "task_id": "84",
+    "n_options": 3,
+    "option_order": [
+      2,
+      0,
+      1
+    ],
+    "p_by_candidate": [
+      0.3445796072483063,
+      0.37847843766212463,
+      0.2769419550895691
+    ],
+    "p_presentation": [
+      0.2769419550895691,
+      0.3445796072483063,
+      0.37847843766212463
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 2,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.37847843766212463,
+    "top1_correct": false,
+    "sc_votes": [
+      0,
+      1,
+      4
+    ],
+    "sc_winner": 2,
+    "sc_support": 4,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05451345443725586,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.04601764678955078,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 388,
+    "forward_seconds": 2.839808464050293,
+    "top_token_any": {
+      "token": "C",
+      "id": 34
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 27,
+    "task_key": "mbpp/97",
+    "dataset": "mbpp",
+    "task_id": "97",
+    "n_options": 3,
+    "option_order": [
+      1,
+      2,
+      0
+    ],
+    "p_by_candidate": [
+      0.20808351039886475,
+      0.38158342242240906,
+      0.41033297777175903
+    ],
+    "p_presentation": [
+      0.38158342242240906,
+      0.41033297777175903,
+      0.20808351039886475
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.41033297777175903,
+    "top1_correct": false,
+    "sc_votes": [
+      2,
+      1,
+      2
+    ],
+    "sc_winner": 2,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05952262878417969,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 255,
+    "forward_seconds": 1.9960999488830566,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 28,
+    "task_key": "mbpp/103",
+    "dataset": "mbpp",
+    "task_id": "103",
+    "n_options": 3,
+    "option_order": [
+      2,
+      1,
+      0
+    ],
+    "p_by_candidate": [
+      0.19354084134101868,
+      0.3886798918247223,
+      0.41777920722961426
+    ],
+    "p_presentation": [
+      0.41777920722961426,
+      0.3886798918247223,
+      0.19354084134101868
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.41777920722961426,
+    "top1_correct": false,
+    "sc_votes": [
+      0,
+      3,
+      2
+    ],
+    "sc_winner": 1,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.06801128387451172,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.04354500770568848,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 359,
+    "forward_seconds": 2.485985279083252,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 29,
+    "task_key": "mbpp/108",
+    "dataset": "mbpp",
+    "task_id": "108",
+    "n_options": 3,
+    "option_order": [
+      1,
+      0,
+      2
+    ],
+    "p_by_candidate": [
+      0.35733407735824585,
+      0.4588488042354584,
+      0.1838170737028122
+    ],
+    "p_presentation": [
+      0.4588488042354584,
+      0.35733407735824585,
+      0.1838170737028122
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.4588488042354584,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      4,
+      0
+    ],
+    "sc_winner": 1,
+    "sc_support": 4,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05298900604248047,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 264,
+    "forward_seconds": 2.0648152828216553,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 30,
+    "task_key": "mbpp/126",
+    "dataset": "mbpp",
+    "task_id": "126",
+    "n_options": 3,
+    "option_order": [
+      1,
+      2,
+      0
+    ],
+    "p_by_candidate": [
+      0.3224276900291443,
+      0.3788323402404785,
+      0.2987399697303772
+    ],
+    "p_presentation": [
+      0.3788323402404785,
+      0.2987399697303772,
+      0.3224276900291443
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.3788323402404785,
+    "top1_correct": false,
+    "sc_votes": [
+      0,
+      2,
+      3
+    ],
+    "sc_winner": 2,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05308127403259277,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.04503440856933594,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 368,
+    "forward_seconds": 2.5342955589294434,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 31,
+    "task_key": "mbpp/138",
+    "dataset": "mbpp",
+    "task_id": "138",
+    "n_options": 3,
+    "option_order": [
+      1,
+      0,
+      2
+    ],
+    "p_by_candidate": [
+      0.2640253007411957,
+      0.44258102774620056,
+      0.2933937609195709
+    ],
+    "p_presentation": [
+      0.44258102774620056,
+      0.2640253007411957,
+      0.2933937609195709
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.44258102774620056,
+    "top1_correct": false,
+    "sc_votes": [
+      0,
+      3,
+      2
+    ],
+    "sc_winner": 1,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.054001569747924805,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 266,
+    "forward_seconds": 2.0377559661865234,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 32,
+    "task_key": "mbpp/142",
+    "dataset": "mbpp",
+    "task_id": "142",
+    "n_options": 3,
+    "option_order": [
+      2,
+      0,
+      1
+    ],
+    "p_by_candidate": [
+      0.38627076148986816,
+      0.25176429748535156,
+      0.36196503043174744
+    ],
+    "p_presentation": [
+      0.36196503043174744,
+      0.38627076148986816,
+      0.25176429748535156
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.38627076148986816,
+    "top1_correct": true,
+    "sc_votes": [
+      3,
+      1,
+      1
+    ],
+    "sc_winner": 0,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": true,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.05751919746398926,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 311,
+    "forward_seconds": 2.2073419094085693,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 33,
+    "task_key": "mbpp/235",
+    "dataset": "mbpp",
+    "task_id": "235",
+    "n_options": 3,
+    "option_order": [
+      0,
+      2,
+      1
+    ],
+    "p_by_candidate": [
+      0.3836915194988251,
+      0.24426718056201935,
+      0.3720412254333496
+    ],
+    "p_presentation": [
+      0.3836915194988251,
+      0.3720412254333496,
+      0.24426718056201935
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.3836915194988251,
+    "top1_correct": true,
+    "sc_votes": [
+      0,
+      4,
+      1
+    ],
+    "sc_winner": 1,
+    "sc_support": 4,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.05108380317687988,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.04476499557495117,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 256,
+    "forward_seconds": 1.9722743034362793,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 34,
+    "task_key": "mbpp/237",
+    "dataset": "mbpp",
+    "task_id": "237",
+    "n_options": 3,
+    "option_order": [
+      1,
+      2,
+      0
+    ],
+    "p_by_candidate": [
+      0.19187034666538239,
+      0.4045141339302063,
+      0.4036155045032501
+    ],
+    "p_presentation": [
+      0.4045141339302063,
+      0.4036155045032501,
+      0.19187034666538239
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.4045141339302063,
+    "top1_correct": false,
+    "sc_votes": [
+      0,
+      1,
+      4
+    ],
+    "sc_winner": 2,
+    "sc_support": 4,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05507779121398926,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.047019243240356445,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 260,
+    "forward_seconds": 2.0622050762176514,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 35,
+    "task_key": "mbpp/244",
+    "dataset": "mbpp",
+    "task_id": "244",
+    "n_options": 3,
+    "option_order": [
+      1,
+      0,
+      2
+    ],
+    "p_by_candidate": [
+      0.35412395000457764,
+      0.3858538269996643,
+      0.26002222299575806
+    ],
+    "p_presentation": [
+      0.3858538269996643,
+      0.35412395000457764,
+      0.26002222299575806
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.3858538269996643,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      1,
+      3
+    ],
+    "sc_winner": 2,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.05454516410827637,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0460047721862793,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 267,
+    "forward_seconds": 2.0035130977630615,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 36,
+    "task_key": "mbpp/251",
+    "dataset": "mbpp",
+    "task_id": "251",
+    "n_options": 3,
+    "option_order": [
+      2,
+      1,
+      0
+    ],
+    "p_by_candidate": [
+      0.27993857860565186,
+      0.3694083094596863,
+      0.35065317153930664
+    ],
+    "p_presentation": [
+      0.35065317153930664,
+      0.3694083094596863,
+      0.27993857860565186
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.3694083094596863,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      4,
+      0
+    ],
+    "sc_winner": 1,
+    "sc_support": 4,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.061568260192871094,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 245,
+    "forward_seconds": 1.8753480911254883,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 37,
+    "task_key": "mbpp/259",
+    "dataset": "mbpp",
+    "task_id": "259",
+    "n_options": 3,
+    "option_order": [
+      2,
+      1,
+      0
+    ],
+    "p_by_candidate": [
+      0.31558042764663696,
+      0.2949690818786621,
+      0.3894505500793457
+    ],
+    "p_presentation": [
+      0.3894505500793457,
+      0.2949690818786621,
+      0.31558042764663696
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.3894505500793457,
+    "top1_correct": false,
+    "sc_votes": [
+      4,
+      1,
+      0
+    ],
+    "sc_winner": 0,
+    "sc_support": 4,
+    "sc_tie": false,
+    "sc_winner_correct": true,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.06054544448852539,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.04399895668029785,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 291,
+    "forward_seconds": 2.138280153274536,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 38,
+    "task_key": "mbpp/260",
+    "dataset": "mbpp",
+    "task_id": "260",
+    "n_options": 3,
+    "option_order": [
+      0,
+      1,
+      2
+    ],
+    "p_by_candidate": [
+      0.39648082852363586,
+      0.4310404658317566,
+      0.17247876524925232
+    ],
+    "p_presentation": [
+      0.39648082852363586,
+      0.4310404658317566,
+      0.17247876524925232
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.4310404658317566,
+    "top1_correct": false,
+    "sc_votes": [
+      2,
+      2,
+      1
+    ],
+    "sc_winner": 1,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.06400346755981445,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 439,
+    "forward_seconds": 3.142366886138916,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 39,
+    "task_key": "mbpp/264",
+    "dataset": "mbpp",
+    "task_id": "264",
+    "n_options": 3,
+    "option_order": [
+      2,
+      0,
+      1
+    ],
+    "p_by_candidate": [
+      0.3394988775253296,
+      0.2380935698747635,
+      0.4224076271057129
+    ],
+    "p_presentation": [
+      0.4224076271057129,
+      0.3394988775253296,
+      0.2380935698747635
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.4224076271057129,
+    "top1_correct": false,
+    "sc_votes": [
+      3,
+      1,
+      1
+    ],
+    "sc_winner": 0,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": true,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.057561635971069336,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.043004512786865234,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 296,
+    "forward_seconds": 2.212078332901001,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 40,
+    "task_key": "mbpp/268",
+    "dataset": "mbpp",
+    "task_id": "268",
+    "n_options": 3,
+    "option_order": [
+      0,
+      2,
+      1
+    ],
+    "p_by_candidate": [
+      0.3409097194671631,
+      0.23578886687755585,
+      0.42330145835876465
+    ],
+    "p_presentation": [
+      0.3409097194671631,
+      0.42330145835876465,
+      0.23578886687755585
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.42330145835876465,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      2,
+      2
+    ],
+    "sc_winner": 2,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.07044172286987305,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 224,
+    "forward_seconds": 1.8778736591339111,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 41,
+    "task_key": "mbpp/278",
+    "dataset": "mbpp",
+    "task_id": "278",
+    "n_options": 3,
+    "option_order": [
+      2,
+      1,
+      0
+    ],
+    "p_by_candidate": [
+      0.2522575855255127,
+      0.3750677704811096,
+      0.3726746141910553
+    ],
+    "p_presentation": [
+      0.3726746141910553,
+      0.3750677704811096,
+      0.2522575855255127
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.3750677704811096,
+    "top1_correct": false,
+    "sc_votes": [
+      0,
+      3,
+      2
+    ],
+    "sc_winner": 1,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.062024831771850586,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 252,
+    "forward_seconds": 1.979809045791626,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 42,
+    "task_key": "mbpp/300",
+    "dataset": "mbpp",
+    "task_id": "300",
+    "n_options": 3,
+    "option_order": [
+      2,
+      1,
+      0
+    ],
+    "p_by_candidate": [
+      0.3266093134880066,
+      0.36208251118659973,
+      0.31130820512771606
+    ],
+    "p_presentation": [
+      0.31130820512771606,
+      0.36208251118659973,
+      0.3266093134880066
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.36208251118659973,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      2,
+      2
+    ],
+    "sc_winner": 1,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.06853961944580078,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 282,
+    "forward_seconds": 2.2044546604156494,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 43,
+    "task_key": "mbpp/305",
+    "dataset": "mbpp",
+    "task_id": "305",
+    "n_options": 3,
+    "option_order": [
+      0,
+      1,
+      2
+    ],
+    "p_by_candidate": [
+      0.42505747079849243,
+      0.37082019448280334,
+      0.20412226021289825
+    ],
+    "p_presentation": [
+      0.42505747079849243,
+      0.37082019448280334,
+      0.20412226021289825
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.42505747079849243,
+    "top1_correct": true,
+    "sc_votes": [
+      3,
+      0,
+      2
+    ],
+    "sc_winner": 0,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": true,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.059574127197265625,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 260,
+    "forward_seconds": 2.0928497314453125,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 44,
+    "task_key": "mbpp/306",
+    "dataset": "mbpp",
+    "task_id": "306",
+    "n_options": 3,
+    "option_order": [
+      0,
+      2,
+      1
+    ],
+    "p_by_candidate": [
+      0.3721314072608948,
+      0.2243742048740387,
+      0.40349435806274414
+    ],
+    "p_presentation": [
+      0.3721314072608948,
+      0.40349435806274414,
+      0.2243742048740387
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.40349435806274414,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      0,
+      4
+    ],
+    "sc_winner": 2,
+    "sc_support": 4,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.0541079044342041,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 556,
+    "forward_seconds": 3.825741767883301,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 45,
+    "task_key": "mbpp/310",
+    "dataset": "mbpp",
+    "task_id": "310",
+    "n_options": 3,
+    "option_order": [
+      2,
+      1,
+      0
+    ],
+    "p_by_candidate": [
+      0.24228087067604065,
+      0.2889685034751892,
+      0.46875059604644775
+    ],
+    "p_presentation": [
+      0.46875059604644775,
+      0.2889685034751892,
+      0.24228087067604065
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.46875059604644775,
+    "top1_correct": false,
+    "sc_votes": [
+      0,
+      2,
+      3
+    ],
+    "sc_winner": 2,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.055557966232299805,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 214,
+    "forward_seconds": 1.764608383178711,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 46,
+    "task_key": "mbpp/311",
+    "dataset": "mbpp",
+    "task_id": "311",
+    "n_options": 3,
+    "option_order": [
+      2,
+      0,
+      1
+    ],
+    "p_by_candidate": [
+      0.47974011301994324,
+      0.20969170331954956,
+      0.3105681538581848
+    ],
+    "p_presentation": [
+      0.3105681538581848,
+      0.47974011301994324,
+      0.20969170331954956
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.47974011301994324,
+    "top1_correct": true,
+    "sc_votes": [
+      3,
+      1,
+      1
+    ],
+    "sc_winner": 0,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": true,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.0619962215423584,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 300,
+    "forward_seconds": 2.2841696739196777,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 47,
+    "task_key": "mbpp/391",
+    "dataset": "mbpp",
+    "task_id": "391",
+    "n_options": 3,
+    "option_order": [
+      2,
+      0,
+      1
+    ],
+    "p_by_candidate": [
+      0.3239116966724396,
+      0.27183184027671814,
+      0.4042564630508423
+    ],
+    "p_presentation": [
+      0.4042564630508423,
+      0.3239116966724396,
+      0.27183184027671814
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.4042564630508423,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      1,
+      3
+    ],
+    "sc_winner": 2,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05144166946411133,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 283,
+    "forward_seconds": 2.1278607845306396,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 48,
+    "task_key": "mbpp/398",
+    "dataset": "mbpp",
+    "task_id": "398",
+    "n_options": 3,
+    "option_order": [
+      2,
+      0,
+      1
+    ],
+    "p_by_candidate": [
+      0.4110579788684845,
+      0.17734263837337494,
+      0.4115993082523346
+    ],
+    "p_presentation": [
+      0.4115993082523346,
+      0.4110579788684845,
+      0.17734263837337494
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.4115993082523346,
+    "top1_correct": false,
+    "sc_votes": [
+      2,
+      2,
+      1
+    ],
+    "sc_winner": 0,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": true,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05499839782714844,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.044550180435180664,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 252,
+    "forward_seconds": 1.9606695175170898,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 49,
+    "task_key": "mbpp/421",
+    "dataset": "mbpp",
+    "task_id": "421",
+    "n_options": 3,
+    "option_order": [
+      2,
+      0,
+      1
+    ],
+    "p_by_candidate": [
+      0.5043448209762573,
+      0.19369010627269745,
+      0.30196502804756165
+    ],
+    "p_presentation": [
+      0.30196502804756165,
+      0.5043448209762573,
+      0.19369010627269745
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.5043448209762573,
+    "top1_correct": true,
+    "sc_votes": [
+      3,
+      2,
+      0
+    ],
+    "sc_winner": 0,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": true,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.049008846282958984,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 226,
+    "forward_seconds": 1.907212257385254,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "p_ge_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 50,
+    "task_key": "mbpp/424",
+    "dataset": "mbpp",
+    "task_id": "424",
+    "n_options": 3,
+    "option_order": [
+      0,
+      2,
+      1
+    ],
+    "p_by_candidate": [
+      0.4431118965148926,
+      0.2305297702550888,
+      0.3263584077358246
+    ],
+    "p_presentation": [
+      0.4431118965148926,
+      0.3263584077358246,
+      0.2305297702550888
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.4431118965148926,
+    "top1_correct": true,
+    "sc_votes": [
+      1,
+      2,
+      2
+    ],
+    "sc_winner": 2,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.05253744125366211,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.04403066635131836,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 229,
+    "forward_seconds": 1.8185641765594482,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 51,
+    "task_key": "mbpp/430",
+    "dataset": "mbpp",
+    "task_id": "430",
+    "n_options": 3,
+    "option_order": [
+      2,
+      1,
+      0
+    ],
+    "p_by_candidate": [
+      0.2066727578639984,
+      0.3820694386959076,
+      0.411257803440094
+    ],
+    "p_presentation": [
+      0.411257803440094,
+      0.3820694386959076,
+      0.2066727578639984
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.411257803440094,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      1,
+      3
+    ],
+    "sc_winner": 2,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.0520167350769043,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 259,
+    "forward_seconds": 2.037539005279541,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 52,
+    "task_key": "mbpp/437",
+    "dataset": "mbpp",
+    "task_id": "437",
+    "n_options": 3,
+    "option_order": [
+      2,
+      0,
+      1
+    ],
+    "p_by_candidate": [
+      0.33777308464050293,
+      0.3052462935447693,
+      0.35698071122169495
+    ],
+    "p_presentation": [
+      0.35698071122169495,
+      0.33777308464050293,
+      0.3052462935447693
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.35698071122169495,
+    "top1_correct": false,
+    "sc_votes": [
+      0,
+      4,
+      1
+    ],
+    "sc_winner": 1,
+    "sc_support": 4,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05100560188293457,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.04541015625,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 241,
+    "forward_seconds": 1.867051124572754,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 53,
+    "task_key": "mbpp/440",
+    "dataset": "mbpp",
+    "task_id": "440",
+    "n_options": 3,
+    "option_order": [
+      2,
+      0,
+      1
+    ],
+    "p_by_candidate": [
+      0.3758632242679596,
+      0.21052390336990356,
+      0.41361284255981445
+    ],
+    "p_presentation": [
+      0.41361284255981445,
+      0.3758632242679596,
+      0.21052390336990356
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.41361284255981445,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      1,
+      3
+    ],
+    "sc_winner": 2,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05454659461975098,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 314,
+    "forward_seconds": 2.2279415130615234,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 54,
+    "task_key": "mbpp/448",
+    "dataset": "mbpp",
+    "task_id": "448",
+    "n_options": 3,
+    "option_order": [
+      0,
+      1,
+      2
+    ],
+    "p_by_candidate": [
+      0.3584902584552765,
+      0.47693490982055664,
+      0.16457486152648926
+    ],
+    "p_presentation": [
+      0.3584902584552765,
+      0.47693490982055664,
+      0.16457486152648926
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.47693490982055664,
+    "top1_correct": false,
+    "sc_votes": [
+      2,
+      3,
+      0
+    ],
+    "sc_winner": 1,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.06254172325134277,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 416,
+    "forward_seconds": 3.01688551902771,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 55,
+    "task_key": "mbpp/462",
+    "dataset": "mbpp",
+    "task_id": "462",
+    "n_options": 3,
+    "option_order": [
+      1,
+      2,
+      0
+    ],
+    "p_by_candidate": [
+      0.2019338756799698,
+      0.43013253808021545,
+      0.36793360114097595
+    ],
+    "p_presentation": [
+      0.43013253808021545,
+      0.36793360114097595,
+      0.2019338756799698
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.43013253808021545,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      2,
+      2
+    ],
+    "sc_winner": 1,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.06102585792541504,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 268,
+    "forward_seconds": 2.1223180294036865,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 56,
+    "task_key": "mbpp/473",
+    "dataset": "mbpp",
+    "task_id": "473",
+    "n_options": 3,
+    "option_order": [
+      1,
+      2,
+      0
+    ],
+    "p_by_candidate": [
+      0.24347424507141113,
+      0.41035160422325134,
+      0.34617409110069275
+    ],
+    "p_presentation": [
+      0.41035160422325134,
+      0.34617409110069275,
+      0.24347424507141113
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.41035160422325134,
+    "top1_correct": false,
+    "sc_votes": [
+      2,
+      0,
+      3
+    ],
+    "sc_winner": 2,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05754828453063965,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.045998573303222656,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 262,
+    "forward_seconds": 2.0886168479919434,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 57,
+    "task_key": "mbpp/572",
+    "dataset": "mbpp",
+    "task_id": "572",
+    "n_options": 3,
+    "option_order": [
+      1,
+      2,
+      0
+    ],
+    "p_by_candidate": [
+      0.26916754245758057,
+      0.38132649660110474,
+      0.3495059609413147
+    ],
+    "p_presentation": [
+      0.38132649660110474,
+      0.3495059609413147,
+      0.26916754245758057
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.38132649660110474,
+    "top1_correct": false,
+    "sc_votes": [
+      3,
+      1,
+      1
+    ],
+    "sc_winner": 0,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": true,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.06156349182128906,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.05998706817626953,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 247,
+    "forward_seconds": 1.9474527835845947,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 58,
+    "task_key": "mbpp/581",
+    "dataset": "mbpp",
+    "task_id": "581",
+    "n_options": 3,
+    "option_order": [
+      0,
+      1,
+      2
+    ],
+    "p_by_candidate": [
+      0.29111599922180176,
+      0.21406713128089905,
+      0.49481695890426636
+    ],
+    "p_presentation": [
+      0.29111599922180176,
+      0.21406713128089905,
+      0.49481695890426636
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 2,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.49481695890426636,
+    "top1_correct": false,
+    "sc_votes": [
+      2,
+      1,
+      2
+    ],
+    "sc_winner": 2,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.08899712562561035,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 271,
+    "forward_seconds": 2.1415727138519287,
+    "top_token_any": {
+      "token": "C",
+      "id": 34
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 59,
+    "task_key": "mbpp/590",
+    "dataset": "mbpp",
+    "task_id": "590",
+    "n_options": 3,
+    "option_order": [
+      0,
+      1,
+      2
+    ],
+    "p_by_candidate": [
+      0.40086546540260315,
+      0.3726591169834137,
+      0.22647538781166077
+    ],
+    "p_presentation": [
+      0.40086546540260315,
+      0.3726591169834137,
+      0.22647538781166077
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.40086546540260315,
+    "top1_correct": true,
+    "sc_votes": [
+      1,
+      4,
+      0
+    ],
+    "sc_winner": 1,
+    "sc_support": 4,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.05611991882324219,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.045998573303222656,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 251,
+    "forward_seconds": 2.0475006103515625,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 60,
+    "task_key": "mbpp/592",
+    "dataset": "mbpp",
+    "task_id": "592",
+    "n_options": 3,
+    "option_order": [
+      0,
+      1,
+      2
+    ],
+    "p_by_candidate": [
+      0.31895992159843445,
+      0.4579446315765381,
+      0.22309543192386627
+    ],
+    "p_presentation": [
+      0.31895992159843445,
+      0.4579446315765381,
+      0.22309543192386627
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.4579446315765381,
+    "top1_correct": false,
+    "sc_votes": [
+      0,
+      4,
+      1
+    ],
+    "sc_winner": 1,
+    "sc_support": 4,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.06853365898132324,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 535,
+    "forward_seconds": 3.6867873668670654,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 61,
+    "task_key": "mbpp/603",
+    "dataset": "mbpp",
+    "task_id": "603",
+    "n_options": 3,
+    "option_order": [
+      0,
+      1,
+      2
+    ],
+    "p_by_candidate": [
+      0.38410094380378723,
+      0.4548167288303375,
+      0.16108229756355286
+    ],
+    "p_presentation": [
+      0.38410094380378723,
+      0.4548167288303375,
+      0.16108229756355286
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.4548167288303375,
+    "top1_correct": false,
+    "sc_votes": [
+      2,
+      2,
+      1
+    ],
+    "sc_winner": 1,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.049999237060546875,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 378,
+    "forward_seconds": 2.625913143157959,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 62,
+    "task_key": "mbpp/607",
+    "dataset": "mbpp",
+    "task_id": "607",
+    "n_options": 3,
+    "option_order": [
+      1,
+      2,
+      0
+    ],
+    "p_by_candidate": [
+      0.1846235692501068,
+      0.3358503580093384,
+      0.4795260429382324
+    ],
+    "p_presentation": [
+      0.3358503580093384,
+      0.4795260429382324,
+      0.1846235692501068
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.4795260429382324,
+    "top1_correct": false,
+    "sc_votes": [
+      0,
+      2,
+      3
+    ],
+    "sc_winner": 2,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05304098129272461,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 267,
+    "forward_seconds": 2.0681545734405518,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 63,
+    "task_key": "mbpp/615",
+    "dataset": "mbpp",
+    "task_id": "615",
+    "n_options": 3,
+    "option_order": [
+      2,
+      1,
+      0
+    ],
+    "p_by_candidate": [
+      0.18111105263233185,
+      0.4412583112716675,
+      0.3776305913925171
+    ],
+    "p_presentation": [
+      0.3776305913925171,
+      0.4412583112716675,
+      0.18111105263233185
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.4412583112716675,
+    "top1_correct": false,
+    "sc_votes": [
+      0,
+      3,
+      2
+    ],
+    "sc_winner": 1,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05898857116699219,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 259,
+    "forward_seconds": 2.018477439880371,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 64,
+    "task_key": "mbpp/638",
+    "dataset": "mbpp",
+    "task_id": "638",
+    "n_options": 3,
+    "option_order": [
+      1,
+      2,
+      0
+    ],
+    "p_by_candidate": [
+      0.18460004031658173,
+      0.38971152901649475,
+      0.42568835616111755
+    ],
+    "p_presentation": [
+      0.38971152901649475,
+      0.42568835616111755,
+      0.18460004031658173
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.42568835616111755,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      3,
+      1
+    ],
+    "sc_winner": 1,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05150008201599121,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.044985294342041016,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 375,
+    "forward_seconds": 2.5695924758911133,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 65,
+    "task_key": "mbpp/735",
+    "dataset": "mbpp",
+    "task_id": "735",
+    "n_options": 3,
+    "option_order": [
+      2,
+      0,
+      1
+    ],
+    "p_by_candidate": [
+      0.3694894313812256,
+      0.23740103840827942,
+      0.3931094706058502
+    ],
+    "p_presentation": [
+      0.3931094706058502,
+      0.3694894313812256,
+      0.23740103840827942
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.3931094706058502,
+    "top1_correct": false,
+    "sc_votes": [
+      3,
+      1,
+      1
+    ],
+    "sc_winner": 0,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": true,
+    "random_candidate": 1,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.05698966979980469,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.04505562782287598,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 292,
+    "forward_seconds": 2.186570882797241,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 1,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 66,
+    "task_key": "mbpp/745",
+    "dataset": "mbpp",
+    "task_id": "745",
+    "n_options": 3,
+    "option_order": [
+      1,
+      2,
+      0
+    ],
+    "p_by_candidate": [
+      0.21659767627716064,
+      0.4616279602050781,
+      0.321774423122406
+    ],
+    "p_presentation": [
+      0.4616279602050781,
+      0.321774423122406,
+      0.21659767627716064
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.4616279602050781,
+    "top1_correct": false,
+    "sc_votes": [
+      0,
+      4,
+      1
+    ],
+    "sc_winner": 1,
+    "sc_support": 4,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.10349249839782715,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 353,
+    "forward_seconds": 2.5622706413269043,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 67,
+    "task_key": "mbpp/749",
+    "dataset": "mbpp",
+    "task_id": "749",
+    "n_options": 3,
+    "option_order": [
+      2,
+      0,
+      1
+    ],
+    "p_by_candidate": [
+      0.36040133237838745,
+      0.21051794290542603,
+      0.4290807843208313
+    ],
+    "p_presentation": [
+      0.4290807843208313,
+      0.36040133237838745,
+      0.21051794290542603
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.4290807843208313,
+    "top1_correct": false,
+    "sc_votes": [
+      1,
+      2,
+      2
+    ],
+    "sc_winner": 2,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.07272648811340332,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 220,
+    "forward_seconds": 1.755448818206787,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 68,
+    "task_key": "mbpp/758",
+    "dataset": "mbpp",
+    "task_id": "758",
+    "n_options": 3,
+    "option_order": [
+      1,
+      0,
+      2
+    ],
+    "p_by_candidate": [
+      0.3426608443260193,
+      0.47136497497558594,
+      0.18597412109375
+    ],
+    "p_presentation": [
+      0.47136497497558594,
+      0.3426608443260193,
+      0.18597412109375
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.47136497497558594,
+    "top1_correct": false,
+    "sc_votes": [
+      3,
+      0,
+      2
+    ],
+    "sc_winner": 0,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": true,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.08450603485107422,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.07952237129211426,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 2,
+    "input_tokens": 225,
+    "forward_seconds": 1.910273790359497,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 69,
+    "task_key": "mbpp/765",
+    "dataset": "mbpp",
+    "task_id": "765",
+    "n_options": 3,
+    "option_order": [
+      2,
+      1,
+      0
+    ],
+    "p_by_candidate": [
+      0.23916541039943695,
+      0.3809916079044342,
+      0.37984299659729004
+    ],
+    "p_presentation": [
+      0.37984299659729004,
+      0.3809916079044342,
+      0.23916541039943695
+    ],
+    "top1_candidate": 1,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.3809916079044342,
+    "top1_correct": false,
+    "sc_votes": [
+      2,
+      2,
+      1
+    ],
+    "sc_winner": 1,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": false,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.10152506828308105,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 306,
+    "forward_seconds": 2.3646163940429688,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 1,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 1,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 1,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 1,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 70,
+    "task_key": "mbpp/769",
+    "dataset": "mbpp",
+    "task_id": "769",
+    "n_options": 3,
+    "option_order": [
+      0,
+      1,
+      2
+    ],
+    "p_by_candidate": [
+      0.45815739035606384,
+      0.3626044988632202,
+      0.17923812568187714
+    ],
+    "p_presentation": [
+      0.45815739035606384,
+      0.3626044988632202,
+      0.17923812568187714
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.45815739035606384,
+    "top1_correct": true,
+    "sc_votes": [
+      2,
+      2,
+      1
+    ],
+    "sc_winner": 0,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": true,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.09642362594604492,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 233,
+    "forward_seconds": 1.9092495441436768,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 71,
+    "task_key": "mbpp/773",
+    "dataset": "mbpp",
+    "task_id": "773",
+    "n_options": 3,
+    "option_order": [
+      1,
+      2,
+      0
+    ],
+    "p_by_candidate": [
+      0.15974029898643494,
+      0.3235316574573517,
+      0.5167280435562134
+    ],
+    "p_presentation": [
+      0.3235316574573517,
+      0.5167280435562134,
+      0.15974029898643494
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.5167280435562134,
+    "top1_correct": false,
+    "sc_votes": [
+      0,
+      1,
+      4
+    ],
+    "sc_winner": 2,
+    "sc_support": 4,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 2,
+    "random_candidate_correct": false,
+    "gate_top1_pass": false,
+    "gate_top1_seconds": 0.10750770568847656,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_sc_pass": false,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": false,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 278,
+    "forward_seconds": 2.1922693252563477,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": false,
+        "reason": "p_ge_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 2,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "gate_fail"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 72,
+    "task_key": "mbpp/780",
+    "dataset": "mbpp",
+    "task_id": "780",
+    "n_options": 3,
+    "option_order": [
+      0,
+      2,
+      1
+    ],
+    "p_by_candidate": [
+      0.3897447884082794,
+      0.27273207902908325,
+      0.3375231921672821
+    ],
+    "p_presentation": [
+      0.3897447884082794,
+      0.3375231921672821,
+      0.27273207902908325
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 0,
+    "p_top1": 0.3897447884082794,
+    "top1_correct": true,
+    "sc_votes": [
+      2,
+      1,
+      2
+    ],
+    "sc_winner": 0,
+    "sc_support": 2,
+    "sc_tie": true,
+    "sc_winner_correct": true,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.17765569686889648,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 274,
+    "forward_seconds": 2.2589447498321533,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 73,
+    "task_key": "mbpp/788",
+    "dataset": "mbpp",
+    "task_id": "788",
+    "n_options": 3,
+    "option_order": [
+      2,
+      0,
+      1
+    ],
+    "p_by_candidate": [
+      0.4371623992919922,
+      0.21594473719596863,
+      0.3468928337097168
+    ],
+    "p_presentation": [
+      0.3468928337097168,
+      0.4371623992919922,
+      0.21594473719596863
+    ],
+    "top1_candidate": 0,
+    "top1_presentation_position": 1,
+    "correct_candidate": 0,
+    "correct_presentation_position": 1,
+    "p_top1": 0.4371623992919922,
+    "top1_correct": true,
+    "sc_votes": [
+      3,
+      1,
+      1
+    ],
+    "sc_winner": 0,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": true,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.11656355857849121,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 220,
+    "forward_seconds": 1.9602577686309814,
+    "top_token_any": {
+      "token": "B",
+      "id": 33
+    },
+    "policies": {
+      "b1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 0,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 0,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 0,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 0,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  },
+  {
+    "run_seed": 20261230,
+    "task_index": 74,
+    "task_key": "mbpp/801",
+    "dataset": "mbpp",
+    "task_id": "801",
+    "n_options": 3,
+    "option_order": [
+      2,
+      1,
+      0
+    ],
+    "p_by_candidate": [
+      0.23317769169807434,
+      0.34585288166999817,
+      0.4209693670272827
+    ],
+    "p_presentation": [
+      0.4209693670272827,
+      0.34585288166999817,
+      0.23317769169807434
+    ],
+    "top1_candidate": 2,
+    "top1_presentation_position": 0,
+    "correct_candidate": 0,
+    "correct_presentation_position": 2,
+    "p_top1": 0.4209693670272827,
+    "top1_correct": false,
+    "sc_votes": [
+      2,
+      0,
+      3
+    ],
+    "sc_winner": 2,
+    "sc_support": 3,
+    "sc_tie": false,
+    "sc_winner_correct": false,
+    "random_candidate": 0,
+    "random_candidate_correct": true,
+    "gate_top1_pass": true,
+    "gate_top1_seconds": 0.06336784362792969,
+    "gate_top1_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_sc_pass": true,
+    "gate_sc_seconds": 0.0,
+    "gate_sc_detail": {
+      "status": "ok",
+      "stored_visible_pass": true,
+      "consistent": true
+    },
+    "gate_executed_unique_n": 1,
+    "input_tokens": 327,
+    "forward_seconds": 2.3472073078155518,
+    "top_token_any": {
+      "token": "A",
+      "id": 32
+    },
+    "policies": {
+      "b1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "top1"
+      },
+      "b2": {
+        "candidate": 2,
+        "review": true,
+        "reason": "p_below_0.5"
+      },
+      "b3": {
+        "candidate": 2,
+        "review": false,
+        "reason": "sc_plurality"
+      },
+      "b4": {
+        "candidate": 0,
+        "review": false,
+        "reason": "uniform_random"
+      },
+      "b5": {
+        "candidate": 2,
+        "review": true,
+        "reason": "full_review"
+      },
+      "i1": {
+        "candidate": 2,
+        "review": false,
+        "reason": "gate_pass"
+      },
+      "i2": {
+        "candidate": 2,
+        "review": false,
+        "reason": "gate_pass"
+      }
+    }
+  }
+]

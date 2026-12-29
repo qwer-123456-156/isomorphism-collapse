@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-29",
+  "experiment": "benchmark_pilot_collu_20261229",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.14",
+  "device": "cpu",
+  "dtype": "float32",
+  "torch_threads": 24,
+  "packages": {
+    "torch": "2.5.1+cpu",
+    "transformers": "4.46.3",
+    "accelerate": "1.1.1",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "0.36.2",
+    "pyarrow": "26.0.1",
+    "numpy": "2.5.5"
+  },
+  "dataset": {
+    "name": "lt-asset/collu-bench",
+    "hf_revision": "886c68053c5f4f63dfd41d9162b5b91e227e94c3",
+    "license": "BSD-3-Clause-Clear",
+    "source": "https://huggingface.co/datasets/lt-asset/collu-bench",
+    "shards_used": [
+      {
+        "name": "train-00004-of-00005.parquet",
+        "bytes": 85752170,
+        "sha256": "e879ffcee9fdb1f13bc115e1dd71dd170b65f7c09d33d946eefe2c8dffd04e78",
+        "rows": 2646
+      }
+    ],
+    "selected_tasks": 75,
+    "selected_options_per_task": 3
+  },
+  "model": {
+    "name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "hf_revision": "2e1fd397ee46e1388853d2af2c993145b0f1098a",
+    "license": "Apache-2.0",
+    "local_dir": "C:\\Users\\21182\\dsh_models\\qwen2.5-coder-1.5b-instruct",
+    "model.safetensors_sha256": "c1b9b30e907950516ba3c646bdf570d8084c25a6410a0cdca80cf04b11bc13a8",
+    "tokenizer.json_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "config.json_sha256": "88f9a17863c05fb313515d2ff74b1098e0c35579f99068e32beda00618508ae0",
+    "download_source": "ModelScope (SHA verified against ModelScope metadata; local model loaded with local_files_only)"
+  },
+  "selected_data_file_sha256": "44a563659d47efcb0c7337e85e440c1b290a4cb6d346730187a9c0d15d40e9df",
+  "run_seeds": [
+    20261229,
+    20261230,
+    20261231
+  ],
+  "file_sha256": {
+    "AUDIT_BENCH_PILOT_REPORT.md": "8d2ca578a29b3da0fb6bb9f5b19b8d3d35e0a9a7e5e52df9e80828991bacbc21",
+    "author_5q_collu_pilot.md": "4aece66ec2b2c7e37aa617f1781b6465193d3515f2fd22bb6efc8a93d0aa0dca",
+    "badcases_20261229.md": "abc670adf45164ae3e9c2b13557bbb5d1030eaebf87a3150c24999b8d9013269",
+    "boundary_and_unverifiable.md": "acd3a0b80f04d5a16eb6d2f4508256c051d78babcf451d3367a7d11816053222",
+    "build_collu_subset.py": "9cccf924015ab97dca8002ed1757aa02388207a5816ac34ec1c7e74fb05e0ba8",
+    "collu_common.py": "d730ee3b2d77461d5e0355a1398f575e31e98d8d7adc16aa726feff1772af424",
+    "core_hash_after.json": "f90435399b17b1fb2995a628381c437edc0a6b56f5e1d70f1e45b6ea4ecf2f1a",
+    "core_hash_before.json": "a1b9d31f5485c68d66c5f4b114ab0e714f7359b13d3a953ad6070d83ce1e531c",
+    "core_hash_comparison.json": "31979c4d3eeef68845a082f2d990b967bbf9f1e52f03b8ca4f5fdc0359c762ed",
+    "data/collu_selected_tasks.json": "44a563659d47efcb0c7337e85e440c1b290a4cb6d346730187a9c0d15d40e9df",
+    "DATA_LICENSE_NOTE.md": "efc9b640a74faf60c5f149b27f0286af1c74a6038ba9aceffe379714c96ab792",
+    "experiment_spec.md": "09de7b32af45d136734a560ade3b73c49575e7e3b738d62afb9fbd08e97e446b",
+    "posthoc_collu_diagnostics.py": "9e17fc979dbdedc49badef7f7c927d6bf738dcaa10221e03cda1b9d6733b1216",
+    "README.md": "51968912c173f374cf481d4c127ab9862045121be3789d688b2db904754bac3c",
+    "requirements_versions.txt": "b852a675c8634b89ee45f63a003205b8d4ad505b788d0695571d8020abd80b34",
+    "RESULT_CARD.md": "72292d4829c3daafde81fae3893085061babd6c6930ce42e4681a82b2b628bf7",
+    "results/cost.json": "b6df1d59056783d25b7c4b3f5514eadec32cfd833c5bbe7cafd32995d5f3b9c0",
+    "results/data_build_audit.json": "18eb048da5274f486df64558c67f72288e33f1ba29f2ecfb5bab68ab20e9c9f9",
+    "results/gate_audit.json": "fa1980c5a459ff96fa52002d95c949c9838990c6be21562a4a23fc63c7e01dd0",
+    "results/model_diagnostics.json": "41152ba0f09365c2aa610fb5389fad0e1956628ebddc3a2c32c0ee190f8cec3f",
+    "results/pooled_metrics.csv": "7974e3b63e250a9745596e7511ac7c19f1bdcc9f2d70b5d5202dcf2f17b2f953",
+    "results/posthoc_diagnostics.json": "b0bf47e64b16286ea617e3bdf42d03d800d76f23b408e6ecb3c2242bd5042489",
+    "results/predictions.csv": "8938de374c945f559e8456e5cf4731c63719a24402ea85da3913bef2a513746a",
+    "results/records_all.json": "9af1bce1bfb63c511fec85905473004b9a66c1989fe73656c9873e1501db1d10",
+    "results/run_log.txt": "ee8eeaef249739da82eef4f289d6f2a78fa2c9ea13a88e9c732ada7d37c0dd92",
+    "results/run_log_raw.txt": "677b91a977f0a7876e1052be25c62a9e81180a46a2cee54ace5610c5b43a1a27",
+    "results/run_meta_20261229.json": "673e70d641f927a73bf32e082d16aff25592ffab741ec6290c64ad6bda62e034",
+    "results/run_meta_20261230.json": "5215a076e9bd8120ee248ab5081e2e13a164362f30ba1d543cec06bf5a57ab7c",
+    "results/run_meta_20261231.json": "40464ff4c90c3c06d363d352316b07965763c1db2d29e2592e1c11679438b85c",
+    "results/run_metrics.csv": "42845214fb68902e2f500aaa9bf6048f228b151c2582b795c64238987c5a9189",
+    "results/run_records_20261229.json": "6771e604bc83fe84a3c993eba46f441eab9c562df6c4ac16dbd786ed7a1bdad3",
+    "results/run_records_20261230.json": "9c7b4d310ca192b4c8e2cc5fac4285f6834bf068addc646088cc67ee74a6832a",
+    "results/run_records_20261231.json": "09b4911b5836ca929a349d6f52e0c1a929fb5187dc952b31f4d69f97b2d67515",
+    "results/summary_metrics.json": "e4b166b79e676df7aebf471915582d3b8e1694f3d8f7e54a9fb0ff0a220cf4c0",
+    "results/threshold_sensitivity.csv": "fed2284de7b3c5357ca61058da3dbbe0653cb3b28a29f8ac344976231d4d2a52",
+    "run_collu_acceptance_pilot.py": "caafd2195b071d518835126156fed7bb109e82b8ff47edd2d988e7972f189486"
+  }
+}

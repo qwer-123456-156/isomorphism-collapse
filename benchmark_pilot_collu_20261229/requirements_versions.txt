@@ -1,0 +1,8 @@
+python==3.12.14
+torch==2.5.1+cpu
+transformers==4.46.3
+accelerate==1.1.1
+safetensors==0.8.0
+huggingface_hub==0.36.2
+pyarrow==26.0.1
+numpy==2.5.5

@@ -1,0 +1,10 @@
+{
+  "gate": "visible unit test execution only; no model answer used",
+  "visible_test_executions_unique": 322,
+  "gate_top1_pass_count": 77,
+  "gate_sc_pass_count": 81,
+  "gate_consistency_with_build": 450,
+  "gate_consistency_total": 450,
+  "gate_timeout_or_error_top1": 0,
+  "gate_timeout_or_error_sc": 0
+}

@@ -1,0 +1,14 @@
+{
+  "before_file_count": 402,
+  "after_file_count": 402,
+  "before_aggregate_sha256": "484d476aefca060eeda9b72b371264c1cf37b1cd1d52312038ebbf5f8e86edd4",
+  "after_aggregate_sha256": "484d476aefca060eeda9b72b371264c1cf37b1cd1d52312038ebbf5f8e86edd4",
+  "identical_old_core": true,
+  "changed_files": [],
+  "missing_old_files": [],
+  "new_old_core_files": [],
+  "root_manifest_sha256_before": "207ec85b6876d362d7479f2ea7330d915796462d8820b049b98f34146febb533",
+  "root_manifest_sha256_after": "207ec85b6876d362d7479f2ea7330d915796462d8820b049b98f34146febb533",
+  "root_manifest_unchanged": true,
+  "new_experiment_dir": "benchmark_pilot_collu_20261229/"
+}

@@ -1,0 +1,13 @@
+{
+  "run_seed": 20261231,
+  "run_seconds": 189.3858036994934,
+  "n_tasks": 75,
+  "total_input_tokens": 25053,
+  "mean_input_tokens": 334.04,
+  "max_input_tokens": 703,
+  "total_forward_seconds": 183.32746481895447,
+  "mean_forward_seconds": 2.4443661975860596,
+  "total_gate_seconds": 5.822858810424805,
+  "unique_gate_executions": 109,
+  "pipelines": null
+}

@@ -1,0 +1,30 @@
+﻿Collu-Bench code acceptance pilot - clean progress log (raw: run_log_raw.txt)
+
+model loaded in 4.6s
+seed 20261229: 10/75 tasks; elapsed 34.7s
+seed 20261229: 20/75 tasks; elapsed 65.8s
+seed 20261229: 30/75 tasks; elapsed 89.8s
+seed 20261229: 40/75 tasks; elapsed 112.9s
+seed 20261229: 50/75 tasks; elapsed 135.5s
+seed 20261229: 60/75 tasks; elapsed 157.7s
+seed 20261229: 70/75 tasks; elapsed 182.0s
+seed 20261229: 75/75 tasks; elapsed 192.6s
+seed 20261230: 10/75 tasks; elapsed 30.8s
+seed 20261230: 20/75 tasks; elapsed 63.0s
+seed 20261230: 30/75 tasks; elapsed 86.8s
+seed 20261230: 40/75 tasks; elapsed 109.9s
+seed 20261230: 50/75 tasks; elapsed 132.6s
+seed 20261230: 60/75 tasks; elapsed 154.8s
+seed 20261230: 70/75 tasks; elapsed 179.4s
+seed 20261230: 75/75 tasks; elapsed 190.7s
+seed 20261231: 10/75 tasks; elapsed 30.9s
+seed 20261231: 20/75 tasks; elapsed 63.1s
+seed 20261231: 30/75 tasks; elapsed 87.0s
+seed 20261231: 40/75 tasks; elapsed 110.3s
+seed 20261231: 50/75 tasks; elapsed 132.9s
+seed 20261231: 60/75 tasks; elapsed 154.7s
+seed 20261231: 70/75 tasks; elapsed 178.8s
+seed 20261231: 75/75 tasks; elapsed 189.4s
+
+Full metrics: results/summary_metrics.json
+Full raw log: results/run_log_raw.txt (includes PowerShell-wrapped transformers stderr warnings)

@@ -1,0 +1,80 @@
+{
+  "letter_token_ids": {
+    "A": 32,
+    "B": 33,
+    "C": 34
+  },
+  "device": "cpu",
+  "dtype": "float32",
+  "torch_version": "2.5.1+cpu",
+  "transformers_version": "4.46.3",
+  "accelerate_version": "1.1.1",
+  "torch_threads": 24,
+  "pipeline_probe": {
+    "task_key": "humaneval/10",
+    "order": [
+      2,
+      1,
+      0
+    ],
+    "greedy_continuation": "A<|im_end|>",
+    "first_prompt_tokens": 497,
+    "first_scored_top_tokens": [
+      {
+        "token": "A",
+        "id": 32,
+        "logit": 17.766908645629883
+      },
+      {
+        "token": "B",
+        "id": 33,
+        "logit": 17.655731201171875
+      },
+      {
+        "token": "C",
+        "id": 34,
+        "logit": 17.20138168334961
+      },
+      {
+        "token": "D",
+        "id": 35,
+        "logit": 12.42894458770752
+      },
+      {
+        "token": "E",
+        "id": 36,
+        "logit": 10.163215637207031
+      },
+      {
+        "token": "S",
+        "id": 50,
+        "logit": 9.990790367126465
+      },
+      {
+        "token": "O",
+        "id": 46,
+        "logit": 9.973511695861816
+      },
+      {
+        "token": "N",
+        "id": 45,
+        "logit": 9.800594329833984
+      },
+      {
+        "token": " B",
+        "id": 425,
+        "logit": 9.699003219604492
+      },
+      {
+        "token": "M",
+        "id": 44,
+        "logit": 9.581830024719238
+      }
+    ],
+    "first_scored_probs_by_presentation": [
+      0.4060352146625519,
+      0.3633121848106384,
+      0.23065267503261566
+    ]
+  }
+}

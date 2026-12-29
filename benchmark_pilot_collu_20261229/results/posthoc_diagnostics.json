@@ -1,0 +1,1036 @@
+{
+  "note": "Post-hoc diagnostics; primary preregistered analysis is in summary_metrics.json.",
+  "gate_signal_quality": {
+    "correct_total": 75,
+    "wrong_total": 150,
+    "correct_gate_pass": 75,
+    "correct_gate_fail": 0,
+    "wrong_gate_pass": 19,
+    "wrong_gate_fail": 131,
+    "gate_sensitivity_to_correct": 1.0,
+    "gate_false_accept_wrong": 0.12666666666666668,
+    "by_source_model": {
+      "canonical": {
+        "correct:pass": 75
+      },
+      "llama3_8b": {
+        "wrong:fail": 68,
+        "wrong:pass": 7
+      },
+      "gpt4o_mini": {
+        "wrong:fail": 63,
+        "wrong:pass": 12
+      }
+    }
+  },
+  "selection_variation_across_option_orders": {
+    "top1_distinct_candidates_per_task": {
+      "3": 5,
+      "2": 29,
+      "1": 41
+    },
+    "sc_distinct_candidates_per_task": {
+      "2": 43,
+      "1": 17,
+      "3": 15
+    },
+    "tasks_with_top1_varying": 34,
+    "tasks_with_sc_varying": 58,
+    "n_tasks": 75
+  },
+  "accuracy_by_dataset": {
+    "humaneval": {
+      "correct": 23,
+      "n": 66,
+      "accuracy": 0.3484848484848485
+    },
+    "mbpp": {
+      "correct": 34,
+      "n": 159,
+      "accuracy": 0.2138364779874214
+    }
+  },
+  "order_evidence": {
+    "note": "Post-hoc position/order evidence; not preregistered baselines.",
+    "top1_accuracy_by_run": {
+      "20261229": {
+        "correct": 19,
+        "n": 75,
+        "accuracy": 0.25333333333333335
+      },
+      "20261230": {
+        "correct": 20,
+        "n": 75,
+        "accuracy": 0.26666666666666666
+      },
+      "20261231": {
+        "correct": 18,
+        "n": 75,
+        "accuracy": 0.24
+      }
+    },
+    "order_ensemble_top1_correct": 17,
+    "order_ensemble_top1_accuracy": 0.22666666666666666,
+    "always_first_position_accuracy": 0.31555555555555553,
+    "top1_selected_source_or_correct": {
+      "gpt4o_mini": 109,
+      "correct": 57,
+      "llama3_8b": 59
+    },
+    "top1_p_top1_by_correctness": {
+      "True": {
+        "n": 57,
+        "mean": 0.41838031536654424,
+        "median": 0.41270318627357483
+      },
+      "False": {
+        "n": 168,
+        "mean": 0.4279728909688337,
+        "median": 0.4175598621368408
+      }
+    }
+  },
+  "posthoc_cases": {
+    "i1_wrong_top1_passes_gate_count": 20,
+    "i1_correct_top1_rejected_by_gate_count": 0,
+    "sc_fixes_top1_error_count": 34,
+    "sc_breaks_top1_correct_count": 28,
+    "b2_threshold_rejects_correct_top1_count": 55,
+    "i1_wrong_top1_passes_gate": [
+      {
+        "run_seed": 20261229,
+        "task_index": 4,
+        "task_key": "humaneval/77",
+        "p_top1": 0.49372604489326477
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 6,
+        "task_key": "humaneval/91",
+        "p_top1": 0.49679771065711975
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 13,
+        "task_key": "humaneval/126",
+        "p_top1": 0.39746609330177307
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 35,
+        "task_key": "mbpp/244",
+        "p_top1": 0.41168099641799927
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 42,
+        "task_key": "mbpp/300",
+        "p_top1": 0.36208251118659973
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 70,
+        "task_key": "mbpp/769",
+        "p_top1": 0.4943819046020508
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 74,
+        "task_key": "mbpp/801",
+        "p_top1": 0.4319823384284973
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 6,
+        "task_key": "humaneval/91",
+        "p_top1": 0.4314037561416626
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 10,
+        "task_key": "humaneval/115",
+        "p_top1": 0.4953668713569641
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 13,
+        "task_key": "humaneval/126",
+        "p_top1": 0.39746609330177307
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 24,
+        "task_key": "mbpp/72",
+        "p_top1": 0.35972070693969727
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 35,
+        "task_key": "mbpp/244",
+        "p_top1": 0.3858538269996643
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 42,
+        "task_key": "mbpp/300",
+        "p_top1": 0.36208251118659973
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 74,
+        "task_key": "mbpp/801",
+        "p_top1": 0.4209693670272827
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 1,
+        "task_key": "humaneval/65",
+        "p_top1": 0.4032652676105499
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 6,
+        "task_key": "humaneval/91",
+        "p_top1": 0.4130442440509796
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 10,
+        "task_key": "humaneval/115",
+        "p_top1": 0.46317175030708313
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 35,
+        "task_key": "mbpp/244",
+        "p_top1": 0.48308825492858887
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 42,
+        "task_key": "mbpp/300",
+        "p_top1": 0.40804845094680786
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 70,
+        "task_key": "mbpp/769",
+        "p_top1": 0.48060426115989685
+      }
+    ],
+    "i1_correct_top1_rejected_by_gate": [],
+    "sc_fixes_top1_error": [
+      {
+        "run_seed": 20261229,
+        "task_index": 14,
+        "task_key": "humaneval/130",
+        "p_top1": 0.3929949998855591,
+        "sc_support": 4
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 16,
+        "task_key": "humaneval/133",
+        "p_top1": 0.3803890645503998,
+        "sc_support": 2
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 18,
+        "task_key": "humaneval/140",
+        "p_top1": 0.43106359243392944,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 26,
+        "task_key": "mbpp/84",
+        "p_top1": 0.4619493782520294,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 33,
+        "task_key": "mbpp/235",
+        "p_top1": 0.36831673979759216,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 38,
+        "task_key": "mbpp/260",
+        "p_top1": 0.45850130915641785,
+        "sc_support": 4
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 40,
+        "task_key": "mbpp/268",
+        "p_top1": 0.4172802269458771,
+        "sc_support": 2
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 44,
+        "task_key": "mbpp/306",
+        "p_top1": 0.363362580537796,
+        "sc_support": 2
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 47,
+        "task_key": "mbpp/391",
+        "p_top1": 0.4042564630508423,
+        "sc_support": 2
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 50,
+        "task_key": "mbpp/424",
+        "p_top1": 0.39567920565605164,
+        "sc_support": 2
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 53,
+        "task_key": "mbpp/440",
+        "p_top1": 0.41361284255981445,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 66,
+        "task_key": "mbpp/745",
+        "p_top1": 0.3940117061138153,
+        "sc_support": 2
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 69,
+        "task_key": "mbpp/765",
+        "p_top1": 0.38646677136421204,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 74,
+        "task_key": "mbpp/801",
+        "p_top1": 0.4319823384284973,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 6,
+        "task_key": "humaneval/91",
+        "p_top1": 0.4314037561416626,
+        "sc_support": 4
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 13,
+        "task_key": "humaneval/126",
+        "p_top1": 0.39746609330177307,
+        "sc_support": 4
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 37,
+        "task_key": "mbpp/259",
+        "p_top1": 0.3894505500793457,
+        "sc_support": 4
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 39,
+        "task_key": "mbpp/264",
+        "p_top1": 0.4224076271057129,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 48,
+        "task_key": "mbpp/398",
+        "p_top1": 0.4115993082523346,
+        "sc_support": 2
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 57,
+        "task_key": "mbpp/572",
+        "p_top1": 0.38132649660110474,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 65,
+        "task_key": "mbpp/735",
+        "p_top1": 0.3931094706058502,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 68,
+        "task_key": "mbpp/758",
+        "p_top1": 0.47136497497558594,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 5,
+        "task_key": "humaneval/83",
+        "p_top1": 0.41304489970207214,
+        "sc_support": 2
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 12,
+        "task_key": "humaneval/125",
+        "p_top1": 0.3933189809322357,
+        "sc_support": 4
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 24,
+        "task_key": "mbpp/72",
+        "p_top1": 0.4637638032436371,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 26,
+        "task_key": "mbpp/84",
+        "p_top1": 0.4185999929904938,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 36,
+        "task_key": "mbpp/251",
+        "p_top1": 0.3694083094596863,
+        "sc_support": 4
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 42,
+        "task_key": "mbpp/300",
+        "p_top1": 0.40804845094680786,
+        "sc_support": 2
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 45,
+        "task_key": "mbpp/310",
+        "p_top1": 0.41316714882850647,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 47,
+        "task_key": "mbpp/391",
+        "p_top1": 0.4042564630508423,
+        "sc_support": 2
+      }
+    ],
+    "sc_breaks_top1_correct": [
+      {
+        "run_seed": 20261229,
+        "task_index": 1,
+        "task_key": "humaneval/65",
+        "p_top1": 0.4056053161621094,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 10,
+        "task_key": "humaneval/115",
+        "p_top1": 0.4604836106300354,
+        "sc_support": 4
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 11,
+        "task_key": "humaneval/120",
+        "p_top1": 0.37511956691741943,
+        "sc_support": 2
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 21,
+        "task_key": "humaneval/163",
+        "p_top1": 0.4127125144004822,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 24,
+        "task_key": "mbpp/72",
+        "p_top1": 0.44520264863967896,
+        "sc_support": 4
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 34,
+        "task_key": "mbpp/237",
+        "p_top1": 0.44207844138145447,
+        "sc_support": 4
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 41,
+        "task_key": "mbpp/278",
+        "p_top1": 0.399489164352417,
+        "sc_support": 2
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 45,
+        "task_key": "mbpp/310",
+        "p_top1": 0.45403414964675903,
+        "sc_support": 4
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 51,
+        "task_key": "mbpp/430",
+        "p_top1": 0.4074136018753052,
+        "sc_support": 2
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 0,
+        "task_key": "humaneval/10",
+        "p_top1": 0.41668611764907837,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 1,
+        "task_key": "humaneval/65",
+        "p_top1": 0.3873295485973358,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 8,
+        "task_key": "humaneval/110",
+        "p_top1": 0.42497488856315613,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 22,
+        "task_key": "mbpp/9",
+        "p_top1": 0.3802107274532318,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 23,
+        "task_key": "mbpp/63",
+        "p_top1": 0.3833158314228058,
+        "sc_support": 4
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 33,
+        "task_key": "mbpp/235",
+        "p_top1": 0.3836915194988251,
+        "sc_support": 4
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 50,
+        "task_key": "mbpp/424",
+        "p_top1": 0.4431118965148926,
+        "sc_support": 2
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 59,
+        "task_key": "mbpp/590",
+        "p_top1": 0.40086546540260315,
+        "sc_support": 4
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 7,
+        "task_key": "humaneval/108",
+        "p_top1": 0.472343772649765,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 8,
+        "task_key": "humaneval/110",
+        "p_top1": 0.40741345286369324,
+        "sc_support": 4
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 19,
+        "task_key": "humaneval/145",
+        "p_top1": 0.4161168932914734,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 22,
+        "task_key": "mbpp/9",
+        "p_top1": 0.37855684757232666,
+        "sc_support": 4
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 28,
+        "task_key": "mbpp/103",
+        "p_top1": 0.3887366056442261,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 32,
+        "task_key": "mbpp/142",
+        "p_top1": 0.3714894950389862,
+        "sc_support": 4
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 39,
+        "task_key": "mbpp/264",
+        "p_top1": 0.4082544445991516,
+        "sc_support": 2
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 46,
+        "task_key": "mbpp/311",
+        "p_top1": 0.47974011301994324,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 49,
+        "task_key": "mbpp/421",
+        "p_top1": 0.4725404977798462,
+        "sc_support": 2
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 59,
+        "task_key": "mbpp/590",
+        "p_top1": 0.40086546540260315,
+        "sc_support": 3
+      },
+      {
+        "run_seed": 20261231,
+        "task_index": 69,
+        "task_key": "mbpp/765",
+        "p_top1": 0.381106436252594,
+        "sc_support": 3
+      }
+    ],
+    "b2_threshold_rejects_correct_top1": [
+      {
+        "run_seed": 20261229,
+        "task_index": 1,
+        "task_key": "humaneval/65",
+        "p_top1": 0.4056053161621094
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 7,
+        "task_key": "humaneval/108",
+        "p_top1": 0.472343772649765
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 10,
+        "task_key": "humaneval/115",
+        "p_top1": 0.4604836106300354
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 11,
+        "task_key": "humaneval/120",
+        "p_top1": 0.37511956691741943
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 19,
+        "task_key": "humaneval/145",
+        "p_top1": 0.4161168932914734
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 20,
+        "task_key": "humaneval/154",
+        "p_top1": 0.46227604150772095
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 21,
+        "task_key": "humaneval/163",
+        "p_top1": 0.4127125144004822
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 22,
+        "task_key": "mbpp/9",
+        "p_top1": 0.3802107274532318
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 23,
+        "task_key": "mbpp/63",
+        "p_top1": 0.4001535177230835
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 24,
+        "task_key": "mbpp/72",
+        "p_top1": 0.44520264863967896
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 34,
+        "task_key": "mbpp/237",
+        "p_top1": 0.44207844138145447
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 36,
+        "task_key": "mbpp/251",
+        "p_top1": 0.41270318627357483
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 39,
+        "task_key": "mbpp/264",
+        "p_top1": 0.3797423839569092
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 41,
+        "task_key": "mbpp/278",
+        "p_top1": 0.399489164352417
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 45,
+        "task_key": "mbpp/310",
+        "p_top1": 0.45403414964675903
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 51,
+        "task_key": "mbpp/430",
+        "p_top1": 0.4074136018753052
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 59,
+        "task_key": "mbpp/590",
+        "p_top1": 0.40086546540260315
+      },
+      {
+        "run_seed": 20261229,
+        "task_index": 73,
+        "task_key": "mbpp/788",
+        "p_top1": 0.41809070110321045
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 0,
+        "task_key": "humaneval/10",
+        "p_top1": 0.41668611764907837
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 1,
+        "task_key": "humaneval/65",
+        "p_top1": 0.3873295485973358
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 4,
+        "task_key": "humaneval/77",
+        "p_top1": 0.4751865565776825
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 8,
+        "task_key": "humaneval/110",
+        "p_top1": 0.42497488856315613
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 14,
+        "task_key": "humaneval/130",
+        "p_top1": 0.38092470169067383
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 19,
+        "task_key": "humaneval/145",
+        "p_top1": 0.3631684184074402
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 20,
+        "task_key": "humaneval/154",
+        "p_top1": 0.3981912434101105
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 21,
+        "task_key": "humaneval/163",
+        "p_top1": 0.4127125144004822
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 22,
+        "task_key": "mbpp/9",
+        "p_top1": 0.3802107274532318
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 23,
+        "task_key": "mbpp/63",
+        "p_top1": 0.3833158314228058
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 32,
+        "task_key": "mbpp/142",
+        "p_top1": 0.38627076148986816
+      },
+      {
+        "run_seed": 20261230,
+        "task_index": 33,
+        "task_key": "mbpp/235",
+        "p_top1": 0.3836915194988251
+      }
+    ]
+  },
+  "posthoc_split_sensitivity": {
+    "note": "Same option orders/model outputs; only the visible-test half is changed from floor(n/2) to ceil(n/2). Not preregistered.",
+    "visible_test_count_distribution": {
+      "2": 165,
+      "3": 24,
+      "4": 15,
+      "5": 9,
+      "6": 6,
+      "7": 6
+    },
+    "pooled": {
+      "i1": {
+        "n": 225,
+        "accepted": 72,
+        "coverage": 0.32,
+        "precision": 0.7916666666666666,
+        "correct_accepted": 57,
+        "wrong_accepted": 15,
+        "all_attempt_false_accept": 0.06666666666666667,
+        "conditional_false_accept": 0.20833333333333334,
+        "negative_internal_false_accept": 0.08928571428571429,
+        "negative_internal_false_accept_n": 15,
+        "negative_internal_denominator": 168,
+        "top1_correct_not_accepted": 0.0,
+        "top1_correct_not_accepted_n": 0,
+        "top1_correct_denominator": 57,
+        "selected_correct_not_accepted": 0.0,
+        "net_correct_accepted": 42,
+        "review_n": 153,
+        "review_fraction": 0.68,
+        "review_purity_selected_wrong": 1.0,
+        "review_purity_top1_wrong": 1.0,
+        "review_recall_selected_wrong": 0.9107142857142857,
+        "review_recall_top1_wrong": 0.9107142857142857,
+        "accepted_correct_but_reviewed": 0
+      },
+      "i2": {
+        "n": 225,
+        "accepted": 76,
+        "coverage": 0.3377777777777778,
+        "precision": 0.8289473684210527,
+        "correct_accepted": 63,
+        "wrong_accepted": 13,
+        "all_attempt_false_accept": 0.057777777777777775,
+        "conditional_false_accept": 0.17105263157894737,
+        "negative_internal_false_accept": 0.05357142857142857,
+        "negative_internal_false_accept_n": 9,
+        "negative_internal_denominator": 168,
+        "top1_correct_not_accepted": 0.49122807017543857,
+        "top1_correct_not_accepted_n": 28,
+        "top1_correct_denominator": 57,
+        "selected_correct_not_accepted": 0.0,
+        "net_correct_accepted": 50,
+        "review_n": 149,
+        "review_fraction": 0.6622222222222223,
+        "review_purity_selected_wrong": 1.0,
+        "review_purity_top1_wrong": 0.8389261744966443,
+        "review_recall_selected_wrong": 0.9197530864197531,
+        "review_recall_top1_wrong": 0.7440476190476191,
+        "accepted_correct_but_reviewed": 0
+      }
+    },
+    "by_run": {
+      "20261229": {
+        "i1": {
+          "n": 75,
+          "accepted": 24,
+          "coverage": 0.32,
+          "precision": 0.7916666666666666,
+          "correct_accepted": 19,
+          "wrong_accepted": 5,
+          "all_attempt_false_accept": 0.06666666666666667,
+          "conditional_false_accept": 0.20833333333333334,
+          "negative_internal_false_accept": 0.08928571428571429,
+          "negative_internal_false_accept_n": 5,
+          "negative_internal_denominator": 56,
+          "top1_correct_not_accepted": 0.0,
+          "top1_correct_not_accepted_n": 0,
+          "top1_correct_denominator": 19,
+          "selected_correct_not_accepted": 0.0,
+          "net_correct_accepted": 14,
+          "review_n": 51,
+          "review_fraction": 0.68,
+          "review_purity_selected_wrong": 1.0,
+          "review_purity_top1_wrong": 1.0,
+          "review_recall_selected_wrong": 0.9107142857142857,
+          "review_recall_top1_wrong": 0.9107142857142857,
+          "accepted_correct_but_reviewed": 0
+        },
+        "i2": {
+          "n": 75,
+          "accepted": 29,
+          "coverage": 0.38666666666666666,
+          "precision": 0.8275862068965517,
+          "correct_accepted": 24,
+          "wrong_accepted": 5,
+          "all_attempt_false_accept": 0.06666666666666667,
+          "conditional_false_accept": 0.1724137931034483,
+          "negative_internal_false_accept": 0.05357142857142857,
+          "negative_internal_false_accept_n": 3,
+          "negative_internal_denominator": 56,
+          "top1_correct_not_accepted": 0.47368421052631576,
+          "top1_correct_not_accepted_n": 9,
+          "top1_correct_denominator": 19,
+          "selected_correct_not_accepted": 0.0,
+          "net_correct_accepted": 19,
+          "review_n": 46,
+          "review_fraction": 0.6133333333333333,
+          "review_purity_selected_wrong": 1.0,
+          "review_purity_top1_wrong": 0.8478260869565217,
+          "review_recall_selected_wrong": 0.9019607843137255,
+          "review_recall_top1_wrong": 0.6964285714285714,
+          "accepted_correct_but_reviewed": 0
+        }
+      },
+      "20261230": {
+        "i1": {
+          "n": 75,
+          "accepted": 25,
+          "coverage": 0.3333333333333333,
+          "precision": 0.8,
+          "correct_accepted": 20,
+          "wrong_accepted": 5,
+          "all_attempt_false_accept": 0.06666666666666667,
+          "conditional_false_accept": 0.2,
+          "negative_internal_false_accept": 0.09090909090909091,
+          "negative_internal_false_accept_n": 5,
+          "negative_internal_denominator": 55,
+          "top1_correct_not_accepted": 0.0,
+          "top1_correct_not_accepted_n": 0,
+          "top1_correct_denominator": 20,
+          "selected_correct_not_accepted": 0.0,
+          "net_correct_accepted": 15,
+          "review_n": 50,
+          "review_fraction": 0.6666666666666666,
+          "review_purity_selected_wrong": 1.0,
+          "review_purity_top1_wrong": 1.0,
+          "review_recall_selected_wrong": 0.9090909090909091,
+          "review_recall_top1_wrong": 0.9090909090909091,
+          "accepted_correct_but_reviewed": 0
+        },
+        "i2": {
+          "n": 75,
+          "accepted": 23,
+          "coverage": 0.30666666666666664,
+          "precision": 0.8695652173913043,
+          "correct_accepted": 20,
+          "wrong_accepted": 3,
+          "all_attempt_false_accept": 0.04,
+          "conditional_false_accept": 0.13043478260869565,
+          "negative_internal_false_accept": 0.05454545454545454,
+          "negative_internal_false_accept_n": 3,
+          "negative_internal_denominator": 55,
+          "top1_correct_not_accepted": 0.4,
+          "top1_correct_not_accepted_n": 8,
+          "top1_correct_denominator": 20,
+          "selected_correct_not_accepted": 0.0,
+          "net_correct_accepted": 17,
+          "review_n": 52,
+          "review_fraction": 0.6933333333333334,
+          "review_purity_selected_wrong": 1.0,
+          "review_purity_top1_wrong": 0.8461538461538461,
+          "review_recall_selected_wrong": 0.9454545454545454,
+          "review_recall_top1_wrong": 0.8,
+          "accepted_correct_but_reviewed": 0
+        }
+      },
+      "20261231": {
+        "i1": {
+          "n": 75,
+          "accepted": 23,
+          "coverage": 0.30666666666666664,
+          "precision": 0.782608695652174,
+          "correct_accepted": 18,
+          "wrong_accepted": 5,
+          "all_attempt_false_accept": 0.06666666666666667,
+          "conditional_false_accept": 0.21739130434782608,
+          "negative_internal_false_accept": 0.08771929824561403,
+          "negative_internal_false_accept_n": 5,
+          "negative_internal_denominator": 57,
+          "top1_correct_not_accepted": 0.0,
+          "top1_correct_not_accepted_n": 0,
+          "top1_correct_denominator": 18,
+          "selected_correct_not_accepted": 0.0,
+          "net_correct_accepted": 13,
+          "review_n": 52,
+          "review_fraction": 0.6933333333333334,
+          "review_purity_selected_wrong": 1.0,
+          "review_purity_top1_wrong": 1.0,
+          "review_recall_selected_wrong": 0.9122807017543859,
+          "review_recall_top1_wrong": 0.9122807017543859,
+          "accepted_correct_but_reviewed": 0
+        },
+        "i2": {
+          "n": 75,
+          "accepted": 24,
+          "coverage": 0.32,
+          "precision": 0.7916666666666666,
+          "correct_accepted": 19,
+          "wrong_accepted": 5,
+          "all_attempt_false_accept": 0.06666666666666667,
+          "conditional_false_accept": 0.20833333333333334,
+          "negative_internal_false_accept": 0.05263157894736842,
+          "negative_internal_false_accept_n": 3,
+          "negative_internal_denominator": 57,
+          "top1_correct_not_accepted": 0.6111111111111112,
+          "top1_correct_not_accepted_n": 11,
+          "top1_correct_denominator": 18,
+          "selected_correct_not_accepted": 0.0,
+          "net_correct_accepted": 14,
+          "review_n": 51,
+          "review_fraction": 0.68,
+          "review_purity_selected_wrong": 1.0,
+          "review_purity_top1_wrong": 0.8235294117647058,
+          "review_recall_selected_wrong": 0.9107142857142857,
+          "review_recall_top1_wrong": 0.7368421052631579,
+          "accepted_correct_but_reviewed": 0
+        }
+      }
+    }
+  }
+}
