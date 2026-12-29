@@ -1,0 +1,13 @@
+{
+  "before_file_count": 375,
+  "after_file_count": 375,
+  "before_aggregate_sha256": "029e6fe212ce91cc89598339cef79c9fedc723e76b4ec8d4d681e2532e5fefda",
+  "after_aggregate_sha256": "029e6fe212ce91cc89598339cef79c9fedc723e76b4ec8d4d681e2532e5fefda",
+  "identical_old_core": true,
+  "changed_files": [],
+  "missing_old_files": [],
+  "root_manifest_sha256_before": "207ec85b6876d362d7479f2ea7330d915796462d8820b049b98f34146febb533",
+  "root_manifest_sha256_after": "207ec85b6876d362d7479f2ea7330d915796462d8820b049b98f34146febb533",
+  "root_manifest_unchanged": true,
+  "new_experiment_dir": "benchmark_pilot_20261229/"
+}

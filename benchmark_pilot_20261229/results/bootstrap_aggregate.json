@@ -1,0 +1,188 @@
+{
+  "b1": {
+    "all_attempt_false_accept": {
+      "seed_mean_range": [
+        0.80936,
+        0.8115825
+      ],
+      "ci_envelope": [
+        0.75,
+        0.865
+      ]
+    },
+    "conditional_false_accept": {
+      "seed_mean_range": [
+        0.80936,
+        0.8115825
+      ],
+      "ci_envelope": [
+        0.75,
+        0.865
+      ]
+    },
+    "pseudo_internal_accept": {
+      "seed_mean_range": [
+        1.0,
+        1.0
+      ],
+      "ci_envelope": [
+        1.0,
+        1.0
+      ]
+    },
+    "true_not_accepted_rate": {
+      "seed_mean_range": [
+        0.0,
+        0.0
+      ],
+      "ci_envelope": [
+        0.0,
+        0.0
+      ]
+    },
+    "coverage": {
+      "seed_mean_range": [
+        1.0,
+        1.0
+      ],
+      "ci_envelope": [
+        1.0,
+        1.0
+      ]
+    },
+    "precision": {
+      "seed_mean_range": [
+        0.1884175,
+        0.19063999999999998
+      ],
+      "ci_envelope": [
+        0.135,
+        0.25
+      ]
+    }
+  },
+  "b2": {
+    "all_attempt_false_accept": {
+      "seed_mean_range": [
+        0.79944,
+        0.8015950000000001
+      ],
+      "ci_envelope": [
+        0.74,
+        0.855
+      ]
+    },
+    "conditional_false_accept": {
+      "seed_mean_range": [
+        0.8074535080074734,
+        0.8096783368956117
+      ],
+      "ci_envelope": [
+        0.7487437185929648,
+        0.8629441624365483
+      ]
+    },
+    "pseudo_internal_accept": {
+      "seed_mean_range": [
+        0.9873274931818447,
+        0.9877471555480951
+      ],
+      "ci_envelope": [
+        0.9681528662420382,
+        1.0
+      ]
+    },
+    "true_not_accepted_rate": {
+      "seed_mean_range": [
+        0.0,
+        0.0
+      ],
+      "ci_envelope": [
+        0.0,
+        0.0
+      ]
+    },
+    "coverage": {
+      "seed_mean_range": [
+        0.98972,
+        0.9900800000000001
+      ],
+      "ci_envelope": [
+        0.975,
+        1.0
+      ]
+    },
+    "precision": {
+      "seed_mean_range": [
+        0.19032166310438817,
+        0.19254649199252666
+      ],
+      "ci_envelope": [
+        0.13705583756345174,
+        0.25125628140703515
+      ]
+    }
+  },
+  "i": {
+    "all_attempt_false_accept": {
+      "seed_mean_range": [
+        0.24464750000000002,
+        0.245805
+      ],
+      "ci_envelope": [
+        0.185,
+        0.3051249999999993
+      ]
+    },
+    "conditional_false_accept": {
+      "seed_mean_range": [
+        0.8283284746304064,
+        0.831384235224139
+      ],
+      "ci_envelope": [
+        0.7187057783018868,
+        0.9230769230769231
+      ]
+    },
+    "pseudo_internal_accept": {
+      "seed_mean_range": [
+        0.30201761369502905,
+        0.30288495940653654
+      ],
+      "ci_envelope": [
+        0.23169588414634149,
+        0.379753164556962
+      ]
+    },
+    "true_not_accepted_rate": {
+      "seed_mean_range": [
+        0.7320467355392088,
+        0.7363573060863572
+      ],
+      "ci_envelope": [
+        0.5833333333333334,
+        0.875
+      ]
+    },
+    "coverage": {
+      "seed_mean_range": [
+        0.29489,
+        0.2960475
+      ],
+      "ci_envelope": [
+        0.235,
+        0.36
+      ]
+    },
+    "precision": {
+      "seed_mean_range": [
+        0.16861576477586104,
+        0.17167152536959362
+      ],
+      "ci_envelope": [
+        0.07692307692307693,
+        0.28129422169811297
+      ]
+    }
+  }
+}
