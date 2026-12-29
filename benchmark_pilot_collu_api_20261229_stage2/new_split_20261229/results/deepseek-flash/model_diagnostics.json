@@ -1,0 +1,380 @@
+{
+  "experiment": "benchmark_pilot_collu_newsplit_20261229",
+  "model_requested": "deepseek-flash",
+  "api_base": "https://api.deepseek.com",
+  "endpoint": "https://api.deepseek.com/chat/completions",
+  "auth_mode": "account",
+  "request_parameters": {
+    "max_tokens": 1,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "logprobs": true,
+    "top_logprobs": 20,
+    "stream": false
+  },
+  "price_as_of": "2026-12-29",
+  "price_source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "price_table_cny_per_million": {
+    "deepseek-flash": {
+      "offpeak": {
+        "cache_hit": 0.02,
+        "cache_miss": 1.0,
+        "output": 4.0
+      },
+      "peak": {
+        "cache_hit": 0.04,
+        "cache_miss": 2.0,
+        "output": 8.0
+      }
+    },
+    "deepseek-v4-pro": {
+      "offpeak": {
+        "cache_hit": 0.15,
+        "cache_miss": 4.5,
+        "output": 13.5
+      },
+      "peak": {
+        "cache_hit": 0.3,
+        "cache_miss": 9.0,
+        "output": 27.0
+      }
+    }
+  },
+  "data_hash": "39758cdfe8d7624ff4d717d3a6e851feece751a25898f0ab61247e74b23adb4d",
+  "pipeline_probe": {
+    "task_key": "humaneval/5",
+    "order": [
+      2,
+      1,
+      0
+    ],
+    "first_input_tokens": 416,
+    "first_letter_evidence": {
+      "A": [
+        {
+          "token": "A",
+          "logprob": -10.356267,
+          "bytes": [
+            65
+          ]
+        }
+      ],
+      "B": [
+        {
+          "token": "B",
+          "logprob": -9.714164,
+          "bytes": [
+            66
+          ]
+        }
+      ],
+      "C": [
+        {
+          "token": "C",
+          "logprob": -9.6316464e-05,
+          "bytes": [
+            67
+          ]
+        },
+        {
+          "token": " C",
+          "logprob": -16.410727,
+          "bytes": [
+            32,
+            67
+          ]
+        }
+      ]
+    },
+    "first_position_top_logprobs": [
+      {
+        "token": "C",
+        "logprob": -9.6316464e-05,
+        "bytes": [
+          67
+        ]
+      },
+      {
+        "token": "B",
+        "logprob": -9.714164,
+        "bytes": [
+          66
+        ]
+      },
+      {
+        "token": "A",
+        "logprob": -10.356267,
+        "bytes": [
+          65
+        ]
+      },
+      {
+        "token": "D",
+        "logprob": -13.47145,
+        "bytes": [
+          68
+        ]
+      },
+      {
+        "token": "Let",
+        "logprob": -13.484906,
+        "bytes": [
+          76,
+          101,
+          116
+        ]
+      },
+      {
+        "token": "I",
+        "logprob": -15.512916,
+        "bytes": [
+          73
+        ]
+      },
+      {
+        "token": "Candidate",
+        "logprob": -15.524732,
+        "bytes": [
+          67,
+          97,
+          110,
+          100,
+          105,
+          100,
+          97,
+          116,
+          101
+        ]
+      },
+      {
+        "token": "The",
+        "logprob": -15.80564,
+        "bytes": [
+          84,
+          104,
+          101
+        ]
+      },
+      {
+        "token": " C",
+        "logprob": -16.410727,
+        "bytes": [
+          32,
+          67
+        ]
+      },
+      {
+        "token": "<｜end▁of▁thinking｜>",
+        "logprob": -16.846317,
+        "bytes": [
+          60,
+          239,
+          189,
+          156,
+          101,
+          110,
+          100,
+          226,
+          150,
+          129,
+          111,
+          102,
+          226,
+          150,
+          129,
+          116,
+          104,
+          105,
+          110,
+          107,
+          105,
+          110,
+          103,
+          239,
+          189,
+          156,
+          62
+        ]
+      },
+      {
+        "token": "<｜｜end▁of▁sentence｜｜>",
+        "logprob": -17.10041,
+        "bytes": [
+          60,
+          239,
+          189,
+          156,
+          239,
+          189,
+          156,
+          101,
+          110,
+          100,
+          226,
+          150,
+          129,
+          111,
+          102,
+          226,
+          150,
+          129,
+          115,
+          101,
+          110,
+          116,
+          101,
+          110,
+          99,
+          101,
+          239,
+          189,
+          156,
+          239,
+          189,
+          156,
+          62
+        ]
+      },
+      {
+        "token": "E",
+        "logprob": -17.435335,
+        "bytes": [
+          69
+        ]
+      },
+      {
+        "token": "С",
+        "logprob": -17.679834,
+        "bytes": [
+          208,
+          161
+        ]
+      },
+      {
+        "token": "Based",
+        "logprob": -17.77533,
+        "bytes": [
+          66,
+          97,
+          115,
+          101,
+          100
+        ]
+      },
+      {
+        "token": "Chat",
+        "logprob": -17.88877,
+        "bytes": [
+          67,
+          104,
+          97,
+          116
+        ]
+      },
+      {
+        "token": "All",
+        "logprob": -17.891144,
+        "bytes": [
+          65,
+          108,
+          108
+        ]
+      },
+      {
+        "token": "We",
+        "logprob": -18.035152,
+        "bytes": [
+          87,
+          101
+        ]
+      },
+      {
+        "token": "{\n",
+        "logprob": -18.038685,
+        "bytes": [
+          123,
+          10
+        ]
+      },
+      {
+        "token": "\n",
+        "logprob": -18.46078,
+        "bytes": [
+          10
+        ]
+      },
+      {
+        "token": "First",
+        "logprob": -18.487293,
+        "bytes": [
+          70,
+          105,
+          114,
+          115,
+          116
+        ]
+      }
+    ],
+    "first_scored_probs_by_presentation": [
+      3.17930458101754e-05,
+      6.042183707977475e-05,
+      0.99990778511711
+    ],
+    "first_generated_token": "C",
+    "first_finish_reason": "length",
+    "first_api_meta": {
+      "url": "https://api.deepseek.com/chat/completions",
+      "model_requested": "deepseek-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "f8582405-933d-42b9-b315-6ba22b44b8b2",
+      "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "response_created": 1798527800,
+      "request_parameters": {
+        "model": "deepseek-flash",
+        "max_tokens": 1,
+        "temperature": 1.0,
+        "top_p": 1.0,
+        "thinking": {
+          "type": "disabled"
+        },
+        "logprobs": true,
+        "top_logprobs": 20,
+        "stream": false
+      },
+      "attempts": 1,
+      "started_at": "2026-12-29T15:03:22+08:00",
+      "usage": {
+        "prompt_tokens": 416,
+        "completion_tokens": 1,
+        "total_tokens": 417,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 160
+      },
+      "peak": true,
+      "price_bucket": "peak",
+      "prices": {
+        "cache_hit": 0.04,
+        "cache_miss": 2.0,
+        "output": 8.0
+      },
+      "cache_hit_tokens": 256,
+      "cache_miss_tokens": 160,
+      "prompt_tokens": 416,
+      "completion_tokens": 1,
+      "cost_cny": 0.00033824,
+      "price_as_of": "2026-12-29",
+      "price_source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/"
+    }
+  },
+  "note": "First-position A/B/C probabilities are computed from server-returned top_logprobs; no tokenizer or full-vocab logits are available through this API."
+}

@@ -1,0 +1,60 @@
+{
+  "experiment": "benchmark_pilot_collu_binary_source_20261229",
+  "status": "DONE",
+  "model": "deepseek-v4-pro",
+  "data_sha256": "44a563659d47efcb0c7337e85e440c1b290a4cb6d346730187a9c0d15d40e9df",
+  "n_tasks": 75,
+  "seeds": [
+    20261229,
+    20261230,
+    20261231,
+    20261232
+  ],
+  "positions": "slot 0/2 correct at A; slot 1/3 correct at B",
+  "conditions": [
+    "gpt4o_mini",
+    "llama3_8b"
+  ],
+  "n_requests": 600,
+  "total_cost_cny": 0.7726488,
+  "total_input_tokens": 170292,
+  "total_api_seconds": 586.6409863003646,
+  "api_models_returned": {
+    "deepseek-v4-pro": 600
+  },
+  "api_finish_reasons": {
+    "length": 600
+  },
+  "missing_letter_calls": 132,
+  "max_attempts": 1,
+  "price_as_of": "2026-12-29",
+  "price_source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "price_table_cny_per_million": {
+    "deepseek-flash": {
+      "offpeak": {
+        "cache_hit": 0.02,
+        "cache_miss": 1.0,
+        "output": 4.0
+      },
+      "peak": {
+        "cache_hit": 0.04,
+        "cache_miss": 2.0,
+        "output": 8.0
+      }
+    },
+    "deepseek-v4-pro": {
+      "offpeak": {
+        "cache_hit": 0.15,
+        "cache_miss": 4.5,
+        "output": 13.5
+      },
+      "peak": {
+        "cache_hit": 0.3,
+        "cache_miss": 9.0,
+        "output": 27.0
+      }
+    }
+  },
+  "api_snapshot_file": "C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\benchmark_pilot_collu_api_20261229_stage2\\binary_source_20261229\\api_model_snapshot_before_run.json",
+  "note": "True two-option diagnostic on the frozen 75 tasks; same tasks were used in earlier rounds, not a fresh holdout. No gate or human review in this experiment."
+}

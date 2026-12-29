@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-flash",
+  "run_seed": 20261230,
+  "slot_index": 1,
+  "correct_first": false,
+  "n_tasks": 75,
+  "n_conditions": 2,
+  "n_requests": 150,
+  "seconds": 65.05639719963074,
+  "total_cost_cny": 0.07661079999999999,
+  "total_input_tokens": 42723,
+  "mean_input_tokens": 284.82,
+  "api_seconds": 65.03594049991807,
+  "missing_letters": 0,
+  "retries": 0
+}

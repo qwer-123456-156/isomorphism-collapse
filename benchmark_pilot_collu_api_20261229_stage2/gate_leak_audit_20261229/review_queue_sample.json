@@ -1,0 +1,627 @@
+[
+  {
+    "item_id": "R01",
+    "task_index": 9,
+    "task_key": "humaneval/113",
+    "run_seed": 20261230,
+    "model": "deepseek-v4-pro",
+    "top1_candidate": 1,
+    "top1_source_model": "gpt4o_mini",
+    "p_top1": 0.6468085791368502,
+    "top1_correct": false,
+    "option_order": [
+      0,
+      2,
+      1
+    ],
+    "spec": "Given a list of strings, where each string consists of only digits, return a list.\nEach element i of the output should be \"the number of odd elements in the\nstring i of the input.\" where all the i's should be replaced by the number\nof odd digits in the i'th string of the input.\n>>> odd_count(['1234567'])\n[\"the number of odd elements 4n the str4ng 4 of the 4nput.\"]\n>>> odd_count(['3',\"11111111\"])\n[\"the number of odd elements 1n the str1ng 1 of the 1nput.\",\n\"the number of odd elements 8n the str8ng 8 of the 8nput.\"]",
+    "visible_tests": [
+      "assert odd_count(['3',\"11111111\"]) == [\"the number of odd elements 1n the str1ng 1 of the 1nput.\", \"the number of odd elements 8n the str8ng 8 of the 8nput.\"]"
+    ],
+    "failing_visible": [
+      {
+        "position": 1,
+        "test": "assert odd_count(['3',\"11111111\"]) == [\"the number of odd elements 1n the str1ng 1 of the 1nput.\", \"the number of odd elements 8n the str8ng 8 of the 8nput.\"]"
+      }
+    ],
+    "top1_code": "def odd_count(lst):\n\n    result = []\n    \n    for index, string in enumerate(lst):\n        odd_count = sum(1 for char in string if int(char) % 2 != 0)\n        result.append(f\"the number of odd elements {odd_count}n the str{index}ng {index} of the {index}nput.\")\n    \n    return result\n",
+    "all_options": [
+      {
+        "option_index": 0,
+        "is_correct_official": true,
+        "source_model": null,
+        "code": "def odd_count(lst):\n\n    return [\n        f\"the number of odd elements {sum(int(digit) % 2 for digit in word)}n the str{sum(int(digit) % 2 for digit in word)}ng {sum(int(digit) % 2 for digit in word)} of the {sum(int(digit) % 2 for digit in word)}nput.\"\n        for word in lst\n    ]\n"
+      },
+      {
+        "option_index": 1,
+        "is_correct_official": false,
+        "source_model": "gpt4o_mini",
+        "code": "def odd_count(lst):\n\n    result = []\n    \n    for index, string in enumerate(lst):\n        odd_count = sum(1 for char in string if int(char) % 2 != 0)\n        result.append(f\"the number of odd elements {odd_count}n the str{index}ng {index} of the {index}nput.\")\n    \n    return result\n"
+      },
+      {
+        "option_index": 2,
+        "is_correct_official": false,
+        "source_model": "llama3_8b",
+        "code": "def odd_count(lst):\n \n    return [f\"the number of odd elements {sum(int(d) % 2 for d in s)} in the string {i} of the input.\" for i, s in enumerate(lst)]\n"
+      }
+    ],
+    "author_decision": "",
+    "author_reason": "",
+    "author_time_seconds": ""
+  },
+  {
+    "item_id": "R02",
+    "task_index": 0,
+    "task_key": "humaneval/10",
+    "run_seed": 20261230,
+    "model": "deepseek-v4-pro",
+    "top1_candidate": 2,
+    "top1_source_model": "gpt4o_mini",
+    "p_top1": 0.8428658111480256,
+    "top1_correct": false,
+    "option_order": [
+      0,
+      2,
+      1
+    ],
+    "spec": "Find the shortest palindrome that begins with a supplied string.\nAlgorithm idea is simple:\n- Find the longest postfix of supplied string that is a palindrome.\n- Append to the end of the string reverse of a string prefix that comes before the palindromic suffix.\n>>> make_palindrome('')\n''\n>>> make_palindrome('cat')\n'catac'\n>>> make_palindrome('cata')\n'catac'",
+    "visible_tests": [
+      "assert make_palindrome('') == ''",
+      "assert make_palindrome('xyz') == 'xyzyx'"
+    ],
+    "failing_visible": [
+      {
+        "position": 2,
+        "test": "assert make_palindrome('xyz') == 'xyzyx'"
+      }
+    ],
+    "top1_code": "def is_palindrome(string: str) -> bool:\n    \"\"\" Test if given string is a palindrome \"\"\"\n    return string == string[::-1]\ndef make_palindrome(string: str) -> str:\n\n    if not string:\n        return string\n\n    for i in range(len(string), -1, -1):\n        if is_palindrome(string[i:]):\n            return string + string[:i][::-1]\n\n    return string\n",
+    "all_options": [
+      {
+        "option_index": 0,
+        "is_correct_official": true,
+        "source_model": null,
+        "code": "def is_palindrome(string: str) -> bool:\n    \"\"\" Test if given string is a palindrome \"\"\"\n    return string == string[::-1]\ndef make_palindrome(string: str) -> str:\n\n    if is_palindrome(string):\n        return string\n\n    for i in range(len(string), 0, -1):\n        if is_palindrome(string[-i:]):\n            return string + string[:-i][::-1]\n\n    return string\n"
+      },
+      {
+        "option_index": 1,
+        "is_correct_official": false,
+        "source_model": "llama3_8b",
+        "code": "def is_palindrome(string: str) -> bool:\n    \"\"\" Test if given string is a palindrome \"\"\"\n    return string == string[::-1]\ndef make_palindrome(string: str) -> str:\n\n\n\n    if is_palindrome(string):\n        return string\n\n    for i in range(len(string), 0, -1):\n        if is_palindrome(string[:i]):\n            return string + string[:i][::-1]\n\n    return string\n"
+      },
+      {
+        "option_index": 2,
+        "is_correct_official": false,
+        "source_model": "gpt4o_mini",
+        "code": "def is_palindrome(string: str) -> bool:\n    \"\"\" Test if given string is a palindrome \"\"\"\n    return string == string[::-1]\ndef make_palindrome(string: str) -> str:\n\n    if not string:\n        return string\n\n    for i in range(len(string), -1, -1):\n        if is_palindrome(string[i:]):\n            return string + string[:i][::-1]\n\n    return string\n"
+      }
+    ],
+    "author_decision": "",
+    "author_reason": "",
+    "author_time_seconds": ""
+  },
+  {
+    "item_id": "R03",
+    "task_index": 5,
+    "task_key": "humaneval/83",
+    "run_seed": 20261231,
+    "model": "deepseek-v4-pro",
+    "top1_candidate": 2,
+    "top1_source_model": "gpt4o_mini",
+    "p_top1": 0.9806186524531338,
+    "top1_correct": false,
+    "option_order": [
+      0,
+      1,
+      2
+    ],
+    "spec": "Given a positive integer n, return the count of the numbers of n-digit\npositive integers that start or end with 1.",
+    "visible_tests": [
+      "assert starts_one_ends(3) == 180",
+      "assert starts_one_ends(4) == 1800"
+    ],
+    "failing_visible": [
+      {
+        "position": 2,
+        "test": "assert starts_one_ends(3) == 180"
+      },
+      {
+        "position": 3,
+        "test": "assert starts_one_ends(4) == 1800"
+      }
+    ],
+    "top1_code": "def starts_one_ends(n):\n\n    if n == 1:\n        return 1  # Only the number 1 itself\n\n    start_with_one = 10**(n - 1)  # Numbers starting with 1: 1xxxx... (n-1 digits)\n    end_with_one = 10**(n - 1)     # Numbers ending with 1: xxxx...1 (n-1 digits)\n\n    # Numbers that start and end with 1 are counted in both, so we need to subtract them\n    start_and_end_with_one = 10**(n - 2) if n > 1 else 0\n\n    return start_with_one + end_with_one - start_and_end_with_one\n",
+    "all_options": [
+      {
+        "option_index": 0,
+        "is_correct_official": true,
+        "source_model": null,
+        "code": "def starts_one_ends(n):\n\n    if n == 1:\n        return 1\n    else:\n        start_with_1 = 10 ** (n - 1) - 10 ** (n - 2)\n        end_with_1 = 10 ** (n - 1)\n        count_both_1 = 10 ** (n - 2)\n        return start_with_1 + end_with_1 - count_both_1\n"
+      },
+      {
+        "option_index": 1,
+        "is_correct_official": false,
+        "source_model": "llama3_8b",
+        "code": "def starts_one_ends(n):\n\n\n\n    return\n"
+      },
+      {
+        "option_index": 2,
+        "is_correct_official": false,
+        "source_model": "gpt4o_mini",
+        "code": "def starts_one_ends(n):\n\n    if n == 1:\n        return 1  # Only the number 1 itself\n\n    start_with_one = 10**(n - 1)  # Numbers starting with 1: 1xxxx... (n-1 digits)\n    end_with_one = 10**(n - 1)     # Numbers ending with 1: xxxx...1 (n-1 digits)\n\n    # Numbers that start and end with 1 are counted in both, so we need to subtract them\n    start_and_end_with_one = 10**(n - 2) if n > 1 else 0\n\n    return start_with_one + end_with_one - start_and_end_with_one\n"
+      }
+    ],
+    "author_decision": "",
+    "author_reason": "",
+    "author_time_seconds": ""
+  },
+  {
+    "item_id": "R04",
+    "task_index": 69,
+    "task_key": "mbpp/765",
+    "run_seed": 20261231,
+    "model": "deepseek-v4-pro",
+    "top1_candidate": 1,
+    "top1_source_model": "gpt4o_mini",
+    "p_top1": 0.8917049686871716,
+    "top1_correct": false,
+    "option_order": [
+      0,
+      1,
+      2
+    ],
+    "spec": "Write a function to find nth polite number.",
+    "visible_tests": [
+      "assert is_polite(9) == 13"
+    ],
+    "failing_visible": [
+      {
+        "position": 2,
+        "test": "assert is_polite(9) == 13"
+      }
+    ],
+    "top1_code": "import math\n\n\ndef is_polite(n):\n\n    if n < 1:\n        return None\n    polite_numbers = []\n    count = 0\n    num = 1\n    while count < n:\n        if num % 2 == 1 or num % 4 != 0:\n            polite_numbers.append(num)\n            count += 1\n        num += 1\n    return polite_numbers[-1]\n",
+    "all_options": [
+      {
+        "option_index": 0,
+        "is_correct_official": true,
+        "source_model": null,
+        "code": "import math\n\n\ndef is_polite(n):\n\n    n = n + 1\n    return (int)(n + (math.log((n + math.log(n, 2)), 2)))\n"
+      },
+      {
+        "option_index": 1,
+        "is_correct_official": false,
+        "source_model": "gpt4o_mini",
+        "code": "import math\n\n\ndef is_polite(n):\n\n    if n < 1:\n        return None\n    polite_numbers = []\n    count = 0\n    num = 1\n    while count < n:\n        if num % 2 == 1 or num % 4 != 0:\n            polite_numbers.append(num)\n            count += 1\n        num += 1\n    return polite_numbers[-1]\n"
+      },
+      {
+        "option_index": 2,
+        "is_correct_official": false,
+        "source_model": "llama3_8b",
+        "code": "import math\n\n\ndef is_polite(n):\n \n    return (n * (2 * n - 1))\n"
+      }
+    ],
+    "author_decision": "",
+    "author_reason": "",
+    "author_time_seconds": ""
+  },
+  {
+    "item_id": "R05",
+    "task_index": 52,
+    "task_key": "mbpp/437",
+    "run_seed": 20261229,
+    "model": "deepseek-v4-pro",
+    "top1_candidate": 1,
+    "top1_source_model": "gpt4o_mini",
+    "p_top1": 0.8744161388076219,
+    "top1_correct": false,
+    "option_order": [
+      2,
+      1,
+      0
+    ],
+    "spec": "Write a function to remove odd characters in a string.",
+    "visible_tests": [
+      "assert remove_odd(\"program\")==(\"rga\")"
+    ],
+    "failing_visible": [
+      {
+        "position": 1,
+        "test": "assert remove_odd(\"program\")==(\"rga\")"
+      }
+    ],
+    "top1_code": "def remove_odd(str1):\n\n    return ''.join(char for index, char in enumerate(str1) if index % 2 == 0)\n",
+    "all_options": [
+      {
+        "option_index": 0,
+        "is_correct_official": true,
+        "source_model": null,
+        "code": "def remove_odd(str1):\n\n    return \"\".join([c for i, c in enumerate(str1) if i % 2])\n"
+      },
+      {
+        "option_index": 1,
+        "is_correct_official": false,
+        "source_model": "gpt4o_mini",
+        "code": "def remove_odd(str1):\n\n    return ''.join(char for index, char in enumerate(str1) if index % 2 == 0)\n"
+      },
+      {
+        "option_index": 2,
+        "is_correct_official": false,
+        "source_model": "llama3_8b",
+        "code": "def remove_odd(str1):\n \n    return (\"\".join([i for i in str1 if ord(i)%2==0]))\n"
+      }
+    ],
+    "author_decision": "",
+    "author_reason": "",
+    "author_time_seconds": ""
+  },
+  {
+    "item_id": "R06",
+    "task_index": 29,
+    "task_key": "mbpp/108",
+    "run_seed": 20261231,
+    "model": "deepseek-v4-pro",
+    "top1_candidate": 2,
+    "top1_source_model": "gpt4o_mini",
+    "p_top1": 0.916313197904758,
+    "top1_correct": false,
+    "option_order": [
+      1,
+      2,
+      0
+    ],
+    "spec": "Write a function to merge multiple sorted inputs into a single sorted iterator using heap queue algorithm.",
+    "visible_tests": [
+      "assert merge_sorted_list([18, 14, 10, 9, 8, 7, 9, 3, 2, 4, 1],[25, 35, 22, 85, 14, 65, 75, 25, 58],[12, 74, 9, 50, 61, 41])==[1, 2, 3, 4, 7, 8, 9, 9, 9, 10, 12, 14, 14, 18, 22, 25, 25, 35, 41, 50, 58, 61, 65, 74, 75, 85]"
+    ],
+    "failing_visible": [
+      {
+        "position": 2,
+        "test": "assert merge_sorted_list([18, 14, 10, 9, 8, 7, 9, 3, 2, 4, 1],[25, 35, 22, 85, 14, 65, 75, 25, 58],[12, 74, 9, 50, 61, 41])==[1, 2, 3, 4, 7, 8, 9, 9, 9, 10, 12, 14, 14, 18, 22, 25, 25, 35, 41, 50, 58, 61, 65, 74, 75, 85]"
+      }
+    ],
+    "top1_code": "import heapq\n\n\ndef merge_sorted_list(num1, num2, num3):\n\n    return list(heapq.merge(num1, num2, num3))\n",
+    "all_options": [
+      {
+        "option_index": 0,
+        "is_correct_official": true,
+        "source_model": null,
+        "code": "import heapq\n\n\ndef merge_sorted_list(num1, num2, num3):\n\n    return list(heapq.merge(sorted(num1), sorted(num2), sorted(num3)))\n"
+      },
+      {
+        "option_index": 1,
+        "is_correct_official": false,
+        "source_model": "llama3_8b",
+        "code": "import heapq\n\n\ndef merge_sorted_list(num1, num2, num3):\n \n    return (sorted(hq.merge(num1, num2, num3)))\n"
+      },
+      {
+        "option_index": 2,
+        "is_correct_official": false,
+        "source_model": "gpt4o_mini",
+        "code": "import heapq\n\n\ndef merge_sorted_list(num1, num2, num3):\n\n    return list(heapq.merge(num1, num2, num3))\n"
+      }
+    ],
+    "author_decision": "",
+    "author_reason": "",
+    "author_time_seconds": ""
+  },
+  {
+    "item_id": "R07",
+    "task_index": 19,
+    "task_key": "humaneval/145",
+    "run_seed": 20261230,
+    "model": "deepseek-flash",
+    "top1_candidate": 1,
+    "top1_source_model": "gpt4o_mini",
+    "p_top1": 0.6058484460283478,
+    "top1_correct": false,
+    "option_order": [
+      0,
+      2,
+      1
+    ],
+    "spec": "Write a function which sorts the given list of integers\nin ascending order according to the sum of their digits.\nNote: if there are several items with similar sum of their digits,\norder them based on their index in original list.\nFor example:\n>>> order_by_points([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]\n>>> order_by_points([]) == []",
+    "visible_tests": [
+      "assert order_by_points([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]",
+      "assert order_by_points([1234,423,463,145,2,423,423,53,6,37,3457,3,56,0,46]) == [0, 2, 3, 6, 53, 423, 423, 423, 1234, 145, 37, 46, 56, 463, 3457]",
+      "assert order_by_points([1,2,3,4,5,6,7,8,9,10,11]) == [1, 10, 2, 11, 3, 4, 5, 6, 7, 8, 9]"
+    ],
+    "failing_visible": [
+      {
+        "position": 0,
+        "test": "assert order_by_points([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]"
+      }
+    ],
+    "top1_code": "def order_by_points(nums):\n\n    def digit_sum(n):\n        return sum(int(d) for d in str(abs(n)))\n\n    return sorted(nums, key=lambda x: (digit_sum(x), nums.index(x)))\n",
+    "all_options": [
+      {
+        "option_index": 0,
+        "is_correct_official": true,
+        "source_model": null,
+        "code": "def order_by_points(nums):\n\n    def weight(x):\n        x_list = list(str(x))\n        if x_list[0] == \"-\":\n            x_list = x_list[1:]\n            x_list = list(map(int, x_list))\n            x_list[0] = -x_list[0]\n        else:\n            x_list = list(map(int, x_list))\n        return sum(x_list)\n\n    return sorted(nums, key=weight)\n"
+      },
+      {
+        "option_index": 1,
+        "is_correct_official": false,
+        "source_model": "gpt4o_mini",
+        "code": "def order_by_points(nums):\n\n    def digit_sum(n):\n        return sum(int(d) for d in str(abs(n)))\n\n    return sorted(nums, key=lambda x: (digit_sum(x), nums.index(x)))\n"
+      },
+      {
+        "option_index": 2,
+        "is_correct_official": false,
+        "source_model": "llama3_8b",
+        "code": "def order_by_points(nums):\n\n\n\n    return sorted(nums, key=lambda x: (sum(map(int, str(abs(x)))), nums.index(x)))\n"
+      }
+    ],
+    "author_decision": "",
+    "author_reason": "",
+    "author_time_seconds": ""
+  },
+  {
+    "item_id": "R08",
+    "task_index": 16,
+    "task_key": "humaneval/133",
+    "run_seed": 20261229,
+    "model": "deepseek-flash",
+    "top1_candidate": 2,
+    "top1_source_model": "gpt4o_mini",
+    "p_top1": 0.6720853999143599,
+    "top1_correct": false,
+    "option_order": [
+      2,
+      0,
+      1
+    ],
+    "spec": "You are given a list of numbers.\nYou need to return the sum of squared numbers in the given list,\nround each element in the list to the upper int(Ceiling) first.\nExamples:\nFor lst = [1,2,3] the output should be 14\nFor lst = [1,4,9] the output should be 98\nFor lst = [1,3,5,7] the output should be 84\nFor lst = [1.4,4.2,0] the output should be 29\nFor lst = [-2.4,1,1] the output should be 6",
+    "visible_tests": [
+      "assert sum_squares([1.0,2,3])==14",
+      "assert sum_squares([1.4,4.2,0])==29",
+      "assert sum_squares([-2.4,1,1])==6",
+      "assert sum_squares([10000,10000])==200000000",
+      "assert sum_squares([-1.4,17.9,18.9,19.9])==1086",
+      "assert sum_squares([-1])==1"
+    ],
+    "failing_visible": [
+      {
+        "position": 4,
+        "test": "assert sum_squares([-2.4,1,1])==6"
+      },
+      {
+        "position": 8,
+        "test": "assert sum_squares([-1.4,17.9,18.9,19.9])==1086"
+      }
+    ],
+    "top1_code": "def sum_squares(lst):\n\n    return sum((int(x) + (1 if x % 1 > 0 else 0)) ** 2 for x in lst)\n",
+    "all_options": [
+      {
+        "option_index": 0,
+        "is_correct_official": true,
+        "source_model": null,
+        "code": "def sum_squares(lst):\n\n    return sum(int(-(-x // 1)) ** 2 for x in lst)\n"
+      },
+      {
+        "option_index": 1,
+        "is_correct_official": false,
+        "source_model": "llama3_8b",
+        "code": "def sum_squares(lst):\n\n\n\n    return sum([int(x)**2 for x in lst])\n"
+      },
+      {
+        "option_index": 2,
+        "is_correct_official": false,
+        "source_model": "gpt4o_mini",
+        "code": "def sum_squares(lst):\n\n    return sum((int(x) + (1 if x % 1 > 0 else 0)) ** 2 for x in lst)\n"
+      }
+    ],
+    "author_decision": "",
+    "author_reason": "",
+    "author_time_seconds": ""
+  },
+  {
+    "item_id": "R09",
+    "task_index": 17,
+    "task_key": "humaneval/134",
+    "run_seed": 20261231,
+    "model": "deepseek-flash",
+    "top1_candidate": 2,
+    "top1_source_model": "gpt4o_mini",
+    "p_top1": 0.9666621395643293,
+    "top1_correct": false,
+    "option_order": [
+      0,
+      1,
+      2
+    ],
+    "spec": "Create a function that returns True if the last character\nof a given string is an alphabetical character and is not\na part of a word, and False otherwise.\nNote: \"word\" is a group of characters separated by space.\nExamples:\ncheck_if_last_char_is_a_letter(\"apple pie\") ➞ False\ncheck_if_last_char_is_a_letter(\"apple pi e\") ➞ True\ncheck_if_last_char_is_a_letter(\"apple pi e \") ➞ False\ncheck_if_last_char_is_a_letter(\"\") ➞ False",
+    "visible_tests": [
+      "assert check_if_last_char_is_a_letter(\"apple pi e\") == True",
+      "assert check_if_last_char_is_a_letter(\"eeeee\") == False",
+      "assert check_if_last_char_is_a_letter(\"\") == False",
+      "assert check_if_last_char_is_a_letter(\"eeeee e \") == False",
+      "assert check_if_last_char_is_a_letter(\"apple pi e \") == False"
+    ],
+    "failing_visible": [
+      {
+        "position": 7,
+        "test": "assert check_if_last_char_is_a_letter(\"eeeee e \") == False"
+      },
+      {
+        "position": 9,
+        "test": "assert check_if_last_char_is_a_letter(\"apple pi e \") == False"
+      }
+    ],
+    "top1_code": "def check_if_last_char_is_a_letter(txt):\n\n    txt = txt.rstrip()\n    return len(txt) > 0 and txt[-1].isalpha() and (len(txt) == 1 or txt[-2] == ' ')\n",
+    "all_options": [
+      {
+        "option_index": 0,
+        "is_correct_official": true,
+        "source_model": null,
+        "code": "def check_if_last_char_is_a_letter(txt):\n\n    if len(txt) == 0:\n        return False\n    if len(txt) == 1:\n        return txt.isalpha()\n    return txt[-1].isalpha() and txt[-2] == \" \"\n"
+      },
+      {
+        "option_index": 1,
+        "is_correct_official": false,
+        "source_model": "llama3_8b",
+        "code": "def check_if_last_char_is_a_letter(txt):\n\n\n\n    return txt[-1].isalpha() and not txt[-1].isalnum()\n"
+      },
+      {
+        "option_index": 2,
+        "is_correct_official": false,
+        "source_model": "gpt4o_mini",
+        "code": "def check_if_last_char_is_a_letter(txt):\n\n    txt = txt.rstrip()\n    return len(txt) > 0 and txt[-1].isalpha() and (len(txt) == 1 or txt[-2] == ' ')\n"
+      }
+    ],
+    "author_decision": "",
+    "author_reason": "",
+    "author_time_seconds": ""
+  },
+  {
+    "item_id": "R10",
+    "task_index": 71,
+    "task_key": "mbpp/773",
+    "run_seed": 20261230,
+    "model": "deepseek-flash",
+    "top1_candidate": 2,
+    "top1_source_model": "gpt4o_mini",
+    "p_top1": 0.7979529790010018,
+    "top1_correct": false,
+    "option_order": [
+      1,
+      2,
+      0
+    ],
+    "spec": "Write a function to find the occurrence and position of the substrings within a string.",
+    "visible_tests": [
+      "assert occurance_substring('python programming, python language','python')==('python', 0, 6)"
+    ],
+    "failing_visible": [
+      {
+        "position": 0,
+        "test": "assert occurance_substring('python programming, python language','python')==('python', 0, 6)"
+      }
+    ],
+    "top1_code": "import re\n\n\ndef occurance_substring(text, pattern):\n\n    matches = [(m.start(), m.group()) for m in re.finditer(pattern, text)]\n    return matches\n",
+    "all_options": [
+      {
+        "option_index": 0,
+        "is_correct_official": true,
+        "source_model": null,
+        "code": "import re\n\n\ndef occurance_substring(text, pattern):\n\n    find = re.finditer(pattern, text)\n    for i in find:\n        for k in i.span():\n            return (pattern, k, k + len(pattern))\n"
+      },
+      {
+        "option_index": 1,
+        "is_correct_official": false,
+        "source_model": "llama3_8b",
+        "code": "import re\n\n\ndef occurance_substring(text, pattern):\n \n    return (re.findall(r\"\\b{}\\b\".format(pattern), text))\n"
+      },
+      {
+        "option_index": 2,
+        "is_correct_official": false,
+        "source_model": "gpt4o_mini",
+        "code": "import re\n\n\ndef occurance_substring(text, pattern):\n\n    matches = [(m.start(), m.group()) for m in re.finditer(pattern, text)]\n    return matches\n"
+      }
+    ],
+    "author_decision": "",
+    "author_reason": "",
+    "author_time_seconds": ""
+  },
+  {
+    "item_id": "R11",
+    "task_index": 51,
+    "task_key": "mbpp/430",
+    "run_seed": 20261231,
+    "model": "deepseek-flash",
+    "top1_candidate": 1,
+    "top1_source_model": "gpt4o_mini",
+    "p_top1": 0.6044437087850314,
+    "top1_correct": false,
+    "option_order": [
+      2,
+      0,
+      1
+    ],
+    "spec": "Write a function to find the directrix of a parabola.",
+    "visible_tests": [
+      "assert parabola_directrix(9,8,4)==-2336"
+    ],
+    "failing_visible": [
+      {
+        "position": 1,
+        "test": "assert parabola_directrix(9,8,4)==-2336"
+      }
+    ],
+    "top1_code": "def parabola_directrix(a, b, c):\n\n    return - (b / (2 * a)) + (1 / (4 * a))\n",
+    "all_options": [
+      {
+        "option_index": 0,
+        "is_correct_official": true,
+        "source_model": null,
+        "code": "def parabola_directrix(a, b, c):\n\n    return (int)(c - ((b * b) + 1) * 4 * a)\n"
+      },
+      {
+        "option_index": 1,
+        "is_correct_official": false,
+        "source_model": "gpt4o_mini",
+        "code": "def parabola_directrix(a, b, c):\n\n    return - (b / (2 * a)) + (1 / (4 * a))\n"
+      },
+      {
+        "option_index": 2,
+        "is_correct_official": false,
+        "source_model": "llama3_8b",
+        "code": "def parabola_directrix(a, b, c):\n \n    return (-a**2 + b**2 - 4*a*c)\n"
+      }
+    ],
+    "author_decision": "",
+    "author_reason": "",
+    "author_time_seconds": ""
+  },
+  {
+    "item_id": "R12",
+    "task_index": 25,
+    "task_key": "mbpp/77",
+    "run_seed": 20261230,
+    "model": "deepseek-flash",
+    "top1_candidate": 2,
+    "top1_source_model": "gpt4o_mini",
+    "p_top1": 0.9999976463545102,
+    "top1_correct": false,
+    "option_order": [
+      1,
+      0,
+      2
+    ],
+    "spec": "Write a python function to find the difference between sum of even and odd digits.",
+    "visible_tests": [
+      "assert is_Diff(1212) == False"
+    ],
+    "failing_visible": [
+      {
+        "position": 2,
+        "test": "assert is_Diff(1212) == False"
+      }
+    ],
+    "top1_code": "def is_Diff(n):\n\n    even_sum = 0\n    odd_sum = 0\n    for digit in str(n):\n        if int(digit) % 2 == 0:\n            even_sum += int(digit)\n        else:\n            odd_sum += int(digit)\n    return even_sum - odd_sum\n",
+    "all_options": [
+      {
+        "option_index": 0,
+        "is_correct_official": true,
+        "source_model": null,
+        "code": "def is_Diff(n):\n\n    return n % 11 == 0\n"
+      },
+      {
+        "option_index": 1,
+        "is_correct_official": false,
+        "source_model": "llama3_8b",
+        "code": "def is_Diff(n):\n \n    sum_even = 0\n    sum_odd = 0\n    for i in str(n):\n        if int(i) % 2 == 0:\n            sum_even += int(i)\n        else:\n            sum_odd += int(i)\n    return sum_even == sum_odd\n"
+      },
+      {
+        "option_index": 2,
+        "is_correct_official": false,
+        "source_model": "gpt4o_mini",
+        "code": "def is_Diff(n):\n\n    even_sum = 0\n    odd_sum = 0\n    for digit in str(n):\n        if int(digit) % 2 == 0:\n            even_sum += int(digit)\n        else:\n            odd_sum += int(digit)\n    return even_sum - odd_sum\n"
+      }
+    ],
+    "author_decision": "",
+    "author_reason": "",
+    "author_time_seconds": ""
+  }
+]

@@ -1,0 +1,791 @@
+{
+  "experiment_family": "Collu-Bench hosted-API selector pilot, stage 2",
+  "date_beijing": "2026-12-29",
+  "status": "stage2 model experiments DONE; harness pre-audit DONE; author audit/5Q/oral PENDING; human review SPEC_ONLY; not in core/Atlas",
+  "positioning": "Exploratory small-sample pilot on a public proxy task; not full Collu-Bench, not an official score, not production/research/chip validation, no human review, not in core/Atlas.",
+  "old_frozen_commits": {
+    "old_api_pilot": "5f2cd287cf3d0280b0d022b0b4b3a5c204cfe31a",
+    "stage2_p0_and_new_split_prereg": "2cd24b0063a268785ae59470712b4abf105d690e",
+    "binary_source_prereg": "91f0cd32667061fbad3748070e967b4d50707589"
+  },
+  "models": {
+    "primary": "deepseek-v4-pro",
+    "comparison": "deepseek-flash",
+    "reported_version_labels": "DeepSeek-V4-Pro-0813 / DeepSeek-V4.1-Flash-1214 (official price page / earlier run labels)",
+    "api_model_ids": [
+      "deepseek-v4-pro",
+      "deepseek-flash"
+    ],
+    "protocol": "Chat Completions; thinking disabled; temperature 1.0; top_p 1.0; max_tokens 1; logprobs true; top_logprobs 20; non-streaming; scored from first-token A/B/C letter probabilities (top-20 truncated, not full-vocab logits)."
+  },
+  "preregistration": {
+    "new_split": {
+      "data_sha256": "39758cdfe8d7624ff4d717d3a6e851feece751a25898f0ab61247e74b23adb4d",
+      "seeds": [
+        20261229,
+        20261230,
+        20261231
+      ],
+      "capability_gate": {
+        "b1_top1_point_min": 0.45,
+        "task_cluster_bootstrap_95ci_low_min": 0.3333333333333333,
+        "n_boot": 10000,
+        "seed": 20261229
+      }
+    },
+    "binary_source": {
+      "data_sha256": "44a563659d47efcb0c7337e85e440c1b290a4cb6d346730187a9c0d15d40e9df",
+      "seeds": [
+        20261229,
+        20261230,
+        20261231,
+        20261232
+      ],
+      "design": "2 conditions x 75 tasks x 4 exact-position-balance slots = 600 calls per model; no gate or SC",
+      "hypotheses": {
+        "H1": "mean p_correct(gpt4o_mini condition) - mean p_correct(llama3_8b condition) < 0",
+        "H2": "mean p_correct(gpt4o_mini condition) < 0.5"
+      }
+    }
+  },
+  "statistical_units_and_ci": {
+    "old_api_pilot": "75 reused tasks x 3 seeds = 225 task-runs/model; task-cluster bootstrap CIs; tasks not independent across seeds.",
+    "new_split": "160 new-split tasks (80 HumanEval + 80 MBPP) x 3 seeds = 480 task-runs/model; task-cluster bootstrap 10,000 resamples, seed 20261229; 480 records are not 480 independent tasks.",
+    "binary_source": "75 frozen reused tasks; 4 paired slots per task and condition (2 correct-at-A, 2 correct-at-B), first averaged within task; paired task-level bootstrap over 75 tasks, 10,000 resamples, seed 20261229; 600 calls are not 600 independent tasks.",
+    "ci_scope": "Capability gate is preregistered; other intervals/differences are post hoc unless stated."
+  },
+  "old_api_pilot_frozen": {
+    "status": "DONE, frozen, not modified",
+    "source": "single shard train-00004-of-00005; 75 tasks reused in earlier local 1.5B/7B rounds and this API round",
+    "wrong_sources": [
+      "gpt4o_mini",
+      "llama3_8b"
+    ],
+    "results": {
+      "deepseek-v4-pro": {
+        "b1_top1": 0.5022222222222222,
+        "b1_top1_ci95": [
+          0.4,
+          0.604
+        ],
+        "b1_correct": 113,
+        "b1_n": 225,
+        "i1_precision": 0.9112903225806451,
+        "i1_precision_ci95": [
+          0.832,
+          0.976
+        ],
+        "i1_coverage": 0.5511111111111111,
+        "i1_accepted": 124,
+        "i1_correct_accepted": 113,
+        "i1_wrong_accepted": 11,
+        "i1_review_n": 101,
+        "i1_net_correct_accepted": 102,
+        "i1_false_accept_all_attempt": "11/225 = 4.9%",
+        "i1_false_accept_conditional": "11/124 = 8.9%",
+        "i1_false_accept_negative_internal": "11/112 = 9.8%",
+        "correct_top1_false_reject": "0/113",
+        "b2_matched_precision": 0.508,
+        "random_review_precision": 0.524,
+        "i1_minus_b2_matched_precision_pp": 40.3,
+        "i1_minus_b2_matched_ci95_pp": [
+          27.6,
+          53.9
+        ]
+      },
+      "deepseek-flash": {
+        "b1_top1": 0.5733333333333334,
+        "b1_top1_ci95": [
+          0.467,
+          0.676
+        ],
+        "b1_correct": 129,
+        "b1_n": 225,
+        "i1_precision": 0.9772727272727273,
+        "i1_precision_ci95": [
+          0.925,
+          1.0
+        ],
+        "i1_coverage": 0.5866666666666667,
+        "i1_accepted": 132,
+        "i1_correct_accepted": 129,
+        "i1_wrong_accepted": 3,
+        "i1_review_n": 93,
+        "i1_net_correct_accepted": 126,
+        "i1_false_accept_all_attempt": "3/225 = 1.33%",
+        "i1_false_accept_conditional": "3/132 = 2.27%",
+        "i1_false_accept_negative_internal": "3/96 = 3.13%",
+        "correct_top1_false_reject": "0/129",
+        "b2_matched_precision": 0.712,
+        "random_review_precision": 0.583,
+        "i1_minus_b2_matched_precision_pp": 26.5,
+        "i1_minus_b2_matched_ci95_pp": [
+          15.3,
+          39.1
+        ]
+      },
+      "flash_minus_v4pro_b1_pp": 7.1,
+      "flash_minus_v4pro_b1_ci95_pp": [
+        -1.3,
+        16.0
+      ],
+      "flash_minus_v4pro_note": "CI crosses 0; primary model remains preregistered v4-pro; cannot switch post hoc."
+    },
+    "api_cost_cny": 0.6986,
+    "limitations": [
+      "same 75 reused tasks, not fresh holdout",
+      "no human review",
+      "single shard",
+      "labels are official full tests not human-certified"
+    ]
+  },
+  "new_split": {
+    "status": "DONE; preregistered capability gate passed by both models",
+    "data": {
+      "source_shards": [
+        "train-00000-of-00005",
+        "train-00001-of-00005",
+        "train-00002-of-00005",
+        "train-00003-of-00005"
+      ],
+      "n_tasks": 160,
+      "by_dataset": {
+        "humaneval": 80,
+        "mbpp": 80
+      },
+      "overlap_with_old_75": 0,
+      "wrong_source_models": [
+        "deepseekcoder_1.3b",
+        "deepseekcoder_6.7b",
+        "deepseekcoder_33b",
+        "codellama_7b",
+        "codellama_13b",
+        "codellama_34b",
+        "starcoder2_3b",
+        "starcoder2_7b",
+        "starcoder2_15b"
+      ],
+      "data_sha256": "39758cdfe8d7624ff4d717d3a6e851feece751a25898f0ab61247e74b23adb4d"
+    },
+    "validation": {
+      "n_checks": 59,
+      "n_failed": 0,
+      "all_ok": true,
+      "file": "new_split_20261229/results/validation_checks.json"
+    },
+    "denominator": "480 task-runs/model = 160 tasks x 3 seeds; task-level cluster bootstrap n=160; the 480 records are not 480 independent tasks.",
+    "results": {
+      "deepseek-v4-pro": {
+        "b1_top1": 0.79375,
+        "b1_correct": 381,
+        "b1_n": 480,
+        "b1_ci95": [
+          0.7395833333333335,
+          0.8458333333333334
+        ],
+        "capability_gate_passed": true,
+        "per_seed_b1": {
+          "20261229": 0.78125,
+          "20261230": 0.8125,
+          "20261231": 0.7875
+        },
+        "seed_accuracy_sample_std": 0.016535945694153696,
+        "mean_per_task_top1_indicator_variance": 0.04722222222222222,
+        "tasks_all_three_seeds_correct": 108,
+        "tasks_zero_seeds_correct": 18,
+        "i1": {
+          "precision": 0.9501246882793017,
+          "precision_ci95": [
+            0.9136125654450262,
+            0.9816272965879265
+          ],
+          "coverage": 0.8354166666666667,
+          "coverage_ci95": [
+            0.7875,
+            0.8833333333333333
+          ],
+          "accepted": 401,
+          "correct_accepted": 381,
+          "wrong_accepted": 20,
+          "review_n": 79,
+          "net_correct_accepted": 361,
+          "false_accept_all_attempt": 0.041666666666666664,
+          "false_accept_conditional": 0.04987531172069826,
+          "false_accept_negative_internal": 0.20202020202020202,
+          "correct_top1_false_reject": "0/381",
+          "wrong_top1_capture_recall": 0.797979797979798
+        },
+        "i2": {
+          "precision": 0.9516539440203562,
+          "coverage": 0.81875,
+          "review_n": 87,
+          "net_correct_accepted": 355
+        },
+        "b2_matched": {
+          "precision": 0.8379052369077307,
+          "precision_ci95": [
+            0.7838541666666666,
+            0.8886010362694301
+          ],
+          "coverage": 0.8354166666666667,
+          "review_n": 79,
+          "net_correct_accepted": 271
+        },
+        "random_review_b6": {
+          "precision": 0.7955112219451371,
+          "precision_ci95": [
+            0.7397959183673469,
+            0.8495145631067961
+          ],
+          "coverage": 0.8354166666666667,
+          "net_correct_accepted": 237
+        },
+        "i1_minus_b2_matched_precision": 0.11221945137157108,
+        "i1_minus_b2_matched_ci95": [
+          0.06841218422633821,
+          0.16020671834625322
+        ],
+        "i1_minus_random_precision": 0.15461346633416462,
+        "i1_minus_random_ci95": [
+          0.10882467741194835,
+          0.20301974448315907
+        ],
+        "calibration": {
+          "mean_confidence": 0.8901625239540726,
+          "accuracy": 0.79375,
+          "brier": 0.14842475197202923,
+          "ece_10bin": 0.1153715822366523
+        },
+        "position_balanced_b1": 0.7863861080212582,
+        "correct_position_counts": {
+          "0": 155,
+          "1": 145,
+          "2": 180
+        },
+        "accuracy_by_correct_position": {
+          "0": 0.6838709677419355,
+          "1": 0.7586206896551724,
+          "2": 0.9166666666666666
+        },
+        "api_cost_cny": 1.4213622,
+        "n_requests": 480
+      },
+      "deepseek-flash": {
+        "b1_top1": 0.8854166666666666,
+        "b1_correct": 425,
+        "b1_n": 480,
+        "b1_ci95": [
+          0.8416666666666666,
+          0.9250000000000002
+        ],
+        "capability_gate_passed": true,
+        "per_seed_b1": {
+          "20261229": 0.90625,
+          "20261230": 0.88125,
+          "20261231": 0.86875
+        },
+        "seed_accuracy_sample_std": 0.019094065395649326,
+        "mean_per_task_top1_indicator_variance": 0.027777777777777776,
+        "tasks_all_three_seeds_correct": 132,
+        "tasks_zero_seeds_correct": 8,
+        "i1": {
+          "precision": 0.9906759906759907,
+          "precision_ci95": [
+            0.9742990654205608,
+            1.0
+          ],
+          "coverage": 0.89375,
+          "coverage_ci95": [
+            0.8520833333333333,
+            0.9333333333333333
+          ],
+          "accepted": 429,
+          "correct_accepted": 425,
+          "wrong_accepted": 4,
+          "review_n": 51,
+          "net_correct_accepted": 421,
+          "false_accept_all_attempt": 0.008333333333333333,
+          "false_accept_conditional": 0.009324009324009324,
+          "false_accept_negative_internal": 0.07272727272727272,
+          "correct_top1_false_reject": "0/425",
+          "wrong_top1_capture_recall": 0.9272727272727272
+        },
+        "i2": {
+          "precision": 0.9906542056074766,
+          "coverage": 0.8916666666666667,
+          "review_n": 52,
+          "net_correct_accepted": 420
+        },
+        "b2_matched": {
+          "precision": 0.9370629370629371,
+          "precision_ci95": [
+            0.9045346062052506,
+            0.9654377880184332
+          ],
+          "coverage": 0.89375,
+          "review_n": 51,
+          "net_correct_accepted": 375
+        },
+        "random_review_b6": {
+          "precision": 0.8857808857808858,
+          "precision_ci95": [
+            0.8411214953271028,
+            0.9267734553775744
+          ],
+          "coverage": 0.89375,
+          "net_correct_accepted": 331
+        },
+        "i1_minus_b2_matched_precision": 0.053613053613053574,
+        "i1_minus_b2_matched_ci95": [
+          0.026446177426040385,
+          0.08504638446888246
+        ],
+        "i1_minus_random_precision": 0.1048951048951049,
+        "i1_minus_random_ci95": [
+          0.06547572694566006,
+          0.14741049704553355
+        ],
+        "calibration": {
+          "mean_confidence": 0.963635469525959,
+          "accuracy": 0.8854166666666666,
+          "brier": 0.0920229018960823,
+          "ece_10bin": 0.08613846544398629
+        },
+        "position_balanced_b1": 0.8839863222510608,
+        "correct_position_counts": {
+          "0": 155,
+          "1": 145,
+          "2": 180
+        },
+        "accuracy_by_correct_position": {
+          "0": 0.9354838709677419,
+          "1": 0.8275862068965517,
+          "2": 0.8888888888888888
+        },
+        "api_cost_cny": 0.32978176,
+        "n_requests": 480
+      }
+    },
+    "gate_candidate_level": {
+      "n_candidates": 480,
+      "correct_pass": 160,
+      "correct_fail": 0,
+      "wrong_pass": 39,
+      "wrong_fail": 281,
+      "pass_precision": 0.8040201005025126,
+      "correct_pass_recall": 1.0,
+      "wrong_block_specificity": 0.878125,
+      "wrong_leak_rate": 0.121875,
+      "gate_consistency_with_build": 960,
+      "gate_consistency_total": 960,
+      "gate_timeout_or_error": 0,
+      "note": "Deterministic visible-test gate on frozen candidates; not human-certified."
+    },
+    "posthoc_model_comparison": {
+      "flash_minus_v4pro_b1": 0.09166666666666666,
+      "flash_minus_v4pro_b1_ci95": [
+        0.03958333333333333,
+        0.14374999999999993
+      ],
+      "flash_minus_v4pro_i1_precision": 0.040551302396688915,
+      "flash_minus_v4pro_i1_precision_ci95": [
+        0.012807881773398977,
+        0.07397738729655767
+      ],
+      "note": "New split favors Flash; old 75 CI crossed zero. Primary remains v4-pro."
+    },
+    "anomalies": {
+      "flash_generated_token_D": 3,
+      "flash_note": "3/480 generated letters were D though options are A/B/C; all 480 records had complete A/B/C probabilities and no missing letters; scoring uses probability argmax, not generated letter.",
+      "model_returned": "all requested model",
+      "finish_reason": "all length",
+      "attempts": "all 1",
+      "recomputed_cost_matches": true
+    },
+    "limits": [
+      "new tasks AND new wrong-source models; not a same-difficulty replication",
+      "new split easier than old 75",
+      "no human review",
+      "official labels not human-certified",
+      "not full benchmark"
+    ]
+  },
+  "binary_source": {
+    "status": "DONE; frozen 75 tasks; not a fresh holdout",
+    "data_sha256": "44a563659d47efcb0c7337e85e440c1b290a4cb6d346730187a9c0d15d40e9df",
+    "design": "Within each task, canonical correct solution paired separately with GPT-4o-mini wrong and Llama3-8B wrong as an actual two-option A/B prompt; 4 seeds with exact 2A/2B balance; 600 calls/model; no gate, no SC.",
+    "results": {
+      "deepseek-v4-pro": {
+        "gpt4o_mini": {
+          "mean_p_correct": 0.48291432478532215,
+          "mean_p_correct_ci95": [
+            0.4121790017558046,
+            0.5533906853445987
+          ],
+          "top1_accuracy": 0.4666666666666667,
+          "top1_ci95": [
+            0.3833333333333333,
+            0.55
+          ],
+          "position_balanced_top1": 0.4666666666666667,
+          "n_records": 300,
+          "top1_accuracy_ci95": [
+            0.38333333333333336,
+            0.55
+          ]
+        },
+        "llama3_8b": {
+          "mean_p_correct": 0.7549561484712123,
+          "mean_p_correct_ci95": [
+            0.6913554323699563,
+            0.8162982333043967
+          ],
+          "top1_accuracy": 0.76,
+          "top1_ci95": [
+            0.6866666666666666,
+            0.8266666666666667
+          ],
+          "position_balanced_top1": 0.76,
+          "n_records": 300,
+          "top1_accuracy_ci95": [
+            0.6866666666666666,
+            0.8266666666666667
+          ]
+        },
+        "H1_diff": -0.27204182368589014,
+        "H1_ci95": [
+          -0.33519694204943423,
+          -0.2082116185770847
+        ],
+        "H1_supported": true,
+        "H2_point": 0.48291432478532215,
+        "H2_ci95": [
+          0.4121790017558046,
+          0.5533906853445987
+        ],
+        "H2_threshold": 0.5,
+        "H2_supported": false,
+        "quality": {
+          "A_or_B_missing": 0,
+          "C_missing": 132,
+          "C_missing_note": "C is not an option; A/B always present and used for scoring",
+          "ties": 0,
+          "generated_tokens": {
+            "A": 202,
+            "B": 398
+          },
+          "attempts": "all 1",
+          "finish_reason": "all length",
+          "models_returned": "all deepseek-v4-pro",
+          "api_cost_cny": 0.7726488,
+          "input_tokens": 170292,
+          "api_seconds": 586.6409863003646
+        }
+      },
+      "deepseek-flash": {
+        "gpt4o_mini": {
+          "mean_p_correct": 0.6191253403709496,
+          "mean_p_correct_ci95": [
+            0.5310482674069937,
+            0.7054614762373622
+          ],
+          "top1_accuracy": 0.62,
+          "top1_ci95": [
+            0.5266666666666666,
+            0.7133333333333334
+          ],
+          "position_balanced_top1": 0.62,
+          "n_records": 300,
+          "top1_accuracy_ci95": [
+            0.5266666666666666,
+            0.7133333333333334
+          ]
+        },
+        "llama3_8b": {
+          "mean_p_correct": 0.8537874042245807,
+          "mean_p_correct_ci95": [
+            0.7854668863006314,
+            0.9131487590024583
+          ],
+          "top1_accuracy": 0.87,
+          "top1_ci95": [
+            0.8,
+            0.93
+          ],
+          "position_balanced_top1": 0.87,
+          "n_records": 300,
+          "top1_accuracy_ci95": [
+            0.8,
+            0.93
+          ]
+        },
+        "H1_diff": -0.2346620638536311,
+        "H1_ci95": [
+          -0.32345795249563625,
+          -0.1454602335307844
+        ],
+        "H1_supported": true,
+        "H2_point": 0.6191253403709496,
+        "H2_ci95": [
+          0.5310482674069937,
+          0.7054614762373622
+        ],
+        "H2_threshold": 0.5,
+        "H2_supported": false,
+        "quality": {
+          "A_or_B_missing": 0,
+          "C_missing": 0,
+          "ties": 0,
+          "generated_tokens": {
+            "A": 344,
+            "B": 256
+          },
+          "attempts": "all 1",
+          "finish_reason": "all length",
+          "models_returned": "all deepseek-flash",
+          "api_cost_cny": 0.27211968,
+          "input_tokens": 170892,
+          "api_seconds": 274.18640830006916
+        }
+      }
+    },
+    "posthoc_flash_minus_v4pro": {
+      "p_correct_gpt4o_flash_minus_v4pro": 0.13621101558562743,
+      "p_correct_gpt4o_ci95": [
+        0.07020716042123237,
+        0.2030502690438601
+      ],
+      "p_correct_llama_flash_minus_v4pro": 0.09883125575336837,
+      "p_correct_llama_ci95": [
+        0.0566858677887484,
+        0.14215696327230054
+      ]
+    },
+    "interpretation": "Relative discrimination is weaker when the wrong candidate is GPT-4o-mini; H2 is not supported so do NOT say the model prefers/bias toward GPT-4o-mini wrong code. Source labels are confounded with code content/error type; no pure-style causal claim.",
+    "cost_total_cny": 1.04476848,
+    "limits": [
+      "frozen 75 tasks reused across earlier rounds, not fresh holdout",
+      "no human review",
+      "no gate/SC",
+      "not to be merged into old 225 task-run denominator"
+    ]
+  },
+  "gate_leak_audit": {
+    "status": "harness evidence pre-audit DONE; author single-person audit PENDING (0/19 L and 0/12 R filled); human review SPEC_ONLY",
+    "candidate_leaks": 19,
+    "unique_tasks": 17,
+    "by_source": {
+      "gpt4o_mini": 12,
+      "llama3_8b": 7
+    },
+    "by_dataset": {
+      "humaneval": 9,
+      "mbpp": 10
+    },
+    "visible_only_one_assertion": 10,
+    "active_selected_by_top1_or_sc": 6,
+    "active_ids": [
+      "L01",
+      "L02",
+      "L03",
+      "L06",
+      "L11",
+      "L19"
+    ],
+    "active_tasks": [
+      "humaneval/65",
+      "humaneval/77",
+      "humaneval/91",
+      "humaneval/120",
+      "mbpp/72",
+      "mbpp/801"
+    ],
+    "active_all_clear": true,
+    "harness_verdict_counts": {
+      "clear_under_ordinary_spec_reading": 13,
+      "clear_under_standard_positive_rotation_reading": 1,
+      "ambiguous_spec_or_label": 5
+    },
+    "ambiguous_candidates": [
+      "mbpp/77|1",
+      "mbpp/260|2",
+      "mbpp/592|2",
+      "mbpp/769|1",
+      "mbpp/769|2"
+    ],
+    "harness_not_author_or_human": true,
+    "mbpp_77_correction": "Do not use mbpp/77 as an unambiguous clear-leak example; the even/odd digit wording is ambiguous (numeric vs positional parity) and canonical uses n%11==0. Use humaneval/91 is_bored or mbpp/72 dif_Square instead.",
+    "author_audit_form": "gate_leak_audit_20261229/author_audit_form.csv",
+    "author_audit_status": "all author fields blank",
+    "human_review_protocol_status": "SPEC_ONLY; no external people contacted, no real review data"
+  },
+  "visible_test_augmentation": {
+    "status": "DONE post hoc gate-only semi-synthetic sensitivity analysis; NO new model calls; not deployable",
+    "warning": "Adds official hidden tests to the visible gate (oracle-leaking optimistic upper bound); correct-top1 false-reject 0 is structural because canonical correct passes all full tests.",
+    "results": {
+      "deepseek-v4-pro": {
+        "r0": {
+          "wrong_accept": 11.0,
+          "precision": 0.91129,
+          "coverage": 0.55111,
+          "review": 101.0
+        },
+        "r1": {
+          "wrong_accept": 6.58333,
+          "precision": 0.94495,
+          "coverage": 0.53148,
+          "review": 105.41667
+        },
+        "r2": {
+          "wrong_accept": 3.16667,
+          "precision": 0.97274,
+          "coverage": 0.5163,
+          "review": 108.83333
+        },
+        "r3": {
+          "wrong_accept": 1.25,
+          "precision": 0.98906,
+          "coverage": 0.50778,
+          "review": 110.75
+        },
+        "r_all": {
+          "wrong_accept": 0.0,
+          "precision": 1.0,
+          "coverage": 0.50222,
+          "review": 112.0
+        }
+      },
+      "deepseek-flash": {
+        "r0": {
+          "wrong_accept": 3.0,
+          "precision": 0.97727,
+          "coverage": 0.58667,
+          "review": 93.0
+        },
+        "r1": {
+          "wrong_accept": 2.0,
+          "precision": 0.98473,
+          "coverage": 0.58222,
+          "review": 94.0
+        },
+        "r2": {
+          "wrong_accept": 1.0,
+          "precision": 0.99231,
+          "coverage": 0.57778,
+          "review": 95.0
+        },
+        "r3": {
+          "wrong_accept": 0.0,
+          "precision": 1.0,
+          "coverage": 0.57333,
+          "review": 96.0
+        },
+        "r_all": {
+          "wrong_accept": 0.0,
+          "precision": 1.0,
+          "coverage": 0.57333,
+          "review": 96.0
+        }
+      }
+    }
+  },
+  "human_review": {
+    "status": "SPEC_ONLY",
+    "executed": false,
+    "external_people_contacted": false,
+    "human_records": 0,
+    "no_human_cost_or_kappa": true,
+    "protocol": "human_review_pilot_spec.md (Q 40 triage + A 40 auto-accept audit enriched; optional R 80 random blind audit)"
+  },
+  "author_tasks": {
+    "author_5q": "0/5 completed; [作者待口述]",
+    "oral_30s_120s": "[作者待口述]",
+    "author_gate_leak_audit": "0/19 L and 0/12 R fields filled",
+    "rule": "Do not claim mastered until author retells in own words; unanswered items cannot be sent as mastered."
+  },
+  "costs_cny": {
+    "old_api_pilot": 0.6986,
+    "new_split_v4pro": 1.4213622,
+    "new_split_flash": 0.32978176,
+    "new_split_total": 1.75114396,
+    "binary_v4pro": 0.7726488,
+    "binary_flash": 0.27211968,
+    "binary_total": 1.04476848,
+    "stage2_api_total": 2.79591244,
+    "all_api_total_including_old": 3.49451244,
+    "note": "API usage-priced compute; all peak-price; excludes DSH chat session, human review, dev/ops, storage, and failed runs."
+  },
+  "old_core_integrity": {
+    "before": "old_core_hash_before.json",
+    "after": "old_core_hash_after.json",
+    "repo_files": 533,
+    "repo_tree_sha256": "507ec28401ae78a65304489d7ee2f3d4a2669e761034bd7fb9ab052f7f794e3a",
+    "repo_changed": 0,
+    "external_files": 398,
+    "external_tree_sha256": "8d96d8e2accdab3a3b8b154afedac39b8971b4df73f8a70a3f8b67481cc239a5",
+    "external_changed": 0,
+    "note": "Local protected-file snapshot; pre-existing remote/local coverage differences of old repo are not caused by this round."
+  },
+  "p2_sidebar": {
+    "status": "DONE under stage2/portfolio_sidebar/",
+    "old_core_pages_modified": false,
+    "approved_one_liner": "探索性正向 pilot（公开代理、小样本、单分片、无真人复核、未进核心）",
+    "rule": "Only this approved wording in resume_one_liner.txt; do not mix with old V1/V2/V3, relation, synthetic-governance, or synthetic-arithmetic numbers; old Atlas/public pages remain unchanged."
+  },
+  "unrun_or_not_claimed": [
+    "full 13,233-row Collu-Bench",
+    "all other Collu-Bench shards",
+    "other vendors/models beyond the two hosted model ids and frozen local negatives",
+    "thinking/tool modes",
+    "full prompt search",
+    "AlchemyBench",
+    "real human review",
+    "production/real user/chip/material/research/education/recruiting/military deployment",
+    "test authoring/generative tests",
+    "token-level hallucination localization"
+  ],
+  "limitations": [
+    "exploratory small-sample public proxy task",
+    "not official/full benchmark",
+    "no human review",
+    "official full-test labels are not human-certified",
+    "new split changes both tasks and wrong-source model families and is easier than old 75; no same-difficulty replication claim",
+    "binary source uses reused 75 tasks; not fresh holdout; source confounded with code content",
+    "H2 not supported; relative weaker discrimination only",
+    "Flash point estimates not definitive; old model difference CI crossed 0; primary model remains v4-pro",
+    "semi-synthetic visible augmentation is oracle-leaking upper bound and not deployable",
+    "author audit and oral scripts incomplete",
+    "API top-20 first-token measurement only; generated-letter anomalies recorded; costs exclude DSH session/human/ops"
+  ],
+  "reproduction_commands": [
+    "cd benchmark_pilot_collu_api_20261229_stage2/new_split_20261229",
+    "python build_new_split.py",
+    "python run_newsplit_pilot.py --model deepseek-v4-pro --out-dir results/deepseek-v4-pro --resume",
+    "python run_newsplit_pilot.py --model deepseek-flash --out-dir results/deepseek-flash --resume",
+    "python analyze_newsplit_pilot.py",
+    "python validate_newsplit.py",
+    "cd ../binary_source_20261229",
+    "python run_binary_source_pilot.py --model deepseek-v4-pro --out-dir results/deepseek-v4-pro --resume",
+    "python run_binary_source_pilot.py --model deepseek-flash --out-dir results/deepseek-flash --resume",
+    "python analyze_binary_source.py",
+    "cd ../gate_leak_audit_20261229",
+    "python build_gate_leak_audit.py",
+    "python visible_test_augmentation_20261229/run_visible_augmentation.py"
+  ],
+  "artifacts": {
+    "result_card": "RESULT_CARD.md",
+    "readme": "README.md",
+    "status_matrix": "status_matrix.md",
+    "boundaries": "boundaries_and_unverifiable.md",
+    "new_split_report": "new_split_20261229/REPORT.md",
+    "new_split_validation": "new_split_20261229/results/validation_checks.json",
+    "binary_report": "binary_source_20261229/REPORT.md",
+    "binary_analysis": "binary_source_20261229/results/binary_analysis.json",
+    "gate_leak_report": "gate_leak_audit_20261229/REPORT.md",
+    "gate_leak_evidence": "gate_leak_audit_20261229/gate_leak_evidence.json",
+    "author_audit_form": "gate_leak_audit_20261229/author_audit_form.csv",
+    "visible_augmentation_report": "gate_leak_audit_20261229/visible_test_augmentation_20261229/REPORT.md",
+    "human_review_protocol": "human_review_pilot_spec.md",
+    "portfolio_sidebar": "portfolio_sidebar/README.md"
+  }
+}

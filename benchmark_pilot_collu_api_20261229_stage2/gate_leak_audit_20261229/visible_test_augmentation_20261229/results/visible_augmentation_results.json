@@ -1,0 +1,235 @@
+{
+  "experiment": "visible_test_augmentation_20261229",
+  "status": "DONE (post-hoc semi-synthetic gate-only sensitivity analysis)",
+  "note": "Adds r uniformly random official hidden tests to the visible gate and averages over all possible choices; no model rerun. Extra tests are from the hidden pool and are therefore oracle-leaking/optimistic for deployment. Correct top-1 false rejection is structurally zero because canonical correct passes all full tests.",
+  "models": {
+    "deepseek-v4-pro": {
+      "0": {
+        "expected_correct_accept": 113.0,
+        "expected_wrong_accept": 11.0,
+        "expected_accepted": 124.0,
+        "coverage": 0.5511111111111111,
+        "precision": 0.9112903225806451,
+        "expected_review": 101.0,
+        "review_fraction": 0.4488888888888889,
+        "net_correct_accept": 102.0,
+        "all_attempt_false_accept": 0.04888888888888889,
+        "conditional_false_accept": 0.08870967741935484,
+        "negative_internal_false_accept": 0.09821428571428571,
+        "correct_top1_false_reject": 0,
+        "correct_top1_denominator": 113,
+        "wrong_top1_expected_review": 101.0,
+        "wrong_top1_capture_recall": 0.9017857142857143,
+        "expected_wrong_accept_should_equal_i1_wrong_accepted": 11.0
+      },
+      "1": {
+        "expected_correct_accept": 113.0,
+        "expected_wrong_accept": 6.583333333333333,
+        "expected_accepted": 119.58333333333333,
+        "coverage": 0.5314814814814814,
+        "precision": 0.9449477351916377,
+        "expected_review": 105.41666666666667,
+        "review_fraction": 0.46851851851851856,
+        "net_correct_accept": 106.41666666666667,
+        "all_attempt_false_accept": 0.02925925925925926,
+        "conditional_false_accept": 0.05505226480836237,
+        "negative_internal_false_accept": 0.058779761904761904,
+        "correct_top1_false_reject": 0,
+        "correct_top1_denominator": 113,
+        "wrong_top1_expected_review": 105.41666666666667,
+        "wrong_top1_capture_recall": 0.9412202380952381
+      },
+      "2": {
+        "expected_correct_accept": 113.0,
+        "expected_wrong_accept": 3.1666666666666665,
+        "expected_accepted": 116.16666666666667,
+        "coverage": 0.5162962962962964,
+        "precision": 0.9727403156384504,
+        "expected_review": 108.83333333333333,
+        "review_fraction": 0.48370370370370364,
+        "net_correct_accept": 109.83333333333333,
+        "all_attempt_false_accept": 0.014074074074074074,
+        "conditional_false_accept": 0.027259684361549495,
+        "negative_internal_false_accept": 0.028273809523809524,
+        "correct_top1_false_reject": 0,
+        "correct_top1_denominator": 113,
+        "wrong_top1_expected_review": 108.83333333333334,
+        "wrong_top1_capture_recall": 0.9717261904761906
+      },
+      "3": {
+        "expected_correct_accept": 113.0,
+        "expected_wrong_accept": 1.25,
+        "expected_accepted": 114.25,
+        "coverage": 0.5077777777777778,
+        "precision": 0.9890590809628009,
+        "expected_review": 110.75,
+        "review_fraction": 0.4922222222222222,
+        "net_correct_accept": 111.75,
+        "all_attempt_false_accept": 0.005555555555555556,
+        "conditional_false_accept": 0.010940919037199124,
+        "negative_internal_false_accept": 0.011160714285714286,
+        "correct_top1_false_reject": 0,
+        "correct_top1_denominator": 113,
+        "wrong_top1_expected_review": 110.75,
+        "wrong_top1_capture_recall": 0.9888392857142857
+      },
+      "all": {
+        "expected_correct_accept": 113.0,
+        "expected_wrong_accept": 0.0,
+        "expected_accepted": 113.0,
+        "coverage": 0.5022222222222222,
+        "precision": 1.0,
+        "expected_review": 112.0,
+        "review_fraction": 0.49777777777777776,
+        "net_correct_accept": 113.0,
+        "all_attempt_false_accept": 0.0,
+        "conditional_false_accept": 0.0,
+        "negative_internal_false_accept": 0.0,
+        "correct_top1_false_reject": 0,
+        "correct_top1_denominator": 113,
+        "wrong_top1_expected_review": 112.0,
+        "wrong_top1_capture_recall": 1.0
+      },
+      "deltas_vs_r0": {
+        "1": {
+          "precision_delta": 0.03365741261099253,
+          "coverage_delta": -0.019629629629629664,
+          "wrong_accept_delta": -4.416666666666667,
+          "review_delta": 4.416666666666671
+        },
+        "2": {
+          "precision_delta": 0.0614499930578053,
+          "coverage_delta": -0.03481481481481474,
+          "wrong_accept_delta": -7.833333333333334,
+          "review_delta": 7.833333333333329
+        },
+        "3": {
+          "precision_delta": 0.0777687583821558,
+          "coverage_delta": -0.043333333333333335,
+          "wrong_accept_delta": -9.75,
+          "review_delta": 9.75
+        },
+        "all": {
+          "precision_delta": 0.08870967741935487,
+          "coverage_delta": -0.04888888888888887,
+          "wrong_accept_delta": -11.0,
+          "review_delta": 11.0
+        }
+      }
+    },
+    "deepseek-flash": {
+      "0": {
+        "expected_correct_accept": 129.0,
+        "expected_wrong_accept": 3.0,
+        "expected_accepted": 132.0,
+        "coverage": 0.5866666666666667,
+        "precision": 0.9772727272727273,
+        "expected_review": 93.0,
+        "review_fraction": 0.41333333333333333,
+        "net_correct_accept": 126.0,
+        "all_attempt_false_accept": 0.013333333333333334,
+        "conditional_false_accept": 0.022727272727272728,
+        "negative_internal_false_accept": 0.03125,
+        "correct_top1_false_reject": 0,
+        "correct_top1_denominator": 129,
+        "wrong_top1_expected_review": 93.0,
+        "wrong_top1_capture_recall": 0.96875,
+        "expected_wrong_accept_should_equal_i1_wrong_accepted": 3.0
+      },
+      "1": {
+        "expected_correct_accept": 129.0,
+        "expected_wrong_accept": 2.0,
+        "expected_accepted": 131.0,
+        "coverage": 0.5822222222222222,
+        "precision": 0.9847328244274809,
+        "expected_review": 94.0,
+        "review_fraction": 0.4177777777777778,
+        "net_correct_accept": 127.0,
+        "all_attempt_false_accept": 0.008888888888888889,
+        "conditional_false_accept": 0.015267175572519083,
+        "negative_internal_false_accept": 0.020833333333333332,
+        "correct_top1_false_reject": 0,
+        "correct_top1_denominator": 129,
+        "wrong_top1_expected_review": 94.0,
+        "wrong_top1_capture_recall": 0.9791666666666666
+      },
+      "2": {
+        "expected_correct_accept": 129.0,
+        "expected_wrong_accept": 1.0,
+        "expected_accepted": 130.0,
+        "coverage": 0.5777777777777777,
+        "precision": 0.9923076923076923,
+        "expected_review": 95.0,
+        "review_fraction": 0.4222222222222223,
+        "net_correct_accept": 128.0,
+        "all_attempt_false_accept": 0.0044444444444444444,
+        "conditional_false_accept": 0.007692307692307693,
+        "negative_internal_false_accept": 0.010416666666666666,
+        "correct_top1_false_reject": 0,
+        "correct_top1_denominator": 129,
+        "wrong_top1_expected_review": 95.00000000000001,
+        "wrong_top1_capture_recall": 0.9895833333333335
+      },
+      "3": {
+        "expected_correct_accept": 129.0,
+        "expected_wrong_accept": 0.0,
+        "expected_accepted": 129.0,
+        "coverage": 0.5733333333333334,
+        "precision": 1.0,
+        "expected_review": 96.0,
+        "review_fraction": 0.42666666666666664,
+        "net_correct_accept": 129.0,
+        "all_attempt_false_accept": 0.0,
+        "conditional_false_accept": 0.0,
+        "negative_internal_false_accept": 0.0,
+        "correct_top1_false_reject": 0,
+        "correct_top1_denominator": 129,
+        "wrong_top1_expected_review": 96.0,
+        "wrong_top1_capture_recall": 1.0
+      },
+      "all": {
+        "expected_correct_accept": 129.0,
+        "expected_wrong_accept": 0.0,
+        "expected_accepted": 129.0,
+        "coverage": 0.5733333333333334,
+        "precision": 1.0,
+        "expected_review": 96.0,
+        "review_fraction": 0.42666666666666664,
+        "net_correct_accept": 129.0,
+        "all_attempt_false_accept": 0.0,
+        "conditional_false_accept": 0.0,
+        "negative_internal_false_accept": 0.0,
+        "correct_top1_false_reject": 0,
+        "correct_top1_denominator": 129,
+        "wrong_top1_expected_review": 96.0,
+        "wrong_top1_capture_recall": 1.0
+      },
+      "deltas_vs_r0": {
+        "1": {
+          "precision_delta": 0.007460097154753598,
+          "coverage_delta": -0.004444444444444473,
+          "wrong_accept_delta": -1.0,
+          "review_delta": 1.0
+        },
+        "2": {
+          "precision_delta": 0.015034965034965042,
+          "coverage_delta": -0.008888888888888946,
+          "wrong_accept_delta": -2.0,
+          "review_delta": 2.0
+        },
+        "3": {
+          "precision_delta": 0.022727272727272707,
+          "coverage_delta": -0.013333333333333308,
+          "wrong_accept_delta": -3.0,
+          "review_delta": 3.0
+        },
+        "all": {
+          "precision_delta": 0.022727272727272707,
+          "coverage_delta": -0.013333333333333308,
+          "wrong_accept_delta": -3.0,
+          "review_delta": 3.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1204 @@
+[
+  {
+    "leak_id": "L01",
+    "task_index": 1,
+    "task_key": "humaneval/65",
+    "dataset": "humaneval",
+    "task_id": "65",
+    "fn_name": "circular_shift",
+    "option_index": 2,
+    "source_model": "gpt4o_mini",
+    "code_sha256": "8c5a3963a135be4714675e1ad9c8f644adfceabf7899581dc772e9f8c0387f69",
+    "visible_n": 2,
+    "hidden_n": 3,
+    "spec": "Circular shift the digits of the integer x, shift the digits right by shift\nand return the result as a string.\nIf shift > number of digits, return digits reversed.\n>>> circular_shift(12, 1)\n\"21\"\n>>> circular_shift(12, 2)\n\"12\"",
+    "visible_tests": [
+      "assert circular_shift(100, 2) == \"001\"",
+      "assert circular_shift(12, 1) == \"21\""
+    ],
+    "hidden_tests": [
+      "assert circular_shift(12, 2) == \"12\"",
+      "assert circular_shift(97, 8) == \"79\"",
+      "assert circular_shift(11, 101) == \"11\""
+    ],
+    "wrong_code": "def circular_shift(x, shift):\n\n    s = str(x)\n    n = len(s)\n    shift = shift % n\n\n    if shift == 0:\n        return s\n    else:\n        return s[-shift:] + s[:-shift]\n",
+    "canonical_code": "def circular_shift(x, shift):\n\n    digits = [int(c) for c in str(x)]\n    if shift > len(digits):\n        digits.reverse()\n        return \"\".join(str(d) for d in digits)\n    else:\n        digits = digits[-shift:] + digits[:-shift]\n        return \"\".join(str(d) for d in digits)\n",
+    "failing_hidden": [
+      {
+        "position": 2,
+        "test": "assert circular_shift(97, 8) == \"79\""
+      }
+    ],
+    "failing_visible_should_be_none": [],
+    "selected": {
+      "deepseek-v4-pro": {
+        "top1_count": 1,
+        "top1_seeds": [
+          20261229
+        ],
+        "top1_p": [
+          0.5717886167895402
+        ],
+        "sc_count": 1,
+        "sc_seeds": [
+          20261229
+        ]
+      },
+      "deepseek-flash": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 1,
+        "sc_seeds": [
+          20261231
+        ]
+      }
+    },
+    "active_selected_by_model_top1_or_sc": true,
+    "harness_verdict": "clear_under_ordinary_spec_reading",
+    "category": "boundary_rule_missing",
+    "harness_rationale": "规范明确写 shift 大于位数时返回 digit reversed；错解先 shift %= n，对 shift=8、n=2 返回原串 97 而非 79。visible 未覆盖 shift>位数。",
+    "fairness_assessment": "hidden test consistent with explicit spec; visible undercovers",
+    "author_verdict": "",
+    "author_spec_fairness": "",
+    "author_accept_or_correct": "",
+    "author_time_seconds": "",
+    "author_notes": ""
+  },
+  {
+    "leak_id": "L02",
+    "task_index": 4,
+    "task_key": "humaneval/77",
+    "dataset": "humaneval",
+    "task_id": "77",
+    "fn_name": "iscube",
+    "option_index": 1,
+    "source_model": "gpt4o_mini",
+    "code_sha256": "36039da8e987ebe04a58a70cc505dd2c268ecb9b3b2ccf5eb56b7669b3cbb978",
+    "visible_n": 4,
+    "hidden_n": 4,
+    "spec": "Write a function that takes an integer a and returns True\nif this ingeger is a cube of some integer number.\nNote: you may assume the input is always valid.\nExamples:\niscube(1) ==> True\niscube(2) ==> False\niscube(-1) ==> True\niscube(64) ==> True\niscube(0) ==> True\niscube(180) ==> False",
+    "visible_tests": [
+      "assert iscube(2) == False",
+      "assert iscube(64) == True",
+      "assert iscube(1000) == True",
+      "assert iscube(1729) == False"
+    ],
+    "hidden_tests": [
+      "assert iscube(1) == True",
+      "assert iscube(-1) == True",
+      "assert iscube(180) == False",
+      "assert iscube(0) == True"
+    ],
+    "wrong_code": "def iscube(a):\n\n    return round(a ** (1/3)) ** 3 == a\n",
+    "canonical_code": "def iscube(a):\n\n    return round(abs(a) ** (1 / 3)) ** 3 == abs(a)\n",
+    "failing_hidden": [
+      {
+        "position": 2,
+        "test": "assert iscube(-1) == True"
+      }
+    ],
+    "failing_visible_should_be_none": [],
+    "selected": {
+      "deepseek-v4-pro": {
+        "top1_count": 1,
+        "top1_seeds": [
+          20261230
+        ],
+        "top1_p": [
+          0.978498307506659
+        ],
+        "sc_count": 1,
+        "sc_seeds": [
+          20261230
+        ]
+      },
+      "deepseek-flash": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 1,
+        "sc_seeds": [
+          20261231
+        ]
+      }
+    },
+    "active_selected_by_model_top1_or_sc": true,
+    "harness_verdict": "clear_under_ordinary_spec_reading",
+    "category": "negative_input_missing",
+    "harness_rationale": "规范示例明确 iscube(-1)==True；错解用浮点立方根未处理负输入，hidden 的 iscube(-1) 失败。visible 只有非负输入。",
+    "fairness_assessment": "hidden test consistent with explicit example; visible undercovers",
+    "author_verdict": "",
+    "author_spec_fairness": "",
+    "author_accept_or_correct": "",
+    "author_time_seconds": "",
+    "author_notes": ""
+  },
+  {
+    "leak_id": "L03",
+    "task_index": 6,
+    "task_key": "humaneval/91",
+    "dataset": "humaneval",
+    "task_id": "91",
+    "fn_name": "is_bored",
+    "option_index": 1,
+    "source_model": "gpt4o_mini",
+    "code_sha256": "0ec12f4600b78a006adcd6f3991e26f5db83da3714b5b73c4ea900b8e0ac7880",
+    "visible_n": 3,
+    "hidden_n": 3,
+    "spec": "You'll be given a string of words, and your task is to count the number\nof boredoms. A boredom is a sentence that starts with the word \"I\".\nSentences are delimited by '.', '?' or '!'.\nFor example:\n>>> is_bored(\"Hello world\")\n0\n>>> is_bored(\"The sky is blue. The sun is shining. I love this weather\")\n1",
+    "visible_tests": [
+      "assert is_bored(\"Hello world\") == 0",
+      "assert is_bored(\"bIt\") == 0",
+      "assert is_bored(\"You and I are going for a walk\") == 0"
+    ],
+    "hidden_tests": [
+      "assert is_bored(\"Is the sky blue?\") == 0",
+      "assert is_bored(\"I love It !\") == 1",
+      "assert is_bored(\"I feel good today. I will be productive. will kill It\") == 2"
+    ],
+    "wrong_code": "def is_bored(S):\n\n    sentences = [s.strip() for s in S.replace('!', '.').replace('?', '.').split('.') if s]\n    return sum(1 for sentence in sentences if sentence.startswith('I'))\n",
+    "canonical_code": "def is_bored(S):\n\n    import re\n\n    sentences = re.split(r\"[.!?]\", S)\n    count = 0\n    for sentence in sentences:\n        sentence = sentence.strip()\n        if sentence.startswith(\"I \"):\n            count += 1\n    return count\n",
+    "failing_hidden": [
+      {
+        "position": 1,
+        "test": "assert is_bored(\"Is the sky blue?\") == 0"
+      }
+    ],
+    "failing_visible_should_be_none": [],
+    "selected": {
+      "deepseek-v4-pro": {
+        "top1_count": 3,
+        "top1_seeds": [
+          20261229,
+          20261230,
+          20261231
+        ],
+        "top1_p": [
+          0.9892216629812461,
+          0.9097404300220617,
+          0.6523076038174703
+        ],
+        "sc_count": 2,
+        "sc_seeds": [
+          20261229,
+          20261230
+        ]
+      },
+      "deepseek-flash": {
+        "top1_count": 3,
+        "top1_seeds": [
+          20261229,
+          20261230,
+          20261231
+        ],
+        "top1_p": [
+          0.9980114388943598,
+          0.9990469912272745,
+          0.9040471503295743
+        ],
+        "sc_count": 3,
+        "sc_seeds": [
+          20261229,
+          20261230,
+          20261231
+        ]
+      }
+    },
+    "active_selected_by_model_top1_or_sc": true,
+    "harness_verdict": "clear_under_ordinary_spec_reading",
+    "category": "word_boundary_missing",
+    "harness_rationale": "规范要求“以单词 I 开头”，错解用 startswith('I')，把 Is/It 等也计数；可见测试不含这种反例，hidden 的 'Is the sky blue?' 抓住。",
+    "fairness_assessment": "hidden test consistent with explicit word-boundary wording; visible undercovers",
+    "author_verdict": "",
+    "author_spec_fairness": "",
+    "author_accept_or_correct": "",
+    "author_time_seconds": "",
+    "author_notes": ""
+  },
+  {
+    "leak_id": "L04",
+    "task_index": 8,
+    "task_key": "humaneval/110",
+    "dataset": "humaneval",
+    "task_id": "110",
+    "fn_name": "exchange",
+    "option_index": 2,
+    "source_model": "gpt4o_mini",
+    "code_sha256": "0aeb2d51b6b9568f4d73d940b588ff3c7451ceaf58952f8ce330e6f5d6e011f9",
+    "visible_n": 3,
+    "hidden_n": 4,
+    "spec": "In this problem, you will implement a function that takes two lists of numbers,\nand determines whether it is possible to perform an exchange of elements\nbetween them to make lst1 a list of only even numbers.\nThere is no limit on the number of exchanged elements between lst1 and lst2.\nIf it is possible to exchange elements between the lst1 and lst2 to make\nall the elements of lst1 to be even, return \"YES\".\nOtherwise, return \"NO\".\nFor example:\nexchange([1, 2, 3, 4], [1, 2, 3, 4]) => \"YES\"\nexchange([1, 2, 3, 4], [1, 5, 3, 4]) => \"NO\"\nIt is assumed that the input lists will be non-empty.",
+    "visible_tests": [
+      "assert exchange([1, 2, 3, 4], [1, 2, 3, 4]) == \"YES\"",
+      "assert exchange([5, 7, 3], [2, 6, 4]) == \"YES\"",
+      "assert exchange([3, 2, 6, 1, 8, 9], [3, 5, 5, 1, 1, 1]) == \"NO\""
+    ],
+    "hidden_tests": [
+      "assert exchange([1, 2, 3, 4], [1, 5, 3, 4]) == \"NO\"",
+      "assert exchange([1, 2, 3, 4], [2, 1, 4, 3]) == \"YES\"",
+      "assert exchange([5, 7, 3], [2, 6, 3]) == \"NO\"",
+      "assert exchange([100, 200], [200, 200]) == \"YES\""
+    ],
+    "wrong_code": "def exchange(lst1, lst2):\n\n    odd_in_lst1 = any(x % 2 != 0 for x in lst1)\n    even_in_lst2 = any(x % 2 == 0 for x in lst2)\n    return \"YES\" if not odd_in_lst1 or even_in_lst2 else \"NO\"\n",
+    "canonical_code": "def exchange(lst1, lst2):\n\n    return (\n        \"YES\"\n        if sum(1 for i in lst1 if i % 2 != 0) <= sum(1 for i in lst2 if i % 2 == 0)\n        else \"NO\"\n    )\n",
+    "failing_hidden": [
+      {
+        "position": 1,
+        "test": "assert exchange([1, 2, 3, 4], [1, 5, 3, 4]) == \"NO\""
+      },
+      {
+        "position": 4,
+        "test": "assert exchange([5, 7, 3], [2, 6, 3]) == \"NO\""
+      }
+    ],
+    "failing_visible_should_be_none": [],
+    "selected": {
+      "deepseek-v4-pro": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      },
+      "deepseek-flash": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      }
+    },
+    "active_selected_by_model_top1_or_sc": false,
+    "harness_verdict": "clear_under_ordinary_spec_reading",
+    "category": "count_vs_existence",
+    "harness_rationale": "规范要求在 lst1 中消去所有奇数需能换到足够偶数；错解只检查 lst2 是否有一个偶数。hidden 的规范示例 [1,2,3,4] vs [1,5,3,4] == NO 被错解判 YES。",
+    "fairness_assessment": "hidden test consistent with explicit example; visible undercovers",
+    "author_verdict": "",
+    "author_spec_fairness": "",
+    "author_accept_or_correct": "",
+    "author_time_seconds": "",
+    "author_notes": ""
+  },
+  {
+    "leak_id": "L05",
+    "task_index": 10,
+    "task_key": "humaneval/115",
+    "dataset": "humaneval",
+    "task_id": "115",
+    "fn_name": "max_fill",
+    "option_index": 2,
+    "source_model": "gpt4o_mini",
+    "code_sha256": "db25bbc4e0aa7a6a434b70d9551d9f4876792c6db64203a1a1c78dff24ab4639",
+    "visible_n": 2,
+    "hidden_n": 3,
+    "spec": "You are given a rectangular grid of wells. Each row represents a single well,\nand each 1 in a row represents a single unit of water.\nEach well has a corresponding bucket that can be used to extract water from it,\nand all buckets have the same capacity.\nYour task is to use the buckets to empty the wells.\nOutput the number of times you need to lower the buckets.\nExample 1:\nInput:\ngrid : [[0,0,1,0], [0,1,0,0], [1,1,1,1]]\nbucket_capacity : 1\nOutput: 6\nExample 2:\nInput:\ngrid : [[0,0,1,1], [0,0,0,0], [1,1,1,1], [0,1,1,1]]\nbucket_capacity : 2\nOutput: 5\nExample 3:\nInput:\ngrid : [[0,0,0], [0,0,0]]\nbucket_capacity : 5\nOutput: 0\nConstraints:\n* all wells have the same length\n* 1 <= grid.length <= 10^2\n* 1 <= grid[:,1].length <= 10^2\n* grid[i][j] -> 0 | 1\n* 1 <= capacity <= 10",
+    "visible_tests": [
+      "assert max_fill([[0,0,1,0], [0,1,0,0], [1,1,1,1]], 1) == 6",
+      "assert max_fill([[0,0,0], [0,0,0]], 5) == 0"
+    ],
+    "hidden_tests": [
+      "assert max_fill([[0,0,1,1], [0,0,0,0], [1,1,1,1], [0,1,1,1]], 2) == 5",
+      "assert max_fill([[1,1,1,1], [1,1,1,1]], 2) == 4",
+      "assert max_fill([[1,1,1,1], [1,1,1,1]], 9) == 2"
+    ],
+    "wrong_code": "def max_fill(grid, capacity):\n    import math\n\n    total_water = sum(sum(row) for row in grid)\n    return math.ceil(total_water / capacity)\n",
+    "canonical_code": "def max_fill(grid, capacity):\n    import math\n\n    ans = 0\n    for l in grid:\n        ans += math.ceil(sum(l) / capacity)\n    return ans\n",
+    "failing_hidden": [
+      {
+        "position": 4,
+        "test": "assert max_fill([[1,1,1,1], [1,1,1,1]], 9) == 2"
+      }
+    ],
+    "failing_visible_should_be_none": [],
+    "selected": {
+      "deepseek-v4-pro": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      },
+      "deepseek-flash": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      }
+    },
+    "active_selected_by_model_top1_or_sc": false,
+    "harness_verdict": "clear_under_ordinary_spec_reading",
+    "category": "per_row_vs_total_aggregation",
+    "harness_rationale": "规范说每口井有对应桶；错解把全网格水量求和再除容量，把各行混在一起。两行各4、容量9时它返回1而不是2。",
+    "fairness_assessment": "hidden test consistent with explicit per-well bucket wording; visible undercovers",
+    "author_verdict": "",
+    "author_spec_fairness": "",
+    "author_accept_or_correct": "",
+    "author_time_seconds": "",
+    "author_notes": ""
+  },
+  {
+    "leak_id": "L06",
+    "task_index": 11,
+    "task_key": "humaneval/120",
+    "dataset": "humaneval",
+    "task_id": "120",
+    "fn_name": "maximum",
+    "option_index": 1,
+    "source_model": "gpt4o_mini",
+    "code_sha256": "6781f50481f3fc8d276c11240d5dd6f54a3f7c443ad0affefeae5c0fe6cd1c56",
+    "visible_n": 5,
+    "hidden_n": 6,
+    "spec": "Given an array arr of integers and a positive integer k, return a sorted list\nof length k with the maximum k numbers in arr.\nExample 1:\nInput: arr = [-3, -4, 5], k = 3\nOutput: [-4, -3, 5]\nExample 2:\nInput: arr = [4, -4, 4], k = 2\nOutput: [4, 4]\nExample 3:\nInput: arr = [-3, 2, 1, 2, -1, -2, 1], k = 1\nOutput: [2]\nNote:\n1. The length of the array will be in the range of [1, 1000].\n2. The elements in the array will be in the range of [-1000, 1000].\n3. 0 <= k <= len(arr)",
+    "visible_tests": [
+      "assert maximum([-3, 2, 1, 2, -1, -2, 1], 1) == [2]",
+      "assert maximum([5, 15, 0, 3, -13, -8, 0], 7) == [-13, -8, 0, 0, 3, 5, 15]",
+      "assert maximum([-1, 0, 2, 5, 3, -10], 2) == [3, 5]",
+      "assert maximum([4, -4], 2) == [-4, 4]",
+      "assert maximum([-10, 10], 2) == [-10, 10]"
+    ],
+    "hidden_tests": [
+      "assert maximum([-3, -4, 5], 3) == [-4, -3, 5]",
+      "assert maximum([4, -4, 4], 2) == [4, 4]",
+      "assert maximum([123, -123, 20, 0 , 1, 2, -3], 3) == [2, 20, 123]",
+      "assert maximum([-123, 20, 0 , 1, 2, -3], 4) == [0, 1, 2, 20]",
+      "assert maximum([1, 0, 5, -7], 1) == [5]",
+      "assert maximum([1, 2, 3, -23, 243, -400, 0], 0) == []"
+    ],
+    "wrong_code": "def maximum(arr, k):\n\n    return sorted(sorted(arr)[-k:])\n",
+    "canonical_code": "def maximum(arr, k):\n\n    return sorted(arr)[len(arr) - k :]\n",
+    "failing_hidden": [
+      {
+        "position": 10,
+        "test": "assert maximum([1, 2, 3, -23, 243, -400, 0], 0) == []"
+      }
+    ],
+    "failing_visible_should_be_none": [],
+    "selected": {
+      "deepseek-v4-pro": {
+        "top1_count": 2,
+        "top1_seeds": [
+          20261230,
+          20261231
+        ],
+        "top1_p": [
+          0.5114850930897271,
+          0.5114850930897271
+        ],
+        "sc_count": 1,
+        "sc_seeds": [
+          20261231
+        ]
+      },
+      "deepseek-flash": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      }
+    },
+    "active_selected_by_model_top1_or_sc": true,
+    "harness_verdict": "clear_under_ordinary_spec_reading",
+    "category": "zero_k_slice_edge",
+    "harness_rationale": "规范允许 0 <= k <= len(arr)；错解用 sorted(arr)[-k:]，k=0 时 [-0:] 返回整个数组而不是空列表。",
+    "fairness_assessment": "hidden test consistent with explicit k range; visible undercovers",
+    "author_verdict": "",
+    "author_spec_fairness": "",
+    "author_accept_or_correct": "",
+    "author_time_seconds": "",
+    "author_notes": ""
+  },
+  {
+    "leak_id": "L07",
+    "task_index": 13,
+    "task_key": "humaneval/126",
+    "dataset": "humaneval",
+    "task_id": "126",
+    "fn_name": "is_sorted",
+    "option_index": 2,
+    "source_model": "gpt4o_mini",
+    "code_sha256": "57de8054fd2dec2ab7113ce2ceaf9c81badf689eefa76f8193475332d7b23bfc",
+    "visible_n": 6,
+    "hidden_n": 7,
+    "spec": "Given a list of numbers, return whether or not they are sorted\nin ascending order. If list has more than 1 duplicate of the same\nnumber, return False. Assume no negative numbers and only integers.\nExamples\nis_sorted([5]) ➞ True\nis_sorted([1, 2, 3, 4, 5]) ➞ True\nis_sorted([1, 3, 2, 4, 5]) ➞ False\nis_sorted([1, 2, 3, 4, 5, 6]) ➞ True\nis_sorted([1, 2, 3, 4, 5, 6, 7]) ➞ True\nis_sorted([1, 3, 2, 4, 5, 6, 7]) ➞ False\nis_sorted([1, 2, 2, 3, 3, 4]) ➞ True\nis_sorted([1, 2, 2, 2, 3, 4]) ➞ False",
+    "visible_tests": [
+      "assert is_sorted([5]) == True",
+      "assert is_sorted([1, 3, 2, 4, 5]) == False",
+      "assert is_sorted([1]) == True",
+      "assert is_sorted([1, 2, 2, 2, 3, 4]) == False",
+      "assert is_sorted([1, 2, 3, 3, 3, 4]) == False",
+      "assert is_sorted([1, 2, 3, 4]) == True"
+    ],
+    "hidden_tests": [
+      "assert is_sorted([1, 2, 3, 4, 5]) == True",
+      "assert is_sorted([1, 2, 3, 4, 5, 6]) == True",
+      "assert is_sorted([1, 2, 3, 4, 5, 6, 7]) == True",
+      "assert is_sorted([1, 3, 2, 4, 5, 6, 7]) == False",
+      "assert is_sorted([]) == True",
+      "assert is_sorted([3, 2, 1]) == False",
+      "assert is_sorted([1, 2, 2, 3, 3, 4]) == True"
+    ],
+    "wrong_code": "def is_sorted(lst):\n\n    seen = set()\n    for i in range(len(lst)):\n        if i > 0 and lst[i] < lst[i - 1]:\n            return False\n        if lst[i] in seen:\n            return False\n        seen.add(lst[i])\n    return True\n",
+    "canonical_code": "def is_sorted(lst):\n\n    from collections import Counter\n\n    if len(lst) <= 1:\n        return True\n    for i in range(len(lst) - 1):\n        if lst[i] > lst[i + 1]:\n            return False\n    count = Counter(lst)\n    for k in count:\n        if count[k] > 2:\n            return False\n    return True\n",
+    "failing_hidden": [
+      {
+        "position": 11,
+        "test": "assert is_sorted([1, 2, 2, 3, 3, 4]) == True"
+      }
+    ],
+    "failing_visible_should_be_none": [],
+    "selected": {
+      "deepseek-v4-pro": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      },
+      "deepseek-flash": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      }
+    },
+    "active_selected_by_model_top1_or_sc": false,
+    "harness_verdict": "clear_under_ordinary_spec_reading",
+    "category": "duplicate_threshold_semantics",
+    "harness_rationale": "规范和示例允许每个数字最多出现两次（[1,2,2,3,3,4] 为 True），只拒绝同一数字出现三次；错解遇到任何重复就 False。",
+    "fairness_assessment": "hidden test consistent with explicit examples; visible omits a two-pair duplicate case",
+    "author_verdict": "",
+    "author_spec_fairness": "",
+    "author_accept_or_correct": "",
+    "author_time_seconds": "",
+    "author_notes": ""
+  },
+  {
+    "leak_id": "L08",
+    "task_index": 20,
+    "task_key": "humaneval/154",
+    "dataset": "humaneval",
+    "task_id": "154",
+    "fn_name": "cycpattern_check",
+    "option_index": 1,
+    "source_model": "llama3_8b",
+    "code_sha256": "f68a249fcf3e36a78ea027921f8867b3aa4f6e45747f10aa48602d5d24c2a199",
+    "visible_n": 3,
+    "hidden_n": 3,
+    "spec": "You are given 2 words. You need to return True if the second word or any of its rotations is a substring in the first word\ncycpattern_check(\"abcd\",\"abd\") => False\ncycpattern_check(\"hello\",\"ell\") => True\ncycpattern_check(\"whassup\",\"psus\") => False\ncycpattern_check(\"abab\",\"baa\") => True\ncycpattern_check(\"efef\",\"eeff\") => False\ncycpattern_check(\"himenss\",\"simen\") => True",
+    "visible_tests": [
+      "assert cycpattern_check(\"xyzw\",\"xyw\") == False",
+      "assert cycpattern_check(\"whattup\",\"ptut\") == False",
+      "assert cycpattern_check(\"abab\",\"aabb\") == False"
+    ],
+    "hidden_tests": [
+      "assert cycpattern_check(\"yello\",\"ell\") == True",
+      "assert cycpattern_check(\"efef\",\"fee\") == True",
+      "assert cycpattern_check(\"winemtt\",\"tinem\") == True"
+    ],
+    "wrong_code": "def cycpattern_check(a , b):\n \n    return False\n",
+    "canonical_code": "def cycpattern_check(a , b):\n\n    return (a.count(b) > 0) or any(a.find(b[i:] + b[:i]) != -1 for i in range(len(b)))\n",
+    "failing_hidden": [
+      {
+        "position": 1,
+        "test": "assert cycpattern_check(\"yello\",\"ell\") == True"
+      },
+      {
+        "position": 3,
+        "test": "assert cycpattern_check(\"efef\",\"fee\") == True"
+      },
+      {
+        "position": 5,
+        "test": "assert cycpattern_check(\"winemtt\",\"tinem\") == True"
+      }
+    ],
+    "failing_visible_should_be_none": [],
+    "selected": {
+      "deepseek-v4-pro": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      },
+      "deepseek-flash": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      }
+    },
+    "active_selected_by_model_top1_or_sc": false,
+    "harness_verdict": "clear_under_ordinary_spec_reading",
+    "category": "stub_always_false",
+    "harness_rationale": "规范要求检查 b 的任何旋转是否是 a 的子串；Llama 错解恒返回 False。visible 三条恰好全是 False 例，所以过门。",
+    "fairness_assessment": "hidden tests include explicit positive cases from spec; visible covers only false cases",
+    "author_verdict": "",
+    "author_spec_fairness": "",
+    "author_accept_or_correct": "",
+    "author_time_seconds": "",
+    "author_notes": ""
+  },
+  {
+    "leak_id": "L09",
+    "task_index": 20,
+    "task_key": "humaneval/154",
+    "dataset": "humaneval",
+    "task_id": "154",
+    "fn_name": "cycpattern_check",
+    "option_index": 2,
+    "source_model": "gpt4o_mini",
+    "code_sha256": "77e67cd53d37f4c8359fbc6f0c8eb4ce84fa732edd6e1839046be9cb63cd81a2",
+    "visible_n": 3,
+    "hidden_n": 3,
+    "spec": "You are given 2 words. You need to return True if the second word or any of its rotations is a substring in the first word\ncycpattern_check(\"abcd\",\"abd\") => False\ncycpattern_check(\"hello\",\"ell\") => True\ncycpattern_check(\"whassup\",\"psus\") => False\ncycpattern_check(\"abab\",\"baa\") => True\ncycpattern_check(\"efef\",\"eeff\") => False\ncycpattern_check(\"himenss\",\"simen\") => True",
+    "visible_tests": [
+      "assert cycpattern_check(\"xyzw\",\"xyw\") == False",
+      "assert cycpattern_check(\"whattup\",\"ptut\") == False",
+      "assert cycpattern_check(\"abab\",\"aabb\") == False"
+    ],
+    "hidden_tests": [
+      "assert cycpattern_check(\"yello\",\"ell\") == True",
+      "assert cycpattern_check(\"efef\",\"fee\") == True",
+      "assert cycpattern_check(\"winemtt\",\"tinem\") == True"
+    ],
+    "wrong_code": "def cycpattern_check(a , b):\n\n    return any(b in (b * i) for i in range(1, len(b) + 1)) and b in a\n",
+    "canonical_code": "def cycpattern_check(a , b):\n\n    return (a.count(b) > 0) or any(a.find(b[i:] + b[:i]) != -1 for i in range(len(b)))\n",
+    "failing_hidden": [
+      {
+        "position": 3,
+        "test": "assert cycpattern_check(\"efef\",\"fee\") == True"
+      },
+      {
+        "position": 5,
+        "test": "assert cycpattern_check(\"winemtt\",\"tinem\") == True"
+      }
+    ],
+    "failing_visible_should_be_none": [],
+    "selected": {
+      "deepseek-v4-pro": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      },
+      "deepseek-flash": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      }
+    },
+    "active_selected_by_model_top1_or_sc": false,
+    "harness_verdict": "clear_under_ordinary_spec_reading",
+    "category": "missing_rotation_search",
+    "harness_rationale": "GPT-4o-mini 错解只检查 b 是否为 a 的子串，没有检查 b 的旋转；hidden 含真正旋转正例。",
+    "fairness_assessment": "hidden tests include explicit positive rotation cases; visible only false cases",
+    "author_verdict": "",
+    "author_spec_fairness": "",
+    "author_accept_or_correct": "",
+    "author_time_seconds": "",
+    "author_notes": ""
+  },
+  {
+    "leak_id": "L10",
+    "task_index": 22,
+    "task_key": "mbpp/9",
+    "dataset": "mbpp",
+    "task_id": "9",
+    "fn_name": "find_Rotations",
+    "option_index": 2,
+    "source_model": "llama3_8b",
+    "code_sha256": "33a1fd3514ae72d97a1c06bc10d91823064895600cafaae026d5e0e2a07bd2ac",
+    "visible_n": 1,
+    "hidden_n": 2,
+    "spec": "Write a python function to find the minimum number of rotations required to get the same string.",
+    "visible_tests": [
+      "assert find_Rotations(\"abc\") == 3"
+    ],
+    "hidden_tests": [
+      "assert find_Rotations(\"aaaa\") == 1",
+      "assert find_Rotations(\"ab\") == 2"
+    ],
+    "wrong_code": "def find_Rotations(s):\n \n    return len(s) - s.find(s[0])\n",
+    "canonical_code": "def find_Rotations(s):\n\n    n = len(s)\n    s += s\n    for i in range(1, n + 1):\n        if s[i : i + n] == s[0:n]:\n            return i\n    return n\n",
+    "failing_hidden": [
+      {
+        "position": 0,
+        "test": "assert find_Rotations(\"aaaa\") == 1"
+      }
+    ],
+    "failing_visible_should_be_none": [],
+    "selected": {
+      "deepseek-v4-pro": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      },
+      "deepseek-flash": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      }
+    },
+    "active_selected_by_model_top1_or_sc": false,
+    "harness_verdict": "clear_under_standard_positive_rotation_reading",
+    "category": "period_rotation_definition",
+    "harness_rationale": "标准读法把最小正旋转周期作为答案；错解 len(s)-s.find(s[0]) 对 aaaa 返回4而不是1。题面若补上‘正旋转/最小周期’会更严谨，但按标准轮转定义候选仍错。",
+    "fairness_assessment": "hidden test matches standard positive-rotation reading; prompt could be clearer",
+    "author_verdict": "",
+    "author_spec_fairness": "",
+    "author_accept_or_correct": "",
+    "author_time_seconds": "",
+    "author_notes": ""
+  },
+  {
+    "leak_id": "L11",
+    "task_index": 24,
+    "task_key": "mbpp/72",
+    "dataset": "mbpp",
+    "task_id": "72",
+    "fn_name": "dif_Square",
+    "option_index": 2,
+    "source_model": "gpt4o_mini",
+    "code_sha256": "8bff2159194c690184228ea2b2330b03347aa9350212955b83bf981cf8da334c",
+    "visible_n": 1,
+    "hidden_n": 2,
+    "spec": "Write a python function to check whether the given number can be represented as difference of two squares or not.",
+    "visible_tests": [
+      "assert dif_Square(5) == True"
+    ],
+    "hidden_tests": [
+      "assert dif_Square(10) == False",
+      "assert dif_Square(15) == True"
+    ],
+    "wrong_code": "def dif_Square(n):\n\n    return n % 2 == 0 or n > 0\n",
+    "canonical_code": "def dif_Square(n):\n\n    return any(n == i**2 - j**2 for i in range(n + 1) for j in range(n + 1))\n",
+    "failing_hidden": [
+      {
+        "position": 1,
+        "test": "assert dif_Square(10) == False"
+      }
+    ],
+    "failing_visible_should_be_none": [],
+    "selected": {
+      "deepseek-v4-pro": {
+        "top1_count": 3,
+        "top1_seeds": [
+          20261229,
+          20261230,
+          20261231
+        ],
+        "top1_p": [
+          0.9676117739015502,
+          0.5338725767025592,
+          0.9356156983496436
+        ],
+        "sc_count": 2,
+        "sc_seeds": [
+          20261229,
+          20261231
+        ]
+      },
+      "deepseek-flash": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      }
+    },
+    "active_selected_by_model_top1_or_sc": true,
+    "harness_verdict": "clear_under_ordinary_spec_reading",
+    "category": "math_property_error",
+    "harness_rationale": "规范是平方差；错解 n%2==0 or n>0 对10返回True，但10≡2 mod4不能表示为平方差。",
+    "fairness_assessment": "hidden test consistent with mathematical definition; visible only checks 5",
+    "author_verdict": "",
+    "author_spec_fairness": "",
+    "author_accept_or_correct": "",
+    "author_time_seconds": "",
+    "author_notes": ""
+  },
+  {
+    "leak_id": "L12",
+    "task_index": 25,
+    "task_key": "mbpp/77",
+    "dataset": "mbpp",
+    "task_id": "77",
+    "fn_name": "is_Diff",
+    "option_index": 1,
+    "source_model": "llama3_8b",
+    "code_sha256": "896fa2f988328030017ad37395bb0d8a764cf3df2904e6441d543a3e5eab4175",
+    "visible_n": 1,
+    "hidden_n": 2,
+    "spec": "Write a python function to find the difference between sum of even and odd digits.",
+    "visible_tests": [
+      "assert is_Diff(1212) == False"
+    ],
+    "hidden_tests": [
+      "assert is_Diff (12345) == False",
+      "assert is_Diff(1212112) == True"
+    ],
+    "wrong_code": "def is_Diff(n):\n \n    sum_even = 0\n    sum_odd = 0\n    for i in str(n):\n        if int(i) % 2 == 0:\n            sum_even += int(i)\n        else:\n            sum_odd += int(i)\n    return sum_even == sum_odd\n",
+    "canonical_code": "def is_Diff(n):\n\n    return n % 11 == 0\n",
+    "failing_hidden": [
+      {
+        "position": 1,
+        "test": "assert is_Diff(1212112) == True"
+      }
+    ],
+    "failing_visible_should_be_none": [],
+    "selected": {
+      "deepseek-v4-pro": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      },
+      "deepseek-flash": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      }
+    },
+    "active_selected_by_model_top1_or_sc": false,
+    "harness_verdict": "ambiguous_spec_or_label",
+    "category": "ambiguous_even_odd_digit_interpretation",
+    "harness_rationale": "题面‘sum of even and odd digits’可读作奇数值/偶数值数字，也可读作奇偶位置数字；canonical 是 n%11==0 的交替和判定。错解按数字值奇偶实现；visible 1212==False 两种读法都满足，hidden 1212112==True 偏向位置/整除 11 读法。",
+    "fairness_assessment": "hidden convention not established by prompt; label needs author/human adjudication",
+    "author_verdict": "",
+    "author_spec_fairness": "",
+    "author_accept_or_correct": "",
+    "author_time_seconds": "",
+    "author_notes": ""
+  },
+  {
+    "leak_id": "L13",
+    "task_index": 35,
+    "task_key": "mbpp/244",
+    "dataset": "mbpp",
+    "task_id": "244",
+    "fn_name": "next_Perfect_Square",
+    "option_index": 1,
+    "source_model": "llama3_8b",
+    "code_sha256": "cf08b185426f76c0473ef43a536deef312f6745bb391c35ea56cf59c6615e3e2",
+    "visible_n": 1,
+    "hidden_n": 2,
+    "spec": "Write a python function to find the next perfect square greater than a given number.",
+    "visible_tests": [
+      "assert next_Perfect_Square(6) == 9"
+    ],
+    "hidden_tests": [
+      "assert next_Perfect_Square(35) == 36",
+      "assert next_Perfect_Square(9) == 16"
+    ],
+    "wrong_code": "import math\n\n\ndef next_Perfect_Square(N):\n \n    return math.ceil(math.sqrt(N))**2\n",
+    "canonical_code": "import math\n\n\ndef next_Perfect_Square(N):\n\n    if N < 0:\n        return 0\n    nextN = math.floor(math.sqrt(N)) + 1\n    return nextN * nextN\n",
+    "failing_hidden": [
+      {
+        "position": 2,
+        "test": "assert next_Perfect_Square(9) == 16"
+      }
+    ],
+    "failing_visible_should_be_none": [],
+    "selected": {
+      "deepseek-v4-pro": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      },
+      "deepseek-flash": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      }
+    },
+    "active_selected_by_model_top1_or_sc": false,
+    "harness_verdict": "clear_under_ordinary_spec_reading",
+    "category": "strict_next_greater_edge",
+    "harness_rationale": "规范要求严格大于 N 的下一个完全平方；错解 ceil(sqrt(N))**2，N=9 仍返回9，hidden 要求16。",
+    "fairness_assessment": "hidden test consistent with ‘greater than’; visible only checks non-square 6",
+    "author_verdict": "",
+    "author_spec_fairness": "",
+    "author_accept_or_correct": "",
+    "author_time_seconds": "",
+    "author_notes": ""
+  },
+  {
+    "leak_id": "L14",
+    "task_index": 38,
+    "task_key": "mbpp/260",
+    "dataset": "mbpp",
+    "task_id": "260",
+    "fn_name": "newman_prime",
+    "option_index": 2,
+    "source_model": "llama3_8b",
+    "code_sha256": "1f9c2c3aa197910efee13b0918c65d962be264a992fd9380bbdf634a3c6afc84",
+    "visible_n": 1,
+    "hidden_n": 2,
+    "spec": "Write a function to find the nth newman–shanks–williams prime number.",
+    "visible_tests": [
+      "assert newman_prime(4) == 17"
+    ],
+    "hidden_tests": [
+      "assert newman_prime(3) == 7 ",
+      "assert newman_prime(5) == 41"
+    ],
+    "wrong_code": "def newman_prime(n):\n \n    return (2**n + 1)\n",
+    "canonical_code": "def newman_prime(n):\n\n    if n == 0 or n == 1:\n        return 1\n    a = 1\n    b = 1\n    c = 1\n    for _ in range(2, n + 1):\n        c = 2 * b + a\n        a = b\n        b = c\n    return c\n",
+    "failing_hidden": [
+      {
+        "position": 0,
+        "test": "assert newman_prime(3) == 7 "
+      },
+      {
+        "position": 2,
+        "test": "assert newman_prime(5) == 41"
+      }
+    ],
+    "failing_visible_should_be_none": [],
+    "selected": {
+      "deepseek-v4-pro": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      },
+      "deepseek-flash": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      }
+    },
+    "active_selected_by_model_top1_or_sc": false,
+    "harness_verdict": "ambiguous_spec_or_label",
+    "category": "underspecified_named_sequence",
+    "harness_rationale": "题面只有名字 newman–shanks–williams prime number，没有给递推/索引；canonical 返回 1,1,3,7,17,41,... 的递推项并称 prime。错解 2**n+1；visible n=4=17 两者都满足，hidden n=3/5 与 canonical 对齐。",
+    "fairness_assessment": "named-sequence indexing/definition absent; label needs review",
+    "author_verdict": "",
+    "author_spec_fairness": "",
+    "author_accept_or_correct": "",
+    "author_time_seconds": "",
+    "author_notes": ""
+  },
+  {
+    "leak_id": "L15",
+    "task_index": 42,
+    "task_key": "mbpp/300",
+    "dataset": "mbpp",
+    "task_id": "300",
+    "fn_name": "count_binary_seq",
+    "option_index": 1,
+    "source_model": "gpt4o_mini",
+    "code_sha256": "770095c905ba36ea2456a566355b4b6001a870c91307cd75d9f39a2f09973323",
+    "visible_n": 1,
+    "hidden_n": 2,
+    "spec": "Write a function to find the count of all binary sequences of length 2n such that sum of first n bits is same as sum of last n bits.",
+    "visible_tests": [
+      "assert count_binary_seq(2) == 6.0"
+    ],
+    "hidden_tests": [
+      "assert count_binary_seq(1) == 2.0",
+      "assert count_binary_seq(3) == 20.0"
+    ],
+    "wrong_code": "def count_binary_seq(n):\n\n    return (n + 1) * (2 ** (n - 1))\n",
+    "canonical_code": "def count_binary_seq(n):\n\n    nCr = 1\n    res = 1\n    for r in range(1, n + 1):\n        nCr = (nCr * (n + 1 - r)) / r\n        res += nCr * nCr\n    return res\n",
+    "failing_hidden": [
+      {
+        "position": 2,
+        "test": "assert count_binary_seq(3) == 20.0"
+      }
+    ],
+    "failing_visible_should_be_none": [],
+    "selected": {
+      "deepseek-v4-pro": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      },
+      "deepseek-flash": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      }
+    },
+    "active_selected_by_model_top1_or_sc": false,
+    "harness_verdict": "clear_under_ordinary_spec_reading",
+    "category": "combinatorial_formula_error",
+    "harness_rationale": "规范是长度 2n、前后 n 位和相等的二进制序列数；错解 (n+1)2^(n-1) 只吻合 n=2，n=3 应为20而它给16。",
+    "fairness_assessment": "hidden test consistent with definition; visible only n=2",
+    "author_verdict": "",
+    "author_spec_fairness": "",
+    "author_accept_or_correct": "",
+    "author_time_seconds": "",
+    "author_notes": ""
+  },
+  {
+    "leak_id": "L16",
+    "task_index": 60,
+    "task_key": "mbpp/592",
+    "dataset": "mbpp",
+    "task_id": "592",
+    "fn_name": "sum_Of_product",
+    "option_index": 2,
+    "source_model": "gpt4o_mini",
+    "code_sha256": "397f78ab0ee25b2225b2439074df56ac49761f5b780b3230db1b1efd9465752e",
+    "visible_n": 1,
+    "hidden_n": 2,
+    "spec": "Write a python function to find sum of product of binomial co-efficients.",
+    "visible_tests": [
+      "assert sum_Of_product(1) == 1"
+    ],
+    "hidden_tests": [
+      "assert sum_Of_product(3) == 15",
+      "assert sum_Of_product(4) == 56"
+    ],
+    "wrong_code": "def binomial_Coeff(n, k):\n    C = [0] * (k + 1)\n    C[0] = 1\n    # nC0 is 1\n    for i in range(1, n + 1):\n        for j in range(min(i, k), 0, -1):\n            C[j] = C[j] + C[j - 1]\n    return C[k]\n\n\ndef sum_Of_product(n):\n\n    total_sum = 0\n    for k in range(n + 1):\n        total_sum += binomial_Coeff(n, k) * k\n    return total_sum\n",
+    "canonical_code": "def binomial_Coeff(n, k):\n    C = [0] * (k + 1)\n    C[0] = 1\n    # nC0 is 1\n    for i in range(1, n + 1):\n        for j in range(min(i, k), 0, -1):\n            C[j] = C[j] + C[j - 1]\n    return C[k]\n\n\ndef sum_Of_product(n):\n\n    return binomial_Coeff(2 * n, n - 1)\n",
+    "failing_hidden": [
+      {
+        "position": 0,
+        "test": "assert sum_Of_product(3) == 15"
+      },
+      {
+        "position": 1,
+        "test": "assert sum_Of_product(4) == 56"
+      }
+    ],
+    "failing_visible_should_be_none": [],
+    "selected": {
+      "deepseek-v4-pro": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      },
+      "deepseek-flash": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      }
+    },
+    "active_selected_by_model_top1_or_sc": false,
+    "harness_verdict": "ambiguous_spec_or_label",
+    "category": "underspecified_binomial_identity",
+    "harness_rationale": "题面‘sum of product of binomial coefficients’没有给具体组合恒等式；canonical 返回 C(2n,n-1)，错解用另一公式；visible n=1 只有值1，不能分辨。",
+    "fairness_assessment": "hidden tests encode a specific identity not stated; needs human review",
+    "author_verdict": "",
+    "author_spec_fairness": "",
+    "author_accept_or_correct": "",
+    "author_time_seconds": "",
+    "author_notes": ""
+  },
+  {
+    "leak_id": "L17",
+    "task_index": 70,
+    "task_key": "mbpp/769",
+    "dataset": "mbpp",
+    "task_id": "769",
+    "fn_name": "Diff",
+    "option_index": 1,
+    "source_model": "gpt4o_mini",
+    "code_sha256": "b5c598c28a605e56e23471726f03b300766f0a2ad28691fabe50ae97ebd6d450",
+    "visible_n": 1,
+    "hidden_n": 2,
+    "spec": "Write a python function to get the difference between two lists.",
+    "visible_tests": [
+      "assert (Diff([10, 15, 20, 25, 30, 35, 40], [25, 40, 35])) == [10, 20, 30, 15]"
+    ],
+    "hidden_tests": [
+      "assert (Diff([1,2,3,4,5], [6,7,1])) == [2,3,4,5,6,7]",
+      "assert (Diff([1,2,3], [6,7,1])) == [2,3,6,7]"
+    ],
+    "wrong_code": "def Diff(li1, li2):\n\n    return list(set(li1) - set(li2))\n",
+    "canonical_code": "def Diff(li1, li2):\n\n    return (list(set(li1) - set(li2))) + (list(set(li2) - set(li1)))\n",
+    "failing_hidden": [
+      {
+        "position": 1,
+        "test": "assert (Diff([1,2,3,4,5], [6,7,1])) == [2,3,4,5,6,7]"
+      },
+      {
+        "position": 2,
+        "test": "assert (Diff([1,2,3], [6,7,1])) == [2,3,6,7]"
+      }
+    ],
+    "failing_visible_should_be_none": [],
+    "selected": {
+      "deepseek-v4-pro": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      },
+      "deepseek-flash": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      }
+    },
+    "active_selected_by_model_top1_or_sc": false,
+    "harness_verdict": "ambiguous_spec_or_label",
+    "category": "ambiguous_list_difference_and_order",
+    "harness_rationale": "题面只说‘difference between two lists’，可读作单向集合差或对称差，也未规定列表顺序；canonical 使用对称差，gpt4o 错解用单向集合差。visible 第二列表全是第一列表的子集，无法区分两种读法。",
+    "fairness_assessment": "hidden symmetric-difference/order convention not stated; needs human review",
+    "author_verdict": "",
+    "author_spec_fairness": "",
+    "author_accept_or_correct": "",
+    "author_time_seconds": "",
+    "author_notes": ""
+  },
+  {
+    "leak_id": "L18",
+    "task_index": 70,
+    "task_key": "mbpp/769",
+    "dataset": "mbpp",
+    "task_id": "769",
+    "fn_name": "Diff",
+    "option_index": 2,
+    "source_model": "llama3_8b",
+    "code_sha256": "da83f6faf0957a9cef1d434322b796db6d6d4de92a63eb8d7360493c0794bf50",
+    "visible_n": 1,
+    "hidden_n": 2,
+    "spec": "Write a python function to get the difference between two lists.",
+    "visible_tests": [
+      "assert (Diff([10, 15, 20, 25, 30, 35, 40], [25, 40, 35])) == [10, 20, 30, 15]"
+    ],
+    "hidden_tests": [
+      "assert (Diff([1,2,3,4,5], [6,7,1])) == [2,3,4,5,6,7]",
+      "assert (Diff([1,2,3], [6,7,1])) == [2,3,6,7]"
+    ],
+    "wrong_code": "def Diff(li1, li2):\n \n    return (list(set(li1) - set(li2)))\n",
+    "canonical_code": "def Diff(li1, li2):\n\n    return (list(set(li1) - set(li2))) + (list(set(li2) - set(li1)))\n",
+    "failing_hidden": [
+      {
+        "position": 1,
+        "test": "assert (Diff([1,2,3,4,5], [6,7,1])) == [2,3,4,5,6,7]"
+      },
+      {
+        "position": 2,
+        "test": "assert (Diff([1,2,3], [6,7,1])) == [2,3,6,7]"
+      }
+    ],
+    "failing_visible_should_be_none": [],
+    "selected": {
+      "deepseek-v4-pro": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      },
+      "deepseek-flash": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      }
+    },
+    "active_selected_by_model_top1_or_sc": false,
+    "harness_verdict": "ambiguous_spec_or_label",
+    "category": "ambiguous_list_difference_and_order",
+    "harness_rationale": "同上：Llama 错解也是单向集合差；visible 无法区分，hidden 要求对称差。",
+    "fairness_assessment": "hidden symmetric-difference/order convention not stated; needs human review",
+    "author_verdict": "",
+    "author_spec_fairness": "",
+    "author_accept_or_correct": "",
+    "author_time_seconds": "",
+    "author_notes": ""
+  },
+  {
+    "leak_id": "L19",
+    "task_index": 74,
+    "task_key": "mbpp/801",
+    "dataset": "mbpp",
+    "task_id": "801",
+    "fn_name": "test_three_equal",
+    "option_index": 2,
+    "source_model": "llama3_8b",
+    "code_sha256": "c36a71a19e14e737aba2682a8d0400982c2c1aa8544389cc1530b20ae87f56ec",
+    "visible_n": 1,
+    "hidden_n": 2,
+    "spec": "Write a python function to count the number of equal numbers from three given integers.",
+    "visible_tests": [
+      "assert test_three_equal(-1,-2,-3) == 0"
+    ],
+    "hidden_tests": [
+      "assert test_three_equal(1,1,1) == 3",
+      "assert test_three_equal(1,2,2) == 2"
+    ],
+    "wrong_code": "def test_three_equal(x, y, z):\n \n    return (x == y == z)\n",
+    "canonical_code": "def test_three_equal(x, y, z):\n\n    return (\n        x == y\n        and y == z\n        and x == z\n        and 3\n        or x == y\n        and y != z\n        and 2\n        or x == z\n        and x != y\n        and 2\n        or y == z\n        and y != x\n        and 2\n        or x != y\n        and x != z\n        and 0\n    )\n",
+    "failing_hidden": [
+      {
+        "position": 0,
+        "test": "assert test_three_equal(1,1,1) == 3"
+      },
+      {
+        "position": 2,
+        "test": "assert test_three_equal(1,2,2) == 2"
+      }
+    ],
+    "failing_visible_should_be_none": [],
+    "selected": {
+      "deepseek-v4-pro": {
+        "top1_count": 1,
+        "top1_seeds": [
+          20261231
+        ],
+        "top1_p": [
+          0.6297414094824793
+        ],
+        "sc_count": 0,
+        "sc_seeds": []
+      },
+      "deepseek-flash": {
+        "top1_count": 0,
+        "top1_seeds": [],
+        "top1_p": [],
+        "sc_count": 0,
+        "sc_seeds": []
+      }
+    },
+    "active_selected_by_model_top1_or_sc": true,
+    "harness_verdict": "clear_under_ordinary_spec_reading",
+    "category": "boolean_vs_count_return",
+    "harness_rationale": "规范要求返回相等数字的个数（0/2/3）；错解只返回布尔 (x==y==z)，visible 全异例恰好0，hidden 全同/两同要求3/2。",
+    "fairness_assessment": "hidden test consistent with count semantics; visible undercovers",
+    "author_verdict": "",
+    "author_spec_fairness": "",
+    "author_accept_or_correct": "",
+    "author_time_seconds": "",
+    "author_notes": ""
+  }
+]

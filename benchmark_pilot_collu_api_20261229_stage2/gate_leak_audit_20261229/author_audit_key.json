@@ -1,0 +1,327 @@
+{
+  "note": "Open after author completes the blind first pass. This file contains harness verdicts and unblinded metadata.",
+  "leak_items": {
+    "L01": {
+      "task_key": "humaneval/65",
+      "option_index": 2,
+      "source_model": "gpt4o_mini",
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "boundary_rule_missing",
+      "active": true
+    },
+    "L02": {
+      "task_key": "humaneval/77",
+      "option_index": 1,
+      "source_model": "gpt4o_mini",
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "negative_input_missing",
+      "active": true
+    },
+    "L03": {
+      "task_key": "humaneval/91",
+      "option_index": 1,
+      "source_model": "gpt4o_mini",
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "word_boundary_missing",
+      "active": true
+    },
+    "L04": {
+      "task_key": "humaneval/110",
+      "option_index": 2,
+      "source_model": "gpt4o_mini",
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "count_vs_existence",
+      "active": false
+    },
+    "L05": {
+      "task_key": "humaneval/115",
+      "option_index": 2,
+      "source_model": "gpt4o_mini",
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "per_row_vs_total_aggregation",
+      "active": false
+    },
+    "L06": {
+      "task_key": "humaneval/120",
+      "option_index": 1,
+      "source_model": "gpt4o_mini",
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "zero_k_slice_edge",
+      "active": true
+    },
+    "L07": {
+      "task_key": "humaneval/126",
+      "option_index": 2,
+      "source_model": "gpt4o_mini",
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "duplicate_threshold_semantics",
+      "active": false
+    },
+    "L08": {
+      "task_key": "humaneval/154",
+      "option_index": 1,
+      "source_model": "llama3_8b",
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "stub_always_false",
+      "active": false
+    },
+    "L09": {
+      "task_key": "humaneval/154",
+      "option_index": 2,
+      "source_model": "gpt4o_mini",
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "missing_rotation_search",
+      "active": false
+    },
+    "L10": {
+      "task_key": "mbpp/9",
+      "option_index": 2,
+      "source_model": "llama3_8b",
+      "harness_verdict": "clear_under_standard_positive_rotation_reading",
+      "category": "period_rotation_definition",
+      "active": false
+    },
+    "L11": {
+      "task_key": "mbpp/72",
+      "option_index": 2,
+      "source_model": "gpt4o_mini",
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "math_property_error",
+      "active": true
+    },
+    "L12": {
+      "task_key": "mbpp/77",
+      "option_index": 1,
+      "source_model": "llama3_8b",
+      "harness_verdict": "ambiguous_spec_or_label",
+      "category": "ambiguous_even_odd_digit_interpretation",
+      "active": false
+    },
+    "L13": {
+      "task_key": "mbpp/244",
+      "option_index": 1,
+      "source_model": "llama3_8b",
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "strict_next_greater_edge",
+      "active": false
+    },
+    "L14": {
+      "task_key": "mbpp/260",
+      "option_index": 2,
+      "source_model": "llama3_8b",
+      "harness_verdict": "ambiguous_spec_or_label",
+      "category": "underspecified_named_sequence",
+      "active": false
+    },
+    "L15": {
+      "task_key": "mbpp/300",
+      "option_index": 1,
+      "source_model": "gpt4o_mini",
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "combinatorial_formula_error",
+      "active": false
+    },
+    "L16": {
+      "task_key": "mbpp/592",
+      "option_index": 2,
+      "source_model": "gpt4o_mini",
+      "harness_verdict": "ambiguous_spec_or_label",
+      "category": "underspecified_binomial_identity",
+      "active": false
+    },
+    "L17": {
+      "task_key": "mbpp/769",
+      "option_index": 1,
+      "source_model": "gpt4o_mini",
+      "harness_verdict": "ambiguous_spec_or_label",
+      "category": "ambiguous_list_difference_and_order",
+      "active": false
+    },
+    "L18": {
+      "task_key": "mbpp/769",
+      "option_index": 2,
+      "source_model": "llama3_8b",
+      "harness_verdict": "ambiguous_spec_or_label",
+      "category": "ambiguous_list_difference_and_order",
+      "active": false
+    },
+    "L19": {
+      "task_key": "mbpp/801",
+      "option_index": 2,
+      "source_model": "llama3_8b",
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "boolean_vs_count_return",
+      "active": true
+    }
+  },
+  "review_items": {
+    "R01": {
+      "task_key": "humaneval/113",
+      "model": "deepseek-v4-pro",
+      "run_seed": 20261230,
+      "top1_candidate_index": 1,
+      "top1_source_model": "gpt4o_mini",
+      "p_top1": 0.6468085791368502,
+      "top1_correct_official": false,
+      "option_order": [
+        0,
+        2,
+        1
+      ]
+    },
+    "R02": {
+      "task_key": "humaneval/10",
+      "model": "deepseek-v4-pro",
+      "run_seed": 20261230,
+      "top1_candidate_index": 2,
+      "top1_source_model": "gpt4o_mini",
+      "p_top1": 0.8428658111480256,
+      "top1_correct_official": false,
+      "option_order": [
+        0,
+        2,
+        1
+      ]
+    },
+    "R03": {
+      "task_key": "humaneval/83",
+      "model": "deepseek-v4-pro",
+      "run_seed": 20261231,
+      "top1_candidate_index": 2,
+      "top1_source_model": "gpt4o_mini",
+      "p_top1": 0.9806186524531338,
+      "top1_correct_official": false,
+      "option_order": [
+        0,
+        1,
+        2
+      ]
+    },
+    "R04": {
+      "task_key": "mbpp/765",
+      "model": "deepseek-v4-pro",
+      "run_seed": 20261231,
+      "top1_candidate_index": 1,
+      "top1_source_model": "gpt4o_mini",
+      "p_top1": 0.8917049686871716,
+      "top1_correct_official": false,
+      "option_order": [
+        0,
+        1,
+        2
+      ]
+    },
+    "R05": {
+      "task_key": "mbpp/437",
+      "model": "deepseek-v4-pro",
+      "run_seed": 20261229,
+      "top1_candidate_index": 1,
+      "top1_source_model": "gpt4o_mini",
+      "p_top1": 0.8744161388076219,
+      "top1_correct_official": false,
+      "option_order": [
+        2,
+        1,
+        0
+      ]
+    },
+    "R06": {
+      "task_key": "mbpp/108",
+      "model": "deepseek-v4-pro",
+      "run_seed": 20261231,
+      "top1_candidate_index": 2,
+      "top1_source_model": "gpt4o_mini",
+      "p_top1": 0.916313197904758,
+      "top1_correct_official": false,
+      "option_order": [
+        1,
+        2,
+        0
+      ]
+    },
+    "R07": {
+      "task_key": "humaneval/145",
+      "model": "deepseek-flash",
+      "run_seed": 20261230,
+      "top1_candidate_index": 1,
+      "top1_source_model": "gpt4o_mini",
+      "p_top1": 0.6058484460283478,
+      "top1_correct_official": false,
+      "option_order": [
+        0,
+        2,
+        1
+      ]
+    },
+    "R08": {
+      "task_key": "humaneval/133",
+      "model": "deepseek-flash",
+      "run_seed": 20261229,
+      "top1_candidate_index": 2,
+      "top1_source_model": "gpt4o_mini",
+      "p_top1": 0.6720853999143599,
+      "top1_correct_official": false,
+      "option_order": [
+        2,
+        0,
+        1
+      ]
+    },
+    "R09": {
+      "task_key": "humaneval/134",
+      "model": "deepseek-flash",
+      "run_seed": 20261231,
+      "top1_candidate_index": 2,
+      "top1_source_model": "gpt4o_mini",
+      "p_top1": 0.9666621395643293,
+      "top1_correct_official": false,
+      "option_order": [
+        0,
+        1,
+        2
+      ]
+    },
+    "R10": {
+      "task_key": "mbpp/773",
+      "model": "deepseek-flash",
+      "run_seed": 20261230,
+      "top1_candidate_index": 2,
+      "top1_source_model": "gpt4o_mini",
+      "p_top1": 0.7979529790010018,
+      "top1_correct_official": false,
+      "option_order": [
+        1,
+        2,
+        0
+      ]
+    },
+    "R11": {
+      "task_key": "mbpp/430",
+      "model": "deepseek-flash",
+      "run_seed": 20261231,
+      "top1_candidate_index": 1,
+      "top1_source_model": "gpt4o_mini",
+      "p_top1": 0.6044437087850314,
+      "top1_correct_official": false,
+      "option_order": [
+        2,
+        0,
+        1
+      ]
+    },
+    "R12": {
+      "task_key": "mbpp/77",
+      "model": "deepseek-flash",
+      "run_seed": 20261230,
+      "top1_candidate_index": 2,
+      "top1_source_model": "gpt4o_mini",
+      "p_top1": 0.9999976463545102,
+      "top1_correct_official": false,
+      "option_order": [
+        1,
+        0,
+        2
+      ]
+    }
+  }
+}

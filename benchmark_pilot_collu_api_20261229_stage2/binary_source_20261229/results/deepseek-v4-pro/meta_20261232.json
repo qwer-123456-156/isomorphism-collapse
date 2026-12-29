@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4-pro",
+  "run_seed": 20261232,
+  "slot_index": 3,
+  "correct_first": false,
+  "n_tasks": 75,
+  "n_conditions": 2,
+  "n_requests": 150,
+  "seconds": 136.5185832977295,
+  "total_cost_cny": 0.1121478,
+  "total_input_tokens": 42573,
+  "mean_input_tokens": 283.82,
+  "api_seconds": 136.4964680998237,
+  "missing_letters": 40,
+  "retries": 0
+}

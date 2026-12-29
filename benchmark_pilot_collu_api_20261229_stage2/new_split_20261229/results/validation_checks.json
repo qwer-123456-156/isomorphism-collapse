@@ -1,0 +1,420 @@
+{
+  "experiment": "benchmark_pilot_collu_newsplit_20261229_validation",
+  "data_sha256": "39758cdfe8d7624ff4d717d3a6e851feece751a25898f0ab61247e74b23adb4d",
+  "n_checks": 59,
+  "n_failed": 0,
+  "all_ok": true,
+  "checks": [
+    {
+      "name": "data_sha256_expected",
+      "ok": true,
+      "detail": "39758cdfe8d7624ff4d717d3a6e851feece751a25898f0ab61247e74b23adb4d"
+    },
+    {
+      "name": "task_count_160",
+      "ok": true,
+      "detail": 160
+    },
+    {
+      "name": "dataset_80_80",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "option_count_all_three",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "one_correct_each",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "zero_overlap_with_old_75",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "prereg_hash:experiment_spec.md",
+      "ok": true,
+      "detail": {
+        "expected": "d9efa96b7ab796c9f6dc39e5411e9ad3ae5d217ad5aad09ff2539fa0f018d523",
+        "actual": "d9efa96b7ab796c9f6dc39e5411e9ad3ae5d217ad5aad09ff2539fa0f018d523"
+      }
+    },
+    {
+      "name": "prereg_hash:data/collu_newsplit_160.json",
+      "ok": true,
+      "detail": {
+        "expected": "39758cdfe8d7624ff4d717d3a6e851feece751a25898f0ab61247e74b23adb4d",
+        "actual": "39758cdfe8d7624ff4d717d3a6e851feece751a25898f0ab61247e74b23adb4d"
+      }
+    },
+    {
+      "name": "prereg_hash:results/data_build_audit.json",
+      "ok": true,
+      "detail": {
+        "expected": "d323d15a0153a83a2b8e555f18d49cedcbe3de21e97b1bd98ebb72c7fe54c365",
+        "actual": "d323d15a0153a83a2b8e555f18d49cedcbe3de21e97b1bd98ebb72c7fe54c365"
+      }
+    },
+    {
+      "name": "prereg_hash:results/data_validation.json",
+      "ok": true,
+      "detail": {
+        "expected": "4b324b93d76df19ab4f4a62921136cc7eaa45e09dd5d259b21794e43f60ea1f8",
+        "actual": "4b324b93d76df19ab4f4a62921136cc7eaa45e09dd5d259b21794e43f60ea1f8"
+      }
+    },
+    {
+      "name": "prereg_hash:build_new_split.py",
+      "ok": true,
+      "detail": {
+        "expected": "9c3d98ba24f94af104332efb7603e083385c28bb0020b6919d79db9581003f27",
+        "actual": "9c3d98ba24f94af104332efb7603e083385c28bb0020b6919d79db9581003f27"
+      }
+    },
+    {
+      "name": "prereg_hash:run_newsplit_pilot.py",
+      "ok": true,
+      "detail": {
+        "expected": "f3104cb62a391173f7fdb0633eeeeb892f9dd1d77b7956deaefc98443b3f8e6d",
+        "actual": "f3104cb62a391173f7fdb0633eeeeb892f9dd1d77b7956deaefc98443b3f8e6d"
+      }
+    },
+    {
+      "name": "prereg_hash:collu_common.py",
+      "ok": true,
+      "detail": {
+        "expected": "d730ee3b2d77461d5e0355a1398f575e31e98d8d7adc16aa726feff1772af424",
+        "actual": "d730ee3b2d77461d5e0355a1398f575e31e98d8d7adc16aa726feff1772af424"
+      }
+    },
+    {
+      "name": "prereg_hash:api_model_snapshot_before_run.json",
+      "ok": true,
+      "detail": {
+        "expected": "8395a14432f1b9ee98f8ef3eb8eaa21a684c997a7c0eb9aa5b561891406ea905",
+        "actual": "8395a14432f1b9ee98f8ef3eb8eaa21a684c997a7c0eb9aa5b561891406ea905"
+      }
+    },
+    {
+      "name": "deepseek-v4-pro:record_count_480",
+      "ok": true,
+      "detail": 480
+    },
+    {
+      "name": "deepseek-v4-pro:three_seeds_160_each",
+      "ok": true,
+      "detail": {
+        "20261229": 160,
+        "20261230": 160,
+        "20261231": 160
+      }
+    },
+    {
+      "name": "deepseek-v4-pro:unique_seed_task_pairs",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:unique_response_ids",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:all_returned_requested_model",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:all_attempts_one",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:no_missing_abc_letters",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:all_finish_length",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:completion_tokens_one",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:p_sums_one",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:top1_is_argmax",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:top1_position_consistent",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:p_top1_is_max",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:labels_consistent",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:all_letters_evidence",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:option_order_permutation",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:b1_counts_recomputed",
+      "ok": true,
+      "detail": 381
+    },
+    {
+      "name": "deepseek-v4-pro:i1_counts_recomputed",
+      "ok": true,
+      "detail": {
+        "accepted": 401,
+        "correct": 381
+      }
+    },
+    {
+      "name": "deepseek-v4-pro:gate_counts_match_summary",
+      "ok": true,
+      "detail": {
+        "gate_top1_pass_count": 401,
+        "gate_consistency_with_build": 960,
+        "gate_consistency_total": 960,
+        "gate_timeout_or_error_top1": 0,
+        "gate_timeout_or_error_sc": 0
+      }
+    },
+    {
+      "name": "deepseek-v4-pro:per_call_cost_recomputed",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-v4-pro:total_cost_matches_summary",
+      "ok": true,
+      "detail": 1.4213622000000008
+    },
+    {
+      "name": "deepseek-v4-pro:capability_gate_passed",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:record_count_480",
+      "ok": true,
+      "detail": 480
+    },
+    {
+      "name": "deepseek-flash:three_seeds_160_each",
+      "ok": true,
+      "detail": {
+        "20261229": 160,
+        "20261230": 160,
+        "20261231": 160
+      }
+    },
+    {
+      "name": "deepseek-flash:unique_seed_task_pairs",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:unique_response_ids",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:all_returned_requested_model",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:all_attempts_one",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:no_missing_abc_letters",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:all_finish_length",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:completion_tokens_one",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:p_sums_one",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:top1_is_argmax",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:top1_position_consistent",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:p_top1_is_max",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:labels_consistent",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:all_letters_evidence",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:option_order_permutation",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:generated_D_anomaly_recorded_3_of_480",
+      "ok": true,
+      "detail": {
+        "C": 179,
+        "A": 162,
+        "B": 136,
+        "D": 3
+      }
+    },
+    {
+      "name": "deepseek-flash:b1_counts_recomputed",
+      "ok": true,
+      "detail": 425
+    },
+    {
+      "name": "deepseek-flash:i1_counts_recomputed",
+      "ok": true,
+      "detail": {
+        "accepted": 429,
+        "correct": 425
+      }
+    },
+    {
+      "name": "deepseek-flash:gate_counts_match_summary",
+      "ok": true,
+      "detail": {
+        "gate_top1_pass_count": 429,
+        "gate_consistency_with_build": 960,
+        "gate_consistency_total": 960,
+        "gate_timeout_or_error_top1": 0,
+        "gate_timeout_or_error_sc": 0
+      }
+    },
+    {
+      "name": "deepseek-flash:per_call_cost_recomputed",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deepseek-flash:total_cost_matches_summary",
+      "ok": true,
+      "detail": 0.3297817600000004
+    },
+    {
+      "name": "deepseek-flash:capability_gate_passed",
+      "ok": true,
+      "detail": null
+    }
+  ],
+  "summary": {
+    "deepseek-v4-pro": {
+      "records": 480,
+      "by_seed": {
+        "20261229": 160,
+        "20261230": 160,
+        "20261231": 160
+      },
+      "b1_correct": 381,
+      "b1_precision": 0.79375,
+      "capability_gate": {
+        "point": 0.79375,
+        "ci_low": 0.7395833333333335,
+        "ci_high": 0.8458333333333334,
+        "n_tasks": 160,
+        "n_boot": 10000,
+        "seed": 20261229,
+        "threshold_point": 0.45,
+        "threshold_ci_low": 0.3333333333333333,
+        "passed": true
+      },
+      "i1_accepted": 401,
+      "i1_precision": 0.9501246882793017,
+      "total_cost_cny": 1.4213622000000008,
+      "generated_tokens": {
+        "C": 226,
+        "A": 104,
+        "B": 150
+      }
+    },
+    "deepseek-flash": {
+      "records": 480,
+      "by_seed": {
+        "20261229": 160,
+        "20261230": 160,
+        "20261231": 160
+      },
+      "b1_correct": 425,
+      "b1_precision": 0.8854166666666666,
+      "capability_gate": {
+        "point": 0.8854166666666666,
+        "ci_low": 0.8416666666666666,
+        "ci_high": 0.9250000000000002,
+        "n_tasks": 160,
+        "n_boot": 10000,
+        "seed": 20261229,
+        "threshold_point": 0.45,
+        "threshold_ci_low": 0.3333333333333333,
+        "passed": true
+      },
+      "i1_accepted": 429,
+      "i1_precision": 0.9906759906759907,
+      "total_cost_cny": 0.3297817600000004,
+      "generated_tokens": {
+        "C": 179,
+        "A": 162,
+        "B": 136,
+        "D": 3
+      }
+    }
+  }
+}

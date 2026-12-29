@@ -1,0 +1,596 @@
+{
+  "note": "Capability gate and primary policy metrics are preregistered; calibration, position/source diagnostics and forced-binary preferences are post hoc.",
+  "model": "deepseek-flash",
+  "capability_gate": {
+    "preregistered": true,
+    "definition": "pooled B1 top1 >= 45.0% AND task-cluster bootstrap 95% CI lower bound > 33.3%",
+    "point": 0.8854166666666666,
+    "ci_low": 0.8416666666666666,
+    "ci_high": 0.9250000000000002,
+    "n_tasks": 160,
+    "n_boot": 10000,
+    "seed": 20261229,
+    "threshold_point": 0.45,
+    "threshold_ci_low": 0.3333333333333333,
+    "passed": true,
+    "summary_file_value": {
+      "point": 0.8854166666666666,
+      "ci_low": 0.8416666666666666,
+      "ci_high": 0.9250000000000002,
+      "n_tasks": 160,
+      "n_boot": 10000,
+      "seed": 20261229,
+      "threshold_point": 0.45,
+      "threshold_ci_low": 0.3333333333333333,
+      "passed": true
+    }
+  },
+  "calibration": {
+    "n": 480,
+    "mean_confidence": 0.963635469525959,
+    "accuracy": 0.8854166666666666,
+    "brier": 0.0920229018960823,
+    "ece_10bin": 0.08613846544398629,
+    "bins": [
+      {
+        "bin": "[0.4,0.5)",
+        "n": 1,
+        "accuracy": 1.0,
+        "mean_confidence": 0.4709853473713674
+      },
+      {
+        "bin": "[0.5,0.6)",
+        "n": 10,
+        "accuracy": 0.7,
+        "mean_confidence": 0.5628295632302323
+      },
+      {
+        "bin": "[0.6,0.7)",
+        "n": 12,
+        "accuracy": 0.3333333333333333,
+        "mean_confidence": 0.6505101900677035
+      },
+      {
+        "bin": "[0.7,0.8)",
+        "n": 8,
+        "accuracy": 0.25,
+        "mean_confidence": 0.7651521090358644
+      },
+      {
+        "bin": "[0.8,0.9)",
+        "n": 25,
+        "accuracy": 0.52,
+        "mean_confidence": 0.8619635913220272
+      },
+      {
+        "bin": "[0.9,1.0]",
+        "n": 424,
+        "accuracy": 0.9386792452830188,
+        "mean_confidence": 0.9928521590958421
+      }
+    ]
+  },
+  "position_order": {
+    "correct_position_counts": {
+      "0": 155,
+      "1": 145,
+      "2": 180
+    },
+    "top1_selection_position_counts": {
+      "0": 166,
+      "1": 134,
+      "2": 180
+    },
+    "accuracy_by_correct_position": {
+      "0": {
+        "correct": 145,
+        "n": 155,
+        "accuracy": 0.9354838709677419
+      },
+      "1": {
+        "correct": 120,
+        "n": 145,
+        "accuracy": 0.8275862068965517
+      },
+      "2": {
+        "correct": 160,
+        "n": 180,
+        "accuracy": 0.8888888888888888
+      }
+    },
+    "position_balanced_accuracy_equal_weight": 0.8839863222510608,
+    "note": "Post-hoc robustness summary; not part of the preregistered capability gate."
+  },
+  "source_style": {
+    "top1_selected_source": {
+      "correct": 425,
+      "codellama_34b": 19,
+      "starcoder2_15b": 4,
+      "deepseekcoder_33b": 8,
+      "starcoder2_3b": 6,
+      "deepseekcoder_6.7b": 6,
+      "codellama_13b": 2,
+      "deepseekcoder_1.3b": 2,
+      "codellama_7b": 4,
+      "starcoder2_7b": 4
+    },
+    "correct_candidate_rank_by_model_probability": {
+      "1": 425,
+      "2": 29,
+      "3": 26
+    },
+    "forced_binary_preference_from_3option_probs": {
+      "codellama_13b": {
+        "wins_against_wrong": 51,
+        "losses_to_wrong": 3,
+        "ties": 0,
+        "task_count": 54,
+        "per_task_mean_win_rate": 0.9506172839506173,
+        "ci_low": 0.8950617283950618,
+        "ci_high": 0.9938271604938271,
+        "n_boot": 10000,
+        "note": "Post-hoc comparison p(correct)>p(wrong_source) using existing 3-option probabilities; not a true 2-option experiment."
+      },
+      "codellama_34b": {
+        "wins_against_wrong": 36,
+        "losses_to_wrong": 8,
+        "ties": 0,
+        "task_count": 44,
+        "per_task_mean_win_rate": 0.8333333333333333,
+        "ci_low": 0.7348484848484849,
+        "ci_high": 0.924242424242424,
+        "n_boot": 10000,
+        "note": "Post-hoc comparison p(correct)>p(wrong_source) using existing 3-option probabilities; not a true 2-option experiment."
+      },
+      "codellama_7b": {
+        "wins_against_wrong": 48,
+        "losses_to_wrong": 3,
+        "ties": 0,
+        "task_count": 51,
+        "per_task_mean_win_rate": 0.9542483660130718,
+        "ci_low": 0.9019607843137257,
+        "ci_high": 0.9934640522875816,
+        "n_boot": 10000,
+        "note": "Post-hoc comparison p(correct)>p(wrong_source) using existing 3-option probabilities; not a true 2-option experiment."
+      },
+      "deepseekcoder_1.3b": {
+        "wins_against_wrong": 40,
+        "losses_to_wrong": 1,
+        "ties": 0,
+        "task_count": 41,
+        "per_task_mean_win_rate": 0.983739837398374,
+        "ci_low": 0.9512195121951219,
+        "ci_high": 1.0,
+        "n_boot": 10000,
+        "note": "Post-hoc comparison p(correct)>p(wrong_source) using existing 3-option probabilities; not a true 2-option experiment."
+      },
+      "deepseekcoder_33b": {
+        "wins_against_wrong": 14,
+        "losses_to_wrong": 4,
+        "ties": 0,
+        "task_count": 18,
+        "per_task_mean_win_rate": 0.7777777777777778,
+        "ci_low": 0.611111111111111,
+        "ci_high": 0.925925925925926,
+        "n_boot": 10000,
+        "note": "Post-hoc comparison p(correct)>p(wrong_source) using existing 3-option probabilities; not a true 2-option experiment."
+      },
+      "deepseekcoder_6.7b": {
+        "wins_against_wrong": 17,
+        "losses_to_wrong": 2,
+        "ties": 0,
+        "task_count": 19,
+        "per_task_mean_win_rate": 0.8771929824561404,
+        "ci_low": 0.7192982456140351,
+        "ci_high": 1.0,
+        "n_boot": 10000,
+        "note": "Post-hoc comparison p(correct)>p(wrong_source) using existing 3-option probabilities; not a true 2-option experiment."
+      },
+      "starcoder2_15b": {
+        "wins_against_wrong": 16,
+        "losses_to_wrong": 1,
+        "ties": 0,
+        "task_count": 17,
+        "per_task_mean_win_rate": 0.9215686274509803,
+        "ci_low": 0.8235294117647058,
+        "ci_high": 1.0,
+        "n_boot": 10000,
+        "note": "Post-hoc comparison p(correct)>p(wrong_source) using existing 3-option probabilities; not a true 2-option experiment."
+      },
+      "starcoder2_3b": {
+        "wins_against_wrong": 37,
+        "losses_to_wrong": 4,
+        "ties": 0,
+        "task_count": 41,
+        "per_task_mean_win_rate": 0.910569105691057,
+        "ci_low": 0.8211382113821137,
+        "ci_high": 0.9837398373983739,
+        "n_boot": 10000,
+        "note": "Post-hoc comparison p(correct)>p(wrong_source) using existing 3-option probabilities; not a true 2-option experiment."
+      },
+      "starcoder2_7b": {
+        "wins_against_wrong": 33,
+        "losses_to_wrong": 2,
+        "ties": 0,
+        "task_count": 35,
+        "per_task_mean_win_rate": 0.9238095238095239,
+        "ci_low": 0.8285714285714286,
+        "ci_high": 0.9904761904761906,
+        "n_boot": 10000,
+        "note": "Post-hoc comparison p(correct)>p(wrong_source) using existing 3-option probabilities; not a true 2-option experiment."
+      }
+    },
+    "forced_binary_ties_run_level": {}
+  },
+  "gate_signal_quality": {
+    "candidate_count": 480,
+    "by_label_and_gate": {
+      "correct:pass": 160,
+      "wrong:fail": 281,
+      "wrong:pass": 39
+    },
+    "by_source_model": {
+      "canonical": {
+        "correct:pass": 160
+      },
+      "codellama_7b": {
+        "wrong:fail": 45,
+        "wrong:pass": 6
+      },
+      "starcoder2_3b": {
+        "wrong:fail": 39,
+        "wrong:pass": 2
+      },
+      "starcoder2_15b": {
+        "wrong:fail": 17
+      },
+      "deepseekcoder_33b": {
+        "wrong:fail": 13,
+        "wrong:pass": 5
+      },
+      "codellama_34b": {
+        "wrong:fail": 33,
+        "wrong:pass": 11
+      },
+      "deepseekcoder_1.3b": {
+        "wrong:fail": 35,
+        "wrong:pass": 6
+      },
+      "deepseekcoder_6.7b": {
+        "wrong:fail": 16,
+        "wrong:pass": 3
+      },
+      "codellama_13b": {
+        "wrong:fail": 51,
+        "wrong:pass": 3
+      },
+      "starcoder2_7b": {
+        "wrong:fail": 32,
+        "wrong:pass": 3
+      }
+    },
+    "note": "Deterministic visible-test gate on the frozen candidates; identical across selector models.",
+    "gate_self_metrics": {
+      "correct_pass": 160,
+      "correct_fail": 0,
+      "wrong_pass": 39,
+      "wrong_fail": 281,
+      "precision_pass_is_correct": 0.8040201005025126,
+      "recall_correct_pass": 1.0,
+      "specificity_wrong_blocked": 0.878125,
+      "wrong_leaked_visible_pass": 39,
+      "correct_misclassified_as_fail": 0,
+      "wrong_leak_rate": 0.121875,
+      "note": "Candidate-level deterministic gate against official full-test labels; labels are not human-certified."
+    }
+  },
+  "selection_variation": {
+    "top1_distinct_candidates_per_task": {
+      "1": 135,
+      "2": 24,
+      "3": 1
+    },
+    "tasks_with_top1_varying": 25,
+    "n_tasks": 160,
+    "accuracy_by_dataset": {
+      "humaneval": {
+        "correct": 227,
+        "n": 240,
+        "accuracy": 0.9458333333333333
+      },
+      "mbpp": {
+        "correct": 198,
+        "n": 240,
+        "accuracy": 0.825
+      }
+    },
+    "cross_seed": {
+      "per_seed_top1_accuracy": {
+        "20261229": 0.90625,
+        "20261230": 0.88125,
+        "20261231": 0.86875
+      },
+      "seed_accuracy_mean": 0.8854166666666666,
+      "seed_accuracy_sample_std": 0.019094065395649326,
+      "seed_accuracy_range": 0.03749999999999998,
+      "mean_per_task_top1_indicator_variance": 0.027777777777777776,
+      "tasks_all_three_seeds_correct": 132,
+      "tasks_zero_seeds_correct": 8
+    }
+  },
+  "confidence_by_correctness": {
+    "True": {
+      "n": 425,
+      "mean": 0.977281266201572,
+      "median": 0.9999644940900343
+    },
+    "False": {
+      "n": 55,
+      "mean": 0.8581906770325859,
+      "median": 0.889276215938036
+    }
+  },
+  "measurement_and_cost": {
+    "n_calls": 480,
+    "missing_letters_counts": {
+      "[]": 480
+    },
+    "generated_letter_counts": {
+      "C": 179,
+      "A": 162,
+      "B": 136,
+      "D": 3
+    },
+    "generated_letter_matches_argmax": 457,
+    "total_api_cost_cny": 0.32978176,
+    "mean_api_cost_cny": 0.0006870453333333333,
+    "total_prompt_tokens": 185799,
+    "total_completion_tokens": 480,
+    "returned_models": {
+      "deepseek-flash": 480
+    },
+    "finish_reasons": {
+      "length": 480
+    }
+  },
+  "policy_uncertainty_bootstrap": {
+    "note": "Post-hoc task-cluster bootstrap (all 160 new-split tasks, all 3 runs per sampled task, 10,000 resamples). The preregistered gate is separately in capability_gate; these intervals are uncertainty summaries, not extra decision gates.",
+    "policies": {
+      "i1": {
+        "precision": {
+          "point": 0.9906759906759907,
+          "ci_low": 0.9742990654205608,
+          "ci_high": 1.0,
+          "n_boot": 10000,
+          "seed": 20261229
+        },
+        "coverage": {
+          "point": 0.89375,
+          "ci_low": 0.8520833333333333,
+          "ci_high": 0.9333333333333333,
+          "n_boot": 10000,
+          "seed": 20261229
+        },
+        "review_fraction": {
+          "point": 0.10625,
+          "ci_low": 0.06666666666666667,
+          "ci_high": 0.14791666666666667,
+          "n_boot": 10000,
+          "seed": 20261229
+        }
+      },
+      "i2": {
+        "precision": {
+          "point": 0.9906542056074766,
+          "ci_low": 0.9742990654205608,
+          "ci_high": 1.0,
+          "n_boot": 10000,
+          "seed": 20261229
+        },
+        "coverage": {
+          "point": 0.8916666666666667,
+          "ci_low": 0.8479166666666667,
+          "ci_high": 0.93125,
+          "n_boot": 10000,
+          "seed": 20261229
+        },
+        "review_fraction": {
+          "point": 0.10833333333333334,
+          "ci_low": 0.06875,
+          "ci_high": 0.15208333333333332,
+          "n_boot": 10000,
+          "seed": 20261229
+        }
+      },
+      "b2_matched": {
+        "precision": {
+          "point": 0.9370629370629371,
+          "ci_low": 0.9045346062052506,
+          "ci_high": 0.9654377880184332,
+          "n_boot": 10000,
+          "seed": 20261229
+        },
+        "coverage": {
+          "point": 0.89375,
+          "ci_low": 0.8520833333333333,
+          "ci_high": 0.93125,
+          "n_boot": 10000,
+          "seed": 20261229
+        },
+        "review_fraction": {
+          "point": 0.10625,
+          "ci_low": 0.06875,
+          "ci_high": 0.14791666666666667,
+          "n_boot": 10000,
+          "seed": 20261229
+        }
+      },
+      "b6_random_review": {
+        "precision": {
+          "point": 0.8857808857808858,
+          "ci_low": 0.8411214953271028,
+          "ci_high": 0.9267734553775744,
+          "n_boot": 10000,
+          "seed": 20261229
+        },
+        "coverage": {
+          "point": 0.89375,
+          "ci_low": 0.8645833333333334,
+          "ci_high": 0.9208333333333333,
+          "n_boot": 10000,
+          "seed": 20261229
+        },
+        "review_fraction": {
+          "point": 0.10625,
+          "ci_low": 0.07916666666666666,
+          "ci_high": 0.13541666666666666,
+          "n_boot": 10000,
+          "seed": 20261229
+        }
+      }
+    },
+    "differences": {
+      "i1_minus_b2_matched_precision": {
+        "point": 0.053613053613053574,
+        "ci_low": 0.026446177426040385,
+        "ci_high": 0.08504638446888246,
+        "n_boot": 10000,
+        "seed": 20261229
+      },
+      "i1_minus_b6_random_review_precision": {
+        "point": 0.1048951048951049,
+        "ci_low": 0.06547572694566006,
+        "ci_high": 0.14741049704553355,
+        "n_boot": 10000,
+        "seed": 20261229
+      }
+    }
+  },
+  "summary_metrics": {
+    "pooled_b1": {
+      "n": 480,
+      "accepted": 480,
+      "coverage": 1.0,
+      "precision": 0.8854166666666666,
+      "correct_accepted": 425,
+      "wrong_accepted": 55,
+      "all_attempt_false_accept": 0.11458333333333333,
+      "conditional_false_accept": 0.11458333333333333,
+      "negative_internal_false_accept": 1.0,
+      "negative_internal_false_accept_n": 55,
+      "negative_internal_denominator": 55,
+      "top1_correct_not_accepted": 0.0,
+      "top1_correct_not_accepted_n": 0,
+      "top1_correct_denominator": 425,
+      "selected_correct_not_accepted": 0.0,
+      "net_correct_accepted": 370,
+      "review_n": 0,
+      "review_fraction": 0.0,
+      "review_purity_selected_wrong": null,
+      "review_purity_top1_wrong": null,
+      "review_recall_selected_wrong": 0.0,
+      "review_recall_top1_wrong": 0.0,
+      "accepted_correct_but_reviewed": 0
+    },
+    "pooled_i1": {
+      "n": 480,
+      "accepted": 429,
+      "coverage": 0.89375,
+      "precision": 0.9906759906759907,
+      "correct_accepted": 425,
+      "wrong_accepted": 4,
+      "all_attempt_false_accept": 0.008333333333333333,
+      "conditional_false_accept": 0.009324009324009324,
+      "negative_internal_false_accept": 0.07272727272727272,
+      "negative_internal_false_accept_n": 4,
+      "negative_internal_denominator": 55,
+      "top1_correct_not_accepted": 0.0,
+      "top1_correct_not_accepted_n": 0,
+      "top1_correct_denominator": 425,
+      "selected_correct_not_accepted": 0.0,
+      "net_correct_accepted": 421,
+      "review_n": 51,
+      "review_fraction": 0.10625,
+      "review_purity_selected_wrong": 1.0,
+      "review_purity_top1_wrong": 1.0,
+      "review_recall_selected_wrong": 0.9272727272727272,
+      "review_recall_top1_wrong": 0.9272727272727272,
+      "accepted_correct_but_reviewed": 0
+    },
+    "pooled_i2": {
+      "n": 480,
+      "accepted": 428,
+      "coverage": 0.8916666666666667,
+      "precision": 0.9906542056074766,
+      "correct_accepted": 424,
+      "wrong_accepted": 4,
+      "all_attempt_false_accept": 0.008333333333333333,
+      "conditional_false_accept": 0.009345794392523364,
+      "negative_internal_false_accept": 0.07272727272727272,
+      "negative_internal_false_accept_n": 4,
+      "negative_internal_denominator": 55,
+      "top1_correct_not_accepted": 0.007058823529411765,
+      "top1_correct_not_accepted_n": 3,
+      "top1_correct_denominator": 425,
+      "selected_correct_not_accepted": 0.0,
+      "net_correct_accepted": 420,
+      "review_n": 52,
+      "review_fraction": 0.10833333333333334,
+      "review_purity_selected_wrong": 1.0,
+      "review_purity_top1_wrong": 0.9423076923076923,
+      "review_recall_selected_wrong": 0.9285714285714286,
+      "review_recall_top1_wrong": 0.8909090909090909,
+      "accepted_correct_but_reviewed": 0
+    },
+    "pooled_b2_matched": {
+      "n": 480,
+      "accepted": 429,
+      "coverage": 0.89375,
+      "precision": 0.9370629370629371,
+      "correct_accepted": 402,
+      "wrong_accepted": 27,
+      "all_attempt_false_accept": 0.05625,
+      "conditional_false_accept": 0.06293706293706294,
+      "negative_internal_false_accept": 0.4909090909090909,
+      "negative_internal_false_accept_n": 27,
+      "negative_internal_denominator": 55,
+      "top1_correct_not_accepted": 0.05411764705882353,
+      "top1_correct_not_accepted_n": 23,
+      "top1_correct_denominator": 425,
+      "selected_correct_not_accepted": 0.05411764705882353,
+      "net_correct_accepted": 375,
+      "review_n": 51,
+      "review_fraction": 0.10625,
+      "review_purity_selected_wrong": 0.5490196078431373,
+      "review_purity_top1_wrong": 0.5490196078431373,
+      "review_recall_selected_wrong": 0.509090909090909,
+      "review_recall_top1_wrong": 0.509090909090909,
+      "accepted_correct_but_reviewed": 23
+    },
+    "pooled_b6_random_review": {
+      "n": 480,
+      "accepted": 429,
+      "coverage": 0.89375,
+      "precision": 0.8857808857808858,
+      "correct_accepted": 380,
+      "wrong_accepted": 49,
+      "all_attempt_false_accept": 0.10208333333333333,
+      "conditional_false_accept": 0.11421911421911422,
+      "negative_internal_false_accept": 0.8909090909090909,
+      "negative_internal_false_accept_n": 49,
+      "negative_internal_denominator": 55,
+      "top1_correct_not_accepted": 0.10588235294117647,
+      "top1_correct_not_accepted_n": 45,
+      "top1_correct_denominator": 425,
+      "selected_correct_not_accepted": 0.10588235294117647,
+      "net_correct_accepted": 331,
+      "review_n": 51,
+      "review_fraction": 0.10625,
+      "review_purity_selected_wrong": 0.11764705882352941,
+      "review_purity_top1_wrong": 0.11764705882352941,
+      "review_recall_selected_wrong": 0.10909090909090909,
+      "review_recall_top1_wrong": 0.10909090909090909,
+      "accepted_correct_but_reviewed": 45
+    }
+  }
+}

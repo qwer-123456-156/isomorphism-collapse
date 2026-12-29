@@ -1,0 +1,59 @@
+{
+  "experiment": "gate_leak_audit_20261229",
+  "candidate_level_total": 19,
+  "unique_tasks": 17,
+  "by_source": {
+    "gpt4o_mini": 12,
+    "llama3_8b": 7
+  },
+  "by_dataset": {
+    "humaneval": 9,
+    "mbpp": 10
+  },
+  "visible_one_assertion": 10,
+  "active_selected_by_model_top1_or_sc": 6,
+  "active_unique_tasks": 6,
+  "harness_verdict_counts": {
+    "clear_under_ordinary_spec_reading": 13,
+    "clear_under_standard_positive_rotation_reading": 1,
+    "ambiguous_spec_or_label": 5
+  },
+  "active_harness_verdict_counts": {
+    "clear_under_ordinary_spec_reading": 6
+  },
+  "latent_harness_verdict_counts": {
+    "clear_under_ordinary_spec_reading": 7,
+    "clear_under_standard_positive_rotation_reading": 1,
+    "ambiguous_spec_or_label": 5
+  },
+  "category_counts": {
+    "boundary_rule_missing": 1,
+    "negative_input_missing": 1,
+    "word_boundary_missing": 1,
+    "count_vs_existence": 1,
+    "per_row_vs_total_aggregation": 1,
+    "zero_k_slice_edge": 1,
+    "duplicate_threshold_semantics": 1,
+    "stub_always_false": 1,
+    "missing_rotation_search": 1,
+    "period_rotation_definition": 1,
+    "math_property_error": 1,
+    "ambiguous_even_odd_digit_interpretation": 1,
+    "strict_next_greater_edge": 1,
+    "underspecified_named_sequence": 1,
+    "combinatorial_formula_error": 1,
+    "underspecified_binomial_identity": 1,
+    "ambiguous_list_difference_and_order": 2,
+    "boolean_vs_count_return": 1
+  },
+  "active_leak_ids": [
+    "L01",
+    "L02",
+    "L03",
+    "L06",
+    "L11",
+    "L19"
+  ],
+  "note": "Harness pre-review only; author/human verdicts and timings are blank and not yet completed.",
+  "classification_rule": "clear_under_* means the candidate conflicts with the ordinary explicit spec/tests; ambiguous_spec_or_label means the prompt itself does not determine the hidden convention and requires author/human adjudication."
+}

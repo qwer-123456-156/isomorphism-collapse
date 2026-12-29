@@ -1,0 +1,95 @@
+{
+  "price_as_of": "2026-12-29",
+  "price_source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "price_unit": "CNY per million tokens",
+  "price_table_cny_per_million": {
+    "deepseek-flash": {
+      "offpeak": {
+        "cache_hit": 0.02,
+        "cache_miss": 1.0,
+        "output": 4.0
+      },
+      "peak": {
+        "cache_hit": 0.04,
+        "cache_miss": 2.0,
+        "output": 8.0
+      }
+    },
+    "deepseek-v4-pro": {
+      "offpeak": {
+        "cache_hit": 0.15,
+        "cache_miss": 4.5,
+        "output": 13.5
+      },
+      "peak": {
+        "cache_hit": 0.3,
+        "cache_miss": 9.0,
+        "output": 27.0
+      }
+    }
+  },
+  "per_run": {
+    "20261229": {
+      "run_seed": 20261229,
+      "run_seconds": 152.09136986732483,
+      "n_tasks": 160,
+      "model_requested": "deepseek-v4-pro",
+      "total_input_tokens": 61773,
+      "mean_input_tokens": 386.08125,
+      "max_input_tokens": 1022,
+      "total_forward_seconds": 145.12815110007068,
+      "mean_forward_seconds": 0.9070509443754418,
+      "total_gate_seconds": 6.925237417221069,
+      "unique_gate_executions": 168,
+      "total_completion_tokens": 160,
+      "total_prompt_cache_hit_tokens": 384,
+      "total_prompt_cache_miss_tokens": 61389,
+      "total_cost_cny": 0.5569362,
+      "peak_request_count": 160,
+      "offpeak_request_count": 0,
+      "max_api_retries_observed": 1
+    },
+    "20261230": {
+      "run_seed": 20261230,
+      "run_seconds": 185.1712863445282,
+      "n_tasks": 160,
+      "model_requested": "deepseek-v4-pro",
+      "total_input_tokens": 61773,
+      "mean_input_tokens": 386.08125,
+      "max_input_tokens": 1022,
+      "total_forward_seconds": 178.59285229968373,
+      "mean_forward_seconds": 1.1162053268730232,
+      "total_gate_seconds": 6.54329252243042,
+      "unique_gate_executions": 171,
+      "total_completion_tokens": 160,
+      "total_prompt_cache_hit_tokens": 10880,
+      "total_prompt_cache_miss_tokens": 50893,
+      "total_cost_cny": 0.465621,
+      "peak_request_count": 160,
+      "offpeak_request_count": 0,
+      "max_api_retries_observed": 1
+    },
+    "20261231": {
+      "run_seed": 20261231,
+      "run_seconds": 179.52842926979065,
+      "n_tasks": 160,
+      "model_requested": "deepseek-v4-pro",
+      "total_input_tokens": 61773,
+      "mean_input_tokens": 386.08125,
+      "max_input_tokens": 1022,
+      "total_forward_seconds": 173.35605780023616,
+      "mean_forward_seconds": 1.083475361251476,
+      "total_gate_seconds": 6.12230658531189,
+      "unique_gate_executions": 165,
+      "total_completion_tokens": 160,
+      "total_prompt_cache_hit_tokens": 18560,
+      "total_prompt_cache_miss_tokens": 43213,
+      "total_cost_cny": 0.398805,
+      "peak_request_count": 160,
+      "offpeak_request_count": 0,
+      "max_api_retries_observed": 1
+    }
+  },
+  "total_cost_cny": 1.4213622,
+  "note": "API cost computed from each response's usage and the official list price for the call's Beijing-time bucket. This excludes the cost of the interactive DSH session exploring the account. B3 is a draw from the same first-letter distribution; no extra model generations were purchased for SC."
+}

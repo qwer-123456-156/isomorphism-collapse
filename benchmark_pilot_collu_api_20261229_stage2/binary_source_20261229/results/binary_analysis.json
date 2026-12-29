@@ -1,0 +1,362 @@
+{
+  "experiment": "benchmark_pilot_collu_binary_source_20261229",
+  "status": "DONE (frozen-75-task mechanism diagnostic; not a fresh holdout)",
+  "n_tasks": 75,
+  "seeds": [
+    20261229,
+    20261230,
+    20261231,
+    20261232
+  ],
+  "conditions": [
+    "gpt4o_mini",
+    "llama3_8b"
+  ],
+  "statistical_unit": "task (75 tasks; 4 paired slots per task and condition); 600 calls per model are not 600 independent tasks",
+  "bootstrap": {
+    "n_boot": 10000,
+    "seed": 20261229,
+    "paired_by_task": true
+  },
+  "models": {
+    "deepseek-v4-pro": {
+      "model": "deepseek-v4-pro",
+      "n_tasks": 75,
+      "n_records": 600,
+      "conditions": {
+        "gpt4o_mini": {
+          "n_records": 300,
+          "mean_p_correct": 0.48291432478532215,
+          "mean_p_correct_ci95": [
+            0.4121790017558046,
+            0.5533906853445987
+          ],
+          "top1_accuracy": 0.4666666666666667,
+          "top1_accuracy_ci95": [
+            0.38333333333333336,
+            0.55
+          ],
+          "position_balanced_top1": 0.4666666666666667,
+          "top1_by_correct_position": {
+            "A": 0.26,
+            "B": 0.6733333333333333
+          },
+          "mean_p_correct_by_position": {
+            "A": 0.2976383972910704,
+            "B": 0.6681902522795741
+          },
+          "mean_p_correct_by_dataset": {
+            "humaneval": 0.6367326636879173,
+            "mbpp": 0.41906520297669786
+          },
+          "task_level_sd_p_correct": 0.31496688355394725
+        },
+        "llama3_8b": {
+          "n_records": 300,
+          "mean_p_correct": 0.7549561484712123,
+          "mean_p_correct_ci95": [
+            0.6913554323699563,
+            0.8162982333043967
+          ],
+          "top1_accuracy": 0.76,
+          "top1_accuracy_ci95": [
+            0.6866666666666666,
+            0.8266666666666667
+          ],
+          "position_balanced_top1": 0.76,
+          "top1_by_correct_position": {
+            "A": 0.5866666666666667,
+            "B": 0.9333333333333333
+          },
+          "mean_p_correct_by_position": {
+            "A": 0.6035258769931895,
+            "B": 0.9063864199492351
+          },
+          "mean_p_correct_by_dataset": {
+            "humaneval": 0.909927191003045,
+            "mbpp": 0.6906285459108289
+          },
+          "task_level_sd_p_correct": 0.2766376963486982
+        }
+      },
+      "H1": {
+        "contrast": "mean p_correct(GPT4o-mini condition) - mean p_correct(Llama condition)",
+        "point": -0.27204182368589014,
+        "ci95": [
+          -0.33519694204943423,
+          -0.2082116185770847
+        ],
+        "n_tasks": 75,
+        "n_boot": 10000,
+        "bootstrap_seed": 20261229,
+        "note": "Negative supports H1. Paired task-cluster bootstrap."
+      },
+      "H2": {
+        "contrast": "mean p_correct(GPT4o-mini condition) versus 0.5",
+        "point": 0.48291432478532215,
+        "ci95": [
+          0.4121790017558046,
+          0.5533906853445987
+        ],
+        "threshold": 0.5,
+        "note": "Below 0.5 supports H2; report point and 95% CI, no binary gate."
+      },
+      "quality": {
+        "missing_letter_patterns": {
+          "[]": 468,
+          "['C']": 132
+        },
+        "A_or_B_missing_count": 0,
+        "C_missing_count": 132,
+        "generated_tokens": {
+          "B": 398,
+          "A": 202
+        },
+        "finish_reasons": {
+          "length": 600
+        },
+        "models_returned": {
+          "deepseek-v4-pro": 600
+        },
+        "attempts": {
+          "1": 600
+        },
+        "tie_count": 0,
+        "p_correct_min": 7.838342555826273e-06,
+        "p_correct_max": 0.9999991173357631,
+        "perfect_probability_records": 0,
+        "mean_p_letter_C": 8.725127698059754e-07,
+        "total_cost_cny": 0.7726488,
+        "total_input_tokens": 170292,
+        "total_api_seconds": 586.6409863003646,
+        "max_attempts": 1
+      },
+      "per_seed": {
+        "20261229": {
+          "gpt4o_mini": {
+            "mean_p_correct": 0.1470942847100371,
+            "top1": 0.12666666666666668
+          },
+          "llama3_8b": {
+            "mean_p_correct": 0.29950148903580687,
+            "top1": 0.29333333333333333
+          }
+        },
+        "20261230": {
+          "gpt4o_mini": {
+            "mean_p_correct": 0.3335348222528776,
+            "top1": 0.3333333333333333
+          },
+          "llama3_8b": {
+            "mean_p_correct": 0.4545307760316828,
+            "top1": 0.4666666666666667
+          }
+        },
+        "20261231": {
+          "gpt4o_mini": {
+            "mean_p_correct": 0.1505441125810333,
+            "top1": 0.13333333333333333
+          },
+          "llama3_8b": {
+            "mean_p_correct": 0.3040243879573826,
+            "top1": 0.29333333333333333
+          }
+        },
+        "20261232": {
+          "gpt4o_mini": {
+            "mean_p_correct": 0.3346554300266964,
+            "top1": 0.34
+          },
+          "llama3_8b": {
+            "mean_p_correct": 0.4518556439175523,
+            "top1": 0.4666666666666667
+          }
+        }
+      }
+    },
+    "deepseek-flash": {
+      "model": "deepseek-flash",
+      "n_tasks": 75,
+      "n_records": 600,
+      "conditions": {
+        "gpt4o_mini": {
+          "n_records": 300,
+          "mean_p_correct": 0.6191253403709496,
+          "mean_p_correct_ci95": [
+            0.5310482674069937,
+            0.7054614762373622
+          ],
+          "top1_accuracy": 0.62,
+          "top1_accuracy_ci95": [
+            0.5266666666666666,
+            0.7133333333333334
+          ],
+          "position_balanced_top1": 0.62,
+          "top1_by_correct_position": {
+            "A": 0.72,
+            "B": 0.52
+          },
+          "mean_p_correct_by_position": {
+            "A": 0.7077195204322224,
+            "B": 0.5305311603096768
+          },
+          "mean_p_correct_by_dataset": {
+            "humaneval": 0.748366424352644,
+            "mbpp": 0.5654780979634538
+          },
+          "task_level_sd_p_correct": 0.38401146580944745
+        },
+        "llama3_8b": {
+          "n_records": 300,
+          "mean_p_correct": 0.8537874042245807,
+          "mean_p_correct_ci95": [
+            0.7854668863006314,
+            0.9131487590024583
+          ],
+          "top1_accuracy": 0.87,
+          "top1_accuracy_ci95": [
+            0.8,
+            0.93
+          ],
+          "position_balanced_top1": 0.87,
+          "top1_by_correct_position": {
+            "A": 0.9133333333333333,
+            "B": 0.8266666666666667
+          },
+          "mean_p_correct_by_position": {
+            "A": 0.8895415143375563,
+            "B": 0.8180332941116049
+          },
+          "mean_p_correct_by_dataset": {
+            "humaneval": 0.9755785921167545,
+            "mbpp": 0.8032325715146216
+          },
+          "task_level_sd_p_correct": 0.28191999190351347
+        }
+      },
+      "H1": {
+        "contrast": "mean p_correct(GPT4o-mini condition) - mean p_correct(Llama condition)",
+        "point": -0.2346620638536311,
+        "ci95": [
+          -0.32345795249563625,
+          -0.1454602335307844
+        ],
+        "n_tasks": 75,
+        "n_boot": 10000,
+        "bootstrap_seed": 20261229,
+        "note": "Negative supports H1. Paired task-cluster bootstrap."
+      },
+      "H2": {
+        "contrast": "mean p_correct(GPT4o-mini condition) versus 0.5",
+        "point": 0.6191253403709496,
+        "ci95": [
+          0.5310482674069937,
+          0.7054614762373622
+        ],
+        "threshold": 0.5,
+        "note": "Below 0.5 supports H2; report point and 95% CI, no binary gate."
+      },
+      "quality": {
+        "missing_letter_patterns": {
+          "[]": 600
+        },
+        "A_or_B_missing_count": 0,
+        "C_missing_count": 0,
+        "generated_tokens": {
+          "B": 256,
+          "A": 344
+        },
+        "finish_reasons": {
+          "length": 600
+        },
+        "models_returned": {
+          "deepseek-flash": 600
+        },
+        "attempts": {
+          "1": 600
+        },
+        "tie_count": 0,
+        "p_correct_min": 3.300591028993354e-07,
+        "p_correct_max": 0.9999998767028337,
+        "perfect_probability_records": 0,
+        "mean_p_letter_C": 9.310808901792156e-06,
+        "total_cost_cny": 0.27211968,
+        "total_input_tokens": 170892,
+        "total_api_seconds": 274.18640830006916,
+        "max_attempts": 1
+      },
+      "per_seed": {
+        "20261229": {
+          "gpt4o_mini": {
+            "mean_p_correct": 0.35449513108565534,
+            "top1": 0.36
+          },
+          "llama3_8b": {
+            "mean_p_correct": 0.44776000781301206,
+            "top1": 0.46
+          }
+        },
+        "20261230": {
+          "gpt4o_mini": {
+            "mean_p_correct": 0.2629613800761225,
+            "top1": 0.25333333333333335
+          },
+          "llama3_8b": {
+            "mean_p_correct": 0.40843349649727334,
+            "top1": 0.41333333333333333
+          }
+        },
+        "20261231": {
+          "gpt4o_mini": {
+            "mean_p_correct": 0.353224389346567,
+            "top1": 0.36
+          },
+          "llama3_8b": {
+            "mean_p_correct": 0.44178150652454423,
+            "top1": 0.4533333333333333
+          }
+        },
+        "20261232": {
+          "gpt4o_mini": {
+            "mean_p_correct": 0.2675697802335543,
+            "top1": 0.26666666666666666
+          },
+          "llama3_8b": {
+            "mean_p_correct": 0.4095997976143316,
+            "top1": 0.41333333333333333
+          }
+        }
+      }
+    }
+  },
+  "model_comparison": {
+    "p_correct_gpt4o": {
+      "flash_minus_v4pro": 0.13621101558562743,
+      "ci95": [
+        0.07020716042123237,
+        0.2030502690438601
+      ]
+    },
+    "p_correct_llama": {
+      "flash_minus_v4pro": 0.09883125575336837,
+      "ci95": [
+        0.0566858677887484,
+        0.14215696327230054
+      ]
+    },
+    "top1_gpt4o": {
+      "flash_minus_v4pro": 0.15333333333333332,
+      "ci95": [
+        0.07666666666666666,
+        0.23333333333333328
+      ]
+    },
+    "top1_llama": {
+      "flash_minus_v4pro": 0.10999999999999999,
+      "ci95": [
+        0.05666666666666664,
+        0.16333333333333333
+      ]
+    }
+  }
+}

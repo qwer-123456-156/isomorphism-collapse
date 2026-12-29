@@ -1,0 +1,344 @@
+{
+  "experiment": "benchmark_pilot_collu_newsplit_20261229",
+  "model_requested": "deepseek-v4-pro",
+  "api_base": "https://api.deepseek.com",
+  "endpoint": "https://api.deepseek.com/chat/completions",
+  "auth_mode": "account",
+  "request_parameters": {
+    "max_tokens": 1,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "logprobs": true,
+    "top_logprobs": 20,
+    "stream": false
+  },
+  "price_as_of": "2026-12-29",
+  "price_source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "price_table_cny_per_million": {
+    "deepseek-flash": {
+      "offpeak": {
+        "cache_hit": 0.02,
+        "cache_miss": 1.0,
+        "output": 4.0
+      },
+      "peak": {
+        "cache_hit": 0.04,
+        "cache_miss": 2.0,
+        "output": 8.0
+      }
+    },
+    "deepseek-v4-pro": {
+      "offpeak": {
+        "cache_hit": 0.15,
+        "cache_miss": 4.5,
+        "output": 13.5
+      },
+      "peak": {
+        "cache_hit": 0.3,
+        "cache_miss": 9.0,
+        "output": 27.0
+      }
+    }
+  },
+  "data_hash": "39758cdfe8d7624ff4d717d3a6e851feece751a25898f0ab61247e74b23adb4d",
+  "pipeline_probe": {
+    "task_key": "humaneval/5",
+    "order": [
+      2,
+      1,
+      0
+    ],
+    "first_input_tokens": 415,
+    "first_letter_evidence": {
+      "A": [
+        {
+          "token": "A",
+          "logprob": -9.922417,
+          "bytes": [
+            65
+          ]
+        }
+      ],
+      "B": [
+        {
+          "token": "B",
+          "logprob": -10.854044,
+          "bytes": [
+            66
+          ]
+        }
+      ],
+      "C": [
+        {
+          "token": "C",
+          "logprob": -7.080781e-05,
+          "bytes": [
+            67
+          ]
+        },
+        {
+          "token": " C",
+          "logprob": -14.360914,
+          "bytes": [
+            32,
+            67
+          ]
+        }
+      ]
+    },
+    "first_position_top_logprobs": [
+      {
+        "token": "C",
+        "logprob": -7.080781e-05,
+        "bytes": [
+          67
+        ]
+      },
+      {
+        "token": "A",
+        "logprob": -9.922417,
+        "bytes": [
+          65
+        ]
+      },
+      {
+        "token": "B",
+        "logprob": -10.854044,
+        "bytes": [
+          66
+        ]
+      },
+      {
+        "token": "D",
+        "logprob": -13.661209,
+        "bytes": [
+          68
+        ]
+      },
+      {
+        "token": " C",
+        "logprob": -14.360914,
+        "bytes": [
+          32,
+          67
+        ]
+      },
+      {
+        "token": "Candidate",
+        "logprob": -15.405649,
+        "bytes": [
+          67,
+          97,
+          110,
+          100,
+          105,
+          100,
+          97,
+          116,
+          101
+        ]
+      },
+      {
+        "token": "```",
+        "logprob": -15.697248,
+        "bytes": [
+          96,
+          96,
+          96
+        ]
+      },
+      {
+        "token": "The",
+        "logprob": -16.590847,
+        "bytes": [
+          84,
+          104,
+          101
+        ]
+      },
+      {
+        "token": "[",
+        "logprob": -16.857485,
+        "bytes": [
+          91
+        ]
+      },
+      {
+        "token": "_C",
+        "logprob": -17.13846,
+        "bytes": [
+          95,
+          67
+        ]
+      },
+      {
+        "token": "H",
+        "logprob": -17.250595,
+        "bytes": [
+          72
+        ]
+      },
+      {
+        "token": "<｜｜end▁of▁sentence｜｜>",
+        "logprob": -17.497122,
+        "bytes": [
+          60,
+          239,
+          189,
+          156,
+          239,
+          189,
+          156,
+          101,
+          110,
+          100,
+          226,
+          150,
+          129,
+          111,
+          102,
+          226,
+          150,
+          129,
+          115,
+          101,
+          110,
+          116,
+          101,
+          110,
+          99,
+          101,
+          239,
+          189,
+          156,
+          239,
+          189,
+          156,
+          62
+        ]
+      },
+      {
+        "token": "[C",
+        "logprob": -17.638727,
+        "bytes": [
+          91,
+          67
+        ]
+      },
+      {
+        "token": "\n\n",
+        "logprob": -18.136585,
+        "bytes": [
+          10,
+          10
+        ]
+      },
+      {
+        "token": "c",
+        "logprob": -18.349947,
+        "bytes": [
+          99
+        ]
+      },
+      {
+        "token": "(",
+        "logprob": -18.355186,
+        "bytes": [
+          40
+        ]
+      },
+      {
+        "token": "Let",
+        "logprob": -18.447653,
+        "bytes": [
+          76,
+          101,
+          116
+        ]
+      },
+      {
+        "token": "\n",
+        "logprob": -18.666424,
+        "bytes": [
+          10
+        ]
+      },
+      {
+        "token": "`",
+        "logprob": -18.918837,
+        "bytes": [
+          96
+        ]
+      },
+      {
+        "token": "**",
+        "logprob": -19.03936,
+        "bytes": [
+          42,
+          42
+        ]
+      }
+    ],
+    "first_scored_probs_by_presentation": [
+      4.9062519595323126e-05,
+      1.932632961470885e-05,
+      0.99993161115079
+    ],
+    "first_generated_token": "C",
+    "first_finish_reason": "length",
+    "first_api_meta": {
+      "url": "https://api.deepseek.com/chat/completions",
+      "model_requested": "deepseek-v4-pro",
+      "model_returned": "deepseek-v4-pro",
+      "response_id": "8be42047-5741-4598-b49b-4acdadd4e1cf",
+      "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+      "response_created": 1798527800,
+      "request_parameters": {
+        "model": "deepseek-v4-pro",
+        "max_tokens": 1,
+        "temperature": 1.0,
+        "top_p": 1.0,
+        "thinking": {
+          "type": "disabled"
+        },
+        "logprobs": true,
+        "top_logprobs": 20,
+        "stream": false
+      },
+      "attempts": 1,
+      "started_at": "2026-12-29T15:03:22+08:00",
+      "usage": {
+        "prompt_tokens": 415,
+        "completion_tokens": 1,
+        "total_tokens": 416,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 31
+      },
+      "peak": true,
+      "price_bucket": "peak",
+      "prices": {
+        "cache_hit": 0.3,
+        "cache_miss": 9.0,
+        "output": 27.0
+      },
+      "cache_hit_tokens": 384,
+      "cache_miss_tokens": 31,
+      "prompt_tokens": 415,
+      "completion_tokens": 1,
+      "cost_cny": 0.0004212,
+      "price_as_of": "2026-12-29",
+      "price_source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/"
+    }
+  },
+  "note": "First-position A/B/C probabilities are computed from server-returned top_logprobs; no tokenizer or full-vocab logits are available through this API."
+}
