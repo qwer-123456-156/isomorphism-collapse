@@ -1,0 +1,41 @@
+{
+  "per_run": {
+    "20261229": {
+      "run_seed": 20261229,
+      "run_seconds": 491.99511528015137,
+      "n_tasks": 75,
+      "total_input_tokens": 25053,
+      "mean_input_tokens": 334.04,
+      "max_input_tokens": 703,
+      "total_forward_seconds": 481.477725982666,
+      "mean_forward_seconds": 6.419703013102214,
+      "total_gate_seconds": 9.336999416351318,
+      "unique_gate_executions": 80
+    },
+    "20261230": {
+      "run_seed": 20261230,
+      "run_seconds": 490.26686930656433,
+      "n_tasks": 75,
+      "total_input_tokens": 25053,
+      "mean_input_tokens": 334.04,
+      "max_input_tokens": 703,
+      "total_forward_seconds": 479.93562960624695,
+      "mean_forward_seconds": 6.3991417280832925,
+      "total_gate_seconds": 9.349396467208862,
+      "unique_gate_executions": 80
+    },
+    "20261231": {
+      "run_seed": 20261231,
+      "run_seconds": 488.4811418056488,
+      "n_tasks": 75,
+      "total_input_tokens": 25053,
+      "mean_input_tokens": 334.04,
+      "max_input_tokens": 703,
+      "total_forward_seconds": 477.90917229652405,
+      "mean_forward_seconds": 6.372122297286987,
+      "total_gate_seconds": 9.459201574325562,
+      "unique_gate_executions": 78
+    }
+  },
+  "note": "Self-consistency draws K=5 letters from the same final-token distribution; no extra transformer forwards were used. Physical cost measured here is a lower bound for a full-generation SC pipeline."
+}

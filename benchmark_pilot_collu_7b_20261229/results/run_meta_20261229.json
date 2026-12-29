@@ -1,0 +1,79 @@
+{
+  "run_seed": 20261229,
+  "run_seconds": 491.99511528015137,
+  "n_tasks": 75,
+  "total_input_tokens": 25053,
+  "mean_input_tokens": 334.04,
+  "max_input_tokens": 703,
+  "total_forward_seconds": 481.477725982666,
+  "mean_forward_seconds": 6.419703013102214,
+  "total_gate_seconds": 9.336999416351318,
+  "unique_gate_executions": 80,
+  "pipelines": {
+    "task_key": "humaneval/10",
+    "order": [
+      2,
+      1,
+      0
+    ],
+    "first_prompt_tokens": 497,
+    "first_top_tokens": [
+      {
+        "token": "A",
+        "id": 32,
+        "logit": 22.060096740722656
+      },
+      {
+        "token": "B",
+        "id": 33,
+        "logit": 20.63071632385254
+      },
+      {
+        "token": "C",
+        "id": 34,
+        "logit": 18.7254695892334
+      },
+      {
+        "token": "Candidate",
+        "id": 63901,
+        "logit": 14.346253395080566
+      },
+      {
+        "token": "D",
+        "id": 35,
+        "logit": 13.987942695617676
+      },
+      {
+        "token": " Candidate",
+        "id": 49583,
+        "logit": 12.106553077697754
+      },
+      {
+        "token": " A",
+        "id": 362,
+        "logit": 11.607258796691895
+      },
+      {
+        "token": "AC",
+        "id": 1706,
+        "logit": 11.50690746307373
+      },
+      {
+        "token": "AB",
+        "id": 1867,
+        "logit": 11.431380271911621
+      },
+      {
+        "token": "a",
+        "id": 64,
+        "logit": 11.286575317382812
+      }
+    ],
+    "first_scored_probs_by_presentation": [
+      0.7842613752805114,
+      0.18779706433005353,
+      0.027941560389435058
+    ],
+    "first_generated_probe_text": "A"
+  }
+}
