@@ -1,0 +1,30 @@
+{
+  "experiment": "benchmark_pilot_collu_newsplit_20261229",
+  "created_at_beijing": "2026-12-29T15:02:24+08:00",
+  "full_run_started": false,
+  "selection_seed": 20261229,
+  "test_split_seed_base": 20261229,
+  "run_seeds": [
+    20261229,
+    20261230,
+    20261231
+  ],
+  "capability_gate": {
+    "b1_top1_point_min": 0.45,
+    "task_cluster_bootstrap_95ci_low_min": 0.3333333333333333,
+    "n_boot": 10000,
+    "bootstrap_seed": 20261229
+  },
+  "budget_cap_cny_per_model": 5.0,
+  "dataset_sha256": "39758cdfe8d7624ff4d717d3a6e851feece751a25898f0ab61247e74b23adb4d",
+  "files_sha256": {
+    "experiment_spec.md": "d9efa96b7ab796c9f6dc39e5411e9ad3ae5d217ad5aad09ff2539fa0f018d523",
+    "data/collu_newsplit_160.json": "39758cdfe8d7624ff4d717d3a6e851feece751a25898f0ab61247e74b23adb4d",
+    "results/data_build_audit.json": "d323d15a0153a83a2b8e555f18d49cedcbe3de21e97b1bd98ebb72c7fe54c365",
+    "results/data_validation.json": "4b324b93d76df19ab4f4a62921136cc7eaa45e09dd5d259b21794e43f60ea1f8",
+    "build_new_split.py": "9c3d98ba24f94af104332efb7603e083385c28bb0020b6919d79db9581003f27",
+    "run_newsplit_pilot.py": "f3104cb62a391173f7fdb0633eeeeb892f9dd1d77b7956deaefc98443b3f8e6d",
+    "collu_common.py": "d730ee3b2d77461d5e0355a1398f575e31e98d8d7adc16aa726feff1772af424",
+    "api_model_snapshot_before_run.json": "8395a14432f1b9ee98f8ef3eb8eaa21a684c997a7c0eb9aa5b561891406ea905"
+  }
+}

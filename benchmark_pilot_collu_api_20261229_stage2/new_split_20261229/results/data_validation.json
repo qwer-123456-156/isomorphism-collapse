@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-29",
+  "data_sha256": "39758cdfe8d7624ff4d717d3a6e851feece751a25898f0ab61247e74b23adb4d",
+  "checks": {
+    "task_count_160": true,
+    "by_dataset_80_80": true,
+    "option_count_3": true,
+    "one_correct_each": true,
+    "distinct_wrong_models_each": true,
+    "old_overlap_zero": true,
+    "unique_task_keys": true,
+    "visible_floor_half": true,
+    "all_visible_hidden_nonempty": true,
+    "all_ok": true
+  },
+  "visible_n": {
+    "1": 83,
+    "2": 27,
+    "3": 19,
+    "4": 14,
+    "5": 8,
+    "12": 1,
+    "6": 5,
+    "8": 1,
+    "13": 1,
+    "7": 1
+  },
+  "wrong_source_model_counts": {
+    "codellama_7b": 51,
+    "starcoder2_3b": 41,
+    "starcoder2_15b": 17,
+    "deepseekcoder_33b": 18,
+    "codellama_34b": 44,
+    "deepseekcoder_1.3b": 41,
+    "deepseekcoder_6.7b": 19,
+    "codellama_13b": 54,
+    "starcoder2_7b": 35
+  },
+  "wrong_pass_visible": 39,
+  "wrong_total": 320
+}

@@ -1,0 +1,10 @@
+{
+  "checkpoint": "P0 author revision package",
+  "recorded_at_beijing": "2026-12-29T14:53:49+08:00",
+  "status": "P0 files created; author oral self-check still pending (0/5); new-split experiments not yet run.",
+  "files_sha256": {
+    "RESULT_CARD.md": "1b572573b9479d4a3511354a6dcb6abe0feb4b639b53649031b1842ba9beaebe",
+    "author_5q_collu_api_pilot.md": "b57b00ad5bbd031a1dadd49ecdeec4cb85e7e01ede56f6cefcd962972321348e",
+    "oral_scripts_30s_120s.md": "75e27249904f01f5c69db20465ba7c1106b6622229f9d3e293666eb003def5c2"
+  }
+}
