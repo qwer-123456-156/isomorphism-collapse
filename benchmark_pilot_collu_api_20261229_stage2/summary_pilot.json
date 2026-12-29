@@ -866,7 +866,8 @@
     "portfolio_sidebar": "portfolio_sidebar/README.md",
     "cost_and_stability": "cost_and_stability.md",
     "presentation_sync": "presentation_sync_20261229.md",
-    "public_experiment_page": "public_site_20261219/experiments/collu_api_stage2/index.html"
+    "public_experiment_page": "public_site_20261219/experiments/collu_api_stage2/index.html",
+    "optimization_package": "optimization_20261229/README.md"
   },
   "cost_and_stability": {
     "file": "cost_and_stability.md",
@@ -917,5 +918,33 @@
       "Public site manifest version 2026-12-29-v17"
     ]
   },
-  "stage2_p2_commit": "c1463aabc80ed6a7e3083abf72b934553686223f"
+  "stage2_p2_commit": "c1463aabc80ed6a7e3083abf72b934553686223f",
+  "optimization_package_20261229": {
+    "path": "optimization_20261229/",
+    "status": "DONE: one-page decision memo, 60s reference pitch, precision/review-budget chart, conditional cost decision analysis. Author oral/audit remains pending; real human review not started; no new experiments.",
+    "files": [
+      "optimization_20261229/ONE_PAGE_DECISION_MEMO.md",
+      "optimization_20261229/COST_DECISION_ANALYSIS.md",
+      "optimization_20261229/60S_PITCH_AND_PRACTICE.md",
+      "optimization_20261229/figures/precision_review_budget_20261229.png",
+      "optimization_20261229/cost_decision_table.json"
+    ],
+    "decision_analysis": {
+      "type": "conditional break-even vs idealized full manual review",
+      "formula": "c_false_accept/c_review < (N-R)/W",
+      "thresholds": {
+        "old_api_75/deepseek-v4-pro": 11.272727272727273,
+        "old_api_75/deepseek-flash": 44.0,
+        "new_split_160/deepseek-v4-pro": 20.05,
+        "new_split_160/deepseek-flash": 107.25
+      },
+      "caveat": "No measured human review time or false-accept cost; not a production recommendation."
+    },
+    "author_next": [
+      "fill author_audit_form 19 L + 12 R with actual timing",
+      "finish 5Q + 3 oral prompts and record",
+      "find two Python-literate human reviewers for a small human-review pilot; use existing protocol and consent"
+    ],
+    "no_new_model_calls": true
+  }
 }

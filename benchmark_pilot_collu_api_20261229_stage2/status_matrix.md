@@ -8,6 +8,8 @@
 | 阶段二 P0 修订、旧核心 before 快照 | DONE | — | DONE | **DONE** | commit `2cd24b00`；旧仓库 533 文件不变；展示层变更单列 |
 | 成本/稳定性汇总（跨 seed、位置效应、API 可靠性） | DONE | — | DONE | **DONE** | `cost_and_stability.md` |
 | 三遍自查（数据重算 / 文档口径 / 远端与线上） | DONE | — | DONE | **DONE** | `SELF_CHECK_3PASS_20261229.md`；修正费用合计、CI 舍入与口径 |
+| 面试优化包：一页纸决策备忘 + 60 秒参考口述 + 图 | DONE（参考稿） | — | DONE | **DONE（作者待口述）** | `optimization_20261229/`；不代填作者答案 |
+| 成本/决策盈亏平衡分析（基于既有记录） | DONE | 无新模型 | DONE | **DONE（假设性）** | 用 `c_fa/c_r` 临界值说明“更准≠更划算”，非真实人审成本 |
 | 新分片数据构建（160 题） | DONE | DONE | DONE | **DONE** | shard 0–3；排除旧 75；与旧重叠 0 |
 | 新分片预注册 + 两模型 480 task-runs | DONE | DONE | DONE | **DONE** | 能力门两模型均通过 |
 | 新分片独立校验 | — | — | DONE | **DONE** | 59 项全过；`new_split_20261229/results/validation_checks.json` |

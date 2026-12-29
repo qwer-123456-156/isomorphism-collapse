@@ -17,6 +17,7 @@
 | [RESULT_CARD.md](RESULT_CARD.md) | 阶段二一页结果卡（含旧轮 recap、修正后的示例） | DONE |
 | [cost_and_stability.md](cost_and_stability.md) | 直接 API 成本、跨 seed 波动、二选一位置效应、API 可靠性/异常 | DONE |
 | [SELF_CHECK_3PASS_20261229.md](SELF_CHECK_3PASS_20261229.md) | 三遍自查记录：原始记录重算、文档口径/链接、远端/线上/冻结哈希；含发现与修正 | DONE |
+| [optimization_20261229/](optimization_20261229/) | 面向面试/模型数据策略的优化包：一页纸决策备忘、60 秒口述参考、同复核预算图、成本/决策盈亏平衡分析 | DONE（作者口述/真人复核仍待本人） |
 | [summary_pilot.json](summary_pilot.json) | 机器可读汇总：结论、分母、CI、版本、限制、复现命令 | DONE |
 | [status_matrix.md](status_matrix.md) | 完成 / SPEC_ONLY / 待作者矩阵 | DONE |
 | [boundaries_and_unverifiable.md](boundaries_and_unverifiable.md) | 边界与不可验证项 | DONE |
