@@ -1,0 +1,28 @@
+{
+  "experiment": "benchmark_pilot_collu_api_20261229",
+  "manifest": "preregistration_manifest_before_full_run.json",
+  "created_at_beijing": "2026-12-29T14:23:08+08:00",
+  "full_run_started": false,
+  "status": "Full 225-task-run experiment not yet started; technical smoke on a small number of prompts completed and disclosed in amendment 01.",
+  "primary_model": "deepseek-v4-pro",
+  "secondary_model": "deepseek-flash",
+  "seeds": [
+    20261229,
+    20261230,
+    20261231
+  ],
+  "capability_gate": {
+    "b1_top1_point_min": 0.45,
+    "cluster_bootstrap_95ci_low_min": 0.3333333333333333,
+    "n_boot": 10000,
+    "bootstrap_seed": 20261229
+  },
+  "api_budget_cap_cny": 5.0,
+  "files_sha256": {
+    "experiment_spec.md": "b04d00aaa04fa437f966ceeb29e3a1d32ae847d6909b8944bff6c4b110d509e4",
+    "experiment_spec_amendment_01.md": "f400662304baa24cd9ef6e55c9c00835ae7e3eacc12b80e6e115a1cd440d13ed",
+    "run_collu_api_pilot.py": "146d5a7b9b3515652908655b2367bc872f1573eb6fa5fbe44e2acc83952a150a",
+    "collu_common.py": "d730ee3b2d77461d5e0355a1398f575e31e98d8d7adc16aa726feff1772af424",
+    "data/collu_selected_tasks.json": "44a563659d47efcb0c7337e85e440c1b290a4cb6d346730187a9c0d15d40e9df"
+  }
+}
