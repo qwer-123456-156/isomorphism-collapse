@@ -31,6 +31,7 @@
 - 阶段二 P0 + 新分片预注册：commit [`2cd24b0063a268785ae59470712b4abf105d690e`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/2cd24b0063a268785ae59470712b4abf105d690e)。新分片数据 SHA-256 `39758cdfe8d7624ff4d717d3a6e851feece751a25898f0ab61247e74b23adb4d`。
 - 真二选一预注册：commit [`91f0cd32667061fbad3748070e967b4d50707589`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/91f0cd32667061fbad3748070e967b4d50707589)。冻结 75 题数据 SHA-256 `44a563659d47efcb0c7337e85e440c1b290a4cb6d346730187a9c0d15d40e9df`。
 - 旧 API pilot 冻结：commit [`5f2cd287cf3d0280b0d022b0b4b3a5c204cfe31a`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/5f2cd287cf3d0280b0d022b0b4b3a5c204cfe31a)。
+- 阶段二结果与文档：commit [`f8c0111fcf55e93dbce525633e1af52b7e87b74e`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/f8c0111fcf55e93dbce525633e1af52b7e87b74e)（新分片、二选一、门漏网预审、半合成对照、全部报告与侧栏条目）。
 
 ## 关键数字
 

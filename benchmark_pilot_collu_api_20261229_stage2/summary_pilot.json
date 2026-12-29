@@ -1,6 +1,7 @@
 {
   "experiment_family": "Collu-Bench hosted-API selector pilot, stage 2",
   "date_beijing": "2026-12-29",
+  "stage2_results_commit": "f8c0111fcf55e93dbce525633e1af52b7e87b74e",
   "status": "stage2 model experiments DONE; harness pre-audit DONE; author audit/5Q/oral PENDING; human review SPEC_ONLY; not in core/Atlas",
   "positioning": "Exploratory small-sample pilot on a public proxy task; not full Collu-Bench, not an official score, not production/research/chip validation, no human review, not in core/Atlas.",
   "old_frozen_commits": {
