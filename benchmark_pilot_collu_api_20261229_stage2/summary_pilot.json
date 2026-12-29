@@ -927,7 +927,8 @@
       "optimization_20261229/COST_DECISION_ANALYSIS.md",
       "optimization_20261229/60S_PITCH_AND_PRACTICE.md",
       "optimization_20261229/figures/precision_review_budget_20261229.png",
-      "optimization_20261229/cost_decision_table.json"
+      "optimization_20261229/cost_decision_table.json",
+      "optimization_20261229/RESUME_BLURB_PROPOSALS.md"
     ],
     "decision_analysis": {
       "type": "conditional break-even vs idealized full manual review",

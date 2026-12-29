@@ -8,6 +8,7 @@
 2. **[precision_review_budget_20261229.png](figures/precision_review_budget_20261229.png)** — 一张图：同复核预算的 precision、I1 的复核负担与误收、成本临界比值。
 3. **[COST_DECISION_ANALYSIS.md](COST_DECISION_ANALYSIS.md)** — 成本/人工复核假设下的盈亏平衡分析；说明为什么“更准”不等于“生产划算”。
 4. **[60S_PITCH_AND_PRACTICE.md](60S_PITCH_AND_PRACTICE.md)** — 20/60 秒参考口述，以及作者必须亲自完成的自查清单（留白）。
+5. **[RESUME_BLURB_PROPOSALS.md](RESUME_BLURB_PROPOSALS.md)** — 简历/作品集措辞提案；只作备选，未写入现行简历。
 
 ## 核心公式（只做条件分析）
 
