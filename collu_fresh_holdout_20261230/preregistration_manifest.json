@@ -1,0 +1,44 @@
+{
+  "experiment": "collu_fresh_holdout_20261230",
+  "status": "PREREGISTERED_BEFORE_SELECTOR_CALLS_AND_BEFORE_TESTS",
+  "created_at_beijing": "2026-12-30T19:06:12+08:00",
+  "measurement_status_at_manifest": {
+    "selector_calls_made": false,
+    "tests_executed": false,
+    "pass_labels_stored": false
+  },
+  "data_sha256": "22f8a38b63a39f0569c0c91f52ea0d41957faeefbe1c1b29e365616ac603aebf",
+  "shard_sha256": "e879ffcee9fdb1f13bc115e1dd71dd170b65f7c09d33d946eefe2c8dffd04e78",
+  "n_tasks": 120,
+  "candidate_count_distribution": {
+    "2": 82,
+    "3": 38
+  },
+  "dataset_counts": {
+    "humaneval": 20,
+    "mbpp": 100
+  },
+  "models": [
+    "deepseek-v4-pro",
+    "deepseek-flash"
+  ],
+  "run_seeds": [
+    20261230,
+    20261231,
+    20270101
+  ],
+  "budget_cap_cny_per_model": 5.0,
+  "test_split_seed_base": 20261230,
+  "primary_label": "hidden",
+  "secondary_label": "full",
+  "endpoint": "B1 hit any passing candidate; I1 coverage=accepted/all attempts; I1 precision=accepted & judgeable & hidden pass / accepted & judgeable; zero-pass acceptance separately; task-cluster bootstrap all 3 seeds per sampled task; denominator 0=NA; no human review",
+  "files_sha256": {
+    "experiment_spec.md": "e45670077202c028e64af55efc5fbea89d1da7fa4d2c600f5f7feba686c8ae50",
+    "data/collu_fresh_holdout_120.json": "22f8a38b63a39f0569c0c91f52ea0d41957faeefbe1c1b29e365616ac603aebf",
+    "build_fresh_holdout.py": "7403fe107cad5debbf58d97fc0c780c5479b1ee320417b690b8f7c7cf02d8113",
+    "run_selector_holdout.py": "fad5353f213841cab16ebb55b95a34ede0c0cde0501c6f8c1a6ff38652812e83",
+    "run_tests_holdout.py": "a8a65511c932c733a873ccc274fba1d003fa2f0d07c756e6cf589df56977aabd",
+    "analyze_fresh_holdout.py": "8d4a5f49cf81f78c563032e1090e126dd21fa6ccf47eee99b5eb79942e94c14c",
+    "collu_common.py": "d730ee3b2d77461d5e0355a1398f575e31e98d8d7adc16aa726feff1772af424"
+  }
+}
