@@ -47,7 +47,7 @@
   "A_relation_counts": {
     "same_defect_different_input": 7,
     "exact_failing_hidden_input": 6,
-    "contested_semantics": 2
+    "semantic_adjudication_pending": 2
   },
   "position_metadata_note": "The evidence file's failing_hidden[].position values do not consistently index the stored hidden_tests list (for example L06 has hidden_n=6 and position 10). Verification therefore compares failing test strings after re-execution; all 19 failure test sets match exactly. The old evidence file was not modified.",
   "per_leak": [
@@ -415,8 +415,8 @@
         "assert is_Diff(1212112) == True"
       ],
       "failure_set_matches_evidence": true,
-      "strong_counterexample_relation": "contested_semantics",
-      "relation_note": "strong models uniformly read the prompt as requiring a numeric difference; stored hidden tests expect boolean is_Diff values under another convention (for example is_Diff(1212112)==True). Old harness already flagged ambiguous_spec_or_label. A is a strong literal-reading violation signal, not confirmation that the hidden convention is stated.",
+      "strong_counterexample_relation": "semantic_adjudication_pending",
+      "relation_note": "Strong models read the prompt literally as requiring a numeric difference; stored hidden tests expect boolean is_Diff values under another convention (for example is_Diff(1212112)==True). The old harness field is ambiguous_spec_or_label. The A result is a strong literal-reading violation result; it does not determine whether the hidden convention is stated in the prompt. Human adjudication is needed.",
       "wrong_code_sha256": "896fa2f988328030017ad37395bb0d8a764cf3df2904e6441d543a3e5eab4175"
     },
     {
@@ -477,8 +477,8 @@
         "assert newman_prime(5) == 41"
       ],
       "failure_set_matches_evidence": true,
-      "strong_counterexample_relation": "contested_semantics",
-      "relation_note": "the named Newman-Shanks-Williams sequence indexing/definition is not stated; stored hidden tests expect n=3 -> 7 and n=5 -> 41, while strong expected values/indexing vary. All three models still agree the candidate 2**n+1 is wrong. Old harness flagged ambiguous_spec_or_label.",
+      "strong_counterexample_relation": "semantic_adjudication_pending",
+      "relation_note": "The named Newman-Shanks-Williams sequence indexing/definition is not stated; stored hidden tests expect n=3 -> 7 and n=5 -> 41, while strong expected values/indexing vary. All three models still agree the candidate 2**n+1 is not an NSW prime. The old harness field is ambiguous_spec_or_label. Human adjudication is needed on the naming/indexing convention.",
       "wrong_code_sha256": "1f9c2c3aa197910efee13b0918c65d962be264a992fd9380bbdf634a3c6afc84"
     },
     {
@@ -639,5 +639,10 @@
       "relation_note": "strong cites test_three_equal(1,1,1)==3 (also test_three_equal(1,1,2)==2); stored failing hidden tests are test_three_equal(1,1,1)==3 and test_three_equal(1,2,2)==2.",
       "wrong_code_sha256": "c36a71a19e14e737aba2682a8d0400982c2c1aa8544389cc1530b20ae87f56ec"
     }
-  ]
+  ],
+  "terminology_note": "Fields such as harness_verdict=ambiguous_spec_or_label and crosstab group ambiguous are original frozen data labels retained for traceability. They are not independent human-adjudicated statements.",
+  "wording_revision": {
+    "updated_at_beijing": "2026-12-30T13:32:11+08:00",
+    "change": "Relation code contested_semantics renamed semantic_adjudication_pending; relation notes clarified. Underlying re-execution data and classifications were not changed."
+  }
 }

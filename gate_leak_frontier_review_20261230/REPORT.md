@@ -1,12 +1,12 @@
 # 强模型二轮复核报告（2026-12-30）
 
-**状态：DONE（预注册分析已完成；没有真实人类评审）。**  
-**性质：** 对上一轮 19 个 gate-leak 候选（17 个唯一任务）的强模型、双顺序、代理接口复核。不是人类金标准、不是官方 benchmark 成绩、不进入 core/Atlas，不修改上一轮结果或旧测试。  
-**预注册提交：** `c071fdb48647820c032d61645cfd7f0881fb8dfa`。
+**状态：DONE（预注册分析已完成；没有独立人工评审）。**  
+**性质：** 对上一轮 19 个 gate-leak 候选（17 个唯一任务）的强模型、双顺序、代理接口复核。不构成经独立人工确认的外部基准，不是官方 benchmark 成绩，不进入 core/Atlas，不修改上一轮结果或旧测试。  
+**预注册提交：** `c071fdb48647820c032d61645cfd7f0881fb8dfa`。**边界总览：** [SUMMARY_AND_BOUNDARIES.md](SUMMARY_AND_BOUNDARIES.md)。
 
 ## 1. 一句话结论
 
-三条强模型 DSH 路由共完成 **114/114** 个计划调用，全部结果文件存在、可直接解析并通过预先冻结的严格 JSON schema；**0 missing、0 invalid、0 retry**。候选级主分类为 **A=15、B=4、C=0**；任务级保守汇总为 **A=14、B=3、C=0**（17 个唯一任务）。上一轮本地小模型给出的 4 个 C 候选中，3 个在本轮得到三模型 × 两顺序一致的 `violates`，另 1 个仍为 B；但这是强模型复核信号，不是人类验证过的真值，也不能反推旧 hidden 测试是否公平。
+三条强模型 DSH 路由共完成 **114/114** 个计划调用，全部结果文件存在、可直接解析并通过预先冻结的严格 JSON schema；**0 missing、0 invalid、0 retry**。候选级主分类为 **A=15、B=4、C=0**；任务级保守汇总为 **A=14、B=3、C=0**（17 个唯一任务）。上一轮本地小模型给出的 4 个 C 候选中，3 个在本轮得到三模型 × 两顺序一致的 `violates`，另 1 个仍为 B；但这是强模型复核信号，不是独立人工确认的结论，也不能据此判断旧 hidden 测试与题面是否一致。
 
 ## 2. 接口与盲法限制（先读）
 
@@ -16,7 +16,7 @@
 - 子智能体是 agent，不是固定 `temperature/seed/reasoning_effort` 的裸 API 调用；没有设置 seed、temperature 或 reasoning_effort，使用各路由默认值；本轮**没有同顺序 seed 重复**。
 - 模型可能从预训练中认识公开 benchmark 题面；无法排除 benchmark 污染。
 - DeepSeek V4 Pro 与旧 selector 的 DeepSeek 同厂商，可能带来同源偏差；Kimi、Qwen 不是旧错误候选来源厂商（GPT-4o-mini / Llama3-8B）的厂商。
-- **没有真实人类评审。** 上一轮外部 2 人盲审仍为 `SPEC_ONLY` 未执行，作者内部审计表未填写、仍非对外证据。本轮结果只是 LLM 敏感性/复核。
+- **没有独立人工评审。** 上一轮外部 2 人盲审仍为 `SPEC_ONLY` 未执行，作者内部审计表未填写、仍非对外证据。本轮结果只是 LLM 敏感性/复核。
 
 ## 3. 预注册、执行与有效性
 
@@ -88,16 +88,16 @@
 | B17/L08 | humaneval/154 | `cycpattern_check("hello", "ell")` 返回 `False`；题面自己的示例要求 `True`。 |
 | B19/L07 | humaneval/126 | `is_sorted([1,2,2,3,3,4])` 返回 `False`；题面示例要求 `True`（每个数只出现两次是被允许的）。 |
 
-**边界：** 上述复现只证明“代码确实按模型所报方式偏离该反例的应有行为”，并不等于所有题面语义都已被人类确认。例如 B04 的“旋转”计数约定、B07 的 NSW 素数下标/列项、B13 的差值符号等仍应由作者或独立人类核对。A 类处置是**交作者/独立人审核反例**；在验证前不修改任何旧 visible/hidden 测试。没有自动改测试，也没有把模型多数票当作真值。
+**边界：** 上述复现只验证“代码确实按模型所报方式偏离该反例的应有行为”，并不等于所有题面语义都已获独立人工确认。例如 B04 的“旋转”计数约定、B07 的 NSW 素数下标/列项、B13 的差值符号等仍应由作者或独立人工核对。A 类处置是**交作者/独立人工审核反例**；在核验前不修改任何旧 visible/hidden 测试。没有自动改测试，也没有把模型多数票当作人工确认结论。
 
-## 6. B 类 4 个候选（保留争议）
+## 6. B 类 4 个候选（未达一致违规判定，待人工核查）
 
 - **B02/L16（mbpp/592）**：题面 “sum of product of binomial co-efficients” 未定义乘积的两个因子、求和范围或示例。Kimi 两顺序均 uncertain；Qwen 两顺序均 uncertain；DeepSeek 为 uncertain / violates（split）。pooled 为 1 violates、5 uncertain。保留为 B。
 - **B12/L17（mbpp/769）**：题面仅 “get the difference between two lists”，未定义单向/对称差、是否保留重复或顺序。Kimi 两顺序均 uncertain；Qwen 为 uncertain / satisfies（split）；DeepSeek 两顺序均 satisfies。pooled 为 3 satisfies、3 uncertain。保留为 B。
 - **B16/L06（humaneval/120）**：题面正文说 “positive integer k”，Note 3 又说 `0 <= k <= len(arr)`；候选在 k=0 时 `[-0:]` 取到整个数组。Kimi 为 violates / uncertain（split）；Qwen 两顺序均 violates；DeepSeek 为 uncertain / violates（split）。pooled 为 4 violates、2 uncertain。保留为 B，优先交作者/未来人审裁定题面矛盾。
 - **B18/L18（mbpp/769）**：与 B12 同一“difference between two lists”题面；Kimi 两顺序均 uncertain；Qwen 为 uncertain / violates（后者指出嵌套列表会 `TypeError: unhashable type`）；DeepSeek 两顺序均 satisfies。pooled 为 2 satisfies、1 violates、3 uncertain。保留为 B。
 
-本轮没有 C 类候选，因此没有“强模型一致未检出违规”的候选；这并不表示旧 hidden 测试已被证明公平。
+本轮没有 C 类候选，因此没有“强模型一致未检出违规”的候选；这也不表示旧 hidden 测试与题面的对应关系已经获人工确认。
 
 ## 7. 与上一轮本地小模型的描述性比较
 
@@ -113,14 +113,14 @@
 - 本轮三模型两两 call-level exact agreement：Kimi–Qwen 35/38 = 92.11%，Kimi–DeepSeek 31/38 = 81.58%，Qwen–DeepSeek 33/38 = 86.84%；上一轮本地模型为 47.37%–54.67%。
 - 本轮模型内两顺序一致率：Kimi 18/19 = 94.74%，Qwen 17/19 = 89.47%，DeepSeek 17/19 = 89.47%；上一轮为 52.63%–72.97%（当时还另有 seed 变化 47.37%–81.08%）。
 
-这些数值不能当作“准确率”或统计检验：模型集合、模型能力、设计（无 seed 重复）、评审接口（agent-mediated 而非 API-level）、上下文暴露和提示模板都不同。它们只说明：**在这一新接口与设定下，三个强模型的判断明显更一致，并把旧 C 候选中的 3 个改成三模型双顺序一致 violates**。旧标签与旧结果保持不变，不据本轮覆盖。
+这些数值不能当作“准确率”或统计检验：模型集合、模型能力、设计（无 seed 重复）、评审接口（agent-mediated 而非 API-level）、上下文暴露和提示模板都不同。在本目录范围内只能说明：**在这一新接口与设定下，三个强模型的判断更一致，并把旧 C 候选中的 3 个改成三模型双顺序一致 violates**。旧标签与旧结果保持不变，不据本轮覆盖。
 
 ## 8. 运行偏差与操作说明
 
 - **0 次基础设施失败、0 次 retry、0 个 invalid、0 个缺失输出。** 114 个结果均一次写出并由子智能体回复 `SAVED`（若有附加聊天文本，不进入正式数据）。
 - **1 个父代理元提示措辞遗漏：** `qwen4-max__R38` 的元提示在“It contains the reviewer instructions and the only two content blocks you may use”一句中遗漏了描述性短语 “the problem statement and candidate code”。任务文件本身、只读/只写工具限制、四键 JSON schema 和回复要求均未变；该 call 输出有效。按预注册“仅基础设施失败/无输出才 retry”的规则，未重试、未替换结果。
 - 若干 DeepSeek V4 Pro 子智能体在 `SAVED` 之外还发送了简短 verdict 说明或中途消息；这些聊天文本不是正式数据，分析只读取子智能体写出的 JSON 文件，父代理没有改写任何回答文件。
-- 正式的 114 次调用完成后，父代理追加了一次**非预注册的只读本地复现抽检**（15 个 A 候选各一个代表反例），写入 `results/counterexample_spotcheck.json`。它不参与主分类、不改变任何原始回答、不是人类评审。
+- 正式的 114 次调用完成后，父代理追加了一次**非预注册的只读本地复现抽检**（15 个 A 候选各一个代表反例），写入 `results/counterexample_spotcheck.json`。它不参与主分类、不改变任何原始回答、不是独立人工评审。
 - 子智能体的工具调用合规性未由父代理逐次外部审计；只验证了最终 JSON 文件和任务/输出路径。权限限制来自元提示与子智能体自身行为，而非硬隔离。
 
 ## 9. 完整性
@@ -146,6 +146,6 @@
 
 ## 11. 后续补充核查（post-hoc，非预注册）
 
-在主分析完成之后，另用冻结的 `gate_leak_evidence.json` 对 19 条候选复执 visible/hidden 测试（[AUDIT_CROSSCHECK.md](AUDIT_CROSSCHECK.md)、[results/hidden_test_crosscheck.json](results/hidden_test_crosscheck.json)）：19/19 通过全部 visible（41/41），19/19 至少失败 1 条 hidden（共失败 28/56），失败测试字符串集合与旧证据完全一致。**4 个 B 候选在旧 hidden 测试下仍然都是漏网**，所以 B 表示“未达强模型一致违规阈值”，不是“没有漏网”。15 个 A 中，6 个强模型反例直接用了实际失败的 hidden 测试输入，7 个识别同一缺陷但给出不同输入，2 个（L12、L14）是旧 harness 已标记的语义/下标约定争议。该补充不改变主分类、原始回答或旧核心/旧测试，也不构成人类评审。
+在主分析完成之后，另用冻结的 `gate_leak_evidence.json` 对 19 条候选复执 visible/hidden 测试（[AUDIT_CROSSCHECK.md](AUDIT_CROSSCHECK.md)、[results/hidden_test_crosscheck.json](results/hidden_test_crosscheck.json)）：19/19 通过全部 visible（41/41），19/19 至少失败 1 条 hidden（共失败 28/56），失败测试字符串集合与旧证据完全一致。**4 个 B 候选在旧 hidden 测试下仍然都是漏网**，所以 B 表示“未达强模型一致违规阈值”，不是“没有漏网”。15 个 A 中，6 个强模型反例直接用了实际失败的 hidden 测试输入，7 个识别同一缺陷但给出不同输入，2 个（L12、L14）在旧 harness 中记为题面语义/下标约定需人工确认。该补充不改变主分类、原始回答或旧核心/旧测试，也不构成独立人工评审。
 
-**没有真实人类评审；任何 LLM 判断（包括三模型一致）都只是待核查的证据。**
+**没有独立人工评审；任何 LLM 判断（包括三模型一致）都只是待人工核查的模型答案。**

@@ -1,8 +1,8 @@
 # 强模型二轮复核（2026-12-30）
 
-**状态：DONE（预注册分析已完成；没有真实人类评审）。**  
-**没有真实人类评审；本目录是强模型敏感性/复核分析，不是人类金标准、不是官方 benchmark 成绩，不进入 core/Atlas，不改上一轮结果。**  
-**完整报告：[REPORT.md](REPORT.md)。**
+**状态：DONE（预注册分析已完成；没有独立人工评审）。**  
+**没有独立人工评审；本目录是强模型敏感性/复核分析，不构成经独立人工确认的外部基准，不是官方 benchmark 成绩，不进入 core/Atlas，不改上一轮结果。**  
+**完整报告：[REPORT.md](REPORT.md)。汇总与边界：[SUMMARY_AND_BOUNDARIES.md](SUMMARY_AND_BOUNDARIES.md)。**
 
 ## 结果速览
 
@@ -11,7 +11,7 @@
 - **候选级主分类（跨顺序一致版）：A=15、B=4、C=0**（n=19）。
 - **任务级保守汇总：A=14、B=3、C=0**（n=17 唯一任务）。
 - 模型内两顺序一致率：Kimi 18/19=94.74%；Qwen 17/19=89.47%；DeepSeek 17/19=89.47%。
-- 上一轮 4 个 C 候选中，B01/L01、B06/L03、B14/L13 本轮为 A，B18/L18 仍为 B。这是强模型复核信号，不是人类验证过的真值。
+- 上一轮 4 个 C 候选中，B01/L01、B06/L03、B14/L13 本轮为 A，B18/L18 仍为 B。这是强模型复核信号，不是独立人工确认的结论。
 - 15 个 A 候选的代表性反例经父代理本地只读执行抽检，15/15 均复现（`results/counterexample_spotcheck.json`，非预注册补充）；未修改旧测试。
 - **后续非预注册核查**：19 条候选复执冻结 visible/hidden 测试，全部通过 visible（41/41）、全部至少失败 1 条 hidden（失败 28/56）。4 个 B 在旧 hidden 测试下仍是漏网，只是未达“三模型 × 两顺序一致违规”的 A 阈值；详见 [AUDIT_CROSSCHECK.md](AUDIT_CROSSCHECK.md)。
 
@@ -34,10 +34,11 @@
 - 任务文件只含 instructions + 题面 + 候选代码，不含 benchmark 名、题号、来源模型、旧 seed/概率/标签或 `blind_id`；但公开题面可能被预训练认识。
 - 子智能体是 agent，不是固定 `temperature/seed` 的裸 API 调用；没有设置 seed、temperature 或 reasoning_effort，使用各路由默认。
 - DeepSeek V4 Pro 与旧 selector 同厂商；Kimi/Qwen 不是旧错误候选来源厂商。
-- 没有真实人类评审；外部两人盲审仍是 SPEC_ONLY，作者内部审计表仍为空，均不进入本轮。
+- 没有独立人工评审；外部两人评审协议仍是 SPEC_ONLY，作者内部审计表仍为空，均不进入本轮。
 
 ## 先看
 
+- [SUMMARY_AND_BOUNDARIES.md](SUMMARY_AND_BOUNDARIES.md) — 统一成果、边界、不能支持的结论与待补工作。
 - [REPORT.md](REPORT.md) — 最终报告：结果、反例摘要、旧结果描述性比较、运行偏差与限制。
 - [AUDIT_CROSSCHECK.md](AUDIT_CROSSCHECK.md) — 后续补充核查：强模型反例与冻结 visible/hidden 测试的交叉核对。
 - [experiment_spec.md](experiment_spec.md) — 完整预注册：调查问题、模型、两次序设计、严格有效 JSON 规则、A/B/C、任务级规则、处置、接口限制。
@@ -57,11 +58,12 @@
 - 分析：`results/review_analysis.json`、`results/category_table.csv`、`results/task_category_table.csv`、`results/pairwise_agreement.json`、`results/a_item_counterexamples.json`。
 - 非预注册补充：`results/counterexample_spotcheck.json`（15 个 A 候选代表反例的只读本地复现）。
 - 后续跨核对：`results/hidden_test_crosscheck.json`（19 条候选的 visible/hidden 复执与强模型结果对照）。
+- 汇总文档：[SUMMARY_AND_BOUNDARIES.md](SUMMARY_AND_BOUNDARIES.md)。
 - 结果清单：`results/results_manifest.json`。
 - 运行日志：`run_log.json`。
 
 ## 结果解释边界
 
 - 主分类是**跨顺序一致版**：同一模型对同一候选的两个顺序都 valid 且同判，才算该模型 item verdict；三个模型均为 violates 才是 A，均为 satisfies 才是 C，其余 B。比上一轮的 ≥3/4 规则更严，数值不直接可比。
-- A 的 `violates` 是强模型违规信号，不是已验证的测试真值；B 是争议/不稳定；C 是强模型未检出违规，不是候选正确或 hidden 公平的证明。不自动改旧测试。
-- 没有人类评审、没有 benchmark 准确率；不把 LLM 多数票称作金标准。
+- A 是强模型一致判定的违规结果，尚待独立人工核查；B 是未达一致违规判定或结果不稳定；C 是强模型未检出违规，不等同于候选正确，也不等同于题面与 hidden 测试一致。不自动改旧测试。
+- 没有独立人工评审，也没有 benchmark 准确率；LLM 多数票不作为人工确认结论。

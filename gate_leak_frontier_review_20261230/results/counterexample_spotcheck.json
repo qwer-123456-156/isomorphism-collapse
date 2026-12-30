@@ -1,5 +1,5 @@
 {
-  "note": "Post hoc, non-preregistered read-only spot checks by the parent agent (not human review). Loads each candidate from blind_items.json in memory and runs one representative A-item counterexample reported by the strong models. \"counterexample_reproduced\" means the candidate's observed behavior diverges from the expected behavior stated in the reported counterexample. Does not change primary classifications, raw outputs, or any old tests. Normative interpretation of ambiguous task wording still requires human review.",
+  "note": "Post hoc, non-preregistered read-only spot checks by the parent agent (not independent human adjudication). Loads each candidate from blind_items.json in memory and runs one representative A-item counterexample reported by the strong models. counterexample_reproduced means the candidate behavior diverges from the expected behavior stated in the reported counterexample. Does not change primary classifications, raw outputs, or any old tests. Normative interpretation of task wording still requires independent human adjudication.",
   "taken_at_beijing": "2026-12-30T13:11:49+08:00",
   "n_checked": 15,
   "n_matching": 1,
