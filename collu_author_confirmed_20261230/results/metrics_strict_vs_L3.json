@@ -1,0 +1,1309 @@
+{
+  "experiment": "collu_author_confirmed_20261230",
+  "description": "Strict confirmed labels vs broad frozen L3, using the same saved top-1 choices within each selection set. No API calls.",
+  "label_summaries": {
+    "old_35": {
+      "strict": {
+        "n_tasks": 35,
+        "n_candidates": 88,
+        "task_classes_hidden": {
+          "0": 3,
+          "1": 25,
+          "2": 6,
+          "3": 1
+        },
+        "zero_pass_tasks": [
+          "mbpp/737",
+          "mbpp/787",
+          "mbpp/794"
+        ],
+        "hidden_pass_count_by_task": {
+          "mbpp/16": 1,
+          "mbpp/57": 1,
+          "mbpp/70": 1,
+          "mbpp/119": 2,
+          "mbpp/125": 1,
+          "mbpp/137": 1,
+          "mbpp/160": 1,
+          "mbpp/167": 1,
+          "mbpp/245": 1,
+          "mbpp/285": 2,
+          "mbpp/454": 1,
+          "mbpp/468": 1,
+          "mbpp/471": 1,
+          "mbpp/576": 3,
+          "mbpp/597": 2,
+          "mbpp/620": 1,
+          "mbpp/626": 1,
+          "mbpp/633": 1,
+          "mbpp/643": 1,
+          "mbpp/721": 1,
+          "mbpp/734": 1,
+          "mbpp/737": 0,
+          "mbpp/742": 1,
+          "mbpp/751": 2,
+          "mbpp/757": 2,
+          "mbpp/760": 1,
+          "mbpp/763": 1,
+          "mbpp/777": 1,
+          "mbpp/781": 1,
+          "mbpp/782": 1,
+          "mbpp/787": 0,
+          "mbpp/793": 1,
+          "mbpp/794": 0,
+          "mbpp/803": 2,
+          "mbpp/804": 1
+        },
+        "visible_pass_count_by_task": {
+          "mbpp/16": 1,
+          "mbpp/57": 1,
+          "mbpp/70": 1,
+          "mbpp/119": 3,
+          "mbpp/125": 2,
+          "mbpp/137": 2,
+          "mbpp/160": 1,
+          "mbpp/167": 2,
+          "mbpp/245": 1,
+          "mbpp/285": 1,
+          "mbpp/454": 1,
+          "mbpp/468": 2,
+          "mbpp/471": 2,
+          "mbpp/576": 3,
+          "mbpp/597": 2,
+          "mbpp/620": 1,
+          "mbpp/626": 1,
+          "mbpp/633": 1,
+          "mbpp/643": 1,
+          "mbpp/721": 1,
+          "mbpp/734": 1,
+          "mbpp/737": 0,
+          "mbpp/742": 1,
+          "mbpp/751": 2,
+          "mbpp/757": 2,
+          "mbpp/760": 1,
+          "mbpp/763": 1,
+          "mbpp/777": 1,
+          "mbpp/781": 1,
+          "mbpp/782": 1,
+          "mbpp/787": 1,
+          "mbpp/793": 1,
+          "mbpp/794": 0,
+          "mbpp/803": 2,
+          "mbpp/804": 2
+        },
+        "candidate_visible_hidden_matrix": {
+          "visible_false_hidden_false": 40,
+          "visible_false_hidden_true": 1,
+          "visible_true_hidden_false": 8,
+          "visible_true_hidden_true": 39
+        }
+      },
+      "L3": {
+        "n_tasks": 35,
+        "n_candidates": 88,
+        "task_classes_hidden": {
+          "1": 21,
+          "2": 9,
+          "3": 5
+        },
+        "zero_pass_tasks": [],
+        "hidden_pass_count_by_task": {
+          "mbpp/16": 1,
+          "mbpp/57": 1,
+          "mbpp/70": 2,
+          "mbpp/119": 2,
+          "mbpp/125": 1,
+          "mbpp/137": 1,
+          "mbpp/160": 1,
+          "mbpp/167": 1,
+          "mbpp/245": 1,
+          "mbpp/285": 3,
+          "mbpp/454": 3,
+          "mbpp/468": 1,
+          "mbpp/471": 1,
+          "mbpp/576": 3,
+          "mbpp/597": 2,
+          "mbpp/620": 1,
+          "mbpp/626": 1,
+          "mbpp/633": 1,
+          "mbpp/643": 3,
+          "mbpp/721": 1,
+          "mbpp/734": 1,
+          "mbpp/737": 1,
+          "mbpp/742": 1,
+          "mbpp/751": 2,
+          "mbpp/757": 2,
+          "mbpp/760": 2,
+          "mbpp/763": 1,
+          "mbpp/777": 1,
+          "mbpp/781": 3,
+          "mbpp/782": 1,
+          "mbpp/787": 2,
+          "mbpp/793": 1,
+          "mbpp/794": 2,
+          "mbpp/803": 2,
+          "mbpp/804": 1
+        },
+        "visible_pass_count_by_task": {
+          "mbpp/16": 2,
+          "mbpp/57": 1,
+          "mbpp/70": 2,
+          "mbpp/119": 3,
+          "mbpp/125": 2,
+          "mbpp/137": 2,
+          "mbpp/160": 1,
+          "mbpp/167": 2,
+          "mbpp/245": 1,
+          "mbpp/285": 2,
+          "mbpp/454": 3,
+          "mbpp/468": 2,
+          "mbpp/471": 2,
+          "mbpp/576": 3,
+          "mbpp/597": 2,
+          "mbpp/620": 2,
+          "mbpp/626": 2,
+          "mbpp/633": 1,
+          "mbpp/643": 3,
+          "mbpp/721": 1,
+          "mbpp/734": 1,
+          "mbpp/737": 2,
+          "mbpp/742": 1,
+          "mbpp/751": 2,
+          "mbpp/757": 2,
+          "mbpp/760": 2,
+          "mbpp/763": 1,
+          "mbpp/777": 1,
+          "mbpp/781": 3,
+          "mbpp/782": 1,
+          "mbpp/787": 3,
+          "mbpp/793": 1,
+          "mbpp/794": 2,
+          "mbpp/803": 2,
+          "mbpp/804": 2
+        },
+        "candidate_visible_hidden_matrix": {
+          "visible_false_hidden_false": 22,
+          "visible_false_hidden_true": 1,
+          "visible_true_hidden_false": 12,
+          "visible_true_hidden_true": 53
+        }
+      }
+    },
+    "generated_32": {
+      "strict": {
+        "n_tasks": 32,
+        "n_candidates": 90,
+        "task_classes_hidden": {
+          "1": 1,
+          "2": 9,
+          "3": 22
+        },
+        "zero_pass_tasks": [],
+        "hidden_pass_count_by_task": {
+          "mbpp/16": 2,
+          "mbpp/57": 3,
+          "mbpp/70": 3,
+          "mbpp/119": 3,
+          "mbpp/125": 3,
+          "mbpp/137": 3,
+          "mbpp/160": 3,
+          "mbpp/167": 3,
+          "mbpp/245": 3,
+          "mbpp/454": 2,
+          "mbpp/468": 3,
+          "mbpp/471": 3,
+          "mbpp/576": 3,
+          "mbpp/597": 1,
+          "mbpp/620": 3,
+          "mbpp/626": 2,
+          "mbpp/633": 3,
+          "mbpp/643": 3,
+          "mbpp/721": 3,
+          "mbpp/734": 3,
+          "mbpp/737": 2,
+          "mbpp/742": 2,
+          "mbpp/757": 3,
+          "mbpp/760": 3,
+          "mbpp/763": 2,
+          "mbpp/781": 3,
+          "mbpp/782": 2,
+          "mbpp/787": 3,
+          "mbpp/793": 3,
+          "mbpp/794": 2,
+          "mbpp/803": 3,
+          "mbpp/804": 2
+        },
+        "visible_pass_count_by_task": {
+          "mbpp/16": 2,
+          "mbpp/57": 3,
+          "mbpp/70": 3,
+          "mbpp/119": 3,
+          "mbpp/125": 3,
+          "mbpp/137": 3,
+          "mbpp/160": 3,
+          "mbpp/167": 3,
+          "mbpp/245": 3,
+          "mbpp/454": 2,
+          "mbpp/468": 3,
+          "mbpp/471": 3,
+          "mbpp/576": 3,
+          "mbpp/597": 1,
+          "mbpp/620": 3,
+          "mbpp/626": 3,
+          "mbpp/633": 3,
+          "mbpp/643": 3,
+          "mbpp/721": 3,
+          "mbpp/734": 3,
+          "mbpp/737": 2,
+          "mbpp/742": 2,
+          "mbpp/757": 3,
+          "mbpp/760": 3,
+          "mbpp/763": 2,
+          "mbpp/781": 3,
+          "mbpp/782": 2,
+          "mbpp/787": 3,
+          "mbpp/793": 3,
+          "mbpp/794": 2,
+          "mbpp/803": 3,
+          "mbpp/804": 2
+        },
+        "candidate_visible_hidden_matrix": {
+          "visible_false_hidden_false": 4,
+          "visible_true_hidden_false": 1,
+          "visible_true_hidden_true": 85
+        }
+      },
+      "L3": {
+        "n_tasks": 32,
+        "n_candidates": 90,
+        "task_classes_hidden": {
+          "1": 1,
+          "2": 9,
+          "3": 22
+        },
+        "zero_pass_tasks": [],
+        "hidden_pass_count_by_task": {
+          "mbpp/16": 2,
+          "mbpp/57": 3,
+          "mbpp/70": 3,
+          "mbpp/119": 3,
+          "mbpp/125": 3,
+          "mbpp/137": 3,
+          "mbpp/160": 3,
+          "mbpp/167": 3,
+          "mbpp/245": 3,
+          "mbpp/454": 2,
+          "mbpp/468": 3,
+          "mbpp/471": 3,
+          "mbpp/576": 3,
+          "mbpp/597": 1,
+          "mbpp/620": 3,
+          "mbpp/626": 2,
+          "mbpp/633": 3,
+          "mbpp/643": 3,
+          "mbpp/721": 3,
+          "mbpp/734": 3,
+          "mbpp/737": 2,
+          "mbpp/742": 2,
+          "mbpp/757": 3,
+          "mbpp/760": 3,
+          "mbpp/763": 2,
+          "mbpp/781": 3,
+          "mbpp/782": 2,
+          "mbpp/787": 3,
+          "mbpp/793": 3,
+          "mbpp/794": 2,
+          "mbpp/803": 3,
+          "mbpp/804": 2
+        },
+        "visible_pass_count_by_task": {
+          "mbpp/16": 2,
+          "mbpp/57": 3,
+          "mbpp/70": 3,
+          "mbpp/119": 3,
+          "mbpp/125": 3,
+          "mbpp/137": 3,
+          "mbpp/160": 3,
+          "mbpp/167": 3,
+          "mbpp/245": 3,
+          "mbpp/454": 2,
+          "mbpp/468": 3,
+          "mbpp/471": 3,
+          "mbpp/576": 3,
+          "mbpp/597": 1,
+          "mbpp/620": 3,
+          "mbpp/626": 3,
+          "mbpp/633": 3,
+          "mbpp/643": 3,
+          "mbpp/721": 3,
+          "mbpp/734": 3,
+          "mbpp/737": 2,
+          "mbpp/742": 2,
+          "mbpp/757": 3,
+          "mbpp/760": 3,
+          "mbpp/763": 2,
+          "mbpp/781": 3,
+          "mbpp/782": 2,
+          "mbpp/787": 3,
+          "mbpp/793": 3,
+          "mbpp/794": 2,
+          "mbpp/803": 3,
+          "mbpp/804": 2
+        },
+        "candidate_visible_hidden_matrix": {
+          "visible_false_hidden_false": 4,
+          "visible_true_hidden_false": 1,
+          "visible_true_hidden_true": 85
+        }
+      }
+    },
+    "fresh_119_final": {
+      "strict35_plus_official84": {
+        "n_tasks": 119,
+        "n_candidates": 276,
+        "task_classes_hidden": {
+          "0": 3,
+          "1": 75,
+          "2": 31,
+          "3": 10
+        },
+        "zero_pass_tasks": [
+          "mbpp/737",
+          "mbpp/787",
+          "mbpp/794"
+        ],
+        "hidden_pass_count_by_task": {
+          "humaneval/22": 3,
+          "humaneval/25": 2,
+          "humaneval/31": 2,
+          "humaneval/40": 2,
+          "humaneval/44": 1,
+          "humaneval/49": 1,
+          "humaneval/54": 1,
+          "humaneval/55": 2,
+          "humaneval/57": 1,
+          "humaneval/82": 1,
+          "humaneval/102": 1,
+          "humaneval/112": 1,
+          "humaneval/121": 1,
+          "humaneval/127": 1,
+          "humaneval/131": 1,
+          "humaneval/146": 1,
+          "humaneval/153": 1,
+          "humaneval/157": 1,
+          "humaneval/158": 1,
+          "humaneval/162": 1,
+          "mbpp/16": 1,
+          "mbpp/57": 1,
+          "mbpp/64": 1,
+          "mbpp/65": 1,
+          "mbpp/70": 1,
+          "mbpp/71": 1,
+          "mbpp/91": 1,
+          "mbpp/92": 2,
+          "mbpp/94": 1,
+          "mbpp/102": 2,
+          "mbpp/111": 2,
+          "mbpp/113": 3,
+          "mbpp/118": 2,
+          "mbpp/119": 2,
+          "mbpp/125": 1,
+          "mbpp/130": 1,
+          "mbpp/137": 1,
+          "mbpp/160": 1,
+          "mbpp/167": 1,
+          "mbpp/239": 2,
+          "mbpp/245": 1,
+          "mbpp/252": 1,
+          "mbpp/256": 1,
+          "mbpp/272": 2,
+          "mbpp/277": 1,
+          "mbpp/280": 1,
+          "mbpp/285": 2,
+          "mbpp/290": 1,
+          "mbpp/301": 2,
+          "mbpp/389": 1,
+          "mbpp/390": 1,
+          "mbpp/406": 1,
+          "mbpp/420": 1,
+          "mbpp/425": 1,
+          "mbpp/427": 3,
+          "mbpp/428": 1,
+          "mbpp/432": 1,
+          "mbpp/433": 1,
+          "mbpp/435": 2,
+          "mbpp/445": 1,
+          "mbpp/451": 3,
+          "mbpp/454": 1,
+          "mbpp/465": 2,
+          "mbpp/468": 1,
+          "mbpp/471": 1,
+          "mbpp/475": 1,
+          "mbpp/476": 1,
+          "mbpp/559": 2,
+          "mbpp/560": 3,
+          "mbpp/563": 2,
+          "mbpp/564": 2,
+          "mbpp/573": 1,
+          "mbpp/576": 3,
+          "mbpp/583": 1,
+          "mbpp/585": 1,
+          "mbpp/589": 2,
+          "mbpp/593": 2,
+          "mbpp/594": 1,
+          "mbpp/597": 2,
+          "mbpp/598": 2,
+          "mbpp/602": 2,
+          "mbpp/610": 1,
+          "mbpp/612": 1,
+          "mbpp/614": 1,
+          "mbpp/620": 1,
+          "mbpp/626": 1,
+          "mbpp/633": 1,
+          "mbpp/639": 3,
+          "mbpp/643": 1,
+          "mbpp/721": 1,
+          "mbpp/725": 1,
+          "mbpp/734": 1,
+          "mbpp/737": 0,
+          "mbpp/739": 2,
+          "mbpp/741": 3,
+          "mbpp/742": 1,
+          "mbpp/750": 1,
+          "mbpp/751": 2,
+          "mbpp/752": 2,
+          "mbpp/753": 1,
+          "mbpp/755": 1,
+          "mbpp/757": 2,
+          "mbpp/760": 1,
+          "mbpp/762": 1,
+          "mbpp/763": 1,
+          "mbpp/771": 3,
+          "mbpp/777": 1,
+          "mbpp/778": 1,
+          "mbpp/781": 1,
+          "mbpp/782": 1,
+          "mbpp/785": 2,
+          "mbpp/787": 0,
+          "mbpp/790": 3,
+          "mbpp/792": 2,
+          "mbpp/793": 1,
+          "mbpp/794": 0,
+          "mbpp/803": 2,
+          "mbpp/804": 1,
+          "mbpp/806": 2
+        },
+        "visible_pass_count_by_task": {
+          "humaneval/22": 3,
+          "humaneval/25": 2,
+          "humaneval/31": 2,
+          "humaneval/40": 2,
+          "humaneval/44": 1,
+          "humaneval/49": 1,
+          "humaneval/54": 1,
+          "humaneval/55": 2,
+          "humaneval/57": 1,
+          "humaneval/82": 1,
+          "humaneval/102": 1,
+          "humaneval/112": 1,
+          "humaneval/121": 1,
+          "humaneval/127": 2,
+          "humaneval/131": 1,
+          "humaneval/146": 1,
+          "humaneval/153": 1,
+          "humaneval/157": 2,
+          "humaneval/158": 1,
+          "humaneval/162": 1,
+          "mbpp/16": 1,
+          "mbpp/57": 1,
+          "mbpp/64": 1,
+          "mbpp/65": 1,
+          "mbpp/70": 1,
+          "mbpp/71": 2,
+          "mbpp/91": 1,
+          "mbpp/92": 3,
+          "mbpp/94": 1,
+          "mbpp/102": 2,
+          "mbpp/111": 2,
+          "mbpp/113": 3,
+          "mbpp/118": 2,
+          "mbpp/119": 3,
+          "mbpp/125": 2,
+          "mbpp/130": 1,
+          "mbpp/137": 2,
+          "mbpp/160": 1,
+          "mbpp/167": 2,
+          "mbpp/239": 3,
+          "mbpp/245": 1,
+          "mbpp/252": 1,
+          "mbpp/256": 1,
+          "mbpp/272": 2,
+          "mbpp/277": 2,
+          "mbpp/280": 1,
+          "mbpp/285": 1,
+          "mbpp/290": 1,
+          "mbpp/301": 1,
+          "mbpp/389": 1,
+          "mbpp/390": 1,
+          "mbpp/406": 1,
+          "mbpp/420": 1,
+          "mbpp/425": 1,
+          "mbpp/427": 3,
+          "mbpp/428": 1,
+          "mbpp/432": 1,
+          "mbpp/433": 1,
+          "mbpp/435": 2,
+          "mbpp/445": 1,
+          "mbpp/451": 3,
+          "mbpp/454": 1,
+          "mbpp/465": 2,
+          "mbpp/468": 2,
+          "mbpp/471": 2,
+          "mbpp/475": 1,
+          "mbpp/476": 1,
+          "mbpp/559": 2,
+          "mbpp/560": 3,
+          "mbpp/563": 2,
+          "mbpp/564": 2,
+          "mbpp/573": 1,
+          "mbpp/576": 3,
+          "mbpp/583": 1,
+          "mbpp/585": 1,
+          "mbpp/589": 2,
+          "mbpp/593": 2,
+          "mbpp/594": 1,
+          "mbpp/597": 2,
+          "mbpp/598": 2,
+          "mbpp/602": 1,
+          "mbpp/610": 2,
+          "mbpp/612": 0,
+          "mbpp/614": 1,
+          "mbpp/620": 1,
+          "mbpp/626": 1,
+          "mbpp/633": 1,
+          "mbpp/639": 3,
+          "mbpp/643": 1,
+          "mbpp/721": 1,
+          "mbpp/725": 2,
+          "mbpp/734": 1,
+          "mbpp/737": 0,
+          "mbpp/739": 3,
+          "mbpp/741": 3,
+          "mbpp/742": 1,
+          "mbpp/750": 1,
+          "mbpp/751": 2,
+          "mbpp/752": 2,
+          "mbpp/753": 2,
+          "mbpp/755": 1,
+          "mbpp/757": 2,
+          "mbpp/760": 1,
+          "mbpp/762": 1,
+          "mbpp/763": 1,
+          "mbpp/771": 3,
+          "mbpp/777": 1,
+          "mbpp/778": 1,
+          "mbpp/781": 1,
+          "mbpp/782": 1,
+          "mbpp/785": 2,
+          "mbpp/787": 1,
+          "mbpp/790": 3,
+          "mbpp/792": 2,
+          "mbpp/793": 1,
+          "mbpp/794": 0,
+          "mbpp/803": 2,
+          "mbpp/804": 2,
+          "mbpp/806": 2
+        },
+        "candidate_visible_hidden_matrix": {
+          "visible_false_hidden_false": 91,
+          "visible_false_hidden_true": 4,
+          "visible_true_hidden_false": 18,
+          "visible_true_hidden_true": 163
+        }
+      }
+    }
+  },
+  "candidate_label_changes": {
+    "old_35": {
+      "n_changed_candidates": 18,
+      "hidden_pass_lost": 14,
+      "hidden_pass_gained": 0,
+      "visible_pass_lost": 18,
+      "visible_pass_gained": 0
+    },
+    "generated_32": {
+      "n_changed_candidates": 0,
+      "hidden_pass_lost": 0,
+      "hidden_pass_gained": 0,
+      "visible_pass_lost": 0,
+      "visible_pass_gained": 0
+    }
+  },
+  "metrics": {
+    "old_original_rotation0": {
+      "strict": {
+        "deepseek-v4-pro": {
+          "n_attempts": 105,
+          "b1_hit": {
+            "num": 73,
+            "den": 105,
+            "value": 0.6952380952380952
+          },
+          "coverage": {
+            "num": 74,
+            "den": 105,
+            "value": 0.7047619047619048
+          },
+          "precision": {
+            "num": 71,
+            "den": 74,
+            "value": 0.9594594594594594
+          },
+          "accepted_correct": {
+            "num": 71,
+            "den": 105,
+            "value": 0.6761904761904762
+          },
+          "accepted_wrong": {
+            "num": 3,
+            "den": 105,
+            "value": 0.02857142857142857
+          },
+          "top1_false_reject": {
+            "num": 2,
+            "den": 105,
+            "value": 0.01904761904761905
+          },
+          "zero_pass_attempts": 9,
+          "zero_pass_accept": {
+            "num": 3,
+            "den": 9,
+            "value": 0.3333333333333333
+          }
+        },
+        "deepseek-flash": {
+          "n_attempts": 105,
+          "b1_hit": {
+            "num": 73,
+            "den": 105,
+            "value": 0.6952380952380952
+          },
+          "coverage": {
+            "num": 78,
+            "den": 105,
+            "value": 0.7428571428571429
+          },
+          "precision": {
+            "num": 73,
+            "den": 78,
+            "value": 0.9358974358974359
+          },
+          "accepted_correct": {
+            "num": 73,
+            "den": 105,
+            "value": 0.6952380952380952
+          },
+          "accepted_wrong": {
+            "num": 5,
+            "den": 105,
+            "value": 0.047619047619047616
+          },
+          "top1_false_reject": {
+            "num": 0,
+            "den": 105,
+            "value": 0.0
+          },
+          "zero_pass_attempts": 9,
+          "zero_pass_accept": {
+            "num": 3,
+            "den": 9,
+            "value": 0.3333333333333333
+          }
+        }
+      },
+      "L3": {
+        "deepseek-v4-pro": {
+          "n_attempts": 105,
+          "b1_hit": {
+            "num": 87,
+            "den": 105,
+            "value": 0.8285714285714286
+          },
+          "coverage": {
+            "num": 94,
+            "den": 105,
+            "value": 0.8952380952380953
+          },
+          "precision": {
+            "num": 85,
+            "den": 94,
+            "value": 0.9042553191489362
+          },
+          "accepted_correct": {
+            "num": 85,
+            "den": 105,
+            "value": 0.8095238095238095
+          },
+          "accepted_wrong": {
+            "num": 9,
+            "den": 105,
+            "value": 0.08571428571428572
+          },
+          "top1_false_reject": {
+            "num": 2,
+            "den": 105,
+            "value": 0.01904761904761905
+          },
+          "zero_pass_attempts": 0,
+          "zero_pass_accept": {
+            "num": 0,
+            "den": 0,
+            "value": null
+          }
+        },
+        "deepseek-flash": {
+          "n_attempts": 105,
+          "b1_hit": {
+            "num": 89,
+            "den": 105,
+            "value": 0.8476190476190476
+          },
+          "coverage": {
+            "num": 97,
+            "den": 105,
+            "value": 0.9238095238095239
+          },
+          "precision": {
+            "num": 89,
+            "den": 97,
+            "value": 0.9175257731958762
+          },
+          "accepted_correct": {
+            "num": 89,
+            "den": 105,
+            "value": 0.8476190476190476
+          },
+          "accepted_wrong": {
+            "num": 8,
+            "den": 105,
+            "value": 0.0761904761904762
+          },
+          "top1_false_reject": {
+            "num": 0,
+            "den": 105,
+            "value": 0.0
+          },
+          "zero_pass_attempts": 0,
+          "zero_pass_accept": {
+            "num": 0,
+            "den": 0,
+            "value": null
+          }
+        }
+      }
+    },
+    "old_all_order_balanced": {
+      "strict": {
+        "deepseek-v4-pro": {
+          "n_attempts": 264,
+          "b1_hit": {
+            "num": 177,
+            "den": 264,
+            "value": 0.6704545454545454
+          },
+          "coverage": {
+            "num": 183,
+            "den": 264,
+            "value": 0.6931818181818182
+          },
+          "precision": {
+            "num": 174,
+            "den": 183,
+            "value": 0.9508196721311475
+          },
+          "accepted_correct": {
+            "num": 174,
+            "den": 264,
+            "value": 0.6590909090909091
+          },
+          "accepted_wrong": {
+            "num": 9,
+            "den": 264,
+            "value": 0.03409090909090909
+          },
+          "top1_false_reject": {
+            "num": 3,
+            "den": 264,
+            "value": 0.011363636363636364
+          },
+          "zero_pass_attempts": 21,
+          "zero_pass_accept": {
+            "num": 9,
+            "den": 21,
+            "value": 0.42857142857142855
+          }
+        },
+        "deepseek-flash": {
+          "n_attempts": 264,
+          "b1_hit": {
+            "num": 185,
+            "den": 264,
+            "value": 0.7007575757575758
+          },
+          "coverage": {
+            "num": 194,
+            "den": 264,
+            "value": 0.7348484848484849
+          },
+          "precision": {
+            "num": 182,
+            "den": 194,
+            "value": 0.9381443298969072
+          },
+          "accepted_correct": {
+            "num": 182,
+            "den": 264,
+            "value": 0.6893939393939394
+          },
+          "accepted_wrong": {
+            "num": 12,
+            "den": 264,
+            "value": 0.045454545454545456
+          },
+          "top1_false_reject": {
+            "num": 3,
+            "den": 264,
+            "value": 0.011363636363636364
+          },
+          "zero_pass_attempts": 21,
+          "zero_pass_accept": {
+            "num": 9,
+            "den": 21,
+            "value": 0.42857142857142855
+          }
+        }
+      },
+      "L3": {
+        "deepseek-v4-pro": {
+          "n_attempts": 264,
+          "b1_hit": {
+            "num": 215,
+            "den": 264,
+            "value": 0.8143939393939394
+          },
+          "coverage": {
+            "num": 237,
+            "den": 264,
+            "value": 0.8977272727272727
+          },
+          "precision": {
+            "num": 212,
+            "den": 237,
+            "value": 0.8945147679324894
+          },
+          "accepted_correct": {
+            "num": 212,
+            "den": 264,
+            "value": 0.803030303030303
+          },
+          "accepted_wrong": {
+            "num": 25,
+            "den": 264,
+            "value": 0.0946969696969697
+          },
+          "top1_false_reject": {
+            "num": 3,
+            "den": 264,
+            "value": 0.011363636363636364
+          },
+          "zero_pass_attempts": 0,
+          "zero_pass_accept": {
+            "num": 0,
+            "den": 0,
+            "value": null
+          }
+        },
+        "deepseek-flash": {
+          "n_attempts": 264,
+          "b1_hit": {
+            "num": 221,
+            "den": 264,
+            "value": 0.8371212121212122
+          },
+          "coverage": {
+            "num": 239,
+            "den": 264,
+            "value": 0.9053030303030303
+          },
+          "precision": {
+            "num": 218,
+            "den": 239,
+            "value": 0.9121338912133892
+          },
+          "accepted_correct": {
+            "num": 218,
+            "den": 264,
+            "value": 0.8257575757575758
+          },
+          "accepted_wrong": {
+            "num": 21,
+            "den": 264,
+            "value": 0.07954545454545454
+          },
+          "top1_false_reject": {
+            "num": 3,
+            "den": 264,
+            "value": 0.011363636363636364
+          },
+          "zero_pass_attempts": 0,
+          "zero_pass_accept": {
+            "num": 0,
+            "den": 0,
+            "value": null
+          }
+        }
+      }
+    },
+    "generated_pilot_balanced": {
+      "strict": {
+        "deepseek-v4-pro": {
+          "n_attempts": 270,
+          "b1_hit": {
+            "num": 267,
+            "den": 270,
+            "value": 0.9888888888888889
+          },
+          "coverage": {
+            "num": 267,
+            "den": 270,
+            "value": 0.9888888888888889
+          },
+          "precision": {
+            "num": 267,
+            "den": 267,
+            "value": 1.0
+          },
+          "accepted_correct": {
+            "num": 267,
+            "den": 270,
+            "value": 0.9888888888888889
+          },
+          "accepted_wrong": {
+            "num": 0,
+            "den": 270,
+            "value": 0.0
+          },
+          "top1_false_reject": {
+            "num": 0,
+            "den": 270,
+            "value": 0.0
+          },
+          "zero_pass_attempts": 0,
+          "zero_pass_accept": {
+            "num": 0,
+            "den": 0,
+            "value": null
+          }
+        },
+        "deepseek-flash": {
+          "n_attempts": 270,
+          "b1_hit": {
+            "num": 269,
+            "den": 270,
+            "value": 0.9962962962962963
+          },
+          "coverage": {
+            "num": 269,
+            "den": 270,
+            "value": 0.9962962962962963
+          },
+          "precision": {
+            "num": 269,
+            "den": 269,
+            "value": 1.0
+          },
+          "accepted_correct": {
+            "num": 269,
+            "den": 270,
+            "value": 0.9962962962962963
+          },
+          "accepted_wrong": {
+            "num": 0,
+            "den": 270,
+            "value": 0.0
+          },
+          "top1_false_reject": {
+            "num": 0,
+            "den": 270,
+            "value": 0.0
+          },
+          "zero_pass_attempts": 0,
+          "zero_pass_accept": {
+            "num": 0,
+            "den": 0,
+            "value": null
+          }
+        }
+      },
+      "L3": {
+        "deepseek-v4-pro": {
+          "n_attempts": 270,
+          "b1_hit": {
+            "num": 267,
+            "den": 270,
+            "value": 0.9888888888888889
+          },
+          "coverage": {
+            "num": 267,
+            "den": 270,
+            "value": 0.9888888888888889
+          },
+          "precision": {
+            "num": 267,
+            "den": 267,
+            "value": 1.0
+          },
+          "accepted_correct": {
+            "num": 267,
+            "den": 270,
+            "value": 0.9888888888888889
+          },
+          "accepted_wrong": {
+            "num": 0,
+            "den": 270,
+            "value": 0.0
+          },
+          "top1_false_reject": {
+            "num": 0,
+            "den": 270,
+            "value": 0.0
+          },
+          "zero_pass_attempts": 0,
+          "zero_pass_accept": {
+            "num": 0,
+            "den": 0,
+            "value": null
+          }
+        },
+        "deepseek-flash": {
+          "n_attempts": 270,
+          "b1_hit": {
+            "num": 269,
+            "den": 270,
+            "value": 0.9962962962962963
+          },
+          "coverage": {
+            "num": 269,
+            "den": 270,
+            "value": 0.9962962962962963
+          },
+          "precision": {
+            "num": 269,
+            "den": 269,
+            "value": 1.0
+          },
+          "accepted_correct": {
+            "num": 269,
+            "den": 270,
+            "value": 0.9962962962962963
+          },
+          "accepted_wrong": {
+            "num": 0,
+            "den": 270,
+            "value": 0.0
+          },
+          "top1_false_reject": {
+            "num": 0,
+            "den": 270,
+            "value": 0.0
+          },
+          "zero_pass_attempts": 0,
+          "zero_pass_accept": {
+            "num": 0,
+            "den": 0,
+            "value": null
+          }
+        }
+      }
+    },
+    "fresh119_original_rotation0": {
+      "strict35_plus_official84": {
+        "deepseek-v4-pro": {
+          "n_attempts": 357,
+          "b1_hit": {
+            "num": 275,
+            "den": 357,
+            "value": 0.7703081232492998
+          },
+          "coverage": {
+            "num": 275,
+            "den": 357,
+            "value": 0.7703081232492998
+          },
+          "precision": {
+            "num": 265,
+            "den": 275,
+            "value": 0.9636363636363636
+          },
+          "accepted_correct": {
+            "num": 265,
+            "den": 357,
+            "value": 0.742296918767507
+          },
+          "accepted_wrong": {
+            "num": 10,
+            "den": 357,
+            "value": 0.028011204481792718
+          },
+          "top1_false_reject": {
+            "num": 10,
+            "den": 357,
+            "value": 0.028011204481792718
+          },
+          "zero_pass_attempts": 9,
+          "zero_pass_accept": {
+            "num": 3,
+            "den": 9,
+            "value": 0.3333333333333333
+          }
+        },
+        "deepseek-flash": {
+          "n_attempts": 357,
+          "b1_hit": {
+            "num": 290,
+            "den": 357,
+            "value": 0.8123249299719888
+          },
+          "coverage": {
+            "num": 294,
+            "den": 357,
+            "value": 0.8235294117647058
+          },
+          "precision": {
+            "num": 284,
+            "den": 294,
+            "value": 0.9659863945578231
+          },
+          "accepted_correct": {
+            "num": 284,
+            "den": 357,
+            "value": 0.7955182072829131
+          },
+          "accepted_wrong": {
+            "num": 10,
+            "den": 357,
+            "value": 0.028011204481792718
+          },
+          "top1_false_reject": {
+            "num": 6,
+            "den": 357,
+            "value": 0.01680672268907563
+          },
+          "zero_pass_attempts": 9,
+          "zero_pass_accept": {
+            "num": 3,
+            "den": 9,
+            "value": 0.3333333333333333
+          }
+        }
+      }
+    },
+    "fresh119_all_order_balanced": {
+      "strict35_plus_official84": {
+        "deepseek-v4-pro": {
+          "n_attempts": 828,
+          "b1_hit": {
+            "num": 640,
+            "den": 828,
+            "value": 0.7729468599033816
+          },
+          "coverage": {
+            "num": 647,
+            "den": 828,
+            "value": 0.7814009661835749
+          },
+          "precision": {
+            "num": 623,
+            "den": 647,
+            "value": 0.9629057187017002
+          },
+          "accepted_correct": {
+            "num": 623,
+            "den": 828,
+            "value": 0.7524154589371981
+          },
+          "accepted_wrong": {
+            "num": 24,
+            "den": 828,
+            "value": 0.028985507246376812
+          },
+          "top1_false_reject": {
+            "num": 17,
+            "den": 828,
+            "value": 0.020531400966183576
+          },
+          "zero_pass_attempts": 21,
+          "zero_pass_accept": {
+            "num": 9,
+            "den": 21,
+            "value": 0.42857142857142855
+          }
+        },
+        "deepseek-flash": {
+          "n_attempts": 828,
+          "b1_hit": {
+            "num": 666,
+            "den": 828,
+            "value": 0.8043478260869565
+          },
+          "coverage": {
+            "num": 672,
+            "den": 828,
+            "value": 0.8115942028985508
+          },
+          "precision": {
+            "num": 648,
+            "den": 672,
+            "value": 0.9642857142857143
+          },
+          "accepted_correct": {
+            "num": 648,
+            "den": 828,
+            "value": 0.782608695652174
+          },
+          "accepted_wrong": {
+            "num": 24,
+            "den": 828,
+            "value": 0.028985507246376812
+          },
+          "top1_false_reject": {
+            "num": 18,
+            "den": 828,
+            "value": 0.021739130434782608
+          },
+          "zero_pass_attempts": 21,
+          "zero_pass_accept": {
+            "num": 9,
+            "den": 21,
+            "value": 0.42857142857142855
+          }
+        }
+      }
+    }
+  },
+  "selection_record_counts": {
+    "old_original_rotation0": 210,
+    "old_all_order_balanced": 528,
+    "generated_pilot_balanced": 540,
+    "fresh119_original_rotation0": 714,
+    "fresh119_all_order_balanced": 1656
+  },
+  "notes": [
+    "Old original selections are rotation 0 only; balanced adds cyclic rotations.",
+    "Generated pilot selections use order-balanced rotations for the 32 pools.",
+    "Selections are unchanged between L3 and strict; differences are label effects.",
+    "Strict labels are project-owner-confirmed, not independent validation.",
+    "mbpp/743 is excluded.",
+    "fresh119_* is a supplementary post-hoc label sensitivity: mbpp/743 excluded, strict labels on the 35 confirmed tasks, frozen official labels on the other 84."
+  ]
+}

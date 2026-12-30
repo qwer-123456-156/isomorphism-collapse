@@ -20,6 +20,7 @@
 | 全新留出接口归一化敏感性（仅测试侧） | DONE（post hoc 协议 `411d1b17`） | 纯分析（无新模型调用） | DONE | **DONE（post hoc）** | `collu_interface_normalization_20261230/`；L1 零通过 36→13，L3 零通过仅 `mbpp/743`（未修）；原文结果不改 |
 | 全新留出候选顺序循环平衡扩展 | DONE（预注册 `3cc0c3d3`） | DONE（每模型新增 474；两模型 948） | DONE | **DONE** | `collu_order_balanced_20261230/`；每候选/位置等暴露；L3 平衡 coverage 84.05%/85.97%；未做任务/模型顺序交叉、人审、外部模型 |
 | 全新留出契约修复开发试点（新候选生成/选择） | DONE（开发性预注册 `c07129e1`） | DONE（生成 140、选择 540；仅 DeepSeek） | DONE（L3 修复标签） | **DONE（非确认性）** | `collu_contract_pilot_20261230/`；32 池、无零通过、B1 98.89%/99.63%、precision 均 100%；无人工/外部验证 |
+| 项目委托方确认后的严格契约与标签重算 | DONE（项目委托方签字，非独立审核） | 纯离线重算（无新模型调用） | DONE（strict 与 L3 对照） | **DONE（post hoc）** | `collu_author_confirmed_20261230/`；35 题、743 排除；旧候选新增 3 个零通过（737/787/794），新生成 90 个候选标签不变；119 题事后视图；严格校验 43/43；未做人审/外部模型 |
 | 真二选一预注册 + 两模型各 600 次 | DONE | DONE | DONE | **DONE** | 冻结 75 题；非 fresh holdout |
 | 真二选一主假设分析 | — | — | DONE | **DONE** | H1 成立、H2 不成立（主模型）；Flash 同向 |
 | 门漏网 harness 证据预审（19 候选） | DONE | — | DONE | **DONE（仅 harness）** | 14 clear + 5 ambiguous；非作者/人审判定 |

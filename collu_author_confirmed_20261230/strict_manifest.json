@@ -1,0 +1,60 @@
+{
+  "experiment": "collu_author_confirmed_20261230",
+  "status": "POST_HOC_STRICT_EVALUATION_AFTER_PROJECT_OWNER_SIGN_OFF",
+  "date": "2026-12-30",
+  "base_commit": "81b58b2b9a308c8fb3cc73df14b2a8fe27df8f53",
+  "confirmation": {
+    "reviewer": "user (project owner) via chat",
+    "date": "2026-12-30",
+    "accepted": 35,
+    "excluded": [
+      "mbpp/743"
+    ],
+    "not_independent_review": true
+  },
+  "inputs_sha256": {
+    "author_confirmation_20261230/author_review_form.csv": "efd535f5c9b91e03f4534b8ec5fe6150d36659af138704c25e0e7c202fcdd6c5",
+    "author_confirmation_20261230/CONFIRMATION_RECORD.md": "370a44aba1339e23faaacc8069c824619bfa8f6d76d8684d64fe0680c0e85ac0",
+    "author_confirmation_20261230/SEMANTIC_DECISIONS.md": "72d3e6f0f1ff631e07634df2f07fe2cb3a833113db39fe9a3b54ec48fec6cecb",
+    "collu_fresh_holdout_20261230/data/collu_fresh_holdout_120.json": "22f8a38b63a39f0569c0c91f52ea0d41957faeefbe1c1b29e365616ac603aebf",
+    "collu_fresh_holdout_20261230/results/test_results.json": "75004b5e7e1c69f4204b4afddbfa45f66784b02575f16276b4a969e179d3ef19",
+    "collu_contract_pilot_20261230/contract_specs.json": "4bbe200906ab7e42b7f636ae785da8597ec9b2b441277088c6176ea1c3ac744c",
+    "collu_contract_pilot_20261230/results/candidate_pools.json": "3c0b58544a92d80949e14878b097e28d79d958239f8846fdcd77974597789809",
+    "collu_contract_pilot_20261230/results/generated_candidate_labels.json": "8a441616e8dccd875e50c86738a8ab6643e6ec51ef53caf234c02abf6b8e94e3",
+    "collu_interface_normalization_20261230/repair_rules.json": "60957067d93ae4f2d9b45c8c1081dbebfd4027abaa22f6c220d1cea763052d21",
+    "collu_interface_normalization_20261230/results/repair_candidate_labels.csv": "b3307254142f481c051897ad259d29a095a0bb522c15ca463e6b01aea2d69bf3"
+  },
+  "analysis_files_sha256": {
+    "build_strict_contracts.py": "2763795d9fd98ab87604f87f8432daecd4ad2787a6bd76c743737e36b601f619",
+    "strict_contracts.json": "135d12bded015404c9f526a6248592713671d581ae6a69765efd2a4675ea777c",
+    "strict_eval.py": "469e0f43eb42bf81aaec1bd05a9e02d523f7cac03fb90cf139f6f13e0c33dfee",
+    "evaluate_strict_labels.py": "a9ce1d9fa4224ab7dc139f4971c5234e7e84616de5760833813851767a94df0b",
+    "analyze_strict_metrics.py": "1caf3e959f5842497bfa3081caf5c16a37d6acbdcd8d8cb909212087d28df269",
+    "verify_strict_results.py": "8805100892cc4896760915bf5e69ce6a8ca110548e928396241ba5a08acb7072"
+  },
+  "outputs_sha256": {
+    "results/strict_labels_summary.json": "6ef272366eb1276c4ac03e07cd4cb093759d4d015448f8fe3792fe4a0112a17a",
+    "results/old_candidate_labels.json": "80145dffa12ad5765e26933c747c3ff63abf9ac8d52a29087048bb97cca9f1ac",
+    "results/old_candidate_labels.csv": "2c3850e88b794a3895d94366333b3bb6f22bf414272af5da85846c5f9f9fcc48",
+    "results/old_task_labels.json": "9f36d83a0f2ab11db53517e3217131ee62cfd36fa7f9d1287676e6d376463a8b",
+    "results/old_task_labels.csv": "4b1dc5d007c6a77f721009921b5c18ec87d57fc266dfb0d2e935e6dadcdf3a95",
+    "results/generated_candidate_labels.json": "ac6f168104ee898c8111228fae722db7a57e5c9b201dc9ca2f7c0ccaa4ef9571",
+    "results/generated_candidate_labels.csv": "74ec4dd2d6455f1a3f73980700b22da89e5c10c17ce40a94d3cafd7125ee3281",
+    "results/generated_task_labels.json": "729ad7a6a76c65ddaf7391fbef8f4080980c48a73795ffce757b666fdc0de702",
+    "results/generated_task_labels.csv": "8af024b04dd0f7636b5a506ec8e24242d8b68f23fcc67d5aa9d4d9edd312c6ae",
+    "results/metrics_strict_vs_L3.json": "450a3867cc9dc4dd1d16a14216a0d86701d19342fa947fac20254d3699066523",
+    "results/metrics_strict_vs_L3.csv": "ff9ed96aa41e5553e83c4959e3bc94b1cc150044358d09a6553a1ea3ae208f19",
+    "results/label_changes_old.csv": "715f463adc84f2c7665026292dfdab8e67df183d415d42cd4b02b933af911ebb",
+    "results/label_changes_generated.csv": "6fa015f00d236b4ba69490a7a24be13e4a19c1882846648edf4dc119aba27080",
+    "results/task_label_changes_old.csv": "cbebed30bc721b5905398faa35bd1284e93d5899724a8c1e2d29bb364759b664",
+    "results/task_label_changes_generated.csv": "56e575a9fb39a076830af1ad8f1c69904a314afca8453b687ff840468299b093"
+  },
+  "notes": [
+    "No model or selector API calls were made in this round.",
+    "Strict native return types replace L2/L2b representation leniency for final labels.",
+    "Old candidate code, generated candidate code, tasks, and selection records are unchanged.",
+    "mbpp/743 is excluded, not repaired.",
+    "The project-owner sign-off is not original MBPP author review, independent human blind review, or confirmatory validation.",
+    "This is a post-hoc application to frozen records, not a new preregistered benchmark."
+  ]
+}

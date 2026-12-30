@@ -1,0 +1,2584 @@
+{
+  "mbpp/16": {
+    "0": {
+      "visible": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/57": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/70": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/119": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/125": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/137": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/160": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/167": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/245": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/454": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/468": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/471": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/576": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/597": {
+    "0": {
+      "visible": {
+        "results": [
+          false
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          false,
+          false
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          false,
+          false,
+          false
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          false
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          false,
+          false
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          false,
+          false,
+          false
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/620": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/626": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          false
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          false
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/633": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/643": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/721": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/734": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/737": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/742": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/757": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/760": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/763": {
+    "0": {
+      "visible": {
+        "results": [
+          false
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          false,
+          false
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          false,
+          false,
+          false
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/781": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/782": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          false
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          false,
+          false
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          false,
+          false,
+          false
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/787": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/793": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/794": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/803": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "2": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mbpp/804": {
+    "0": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    },
+    "1": {
+      "visible": {
+        "results": [
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "hidden": {
+        "results": [
+          true,
+          true
+        ],
+        "status": "ok",
+        "returncode": 0,
+        "stderr_tail": ""
+      },
+      "full": {
+        "status": "ok",
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "stderr_tail": ""
+      }
+    }
+  }
+}

@@ -1,0 +1,434 @@
+{
+  "experiment": "collu_author_confirmed_20261230",
+  "status": "PROJECT_OWNER_CONFIRMED_STRICT_CONTRACTS",
+  "date": "2026-12-30",
+  "confirmation": {
+    "reviewer": "user (project owner) via chat",
+    "date": "2026-12-30",
+    "form": "author_confirmation_20261230/author_review_form.csv",
+    "record": "author_confirmation_20261230/CONFIRMATION_RECORD.md",
+    "identity_note": "This is the project owner's sign-off, not the original MBPP author and not independent human blind review."
+  },
+  "source_contracts": "collu_contract_pilot_20261230/contract_specs.json",
+  "source_api_rules": "collu_interface_normalization_20261230/repair_rules.json",
+  "excluded_tasks": {
+    "mbpp/743": "Confirmed excluded. Official tests themselves are inconsistent (expected lengths 9 and 13 from a 10-element input); no fabricated repair."
+  },
+  "test_repairs": {
+    "mbpp/137": {
+      "kind": "absolute_tolerance",
+      "abs_tol": 0.005,
+      "reason": "Confirmed two-decimal tolerance for zeros/len(nums)."
+    },
+    "mbpp/626": {
+      "kind": "drop_hidden_test",
+      "contains": "triangle_area(-1)",
+      "reason": "Confirmed negative radius is undefined."
+    },
+    "mbpp/742": {
+      "kind": "math_isclose",
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-12,
+      "reason": "Confirmed regular-tetrahedron area and tolerance."
+    }
+  },
+  "strictness": {
+    "bool": "type(result) is bool",
+    "int": "type(result) is int (bool is rejected)",
+    "numeric_not_bool": "type(result) is int or float (bool is rejected)",
+    "tuple2_int_or_none": "result is None, or type(result) is tuple of length 2 with type(x) is int and type(y) is int",
+    "str_even_odd": "type(result) is str; tests require 'Even' or 'Odd'",
+    "note": "L2/L2b representation leniency is not part of final labels. Test-side mapping after a strict type check only restores the original assertion's display representation."
+  },
+  "tasks": {
+    "mbpp/16": {
+      "function": "text_lowercase_underscore(text)",
+      "returns": "bool: True iff the entire string consists only of lowercase-letter runs separated by underscores.",
+      "clarification": "Do not return message strings; return a boolean.",
+      "return_type": "bool",
+      "api_repair": false,
+      "test_name": "text_lowercase_underscore",
+      "arg_indices": null,
+      "strict_type_check": true
+    },
+    "mbpp/57": {
+      "function": "find_Max_Num(arr)",
+      "returns": "int: the largest integer that can be formed by arranging all digits.",
+      "clarification": "",
+      "return_type": "int",
+      "api_repair": true,
+      "test_name": "find_Max_Num",
+      "arg_indices": [
+        0
+      ],
+      "strict_type_check": true
+    },
+    "mbpp/70": {
+      "function": "get_equal(Input)",
+      "returns": "bool: True iff all tuples in Input have equal length.",
+      "clarification": "Return a boolean, not message strings.",
+      "return_type": "bool",
+      "api_repair": true,
+      "test_name": "get_equal",
+      "arg_indices": [
+        0
+      ],
+      "strict_type_check": true
+    },
+    "mbpp/119": {
+      "function": "search(arr)",
+      "returns": "int: the element that occurs exactly once in the sorted array.",
+      "clarification": "",
+      "return_type": "int",
+      "api_repair": true,
+      "test_name": "search",
+      "arg_indices": [
+        0
+      ],
+      "strict_type_check": true
+    },
+    "mbpp/125": {
+      "function": "find_length(string)",
+      "returns": "int: maximum over all substrings of (#zeros - #ones).",
+      "clarification": "Do not take the absolute value; use the zero-count minus one-count direction.",
+      "return_type": "int",
+      "api_repair": true,
+      "test_name": "find_length",
+      "arg_indices": [
+        0
+      ],
+      "strict_type_check": true
+    },
+    "mbpp/137": {
+      "function": "zero_count(nums)",
+      "returns": "float: number of zeros divided by len(nums).",
+      "clarification": "Return numeric zeros/len(nums). The confirmed test comparison allows an absolute tolerance of 0.005 (two-decimal tolerance).",
+      "return_type": "numeric_not_bool",
+      "api_repair": false,
+      "test_name": "zero_count",
+      "arg_indices": null,
+      "strict_type_check": true
+    },
+    "mbpp/160": {
+      "function": "find_solution(a, b, n)",
+      "returns": "tuple[int,int] or None: a nonnegative integer solution (x,y) to ax+by=n, or None.",
+      "clarification": "If multiple solutions exist, return the one with the smallest x.",
+      "return_type": "tuple2_int_or_none",
+      "api_repair": true,
+      "test_name": "solution",
+      "arg_indices": null,
+      "strict_type_check": true
+    },
+    "mbpp/167": {
+      "function": "next_power_of_2(n)",
+      "returns": "int: smallest power of two greater than or equal to n.",
+      "clarification": "",
+      "return_type": "int",
+      "api_repair": true,
+      "test_name": "next_Power_Of_2",
+      "arg_indices": null,
+      "strict_type_check": true
+    },
+    "mbpp/245": {
+      "function": "max_sum(arr)",
+      "returns": "int: maximum sum of a bitonic subsequence of arr.",
+      "clarification": "A bitonic subsequence first increases and then decreases.",
+      "return_type": "int",
+      "api_repair": true,
+      "test_name": "max_sum",
+      "arg_indices": [
+        0
+      ],
+      "strict_type_check": true
+    },
+    "mbpp/285": {
+      "function": "text_match_two_three(text)",
+      "returns": "bool: True iff text contains a substring 'a' followed immediately by two or three consecutive 'b's.",
+      "clarification": "Return a boolean; substring matching is intended.",
+      "return_type": "bool",
+      "api_repair": false,
+      "test_name": "text_match_two_three",
+      "arg_indices": null,
+      "strict_type_check": true
+    },
+    "mbpp/454": {
+      "function": "text_match_wordz(text)",
+      "returns": "bool: True iff text contains the letter 'z'.",
+      "clarification": "Return a boolean, not a list or message string.",
+      "return_type": "bool",
+      "api_repair": false,
+      "test_name": "text_match_wordz",
+      "arg_indices": null,
+      "strict_type_check": true
+    },
+    "mbpp/468": {
+      "function": "max_product(arr)",
+      "returns": "int: maximum product over nonempty increasing subsequences of arr.",
+      "clarification": "The subsequence need not be contiguous.",
+      "return_type": "int",
+      "api_repair": true,
+      "test_name": "max_product",
+      "arg_indices": [
+        0
+      ],
+      "strict_type_check": true
+    },
+    "mbpp/471": {
+      "function": "find_remainder(arr, n)",
+      "returns": "int: product of all elements of arr modulo n.",
+      "clarification": "",
+      "return_type": "int",
+      "api_repair": true,
+      "test_name": "find_remainder",
+      "arg_indices": [
+        0,
+        2
+      ],
+      "strict_type_check": true
+    },
+    "mbpp/576": {
+      "function": "is_Sub_Array(A, B)",
+      "returns": "bool: True iff B occurs as a contiguous subarray of A.",
+      "clarification": "Treat B as the candidate subarray of A.",
+      "return_type": "bool",
+      "api_repair": true,
+      "test_name": "is_Sub_Array",
+      "arg_indices": [
+        0,
+        1
+      ],
+      "strict_type_check": true
+    },
+    "mbpp/597": {
+      "function": "find_kth(arr1, arr2, k)",
+      "returns": "int: the k-th smallest element of the union of the two sorted arrays.",
+      "clarification": "Use one-based indexing for k; do not use two length arguments.",
+      "return_type": "int",
+      "api_repair": true,
+      "test_name": "find_kth",
+      "arg_indices": [
+        0,
+        1,
+        4
+      ],
+      "strict_type_check": true
+    },
+    "mbpp/620": {
+      "function": "largest_subset(a)",
+      "returns": "int: size of the largest subset in which every pair has one element dividing the other.",
+      "clarification": "Return an int size. The final test does not accept a list of subset elements, even if a leniency layer could convert it.",
+      "return_type": "int",
+      "api_repair": true,
+      "test_name": "largest_subset",
+      "arg_indices": [
+        0
+      ],
+      "strict_type_check": true
+    },
+    "mbpp/626": {
+      "function": "triangle_area(r)",
+      "returns": "int: maximum area of a triangle inscribed in a semicircle of radius r.",
+      "clarification": "r is a nonnegative integer.",
+      "return_type": "int",
+      "api_repair": false,
+      "test_name": "triangle_area",
+      "arg_indices": null,
+      "strict_type_check": true
+    },
+    "mbpp/633": {
+      "function": "pair_xor_Sum(arr, n)",
+      "returns": "int: sum of arr[i] XOR arr[j] over all unordered pairs i<j.",
+      "clarification": "",
+      "return_type": "int",
+      "api_repair": true,
+      "test_name": "pair_OR_Sum",
+      "arg_indices": null,
+      "strict_type_check": true
+    },
+    "mbpp/643": {
+      "function": "text_match_wordz_middle(text)",
+      "returns": "bool: True iff text contains 'z' not at the start or end of a word.",
+      "clarification": "Words are delimited by whitespace; z may not be the first or last character of a word. Return bool, not a list or message string.",
+      "return_type": "bool",
+      "api_repair": false,
+      "test_name": "text_match_wordz_middle",
+      "arg_indices": null,
+      "strict_type_check": true
+    },
+    "mbpp/721": {
+      "function": "maxAverageOfPath(cost)",
+      "returns": "float: maximum average cell value over paths from top-left to bottom-right moving only right or down.",
+      "clarification": "Each path contains 2*n-1 cells for an n by n matrix.",
+      "return_type": "numeric_not_bool",
+      "api_repair": true,
+      "test_name": "maxAverageOfPath",
+      "arg_indices": [
+        0
+      ],
+      "strict_type_check": true
+    },
+    "mbpp/734": {
+      "function": "sum_Of_Subarray_Prod(arr)",
+      "returns": "int: sum of products of all contiguous subarrays.",
+      "clarification": "",
+      "return_type": "int",
+      "api_repair": true,
+      "test_name": "sum_Of_Subarray_Prod",
+      "arg_indices": [
+        0
+      ],
+      "strict_type_check": true
+    },
+    "mbpp/737": {
+      "function": "check_str(string)",
+      "returns": "bool: True iff the first character is a vowel, case-insensitively.",
+      "clarification": "Return bool; do not return a regex match object.",
+      "return_type": "bool",
+      "api_repair": false,
+      "test_name": "check_str",
+      "arg_indices": null,
+      "strict_type_check": true
+    },
+    "mbpp/742": {
+      "function": "area_tetrahedron(side)",
+      "returns": "float: total surface area of a regular tetrahedron with edge length side.",
+      "clarification": "Use a floating-point result.",
+      "return_type": "numeric_not_bool",
+      "api_repair": false,
+      "test_name": "area_tetrahedron",
+      "arg_indices": null,
+      "strict_type_check": true
+    },
+    "mbpp/751": {
+      "function": "check_min_heap(arr)",
+      "returns": "bool: True iff arr satisfies the min-heap property.",
+      "clarification": "Use the whole array; no additional index argument.",
+      "return_type": "bool",
+      "api_repair": true,
+      "test_name": "check_min_heap",
+      "arg_indices": [
+        0
+      ],
+      "strict_type_check": true
+    },
+    "mbpp/757": {
+      "function": "count_reverse_pairs(test_list)",
+      "returns": "int: number of unordered index pairs i<j whose strings are reverses.",
+      "clarification": "Return an integer count.",
+      "return_type": "int",
+      "api_repair": false,
+      "test_name": "count_reverse_pairs",
+      "arg_indices": null,
+      "strict_type_check": true
+    },
+    "mbpp/760": {
+      "function": "unique_Element(arr)",
+      "returns": "bool: True iff arr has exactly one distinct element.",
+      "clarification": "Return a boolean, not 'YES'/'NO'.",
+      "return_type": "bool",
+      "api_repair": true,
+      "test_name": "unique_Element",
+      "arg_indices": [
+        0
+      ],
+      "strict_type_check": true
+    },
+    "mbpp/763": {
+      "function": "find_min_diff(arr, n)",
+      "returns": "int: minimum absolute difference between any two elements.",
+      "clarification": "n is len(arr).",
+      "return_type": "int",
+      "api_repair": true,
+      "test_name": "find_Min_Diff",
+      "arg_indices": null,
+      "strict_type_check": true
+    },
+    "mbpp/777": {
+      "function": "find_sum(arr)",
+      "returns": "int: sum of the distinct values in arr, each counted once.",
+      "clarification": "Do not count only values that occur once; sum every distinct value once.",
+      "return_type": "int",
+      "api_repair": true,
+      "test_name": "find_Sum",
+      "arg_indices": [
+        0
+      ],
+      "strict_type_check": true
+    },
+    "mbpp/781": {
+      "function": "count_divisors(n)",
+      "returns": "str: 'Even' if the number of positive divisors of n is even, otherwise 'Odd'.",
+      "clarification": "Return exactly the strings 'Even' or 'Odd'; do not return bool or an integer divisor count.",
+      "return_type": "str_even_odd",
+      "api_repair": true,
+      "test_name": "count_Divisors",
+      "arg_indices": null,
+      "strict_type_check": true
+    },
+    "mbpp/782": {
+      "function": "odd_length_sum(arr)",
+      "returns": "int: sum of all contiguous subarrays of odd length.",
+      "clarification": "",
+      "return_type": "int",
+      "api_repair": true,
+      "test_name": "Odd_Length_Sum",
+      "arg_indices": null,
+      "strict_type_check": true
+    },
+    "mbpp/787": {
+      "function": "text_match_three(text)",
+      "returns": "bool: True iff text contains an 'a' immediately followed by at least three consecutive 'b's.",
+      "clarification": "Return a boolean; substring matching is intended.",
+      "return_type": "bool",
+      "api_repair": false,
+      "test_name": "text_match_three",
+      "arg_indices": null,
+      "strict_type_check": true
+    },
+    "mbpp/793": {
+      "function": "last(arr, x)",
+      "returns": "int: zero-based index of the last occurrence of x in the sorted array.",
+      "clarification": "Do not use a length argument; do not return one-based positions.",
+      "return_type": "int",
+      "api_repair": true,
+      "test_name": "last",
+      "arg_indices": [
+        0,
+        1
+      ],
+      "strict_type_check": true
+    },
+    "mbpp/794": {
+      "function": "text_starta_endb(text)",
+      "returns": "bool: True iff text contains a substring that starts with 'a' and ends with 'b' at the end of text.",
+      "clarification": "Return bool, not a list or regex match object; the matched substring must end at the end of the whole input text.",
+      "return_type": "bool",
+      "api_repair": false,
+      "test_name": "text_starta_endb",
+      "arg_indices": null,
+      "strict_type_check": true
+    },
+    "mbpp/803": {
+      "function": "is_perfect_square(n)",
+      "returns": "bool: True iff n is a perfect square.",
+      "clarification": "Return a boolean.",
+      "return_type": "bool",
+      "api_repair": true,
+      "test_name": "is_Perfect_Square",
+      "arg_indices": null,
+      "strict_type_check": true
+    },
+    "mbpp/804": {
+      "function": "is_product_even(arr)",
+      "returns": "bool: True iff the product of all elements is even.",
+      "clarification": "Return a boolean; do not multiply only the first four elements.",
+      "return_type": "bool",
+      "api_repair": true,
+      "test_name": "is_Product_Even",
+      "arg_indices": [
+        0
+      ],
+      "strict_type_check": true
+    }
+  }
+}
