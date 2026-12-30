@@ -1,0 +1,86 @@
+{
+  "aggregate": {
+    "both_total": 378,
+    "both_both_correct": 358,
+    "both_both_wrong": 4,
+    "both_pro_wrong": 20,
+    "both_flash_wrong": 4,
+    "both_pro_wrong_flash_right": 16,
+    "both_pro_right_flash_wrong": 0,
+    "pro_only_total": 23,
+    "pro_only_pro_wrong": 0,
+    "flash_only_total": 51,
+    "flash_only_flash_wrong": 0,
+    "neither_total": 28
+  },
+  "by_seed": {
+    "20261229": {
+      "both_total": 126,
+      "both_both_correct": 118,
+      "both_both_wrong": 1,
+      "both_pro_wrong": 8,
+      "both_flash_wrong": 1,
+      "both_pro_wrong_flash_right": 7,
+      "both_pro_right_flash_wrong": 0,
+      "pro_only_total": 7,
+      "pro_only_pro_wrong": 0,
+      "flash_only_total": 20,
+      "flash_only_flash_wrong": 0,
+      "neither_total": 7
+    },
+    "20261230": {
+      "both_total": 128,
+      "both_both_correct": 123,
+      "both_both_wrong": 1,
+      "both_pro_wrong": 5,
+      "both_flash_wrong": 1,
+      "both_pro_wrong_flash_right": 4,
+      "both_pro_right_flash_wrong": 0,
+      "pro_only_total": 7,
+      "pro_only_pro_wrong": 0,
+      "flash_only_total": 14,
+      "flash_only_flash_wrong": 0,
+      "neither_total": 11
+    },
+    "20261231": {
+      "both_total": 124,
+      "both_both_correct": 117,
+      "both_both_wrong": 2,
+      "both_pro_wrong": 7,
+      "both_flash_wrong": 2,
+      "both_pro_wrong_flash_right": 5,
+      "both_pro_right_flash_wrong": 0,
+      "pro_only_total": 9,
+      "pro_only_pro_wrong": 0,
+      "flash_only_total": 17,
+      "flash_only_flash_wrong": 0,
+      "neither_total": 10
+    }
+  },
+  "paired_bootstrap_overall": {
+    "point_pp": 4.055130239668891,
+    "ci_pp": [
+      1.2807881773398977,
+      7.397738729655767
+    ],
+    "n_boot": 10000,
+    "seed": 20261229
+  },
+  "paired_bootstrap_both": {
+    "point_pp": 4.232804232804233,
+    "ci_pp": [
+      1.3192612137203241,
+      7.774798927613935
+    ],
+    "n_boot": 10000,
+    "seed": 20261229
+  },
+  "coverage_diff_flash_minus_pro": {
+    "point_pp": 5.833333333333333,
+    "ci_pp": [
+      1.25,
+      10.416666666666668
+    ]
+  },
+  "note": "Post-hoc same task_index x run_seed cell overlap; official full-test labels; paired task-cluster bootstrap resamples 160 tasks (all 3 runs per task), 10,000 resamples, seed 20261229, percentile interval."
+}

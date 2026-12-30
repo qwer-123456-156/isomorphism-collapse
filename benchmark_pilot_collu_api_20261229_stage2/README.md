@@ -2,11 +2,13 @@
 
 **日期：** 2026-12-29。**性质：** 公开代理任务上的探索性小样本 pilot；不是 Collu-Bench 官方成绩、不是全量 13,233 行、不是生产/科研结论；**无真人复核**；**未进核心**（公共站只在 Atlas 总览下方设独立实验入口，不并入五项主结构、不混用数字）。
 
+> **2026-12-30 口径追补（重要）：** 本文的 **95.01% / 99.07%** 是**构造后的固定三选一集合**上 I1 自动接受部分的 precision，不是全量正确率或真实世界正确率。错误候选由最终同一套官方完整测试筛选（canonical 必须全过、错误候选至少挂一条完整测试；每题固定 1 对 2 错；visible/hidden 在筛选后才切分，hidden 也参与构造），标签与候选构造不独立；全程无人工盲审。同题同 seed 交集、标签依赖、证据强弱与下一轮待冻结口径见 [POSTHOC_OVERLAP_AND_NEXT_ROUND_20261230.md](new_split_20261229/POSTHOC_OVERLAP_AND_NEXT_ROUND_20261230.md)。旧结果文件不改，引用旧数字须按追补解读。
+
 本目录是旧冻结 API pilot（`../benchmark_pilot_collu_api_20261229/`，commit `5f2cd28`）之后的阶段二。旧文件、旧 JSON/CSV/分母/种子、TruthfulQA 与本地 1.5B/7B 负结果均不改。受保护旧核心的 before/after 哈希比较见 [old_core_hash_after.json](old_core_hash_after.json)：旧仓库 533 文件 **0 变化**；旧外层 398 文件中 395 个不变，P2 只更新了 3 个公共站展示文件并新增 3 个展示/作品集文件，逐项记录见 [presentation_sync_20261229.md](presentation_sync_20261229.md)。
 
 ## 一句话结果
 
-1. **独立新分片**（shard 0–3；排除旧 75 题；80 HE + 80 MBPP；错解来源为 DeepSeek-Coder/CodeLlama/StarCoder2）：V4-Pro B1 **79.375%**（CI 73.958–84.583），I1 precision **95.01%**、coverage 83.54%；Flash B1 88.542%、I1 precision 99.07%。两模型均通过预注册能力门槛。新分片明显比旧 75 题容易，且候选来源也换了，**不是同难度复制**。
+1. **独立新分片**（shard 0–3；排除旧 75 题；80 HE + 80 MBPP；错解来源为 DeepSeek-Coder/CodeLlama/StarCoder2）：V4-Pro B1 **79.375%**（CI 73.958–84.583），I1 precision **95.01%**、coverage 83.54%；Flash B1 88.542%、I1 precision 99.07%。两模型均通过预注册能力门槛。**注意：这两个 I1 precision 是构造后的固定三选一集合上自动接受部分的 precision，不是真实正确率；见下方 2026-12-30 追补。** 新分片明显比旧 75 题容易，且候选来源也换了，**不是同难度复制**。
 2. **真二选一来源平衡诊断**（冻结 75 题，非 fresh holdout）：主模型 H1 成立（GPT-4o-mini 错项条件 p_correct 比 Llama 错项条件低 **−0.2721**，CI −0.3352 到 −0.2082）；H2 不成立（GPT 条件均值 0.4829，CI 0.4122–0.5534，跨 0.5）。**相对区分度更弱，不能写成“偏向 GPT-4o-mini 错解”。**
 3. **门漏网审计**：19 个候选级泄漏 / 17 题；harness 预审 14 clear + 5 ambiguous（5 个 ambiguous 含 `mbpp/77|1`）；active 6 个全 clear。**作者单人审计表全空白（待作者填写/口述）；不是人审。** visible 加强对照只是半合成上限分析。
 
@@ -24,6 +26,8 @@
 | [old_core_hash_before.json](old_core_hash_before.json) / [old_core_hash_after.json](old_core_hash_after.json) | 受保护旧核心与外层文档/站点的前后哈希 | DONE；repo 533 不变；展示层改动已列明 |
 | [presentation_sync_20261229.md](presentation_sync_20261229.md) | P2 Atlas/公共站/作品集展示层同步记录、逐文件哈希、旧词回归检查 | DONE |
 | [new_split_20261229/](new_split_20261229/) | 数据构建、预注册、两模型 480 task-runs、诊断、校验、报告 | DONE（[REPORT.md](new_split_20261229/REPORT.md)） |
+| [new_split_20261229/POSTHOC_OVERLAP_AND_NEXT_ROUND_20261230.md](new_split_20261229/POSTHOC_OVERLAP_AND_NEXT_ROUND_20261230.md) | 2026-12-30 口径追补：同题同 seed 交集、标签依赖、证据强弱、下一轮端点草案 | POST_HOC DONE |
+| [next_round_freeze_20261230/FREEZE_CHECKLIST_DRAFT.md](next_round_freeze_20261230/FREEZE_CHECKLIST_DRAFT.md) | 下一轮冻结清单草案（数据/预算留空，未冻结） | DRAFT |
 | [binary_source_20261229/](binary_source_20261229/) | 真实 A/B 二选一预注册、两模型各 600 次、题级 bootstrap | DONE（[REPORT.md](binary_source_20261229/REPORT.md)） |
 | [gate_leak_audit_20261229/](gate_leak_audit_20261229/) | 19 个漏网证据、harness 预审、半盲作者证据包与空白表、12 条复核队列样本、visible 加强对照 | harness DONE；**作者待填写**（[REPORT.md](gate_leak_audit_20261229/REPORT.md)） |
 | [human_review_pilot_spec.md](human_review_pilot_spec.md) | 人审试点协议（Q 40 + A 40 + 可选 R 80） | **SPEC_ONLY**，未执行 |
@@ -87,6 +91,7 @@ python visible_test_augmentation_20261229/run_visible_augmentation.py
 - 新分片是 160 题，不是全量；新分片与旧 75 题不重叠，但候选来源模型族、难度分布不同；不要把新分片 I1 增益幅度与旧 75 题直接比大小。
 - 真二选一仍是已多轮复用的 75 题，不是 fresh holdout；代码内容与来源混杂，不能作纯风格因果结论。
 - 门漏网审计的作者表未填；人审协议未执行；无真人时长、一致性、纠正率数据。
+- **候选构造依赖评估标签：** 新分片的错误候选由最终同一套官方完整测试筛选（canonical 全过、错误候选至少挂一条；每题固定 1 对 2 错；hidden 也参与构造），标签与候选构造不独立；95.01% / 99.07% 是构造条件下的自动接受 precision，不能当真实世界无偏正确率或独立确认。
 - 未跑：全量 13,233 行、其他厂商、思考/工具模式、全量提示搜索、AlchemyBench 等。
 - 旧 API pilot 的结果与负结果是冻结历史，不改分母；新分片 480 task-runs 和真二选一 600 次调用不并入旧 225 task-runs。
 - 本目录未进入核心；展示层只在公共 Atlas 总览下方加独立实验入口并新增独立页/作品集条目，不并入五项主结构；旧仓库 533 个受保护文件 0 变化，展示层变更见 [presentation_sync_20261229.md](presentation_sync_20261229.md)。

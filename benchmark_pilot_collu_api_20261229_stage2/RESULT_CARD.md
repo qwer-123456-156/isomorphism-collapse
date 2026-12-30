@@ -3,6 +3,8 @@
 **状态：** 旧 API pilot + 独立新分片 + 真二选一诊断均已 DONE；**门漏网审计仅 harness 预审 DONE，作者单人审计 = 作者待填写**；**人审协议 SPEC_ONLY**；**未进核心**（公共站仅在 Atlas 总览下方设独立实验入口，不并入五项主结构）。  
 **日期：** 2026-12-29。**定位：** 公开代理任务上的探索性小样本 pilot；不是全量 Collu-Bench、不是官方成绩、不是生产/科研/芯片落地；**全程无真人复核**。
 
+> **2026-12-30 口径追补（重要）：** 新分片 **95.01% / 99.07%** 是构造后的固定三选一集合上 I1 自动接受部分的 precision，不是全量正确率或真实世界正确率。错误候选由最终同一套官方完整测试筛选（canonical 必须全过、错误候选至少挂一条完整测试；每题固定 1 对 2 错；visible/hidden 在筛选后才切分，hidden 也参与构造），标签与候选构造不独立；全程无人工盲审。详见 [口径追补](new_split_20261229/POSTHOC_OVERLAP_AND_NEXT_ROUND_20261230.md)。
+
 **版本与提交：** 原 API pilot 冻结于 [`5f2cd28`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/5f2cd287cf3d0280b0d022b0b4b3a5c204cfe31a)；阶段二 P0 + 新分片预注册 [`2cd24b00`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/2cd24b0063a268785ae59470712b4abf105d690e)；二选一预注册 [`91f0cd32`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/91f0cd32667061fbad3748070e967b4d50707589)；阶段二结果与文档 [`f8c0111f`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/f8c0111fcf55e93dbce525633e1af52b7e87b74e)；P2 成本/稳定性与展示同步 [`c1463aab`](https://github.com/qwer-123456-156/isomorphism-collapse/commit/c1463aabc80ed6a7e3083abf72b934553686223f)。模型版本按官方价格页/API 轮口径为 V4-Pro-0813 与 V4.1-Flash-1214；API `/models` 快照列 `deepseek-v4-pro`、`deepseek-flash`。
 
 ## 一、旧 API pilot（冻结，不改）
@@ -32,6 +34,7 @@ I1 三口径 Pro：11/225=4.9%、11/124=8.9%、11/112=9.8%；Flash：3/225=1.33%
 - 门候选级（480 候选 = 160 正确 + 320 错误）：正确 160 pass/0 fail，错误 39 pass/281 fail；pass 精度 80.40%，错误泄漏率 12.19%。门一致性 960/960，超时/错误 0。
 - 校准：Pro 平均置信 .890 / 实际 .794 / Brier .148 / ECE .115；Flash .964 / .885 / Brier .092 / ECE .086。位置均衡 B1：Pro 78.64%、Flash 88.40%。
 - 新分片 Flash−Pro B1 差 **+9.17pp**（CI +3.96 到 +14.38），I1 precision +4.06pp（+1.28 到 +7.40）；这与旧 75 题跨 0 的模型差不相同。主模型仍为 V4-Pro。
+- **同题同 seed 交集（2026-12-30 post hoc）：** 共同接受 378、仅 Pro 接受 23、仅 Flash 接受 51、都拒绝 28；所有完整测试失败都在共同接受集（Pro 20、Flash 4），独有接受集均 0 失败。共同接受中 362 个 top1 相同（358 双过、4 双败）、16 个不同（Pro 错/Flash 对）；4 个同候选双失败 cell 去重后只有 2 题（mbpp/722 task146×3 seed、humaneval/79 task28×1 seed）。按题配对 bootstrap 的整体 Flash−Pro I1 precision 差 +4.06pp（+1.28~+7.40）；共同接受集内 +4.23pp（+1.32~+7.77）。只是 post hoc，不是因果定论。
 - 成本：Pro ¥1.4213622、Flash ¥0.32978176，合计 **¥1.75114396**。
 - **异常：** Flash 有 3/480 次生成字母为 `D`（选项只有 A/B/C）；两模型 480 次均能提取完整 A/B/C 概率、无缺失字母，评分始终取概率 argmax，不取生成字母。详见 [新分片报告](new_split_20261229/REPORT.md) 与 `results/deepseek-flash/posthoc_diagnostics.json`。
 - 独立校验 [validate_newsplit.py](new_split_20261229/validate_newsplit.py)：59 项全部通过（`results/validation_checks.json`）。

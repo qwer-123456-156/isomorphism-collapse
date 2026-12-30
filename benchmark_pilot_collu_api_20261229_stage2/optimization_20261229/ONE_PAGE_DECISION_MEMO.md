@@ -14,6 +14,7 @@
 
 - **旧 75 题 × 3 seed = 225 task-runs/模型**：Collu-Bench 单分片，候选含 GPT-4o-mini / Llama3-8B 错误代码；题目已多轮复用。
 - **新分片 160 题 × 3 seed = 480 task-runs/模型**：从未使用的 shard 0–3 取 80 HumanEval + 80 MBPP，排除旧 75 题；错误来源换为 DeepSeek-Coder / CodeLlama / StarCoder2。
+- **口径边界（2026-12-30 追补）：** 新分片 95.01% / 99.07% 是构造后的固定三选一集合上自动接受部分的 precision；错误候选由最终同一套官方完整测试筛选（每题固定 1 对 2 错，hidden 也参与构造），标签与候选构造不独立；无人工盲审，不能当真实正确率。详见 [追补](../new_split_20261229/POSTHOC_OVERLAP_AND_NEXT_ROUND_20261230.md)。
 - **预注册能力门槛**：B1 top-1 ≥45% 且题级聚类 bootstrap 95% CI 下界 >33.3%。两模型在两轮都通过。
 - **同一复核预算的对照**：I1（visible 测试门）对比 B2-matched（按置信度排序、同复核量）与 B6 随机送审。
 - **额外的机制诊断**：冻结 75 题上做真实 A/B 二选一，检验来源差异；结论是面对 GPT-4o-mini 错项时相对区分度更弱，但**不**支持“偏向错解”。

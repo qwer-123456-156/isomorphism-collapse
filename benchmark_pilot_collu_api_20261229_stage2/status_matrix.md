@@ -1,6 +1,6 @@
 # 状态矩阵（阶段二）
 
-**日期：** 2026-12-29。图例：**DONE** = 已运行并保存结果；**SPEC_ONLY** = 只有规范/计划、未执行；**作者待填写/待口述** = 需要作者本人完成，harness 不能代做；**未跑** = 尚无计划执行。
+**日期：** 2026-12-29（2026-12-30 追补）。图例：**DONE** = 已运行并保存结果；**SPEC_ONLY** = 只有规范/计划、未执行；**作者待填写/待口述** = 需要作者本人完成，harness 不能代做；**未跑** = 尚无计划执行。
 
 | 项目 | 规范/预注册 | 模型/数据执行 | 分析/结果 | 当前状态 | 说明 |
 |---|---|---|---|---|---|
@@ -13,6 +13,8 @@
 | 新分片数据构建（160 题） | DONE | DONE | DONE | **DONE** | shard 0–3；排除旧 75；与旧重叠 0 |
 | 新分片预注册 + 两模型 480 task-runs | DONE | DONE | DONE | **DONE** | 能力门两模型均通过 |
 | 新分片独立校验 | — | — | DONE | **DONE** | 59 项全过；`new_split_20261229/results/validation_checks.json` |
+| 新分片口径追补：同题同 seed 交集、标签依赖、证据强弱 | — | 纯分析（无新模型） | DONE | **DONE（post hoc）** | `new_split_20261229/POSTHOC_OVERLAP_AND_NEXT_ROUND_20261230.md`；旧结果不改 |
+| 下一轮冻结清单草案（数据/预算留空） | DRAFT | — | — | **DRAFT（未冻结）** | `next_round_freeze_20261230/FREEZE_CHECKLIST_DRAFT.md` |
 | 真二选一预注册 + 两模型各 600 次 | DONE | DONE | DONE | **DONE** | 冻结 75 题；非 fresh holdout |
 | 真二选一主假设分析 | — | — | DONE | **DONE** | H1 成立、H2 不成立（主模型）；Flash 同向 |
 | 门漏网 harness 证据预审（19 候选） | DONE | — | DONE | **DONE（仅 harness）** | 14 clear + 5 ambiguous；非作者/人审判定 |
