@@ -63,7 +63,7 @@
 - 主分析：`results/review_analysis.json`
 - 原始 114 个回答：`results/raw/<model_id>/R01.json`–`R38.json`
 - 逐项交叉核对：`results/hidden_test_crosscheck.json`
-- 结果清单：`results/results_manifest.json`（127 个文件，SHA-256 全部校验通过）
+- 结果清单：`results/results_manifest.json`（128 个文件，SHA-256 全部校验通过）
 - 预注册清单：`preregistration_manifest.json`（50 个文件哈希未变）
 - 旧核心快照：`core_hash_before.json` / `core_hash_after.json`（均为 687 个文件，tree SHA-256 相同）
 - 提交链：`c071fdb`（预注册）→ `5f38613`（主结果）→ `c62673f`（hidden 交叉核对）→ `f4fafb9`（边界与措辞定稿）
