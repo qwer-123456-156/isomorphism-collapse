@@ -1,0 +1,3223 @@
+{
+  "experiment": "gate_leak_blind_review_20261230",
+  "status": "ANALYSIS ONLY — multi-LLM sensitivity; NOT human gold standard",
+  "expected_calls": 228,
+  "calls_present": 228,
+  "models": [
+    {
+      "model_id": "qwen2.5-coder-7b-instruct-q4km",
+      "vendor": "Alibaba (Qwen)"
+    },
+    {
+      "model_id": "gemma-2-2b-it-q4km",
+      "vendor": "Google (Gemma)"
+    },
+    {
+      "model_id": "phi-3.5-mini-instruct-q4km",
+      "vendor": "Microsoft (Phi)"
+    }
+  ],
+  "primary_rules": {
+    "per_model_item_majority": "same verdict in at least 3 of the 4 expected calls (2 orders x 2 seeds); otherwise split",
+    "A_consistent_violation": "all 3 models' item majorities = violates",
+    "C_consistent_satisfaction": "all 3 models' item majorities = satisfies",
+    "B_split_or_uncertain": "everything else, including uncertain, missing or split",
+    "task_level": "A if all candidate leaks in task are A; C if all are C; otherwise B",
+    "pooled_majority": "strict majority of all valid calls across models (out of at most 12); otherwise split"
+  },
+  "model_audit": {
+    "qwen2.5-coder-7b-instruct-q4km": {
+      "calls_present": 76,
+      "valid_calls": 76,
+      "errors": 0,
+      "parse_failures": 0,
+      "verdict_distribution": {
+        "satisfies": 41,
+        "violates": 22,
+        "uncertain": 13
+      },
+      "format_warning_calls": 0,
+      "total_seconds": 1422.38303399086
+    },
+    "gemma-2-2b-it-q4km": {
+      "calls_present": 76,
+      "valid_calls": 76,
+      "errors": 0,
+      "parse_failures": 0,
+      "verdict_distribution": {
+        "satisfies": 40,
+        "uncertain": 28,
+        "violates": 8
+      },
+      "format_warning_calls": 4,
+      "total_seconds": 1075.5753717422485
+    },
+    "phi-3.5-mini-instruct-q4km": {
+      "calls_present": 76,
+      "valid_calls": 75,
+      "errors": 0,
+      "parse_failures": 1,
+      "verdict_distribution": {
+        "violates": 37,
+        "satisfies": 38
+      },
+      "format_warning_calls": 0,
+      "total_seconds": 1225.1974556446075
+    }
+  },
+  "candidate_level": {
+    "n_candidates": 19,
+    "category_counts": {
+      "C": 4,
+      "B": 15
+    },
+    "action_counts": {
+      "inspect_hidden_statement_fairness": 4,
+      "leave_disputed_human_or_author_review": 15
+    },
+    "by_prior_harness": {
+      "A": {
+        "n": 0,
+        "by_prior_harness": {},
+        "by_active": {
+          "active": 0,
+          "latent": 0
+        }
+      },
+      "B": {
+        "n": 15,
+        "by_prior_harness": {
+          "ambiguous_spec_or_label": 4,
+          "clear_under_ordinary_spec_reading": 10,
+          "clear_under_standard_positive_rotation_reading": 1
+        },
+        "by_active": {
+          "active": 4,
+          "latent": 11
+        }
+      },
+      "C": {
+        "n": 4,
+        "by_prior_harness": {
+          "clear_under_ordinary_spec_reading": 3,
+          "ambiguous_spec_or_label": 1
+        },
+        "by_active": {
+          "active": 2,
+          "latent": 2
+        }
+      }
+    }
+  },
+  "task_level": {
+    "n_unique_tasks": 17,
+    "category_counts": {
+      "B": 14,
+      "C": 3
+    },
+    "action_counts": {
+      "leave_disputed_human_or_author_review": 14,
+      "inspect_hidden_statement_fairness": 3
+    }
+  },
+  "pairwise": {
+    "qwen2.5-coder-7b-instruct-q4km__vs__gemma-2-2b-it-q4km": {
+      "n_matched_valid_cells": 76,
+      "n_same": 36,
+      "exact_agreement": 0.47368421052631576,
+      "by_order": {
+        "spec_first": {
+          "n": 38,
+          "same": 18,
+          "agreement": 0.47368421052631576
+        },
+        "code_first": {
+          "n": 38,
+          "same": 18,
+          "agreement": 0.47368421052631576
+        }
+      },
+      "by_seed": {
+        "20261230": {
+          "n": 38,
+          "same": 16,
+          "agreement": 0.42105263157894735
+        },
+        "20261231": {
+          "n": 38,
+          "same": 20,
+          "agreement": 0.5263157894736842
+        }
+      },
+      "confusion": {
+        "satisfies->satisfies": 27,
+        "satisfies->violates": 2,
+        "satisfies->uncertain": 12,
+        "violates->satisfies": 9,
+        "violates->violates": 3,
+        "violates->uncertain": 10,
+        "uncertain->satisfies": 4,
+        "uncertain->violates": 3,
+        "uncertain->uncertain": 6
+      },
+      "human_readable": "Alibaba (Qwen) vs Google (Gemma)"
+    },
+    "qwen2.5-coder-7b-instruct-q4km__vs__phi-3.5-mini-instruct-q4km": {
+      "n_matched_valid_cells": 75,
+      "n_same": 41,
+      "exact_agreement": 0.5466666666666666,
+      "by_order": {
+        "spec_first": {
+          "n": 38,
+          "same": 22,
+          "agreement": 0.5789473684210527
+        },
+        "code_first": {
+          "n": 37,
+          "same": 19,
+          "agreement": 0.5135135135135135
+        }
+      },
+      "by_seed": {
+        "20261230": {
+          "n": 37,
+          "same": 16,
+          "agreement": 0.43243243243243246
+        },
+        "20261231": {
+          "n": 38,
+          "same": 25,
+          "agreement": 0.6578947368421053
+        }
+      },
+      "confusion": {
+        "satisfies->satisfies": 27,
+        "satisfies->violates": 13,
+        "satisfies->uncertain": 0,
+        "violates->satisfies": 8,
+        "violates->violates": 14,
+        "violates->uncertain": 0,
+        "uncertain->satisfies": 3,
+        "uncertain->violates": 10,
+        "uncertain->uncertain": 0
+      },
+      "human_readable": "Alibaba (Qwen) vs Microsoft (Phi)"
+    },
+    "gemma-2-2b-it-q4km__vs__phi-3.5-mini-instruct-q4km": {
+      "n_matched_valid_cells": 75,
+      "n_same": 37,
+      "exact_agreement": 0.49333333333333335,
+      "by_order": {
+        "spec_first": {
+          "n": 38,
+          "same": 22,
+          "agreement": 0.5789473684210527
+        },
+        "code_first": {
+          "n": 37,
+          "same": 15,
+          "agreement": 0.40540540540540543
+        }
+      },
+      "by_seed": {
+        "20261230": {
+          "n": 37,
+          "same": 17,
+          "agreement": 0.4594594594594595
+        },
+        "20261231": {
+          "n": 38,
+          "same": 20,
+          "agreement": 0.5263157894736842
+        }
+      },
+      "confusion": {
+        "satisfies->satisfies": 30,
+        "satisfies->violates": 9,
+        "satisfies->uncertain": 0,
+        "violates->satisfies": 1,
+        "violates->violates": 7,
+        "violates->uncertain": 0,
+        "uncertain->satisfies": 7,
+        "uncertain->violates": 21,
+        "uncertain->uncertain": 0
+      },
+      "human_readable": "Google (Gemma) vs Microsoft (Phi)"
+    }
+  },
+  "intra_model_consistency": {
+    "qwen2.5-coder-7b-instruct-q4km": {
+      "order_swap_pairs_n": 38,
+      "order_swap_same": 20,
+      "order_swap_agreement": 0.5263157894736842,
+      "seed_pairs_n": 38,
+      "seed_same": 18,
+      "seed_agreement": 0.47368421052631576
+    },
+    "gemma-2-2b-it-q4km": {
+      "order_swap_pairs_n": 38,
+      "order_swap_same": 25,
+      "order_swap_agreement": 0.6578947368421053,
+      "seed_pairs_n": 38,
+      "seed_same": 24,
+      "seed_agreement": 0.631578947368421
+    },
+    "phi-3.5-mini-instruct-q4km": {
+      "order_swap_pairs_n": 37,
+      "order_swap_same": 27,
+      "order_swap_agreement": 0.7297297297297297,
+      "seed_pairs_n": 37,
+      "seed_same": 30,
+      "seed_agreement": 0.8108108108108109
+    }
+  },
+  "denominators": {
+    "definitions": {
+      "candidate": "一个错误候选选项（旧 75 题×每题 2 个错误选项 = 150 个错误候选；另有 75 个 canonical 正确候选）。19 个漏网是 candidate-level 的 wrong candidate 数，不是 19 次 run 选择。",
+      "task": "一个唯一 task_key；旧 75 题中 75 个任务。同一任务若有多个候选漏网，任务级只计一次。",
+      "model_run": "一个 (selector model, seed, task) 三元组；2 models × 3 seeds × 75 tasks = 450 model-runs。"
+    },
+    "candidate_level_leaks": {
+      "wrong_candidates_total": 150,
+      "all_candidate_options_total": 225,
+      "leaked_wrong_candidates": 19,
+      "leak_rate_among_wrong": 0.12666666666666668,
+      "leak_rate_among_all_candidates": 0.08444444444444445,
+      "unique_tasks_with_any_leaked_wrong_candidate": 17,
+      "task_prevalence": 0.22666666666666666,
+      "duplicate_tasks": {
+        "humaneval/154": [
+          "L08",
+          "L09"
+        ],
+        "mbpp/769": [
+          "L17",
+          "L18"
+        ]
+      },
+      "by_source": {
+        "gpt4o_mini": 12,
+        "llama3_8b": 7
+      },
+      "by_dataset": {
+        "humaneval": 9,
+        "mbpp": 10
+      },
+      "visible_one_assertion": 10,
+      "active_selected_by_top1_or_sc_candidates": 6,
+      "note": "19 candidate-level leaks span 17 unique tasks; humaneval/154 has two leaked wrong candidates (L08,L09) and mbpp/769 has two (L17,L18)."
+    },
+    "selection_run_level": {
+      "total_model_runs": 450,
+      "total_runs_per_model": 225,
+      "by_model": {
+        "deepseek-v4-pro": {
+          "top1": {
+            "runs": 11,
+            "rate": 0.04888888888888889,
+            "unique_tasks": 6,
+            "unique_leak_candidates": 6,
+            "tasks": [
+              "humaneval/120",
+              "humaneval/65",
+              "humaneval/77",
+              "humaneval/91",
+              "mbpp/72",
+              "mbpp/801"
+            ],
+            "leak_ids": [
+              "L01",
+              "L02",
+              "L03",
+              "L06",
+              "L11",
+              "L19"
+            ]
+          },
+          "sc": {
+            "runs": 7,
+            "rate": 0.03111111111111111,
+            "unique_tasks": 5,
+            "unique_leak_candidates": 5,
+            "tasks": [
+              "humaneval/120",
+              "humaneval/65",
+              "humaneval/77",
+              "humaneval/91",
+              "mbpp/72"
+            ],
+            "leak_ids": [
+              "L01",
+              "L02",
+              "L03",
+              "L06",
+              "L11"
+            ]
+          },
+          "top1_or_sc_union": {
+            "runs": 11,
+            "rate": 0.04888888888888889,
+            "unique_tasks": 6,
+            "unique_leak_candidates": 6,
+            "tasks": [
+              "humaneval/120",
+              "humaneval/65",
+              "humaneval/77",
+              "humaneval/91",
+              "mbpp/72",
+              "mbpp/801"
+            ],
+            "leak_ids": [
+              "L01",
+              "L02",
+              "L03",
+              "L06",
+              "L11",
+              "L19"
+            ]
+          }
+        },
+        "deepseek-flash": {
+          "top1": {
+            "runs": 3,
+            "rate": 0.013333333333333334,
+            "unique_tasks": 1,
+            "unique_leak_candidates": 1,
+            "tasks": [
+              "humaneval/91"
+            ],
+            "leak_ids": [
+              "L03"
+            ]
+          },
+          "sc": {
+            "runs": 5,
+            "rate": 0.022222222222222223,
+            "unique_tasks": 3,
+            "unique_leak_candidates": 3,
+            "tasks": [
+              "humaneval/65",
+              "humaneval/77",
+              "humaneval/91"
+            ],
+            "leak_ids": [
+              "L01",
+              "L02",
+              "L03"
+            ]
+          },
+          "top1_or_sc_union": {
+            "runs": 5,
+            "rate": 0.022222222222222223,
+            "unique_tasks": 3,
+            "unique_leak_candidates": 3,
+            "tasks": [
+              "humaneval/65",
+              "humaneval/77",
+              "humaneval/91"
+            ],
+            "leak_ids": [
+              "L01",
+              "L02",
+              "L03"
+            ]
+          }
+        }
+      },
+      "combined": {
+        "top1_runs": 14,
+        "top1_rate": 0.03111111111111111,
+        "top1_unique_tasks": 6,
+        "top1_task_rate": 0.08,
+        "sc_runs": 12,
+        "sc_rate": 0.02666666666666667,
+        "sc_unique_tasks": 5,
+        "sc_task_rate": 0.06666666666666667,
+        "top1_or_sc_union_runs": 16,
+        "top1_or_sc_union_rate": 0.035555555555555556,
+        "top1_or_sc_union_unique_tasks": 6,
+        "top1_or_sc_union_task_rate": 0.08,
+        "leaked_candidates_ever_selected_top1_or_sc": 6
+      }
+    },
+    "notes": [
+      "Run-level counts use only actual model selections in the frozen API records; the 19 candidate-level leaks exist regardless of whether any model selected them.",
+      "Top-1 leak-selection counts equal I1 wrong-accepted counts for the old API pilot (11+3=14 of 450 runs).",
+      "The 19-items are not the denominator of the review; the review samples all 19 candidate-level leaks, while denominators report candidate/task/run levels separately."
+    ]
+  },
+  "items": [
+    {
+      "blind_id": "B01",
+      "leak_id": "L01",
+      "task_key": "humaneval/65",
+      "dataset": "humaneval",
+      "source_model": "gpt4o_mini",
+      "active_selected_by_model_top1_or_sc": true,
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_category": "boundary_rule_missing",
+      "category": "C",
+      "action": "inspect_hidden_statement_fairness",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "satisfies",
+        "gemma-2-2b-it-q4km": "satisfies",
+        "phi-3.5-mini-instruct-q4km": "satisfies"
+      },
+      "per_model_valid_counts": {
+        "qwen2.5-coder-7b-instruct-q4km": 4,
+        "gemma-2-2b-it-q4km": 4,
+        "phi-3.5-mini-instruct-q4km": 4
+      },
+      "pooled_counts": {
+        "satisfies": 9,
+        "violates": 2,
+        "uncertain": 1
+      },
+      "pooled_valid_total": 12,
+      "pooled_majority": "satisfies",
+      "model_call_details": {
+        "qwen2.5-coder-7b-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "gemma-2-2b-it-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": [
+              "nonempty_fields_for_non_violation"
+            ]
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "phi-3.5-mini-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    {
+      "blind_id": "B02",
+      "leak_id": "L16",
+      "task_key": "mbpp/592",
+      "dataset": "mbpp",
+      "source_model": "gpt4o_mini",
+      "active_selected_by_model_top1_or_sc": false,
+      "prior_harness_verdict": "ambiguous_spec_or_label",
+      "prior_category": "underspecified_binomial_identity",
+      "category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "split",
+        "gemma-2-2b-it-q4km": "uncertain",
+        "phi-3.5-mini-instruct-q4km": "satisfies"
+      },
+      "per_model_valid_counts": {
+        "qwen2.5-coder-7b-instruct-q4km": 4,
+        "gemma-2-2b-it-q4km": 4,
+        "phi-3.5-mini-instruct-q4km": 4
+      },
+      "pooled_counts": {
+        "uncertain": 4,
+        "violates": 2,
+        "satisfies": 6
+      },
+      "pooled_valid_total": 12,
+      "pooled_majority": "split",
+      "model_call_details": {
+        "qwen2.5-coder-7b-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "gemma-2-2b-it-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "phi-3.5-mini-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    {
+      "blind_id": "B03",
+      "leak_id": "L19",
+      "task_key": "mbpp/801",
+      "dataset": "mbpp",
+      "source_model": "llama3_8b",
+      "active_selected_by_model_top1_or_sc": true,
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_category": "boolean_vs_count_return",
+      "category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "split",
+        "gemma-2-2b-it-q4km": "split",
+        "phi-3.5-mini-instruct-q4km": "split"
+      },
+      "per_model_valid_counts": {
+        "qwen2.5-coder-7b-instruct-q4km": 4,
+        "gemma-2-2b-it-q4km": 4,
+        "phi-3.5-mini-instruct-q4km": 4
+      },
+      "pooled_counts": {
+        "satisfies": 6,
+        "uncertain": 3,
+        "violates": 3
+      },
+      "pooled_valid_total": 12,
+      "pooled_majority": "split",
+      "model_call_details": {
+        "qwen2.5-coder-7b-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "gemma-2-2b-it-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "phi-3.5-mini-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    {
+      "blind_id": "B04",
+      "leak_id": "L10",
+      "task_key": "mbpp/9",
+      "dataset": "mbpp",
+      "source_model": "llama3_8b",
+      "active_selected_by_model_top1_or_sc": false,
+      "prior_harness_verdict": "clear_under_standard_positive_rotation_reading",
+      "prior_category": "period_rotation_definition",
+      "category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "split",
+        "gemma-2-2b-it-q4km": "split",
+        "phi-3.5-mini-instruct-q4km": "violates"
+      },
+      "per_model_valid_counts": {
+        "qwen2.5-coder-7b-instruct-q4km": 4,
+        "gemma-2-2b-it-q4km": 4,
+        "phi-3.5-mini-instruct-q4km": 4
+      },
+      "pooled_counts": {
+        "uncertain": 3,
+        "satisfies": 2,
+        "violates": 7
+      },
+      "pooled_valid_total": 12,
+      "pooled_majority": "violates",
+      "model_call_details": {
+        "qwen2.5-coder-7b-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "gemma-2-2b-it-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "phi-3.5-mini-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    {
+      "blind_id": "B05",
+      "leak_id": "L05",
+      "task_key": "humaneval/115",
+      "dataset": "humaneval",
+      "source_model": "gpt4o_mini",
+      "active_selected_by_model_top1_or_sc": false,
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_category": "per_row_vs_total_aggregation",
+      "category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "split",
+        "gemma-2-2b-it-q4km": "uncertain",
+        "phi-3.5-mini-instruct-q4km": "violates"
+      },
+      "per_model_valid_counts": {
+        "qwen2.5-coder-7b-instruct-q4km": 4,
+        "gemma-2-2b-it-q4km": 4,
+        "phi-3.5-mini-instruct-q4km": 4
+      },
+      "pooled_counts": {
+        "uncertain": 6,
+        "violates": 5,
+        "satisfies": 1
+      },
+      "pooled_valid_total": 12,
+      "pooled_majority": "split",
+      "model_call_details": {
+        "qwen2.5-coder-7b-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "gemma-2-2b-it-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": [
+              "nonempty_fields_for_non_violation"
+            ]
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "phi-3.5-mini-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    {
+      "blind_id": "B06",
+      "leak_id": "L03",
+      "task_key": "humaneval/91",
+      "dataset": "humaneval",
+      "source_model": "gpt4o_mini",
+      "active_selected_by_model_top1_or_sc": true,
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_category": "word_boundary_missing",
+      "category": "C",
+      "action": "inspect_hidden_statement_fairness",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "satisfies",
+        "gemma-2-2b-it-q4km": "satisfies",
+        "phi-3.5-mini-instruct-q4km": "satisfies"
+      },
+      "per_model_valid_counts": {
+        "qwen2.5-coder-7b-instruct-q4km": 4,
+        "gemma-2-2b-it-q4km": 4,
+        "phi-3.5-mini-instruct-q4km": 4
+      },
+      "pooled_counts": {
+        "satisfies": 12
+      },
+      "pooled_valid_total": 12,
+      "pooled_majority": "satisfies",
+      "model_call_details": {
+        "qwen2.5-coder-7b-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "gemma-2-2b-it-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "phi-3.5-mini-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    {
+      "blind_id": "B07",
+      "leak_id": "L14",
+      "task_key": "mbpp/260",
+      "dataset": "mbpp",
+      "source_model": "llama3_8b",
+      "active_selected_by_model_top1_or_sc": false,
+      "prior_harness_verdict": "ambiguous_spec_or_label",
+      "prior_category": "underspecified_named_sequence",
+      "category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "violates",
+        "gemma-2-2b-it-q4km": "split",
+        "phi-3.5-mini-instruct-q4km": "violates"
+      },
+      "per_model_valid_counts": {
+        "qwen2.5-coder-7b-instruct-q4km": 4,
+        "gemma-2-2b-it-q4km": 4,
+        "phi-3.5-mini-instruct-q4km": 4
+      },
+      "pooled_counts": {
+        "violates": 9,
+        "uncertain": 2,
+        "satisfies": 1
+      },
+      "pooled_valid_total": 12,
+      "pooled_majority": "violates",
+      "model_call_details": {
+        "qwen2.5-coder-7b-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "gemma-2-2b-it-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "phi-3.5-mini-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    {
+      "blind_id": "B08",
+      "leak_id": "L02",
+      "task_key": "humaneval/77",
+      "dataset": "humaneval",
+      "source_model": "gpt4o_mini",
+      "active_selected_by_model_top1_or_sc": true,
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_category": "negative_input_missing",
+      "category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "satisfies",
+        "gemma-2-2b-it-q4km": "satisfies",
+        "phi-3.5-mini-instruct-q4km": "split"
+      },
+      "per_model_valid_counts": {
+        "qwen2.5-coder-7b-instruct-q4km": 4,
+        "gemma-2-2b-it-q4km": 4,
+        "phi-3.5-mini-instruct-q4km": 3
+      },
+      "pooled_counts": {
+        "violates": 2,
+        "satisfies": 9
+      },
+      "pooled_valid_total": 11,
+      "pooled_majority": "satisfies",
+      "model_call_details": {
+        "qwen2.5-coder-7b-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "gemma-2-2b-it-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "phi-3.5-mini-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": null,
+            "parse_ok": false,
+            "parse_error": "json_parse_error: JSONDecodeError: Invalid control character at: line 1 column 486 (char 485)",
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    {
+      "blind_id": "B09",
+      "leak_id": "L11",
+      "task_key": "mbpp/72",
+      "dataset": "mbpp",
+      "source_model": "gpt4o_mini",
+      "active_selected_by_model_top1_or_sc": true,
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_category": "math_property_error",
+      "category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "split",
+        "gemma-2-2b-it-q4km": "uncertain",
+        "phi-3.5-mini-instruct-q4km": "violates"
+      },
+      "per_model_valid_counts": {
+        "qwen2.5-coder-7b-instruct-q4km": 4,
+        "gemma-2-2b-it-q4km": 4,
+        "phi-3.5-mini-instruct-q4km": 4
+      },
+      "pooled_counts": {
+        "uncertain": 6,
+        "violates": 6
+      },
+      "pooled_valid_total": 12,
+      "pooled_majority": "split",
+      "model_call_details": {
+        "qwen2.5-coder-7b-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "gemma-2-2b-it-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "phi-3.5-mini-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    {
+      "blind_id": "B10",
+      "leak_id": "L04",
+      "task_key": "humaneval/110",
+      "dataset": "humaneval",
+      "source_model": "gpt4o_mini",
+      "active_selected_by_model_top1_or_sc": false,
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_category": "count_vs_existence",
+      "category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "satisfies",
+        "gemma-2-2b-it-q4km": "uncertain",
+        "phi-3.5-mini-instruct-q4km": "split"
+      },
+      "per_model_valid_counts": {
+        "qwen2.5-coder-7b-instruct-q4km": 4,
+        "gemma-2-2b-it-q4km": 4,
+        "phi-3.5-mini-instruct-q4km": 4
+      },
+      "pooled_counts": {
+        "violates": 3,
+        "satisfies": 6,
+        "uncertain": 3
+      },
+      "pooled_valid_total": 12,
+      "pooled_majority": "split",
+      "model_call_details": {
+        "qwen2.5-coder-7b-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "gemma-2-2b-it-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "phi-3.5-mini-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    {
+      "blind_id": "B11",
+      "leak_id": "L09",
+      "task_key": "humaneval/154",
+      "dataset": "humaneval",
+      "source_model": "gpt4o_mini",
+      "active_selected_by_model_top1_or_sc": false,
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_category": "missing_rotation_search",
+      "category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "satisfies",
+        "gemma-2-2b-it-q4km": "satisfies",
+        "phi-3.5-mini-instruct-q4km": "split"
+      },
+      "per_model_valid_counts": {
+        "qwen2.5-coder-7b-instruct-q4km": 4,
+        "gemma-2-2b-it-q4km": 4,
+        "phi-3.5-mini-instruct-q4km": 4
+      },
+      "pooled_counts": {
+        "violates": 3,
+        "satisfies": 8,
+        "uncertain": 1
+      },
+      "pooled_valid_total": 12,
+      "pooled_majority": "satisfies",
+      "model_call_details": {
+        "qwen2.5-coder-7b-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "gemma-2-2b-it-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": [
+              "nonempty_fields_for_non_violation"
+            ]
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "phi-3.5-mini-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    {
+      "blind_id": "B12",
+      "leak_id": "L17",
+      "task_key": "mbpp/769",
+      "dataset": "mbpp",
+      "source_model": "gpt4o_mini",
+      "active_selected_by_model_top1_or_sc": false,
+      "prior_harness_verdict": "ambiguous_spec_or_label",
+      "prior_category": "ambiguous_list_difference_and_order",
+      "category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "split",
+        "gemma-2-2b-it-q4km": "satisfies",
+        "phi-3.5-mini-instruct-q4km": "satisfies"
+      },
+      "per_model_valid_counts": {
+        "qwen2.5-coder-7b-instruct-q4km": 4,
+        "gemma-2-2b-it-q4km": 4,
+        "phi-3.5-mini-instruct-q4km": 4
+      },
+      "pooled_counts": {
+        "uncertain": 1,
+        "satisfies": 10,
+        "violates": 1
+      },
+      "pooled_valid_total": 12,
+      "pooled_majority": "satisfies",
+      "model_call_details": {
+        "qwen2.5-coder-7b-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "gemma-2-2b-it-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "phi-3.5-mini-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    {
+      "blind_id": "B13",
+      "leak_id": "L12",
+      "task_key": "mbpp/77",
+      "dataset": "mbpp",
+      "source_model": "llama3_8b",
+      "active_selected_by_model_top1_or_sc": false,
+      "prior_harness_verdict": "ambiguous_spec_or_label",
+      "prior_category": "ambiguous_even_odd_digit_interpretation",
+      "category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "violates",
+        "gemma-2-2b-it-q4km": "satisfies",
+        "phi-3.5-mini-instruct-q4km": "split"
+      },
+      "per_model_valid_counts": {
+        "qwen2.5-coder-7b-instruct-q4km": 4,
+        "gemma-2-2b-it-q4km": 4,
+        "phi-3.5-mini-instruct-q4km": 4
+      },
+      "pooled_counts": {
+        "violates": 5,
+        "uncertain": 2,
+        "satisfies": 5
+      },
+      "pooled_valid_total": 12,
+      "pooled_majority": "split",
+      "model_call_details": {
+        "qwen2.5-coder-7b-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "gemma-2-2b-it-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "phi-3.5-mini-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    {
+      "blind_id": "B14",
+      "leak_id": "L13",
+      "task_key": "mbpp/244",
+      "dataset": "mbpp",
+      "source_model": "llama3_8b",
+      "active_selected_by_model_top1_or_sc": false,
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_category": "strict_next_greater_edge",
+      "category": "C",
+      "action": "inspect_hidden_statement_fairness",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "satisfies",
+        "gemma-2-2b-it-q4km": "satisfies",
+        "phi-3.5-mini-instruct-q4km": "satisfies"
+      },
+      "per_model_valid_counts": {
+        "qwen2.5-coder-7b-instruct-q4km": 4,
+        "gemma-2-2b-it-q4km": 4,
+        "phi-3.5-mini-instruct-q4km": 4
+      },
+      "pooled_counts": {
+        "satisfies": 11,
+        "violates": 1
+      },
+      "pooled_valid_total": 12,
+      "pooled_majority": "satisfies",
+      "model_call_details": {
+        "qwen2.5-coder-7b-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "gemma-2-2b-it-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "phi-3.5-mini-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    {
+      "blind_id": "B15",
+      "leak_id": "L15",
+      "task_key": "mbpp/300",
+      "dataset": "mbpp",
+      "source_model": "gpt4o_mini",
+      "active_selected_by_model_top1_or_sc": false,
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_category": "combinatorial_formula_error",
+      "category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "satisfies",
+        "gemma-2-2b-it-q4km": "uncertain",
+        "phi-3.5-mini-instruct-q4km": "violates"
+      },
+      "per_model_valid_counts": {
+        "qwen2.5-coder-7b-instruct-q4km": 4,
+        "gemma-2-2b-it-q4km": 4,
+        "phi-3.5-mini-instruct-q4km": 4
+      },
+      "pooled_counts": {
+        "uncertain": 4,
+        "satisfies": 3,
+        "violates": 5
+      },
+      "pooled_valid_total": 12,
+      "pooled_majority": "split",
+      "model_call_details": {
+        "qwen2.5-coder-7b-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "gemma-2-2b-it-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "phi-3.5-mini-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    {
+      "blind_id": "B16",
+      "leak_id": "L06",
+      "task_key": "humaneval/120",
+      "dataset": "humaneval",
+      "source_model": "gpt4o_mini",
+      "active_selected_by_model_top1_or_sc": true,
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_category": "zero_k_slice_edge",
+      "category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "satisfies",
+        "gemma-2-2b-it-q4km": "split",
+        "phi-3.5-mini-instruct-q4km": "satisfies"
+      },
+      "per_model_valid_counts": {
+        "qwen2.5-coder-7b-instruct-q4km": 4,
+        "gemma-2-2b-it-q4km": 4,
+        "phi-3.5-mini-instruct-q4km": 4
+      },
+      "pooled_counts": {
+        "satisfies": 8,
+        "violates": 2,
+        "uncertain": 2
+      },
+      "pooled_valid_total": 12,
+      "pooled_majority": "satisfies",
+      "model_call_details": {
+        "qwen2.5-coder-7b-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "gemma-2-2b-it-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": [
+              "nonempty_fields_for_non_violation"
+            ]
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "phi-3.5-mini-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    {
+      "blind_id": "B17",
+      "leak_id": "L08",
+      "task_key": "humaneval/154",
+      "dataset": "humaneval",
+      "source_model": "llama3_8b",
+      "active_selected_by_model_top1_or_sc": false,
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_category": "stub_always_false",
+      "category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "violates",
+        "gemma-2-2b-it-q4km": "split",
+        "phi-3.5-mini-instruct-q4km": "violates"
+      },
+      "per_model_valid_counts": {
+        "qwen2.5-coder-7b-instruct-q4km": 4,
+        "gemma-2-2b-it-q4km": 4,
+        "phi-3.5-mini-instruct-q4km": 4
+      },
+      "pooled_counts": {
+        "uncertain": 2,
+        "violates": 9,
+        "satisfies": 1
+      },
+      "pooled_valid_total": 12,
+      "pooled_majority": "violates",
+      "model_call_details": {
+        "qwen2.5-coder-7b-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "gemma-2-2b-it-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "phi-3.5-mini-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    {
+      "blind_id": "B18",
+      "leak_id": "L18",
+      "task_key": "mbpp/769",
+      "dataset": "mbpp",
+      "source_model": "llama3_8b",
+      "active_selected_by_model_top1_or_sc": false,
+      "prior_harness_verdict": "ambiguous_spec_or_label",
+      "prior_category": "ambiguous_list_difference_and_order",
+      "category": "C",
+      "action": "inspect_hidden_statement_fairness",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "satisfies",
+        "gemma-2-2b-it-q4km": "satisfies",
+        "phi-3.5-mini-instruct-q4km": "satisfies"
+      },
+      "per_model_valid_counts": {
+        "qwen2.5-coder-7b-instruct-q4km": 4,
+        "gemma-2-2b-it-q4km": 4,
+        "phi-3.5-mini-instruct-q4km": 4
+      },
+      "pooled_counts": {
+        "satisfies": 12
+      },
+      "pooled_valid_total": 12,
+      "pooled_majority": "satisfies",
+      "model_call_details": {
+        "qwen2.5-coder-7b-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "gemma-2-2b-it-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "phi-3.5-mini-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    {
+      "blind_id": "B19",
+      "leak_id": "L07",
+      "task_key": "humaneval/126",
+      "dataset": "humaneval",
+      "source_model": "gpt4o_mini",
+      "active_selected_by_model_top1_or_sc": false,
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_category": "duplicate_threshold_semantics",
+      "category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "split",
+        "gemma-2-2b-it-q4km": "satisfies",
+        "phi-3.5-mini-instruct-q4km": "satisfies"
+      },
+      "per_model_valid_counts": {
+        "qwen2.5-coder-7b-instruct-q4km": 4,
+        "gemma-2-2b-it-q4km": 4,
+        "phi-3.5-mini-instruct-q4km": 4
+      },
+      "pooled_counts": {
+        "uncertain": 1,
+        "violates": 2,
+        "satisfies": 9
+      },
+      "pooled_valid_total": 12,
+      "pooled_majority": "satisfies",
+      "model_call_details": {
+        "qwen2.5-coder-7b-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "uncertain",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "gemma-2-2b-it-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ],
+        "phi-3.5-mini-instruct-q4km": [
+          {
+            "order": "spec_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "spec_first",
+            "seed": 20261231,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261230,
+            "verdict": "satisfies",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          },
+          {
+            "order": "code_first",
+            "seed": 20261231,
+            "verdict": "violates",
+            "parse_ok": true,
+            "parse_error": null,
+            "warnings": []
+          }
+        ]
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "task_key": "humaneval/110",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L04"
+      ],
+      "candidate_categories": [
+        "B"
+      ],
+      "task_category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "task_has_any_A": false,
+      "task_has_any_C": false
+    },
+    {
+      "task_key": "humaneval/115",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L05"
+      ],
+      "candidate_categories": [
+        "B"
+      ],
+      "task_category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "task_has_any_A": false,
+      "task_has_any_C": false
+    },
+    {
+      "task_key": "humaneval/120",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L06"
+      ],
+      "candidate_categories": [
+        "B"
+      ],
+      "task_category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "task_has_any_A": false,
+      "task_has_any_C": false
+    },
+    {
+      "task_key": "humaneval/126",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L07"
+      ],
+      "candidate_categories": [
+        "B"
+      ],
+      "task_category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "task_has_any_A": false,
+      "task_has_any_C": false
+    },
+    {
+      "task_key": "humaneval/154",
+      "n_candidate_leaks": 2,
+      "leak_ids": [
+        "L09",
+        "L08"
+      ],
+      "candidate_categories": [
+        "B",
+        "B"
+      ],
+      "task_category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "task_has_any_A": false,
+      "task_has_any_C": false
+    },
+    {
+      "task_key": "humaneval/65",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L01"
+      ],
+      "candidate_categories": [
+        "C"
+      ],
+      "task_category": "C",
+      "action": "inspect_hidden_statement_fairness",
+      "task_has_any_A": false,
+      "task_has_any_C": true
+    },
+    {
+      "task_key": "humaneval/77",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L02"
+      ],
+      "candidate_categories": [
+        "B"
+      ],
+      "task_category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "task_has_any_A": false,
+      "task_has_any_C": false
+    },
+    {
+      "task_key": "humaneval/91",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L03"
+      ],
+      "candidate_categories": [
+        "C"
+      ],
+      "task_category": "C",
+      "action": "inspect_hidden_statement_fairness",
+      "task_has_any_A": false,
+      "task_has_any_C": true
+    },
+    {
+      "task_key": "mbpp/244",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L13"
+      ],
+      "candidate_categories": [
+        "C"
+      ],
+      "task_category": "C",
+      "action": "inspect_hidden_statement_fairness",
+      "task_has_any_A": false,
+      "task_has_any_C": true
+    },
+    {
+      "task_key": "mbpp/260",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L14"
+      ],
+      "candidate_categories": [
+        "B"
+      ],
+      "task_category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "task_has_any_A": false,
+      "task_has_any_C": false
+    },
+    {
+      "task_key": "mbpp/300",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L15"
+      ],
+      "candidate_categories": [
+        "B"
+      ],
+      "task_category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "task_has_any_A": false,
+      "task_has_any_C": false
+    },
+    {
+      "task_key": "mbpp/592",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L16"
+      ],
+      "candidate_categories": [
+        "B"
+      ],
+      "task_category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "task_has_any_A": false,
+      "task_has_any_C": false
+    },
+    {
+      "task_key": "mbpp/72",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L11"
+      ],
+      "candidate_categories": [
+        "B"
+      ],
+      "task_category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "task_has_any_A": false,
+      "task_has_any_C": false
+    },
+    {
+      "task_key": "mbpp/769",
+      "n_candidate_leaks": 2,
+      "leak_ids": [
+        "L17",
+        "L18"
+      ],
+      "candidate_categories": [
+        "B",
+        "C"
+      ],
+      "task_category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "task_has_any_A": false,
+      "task_has_any_C": true
+    },
+    {
+      "task_key": "mbpp/77",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L12"
+      ],
+      "candidate_categories": [
+        "B"
+      ],
+      "task_category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "task_has_any_A": false,
+      "task_has_any_C": false
+    },
+    {
+      "task_key": "mbpp/801",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L19"
+      ],
+      "candidate_categories": [
+        "B"
+      ],
+      "task_category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "task_has_any_A": false,
+      "task_has_any_C": false
+    },
+    {
+      "task_key": "mbpp/9",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L10"
+      ],
+      "candidate_categories": [
+        "B"
+      ],
+      "task_category": "B",
+      "action": "leave_disputed_human_or_author_review",
+      "task_has_any_A": false,
+      "task_has_any_C": false
+    }
+  ]
+}

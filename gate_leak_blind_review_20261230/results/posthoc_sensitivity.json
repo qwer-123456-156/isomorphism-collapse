@@ -1,0 +1,112 @@
+{
+  "experiment": "gate_leak_blind_review_20261230",
+  "label": "POST HOC ONLY; does not replace the preregistered primary A/B/C classification",
+  "primary_counts_candidate": {
+    "C": 4,
+    "B": 15
+  },
+  "primary_counts_task": {
+    "B": 14,
+    "C": 3
+  },
+  "pooled_majority_counts": {
+    "satisfies": 9,
+    "split": 7,
+    "violates": 3
+  },
+  "pooled_majority_violates": [
+    {
+      "blind_id": "B04",
+      "leak_id": "L10",
+      "task_key": "mbpp/9",
+      "prior_harness": "clear_under_standard_positive_rotation_reading",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "split",
+        "gemma-2-2b-it-q4km": "split",
+        "phi-3.5-mini-instruct-q4km": "violates"
+      }
+    },
+    {
+      "blind_id": "B07",
+      "leak_id": "L14",
+      "task_key": "mbpp/260",
+      "prior_harness": "ambiguous_spec_or_label",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "violates",
+        "gemma-2-2b-it-q4km": "split",
+        "phi-3.5-mini-instruct-q4km": "violates"
+      }
+    },
+    {
+      "blind_id": "B17",
+      "leak_id": "L08",
+      "task_key": "humaneval/154",
+      "prior_harness": "clear_under_ordinary_spec_reading",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "violates",
+        "gemma-2-2b-it-q4km": "split",
+        "phi-3.5-mini-instruct-q4km": "violates"
+      }
+    }
+  ],
+  "two_of_three_model_majorities_violates": [
+    {
+      "blind_id": "B07",
+      "leak_id": "L14",
+      "task_key": "mbpp/260",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "violates",
+        "gemma-2-2b-it-q4km": "split",
+        "phi-3.5-mini-instruct-q4km": "violates"
+      },
+      "prior_harness": "ambiguous_spec_or_label"
+    },
+    {
+      "blind_id": "B17",
+      "leak_id": "L08",
+      "task_key": "humaneval/154",
+      "per_model_majority": {
+        "qwen2.5-coder-7b-instruct-q4km": "violates",
+        "gemma-2-2b-it-q4km": "split",
+        "phi-3.5-mini-instruct-q4km": "violates"
+      },
+      "prior_harness": "clear_under_ordinary_spec_reading"
+    }
+  ],
+  "empty_reason_audit": {
+    "qwen2.5-coder-7b-instruct-q4km": {
+      "empty_reason_calls": 41,
+      "valid_calls": 76,
+      "empty_reason_by_verdict": {
+        "satisfies": 41
+      },
+      "strict_valid_calls": 35
+    },
+    "gemma-2-2b-it-q4km": {
+      "empty_reason_calls": 8,
+      "valid_calls": 76,
+      "empty_reason_by_verdict": {
+        "satisfies": 8
+      },
+      "strict_valid_calls": 64
+    },
+    "phi-3.5-mini-instruct-q4km": {
+      "empty_reason_calls": 0,
+      "valid_calls": 75,
+      "empty_reason_by_verdict": {},
+      "strict_valid_calls": 75
+    }
+  },
+  "strict_output_sensitivity": {
+    "rule": "post hoc: require non-empty reason; non-violation requires empty failed_requirement and counterexample; violation requires both non-empty",
+    "per_model_strict_valid_calls": {
+      "qwen2.5-coder-7b-instruct-q4km": 35,
+      "gemma-2-2b-it-q4km": 64,
+      "phi-3.5-mini-instruct-q4km": 75
+    },
+    "candidate_categories_if_strict": {
+      "B": 19
+    },
+    "note": "Shown only to expose format sensitivity; NOT a replacement for the preregistered primary classification."
+  }
+}

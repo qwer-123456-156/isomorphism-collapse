@@ -1,0 +1,153 @@
+{
+  "pairs": {
+    "qwen2.5-coder-7b-instruct-q4km__vs__gemma-2-2b-it-q4km": {
+      "n_matched_valid_cells": 76,
+      "n_same": 36,
+      "exact_agreement": 0.47368421052631576,
+      "by_order": {
+        "spec_first": {
+          "n": 38,
+          "same": 18,
+          "agreement": 0.47368421052631576
+        },
+        "code_first": {
+          "n": 38,
+          "same": 18,
+          "agreement": 0.47368421052631576
+        }
+      },
+      "by_seed": {
+        "20261230": {
+          "n": 38,
+          "same": 16,
+          "agreement": 0.42105263157894735
+        },
+        "20261231": {
+          "n": 38,
+          "same": 20,
+          "agreement": 0.5263157894736842
+        }
+      },
+      "confusion": {
+        "satisfies->satisfies": 27,
+        "satisfies->violates": 2,
+        "satisfies->uncertain": 12,
+        "violates->satisfies": 9,
+        "violates->violates": 3,
+        "violates->uncertain": 10,
+        "uncertain->satisfies": 4,
+        "uncertain->violates": 3,
+        "uncertain->uncertain": 6
+      },
+      "human_readable": "Alibaba (Qwen) vs Google (Gemma)"
+    },
+    "qwen2.5-coder-7b-instruct-q4km__vs__phi-3.5-mini-instruct-q4km": {
+      "n_matched_valid_cells": 75,
+      "n_same": 41,
+      "exact_agreement": 0.5466666666666666,
+      "by_order": {
+        "spec_first": {
+          "n": 38,
+          "same": 22,
+          "agreement": 0.5789473684210527
+        },
+        "code_first": {
+          "n": 37,
+          "same": 19,
+          "agreement": 0.5135135135135135
+        }
+      },
+      "by_seed": {
+        "20261230": {
+          "n": 37,
+          "same": 16,
+          "agreement": 0.43243243243243246
+        },
+        "20261231": {
+          "n": 38,
+          "same": 25,
+          "agreement": 0.6578947368421053
+        }
+      },
+      "confusion": {
+        "satisfies->satisfies": 27,
+        "satisfies->violates": 13,
+        "satisfies->uncertain": 0,
+        "violates->satisfies": 8,
+        "violates->violates": 14,
+        "violates->uncertain": 0,
+        "uncertain->satisfies": 3,
+        "uncertain->violates": 10,
+        "uncertain->uncertain": 0
+      },
+      "human_readable": "Alibaba (Qwen) vs Microsoft (Phi)"
+    },
+    "gemma-2-2b-it-q4km__vs__phi-3.5-mini-instruct-q4km": {
+      "n_matched_valid_cells": 75,
+      "n_same": 37,
+      "exact_agreement": 0.49333333333333335,
+      "by_order": {
+        "spec_first": {
+          "n": 38,
+          "same": 22,
+          "agreement": 0.5789473684210527
+        },
+        "code_first": {
+          "n": 37,
+          "same": 15,
+          "agreement": 0.40540540540540543
+        }
+      },
+      "by_seed": {
+        "20261230": {
+          "n": 37,
+          "same": 17,
+          "agreement": 0.4594594594594595
+        },
+        "20261231": {
+          "n": 38,
+          "same": 20,
+          "agreement": 0.5263157894736842
+        }
+      },
+      "confusion": {
+        "satisfies->satisfies": 30,
+        "satisfies->violates": 9,
+        "satisfies->uncertain": 0,
+        "violates->satisfies": 1,
+        "violates->violates": 7,
+        "violates->uncertain": 0,
+        "uncertain->satisfies": 7,
+        "uncertain->violates": 21,
+        "uncertain->uncertain": 0
+      },
+      "human_readable": "Google (Gemma) vs Microsoft (Phi)"
+    }
+  },
+  "intra_model": {
+    "qwen2.5-coder-7b-instruct-q4km": {
+      "order_swap_pairs_n": 38,
+      "order_swap_same": 20,
+      "order_swap_agreement": 0.5263157894736842,
+      "seed_pairs_n": 38,
+      "seed_same": 18,
+      "seed_agreement": 0.47368421052631576
+    },
+    "gemma-2-2b-it-q4km": {
+      "order_swap_pairs_n": 38,
+      "order_swap_same": 25,
+      "order_swap_agreement": 0.6578947368421053,
+      "seed_pairs_n": 38,
+      "seed_same": 24,
+      "seed_agreement": 0.631578947368421
+    },
+    "phi-3.5-mini-instruct-q4km": {
+      "order_swap_pairs_n": 37,
+      "order_swap_same": 27,
+      "order_swap_agreement": 0.7297297297297297,
+      "seed_pairs_n": 37,
+      "seed_same": 30,
+      "seed_agreement": 0.8108108108108109
+    }
+  }
+}
