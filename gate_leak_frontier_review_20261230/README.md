@@ -13,6 +13,7 @@
 - 模型内两顺序一致率：Kimi 18/19=94.74%；Qwen 17/19=89.47%；DeepSeek 17/19=89.47%。
 - 上一轮 4 个 C 候选中，B01/L01、B06/L03、B14/L13 本轮为 A，B18/L18 仍为 B。这是强模型复核信号，不是人类验证过的真值。
 - 15 个 A 候选的代表性反例经父代理本地只读执行抽检，15/15 均复现（`results/counterexample_spotcheck.json`，非预注册补充）；未修改旧测试。
+- **后续非预注册核查**：19 条候选复执冻结 visible/hidden 测试，全部通过 visible（41/41）、全部至少失败 1 条 hidden（失败 28/56）。4 个 B 在旧 hidden 测试下仍是漏网，只是未达“三模型 × 两顺序一致违规”的 A 阈值；详见 [AUDIT_CROSSCHECK.md](AUDIT_CROSSCHECK.md)。
 
 ## 这轮是什么
 
@@ -38,6 +39,7 @@
 ## 先看
 
 - [REPORT.md](REPORT.md) — 最终报告：结果、反例摘要、旧结果描述性比较、运行偏差与限制。
+- [AUDIT_CROSSCHECK.md](AUDIT_CROSSCHECK.md) — 后续补充核查：强模型反例与冻结 visible/hidden 测试的交叉核对。
 - [experiment_spec.md](experiment_spec.md) — 完整预注册：调查问题、模型、两次序设计、严格有效 JSON 规则、A/B/C、任务级规则、处置、接口限制。
 - [prompt_template.json](prompt_template.json) — 固定 reviewer instructions 与输出 schema。
 - [jobs/](jobs/) — 38 个任务文件（19 候选 × 2 顺序）；每个仅含 instructions + 题面/代码。
@@ -54,6 +56,7 @@
 - 原始回答（由子智能体写出的 JSON）：`results/raw/<model_id>/<job_token>.json`，共 114 个。
 - 分析：`results/review_analysis.json`、`results/category_table.csv`、`results/task_category_table.csv`、`results/pairwise_agreement.json`、`results/a_item_counterexamples.json`。
 - 非预注册补充：`results/counterexample_spotcheck.json`（15 个 A 候选代表反例的只读本地复现）。
+- 后续跨核对：`results/hidden_test_crosscheck.json`（19 条候选的 visible/hidden 复执与强模型结果对照）。
 - 结果清单：`results/results_manifest.json`。
 - 运行日志：`run_log.json`。
 

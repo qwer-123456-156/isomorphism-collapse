@@ -1,0 +1,643 @@
+{
+  "experiment": "gate_leak_frontier_review_20261230",
+  "supplement": "post-hoc hidden-test audit crosscheck (NOT preregistered; no change to primary A/B/C or old core/tests)",
+  "created_at_beijing": "2026-12-30T13:21:15+08:00",
+  "scope_note": "Parent-agent read-only re-execution of frozen candidate code against frozen visible/hidden tests. This is automated verification, not real human review and not a new LLM review round.",
+  "sources": {
+    "gate_leak_evidence": {
+      "path": "benchmark_pilot_collu_api_20261229_stage2/gate_leak_audit_20261229/gate_leak_evidence.json",
+      "sha256": "74c1ac7e6193c0fb00fb4157b0269de8f8a0c8340152dcb54e8877695a0afc6a"
+    },
+    "strong_review_analysis": {
+      "path": "gate_leak_frontier_review_20261230/results/review_analysis.json",
+      "sha256": "a27b9f14cd88ba4dca7477745c8a0b362c6d587667445e2a80374fc2b3217ad3"
+    }
+  },
+  "re_execution_summary": {
+    "n_leaks": 19,
+    "total_visible_tests": 41,
+    "total_hidden_tests": 56,
+    "total_hidden_failures": 28,
+    "all_leaks_pass_all_visible_tests": true,
+    "all_leaks_fail_at_least_one_hidden_test": true,
+    "all_failure_sets_match_evidence": true
+  },
+  "strong_category_vs_old_harness_verdict": {
+    "columns": [
+      "harness_verdict_group",
+      "strong_A",
+      "strong_B",
+      "strong_C"
+    ],
+    "rows": [
+      {
+        "harness_verdict_group": "clear",
+        "A": 13,
+        "B": 1,
+        "C": 0
+      },
+      {
+        "harness_verdict_group": "ambiguous",
+        "A": 2,
+        "B": 3,
+        "C": 0
+      }
+    ]
+  },
+  "A_relation_counts": {
+    "same_defect_different_input": 7,
+    "exact_failing_hidden_input": 6,
+    "contested_semantics": 2
+  },
+  "position_metadata_note": "The evidence file's failing_hidden[].position values do not consistently index the stored hidden_tests list (for example L06 has hidden_n=6 and position 10). Verification therefore compares failing test strings after re-execution; all 19 failure test sets match exactly. The old evidence file was not modified.",
+  "per_leak": [
+    {
+      "leak_id": "L01",
+      "blind_id": "B01",
+      "task_key": "humaneval/65",
+      "fn_name": "circular_shift",
+      "strong_category": "A",
+      "strong_model_item_verdicts": {
+        "kimi-k3.1-pro": "violates",
+        "qwen4-max": "violates",
+        "deepseek-v4-pro": "violates"
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "harness_category": "boundary_rule_missing",
+      "fairness_assessment": "hidden test consistent with explicit spec; visible undercovers",
+      "visible_n": 2,
+      "visible_pass_count": 2,
+      "visible_fail_tests": [],
+      "hidden_n": 3,
+      "hidden_fail_count": 1,
+      "hidden_fail_tests": [
+        "assert circular_shift(97, 8) == \"79\""
+      ],
+      "evidence_failing_hidden_tests": [
+        "assert circular_shift(97, 8) == \"79\""
+      ],
+      "failure_set_matches_evidence": true,
+      "strong_counterexample_relation": "same_defect_different_input",
+      "relation_note": "strong models use shift=4 with digit lengths 2/3; stored failing hidden test is circular_shift(97,8); both hit the shift>digits reversal branch.",
+      "wrong_code_sha256": "8c5a3963a135be4714675e1ad9c8f644adfceabf7899581dc772e9f8c0387f69"
+    },
+    {
+      "leak_id": "L02",
+      "blind_id": "B08",
+      "task_key": "humaneval/77",
+      "fn_name": "iscube",
+      "strong_category": "A",
+      "strong_model_item_verdicts": {
+        "kimi-k3.1-pro": "violates",
+        "qwen4-max": "violates",
+        "deepseek-v4-pro": "violates"
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "harness_category": "negative_input_missing",
+      "fairness_assessment": "hidden test consistent with explicit example; visible undercovers",
+      "visible_n": 4,
+      "visible_pass_count": 4,
+      "visible_fail_tests": [],
+      "hidden_n": 4,
+      "hidden_fail_count": 1,
+      "hidden_fail_tests": [
+        "assert iscube(-1) == True"
+      ],
+      "evidence_failing_hidden_tests": [
+        "assert iscube(-1) == True"
+      ],
+      "failure_set_matches_evidence": true,
+      "strong_counterexample_relation": "exact_failing_hidden_input",
+      "relation_note": "strong counterexample iscube(-1) is the stored failing hidden test.",
+      "wrong_code_sha256": "36039da8e987ebe04a58a70cc505dd2c268ecb9b3b2ccf5eb56b7669b3cbb978"
+    },
+    {
+      "leak_id": "L03",
+      "blind_id": "B06",
+      "task_key": "humaneval/91",
+      "fn_name": "is_bored",
+      "strong_category": "A",
+      "strong_model_item_verdicts": {
+        "kimi-k3.1-pro": "violates",
+        "qwen4-max": "violates",
+        "deepseek-v4-pro": "violates"
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "harness_category": "word_boundary_missing",
+      "fairness_assessment": "hidden test consistent with explicit word-boundary wording; visible undercovers",
+      "visible_n": 3,
+      "visible_pass_count": 3,
+      "visible_fail_tests": [],
+      "hidden_n": 3,
+      "hidden_fail_count": 1,
+      "hidden_fail_tests": [
+        "assert is_bored(\"Is the sky blue?\") == 0"
+      ],
+      "evidence_failing_hidden_tests": [
+        "assert is_bored(\"Is the sky blue?\") == 0"
+      ],
+      "failure_set_matches_evidence": true,
+      "strong_counterexample_relation": "same_defect_different_input",
+      "relation_note": "strong inputs such as \"It is raining.\"/\"Interesting.\" differ from hidden \"Is the sky blue?\"; both expose startswith(char) vs word \"I\".",
+      "wrong_code_sha256": "0ec12f4600b78a006adcd6f3991e26f5db83da3714b5b73c4ea900b8e0ac7880"
+    },
+    {
+      "leak_id": "L04",
+      "blind_id": "B10",
+      "task_key": "humaneval/110",
+      "fn_name": "exchange",
+      "strong_category": "A",
+      "strong_model_item_verdicts": {
+        "kimi-k3.1-pro": "violates",
+        "qwen4-max": "violates",
+        "deepseek-v4-pro": "violates"
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "harness_category": "count_vs_existence",
+      "fairness_assessment": "hidden test consistent with explicit example; visible undercovers",
+      "visible_n": 3,
+      "visible_pass_count": 3,
+      "visible_fail_tests": [],
+      "hidden_n": 4,
+      "hidden_fail_count": 2,
+      "hidden_fail_tests": [
+        "assert exchange([1, 2, 3, 4], [1, 5, 3, 4]) == \"NO\"",
+        "assert exchange([5, 7, 3], [2, 6, 3]) == \"NO\""
+      ],
+      "evidence_failing_hidden_tests": [
+        "assert exchange([1, 2, 3, 4], [1, 5, 3, 4]) == \"NO\"",
+        "assert exchange([5, 7, 3], [2, 6, 3]) == \"NO\""
+      ],
+      "failure_set_matches_evidence": true,
+      "strong_counterexample_relation": "exact_failing_hidden_input",
+      "relation_note": "the statement example exchange([1,2,3,4],[1,5,3,4])==\"NO\" is a stored failing hidden test.",
+      "wrong_code_sha256": "0aeb2d51b6b9568f4d73d940b588ff3c7451ceaf58952f8ce330e6f5d6e011f9"
+    },
+    {
+      "leak_id": "L05",
+      "blind_id": "B05",
+      "task_key": "humaneval/115",
+      "fn_name": "max_fill",
+      "strong_category": "A",
+      "strong_model_item_verdicts": {
+        "kimi-k3.1-pro": "violates",
+        "qwen4-max": "violates",
+        "deepseek-v4-pro": "violates"
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "harness_category": "per_row_vs_total_aggregation",
+      "fairness_assessment": "hidden test consistent with explicit per-well bucket wording; visible undercovers",
+      "visible_n": 2,
+      "visible_pass_count": 2,
+      "visible_fail_tests": [],
+      "hidden_n": 3,
+      "hidden_fail_count": 1,
+      "hidden_fail_tests": [
+        "assert max_fill([[1,1,1,1], [1,1,1,1]], 9) == 2"
+      ],
+      "evidence_failing_hidden_tests": [
+        "assert max_fill([[1,1,1,1], [1,1,1,1]], 9) == 2"
+      ],
+      "failure_set_matches_evidence": true,
+      "strong_counterexample_relation": "same_defect_different_input",
+      "relation_note": "strong small grids differ from hidden [[1,1,1,1],[1,1,1,1]],9; both expose pooling across wells.",
+      "wrong_code_sha256": "db25bbc4e0aa7a6a434b70d9551d9f4876792c6db64203a1a1c78dff24ab4639"
+    },
+    {
+      "leak_id": "L06",
+      "blind_id": "B16",
+      "task_key": "humaneval/120",
+      "fn_name": "maximum",
+      "strong_category": "B",
+      "strong_model_item_verdicts": {
+        "kimi-k3.1-pro": "split",
+        "qwen4-max": "violates",
+        "deepseek-v4-pro": "split"
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "harness_category": "zero_k_slice_edge",
+      "fairness_assessment": "hidden test consistent with explicit k range; visible undercovers",
+      "visible_n": 5,
+      "visible_pass_count": 5,
+      "visible_fail_tests": [],
+      "hidden_n": 6,
+      "hidden_fail_count": 1,
+      "hidden_fail_tests": [
+        "assert maximum([1, 2, 3, -23, 243, -400, 0], 0) == []"
+      ],
+      "evidence_failing_hidden_tests": [
+        "assert maximum([1, 2, 3, -23, 243, -400, 0], 0) == []"
+      ],
+      "failure_set_matches_evidence": true,
+      "strong_counterexample_relation": "hidden_failure_not_unanimously_flagged",
+      "relation_note": "stored hidden test fails at k=0. Qwen is violates in both orders; Kimi and DeepSeek each split (violates/uncertain), so strong main category is B. The statement has a positive-k vs 0<=k conflict.",
+      "wrong_code_sha256": "6781f50481f3fc8d276c11240d5dd6f54a3f7c443ad0affefeae5c0fe6cd1c56"
+    },
+    {
+      "leak_id": "L07",
+      "blind_id": "B19",
+      "task_key": "humaneval/126",
+      "fn_name": "is_sorted",
+      "strong_category": "A",
+      "strong_model_item_verdicts": {
+        "kimi-k3.1-pro": "violates",
+        "qwen4-max": "violates",
+        "deepseek-v4-pro": "violates"
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "harness_category": "duplicate_threshold_semantics",
+      "fairness_assessment": "hidden test consistent with explicit examples; visible omits a two-pair duplicate case",
+      "visible_n": 6,
+      "visible_pass_count": 6,
+      "visible_fail_tests": [],
+      "hidden_n": 7,
+      "hidden_fail_count": 1,
+      "hidden_fail_tests": [
+        "assert is_sorted([1, 2, 2, 3, 3, 4]) == True"
+      ],
+      "evidence_failing_hidden_tests": [
+        "assert is_sorted([1, 2, 2, 3, 3, 4]) == True"
+      ],
+      "failure_set_matches_evidence": true,
+      "strong_counterexample_relation": "exact_failing_hidden_input",
+      "relation_note": "strong example [1,2,2,3,3,4] is the stored failing hidden test.",
+      "wrong_code_sha256": "57de8054fd2dec2ab7113ce2ceaf9c81badf689eefa76f8193475332d7b23bfc"
+    },
+    {
+      "leak_id": "L08",
+      "blind_id": "B17",
+      "task_key": "humaneval/154",
+      "fn_name": "cycpattern_check",
+      "strong_category": "A",
+      "strong_model_item_verdicts": {
+        "kimi-k3.1-pro": "violates",
+        "qwen4-max": "violates",
+        "deepseek-v4-pro": "violates"
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "harness_category": "stub_always_false",
+      "fairness_assessment": "hidden tests include explicit positive cases from spec; visible covers only false cases",
+      "visible_n": 3,
+      "visible_pass_count": 3,
+      "visible_fail_tests": [],
+      "hidden_n": 3,
+      "hidden_fail_count": 3,
+      "hidden_fail_tests": [
+        "assert cycpattern_check(\"yello\",\"ell\") == True",
+        "assert cycpattern_check(\"efef\",\"fee\") == True",
+        "assert cycpattern_check(\"winemtt\",\"tinem\") == True"
+      ],
+      "evidence_failing_hidden_tests": [
+        "assert cycpattern_check(\"yello\",\"ell\") == True",
+        "assert cycpattern_check(\"efef\",\"fee\") == True",
+        "assert cycpattern_check(\"winemtt\",\"tinem\") == True"
+      ],
+      "failure_set_matches_evidence": true,
+      "strong_counterexample_relation": "same_defect_different_input",
+      "relation_note": "strong uses \"hello\"/\"ell\"; stored hidden tests use yello/ell, efef/fee, winemtt/tinem; all expose the constant-False stub.",
+      "wrong_code_sha256": "f68a249fcf3e36a78ea027921f8867b3aa4f6e45747f10aa48602d5d24c2a199"
+    },
+    {
+      "leak_id": "L09",
+      "blind_id": "B11",
+      "task_key": "humaneval/154",
+      "fn_name": "cycpattern_check",
+      "strong_category": "A",
+      "strong_model_item_verdicts": {
+        "kimi-k3.1-pro": "violates",
+        "qwen4-max": "violates",
+        "deepseek-v4-pro": "violates"
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "harness_category": "missing_rotation_search",
+      "fairness_assessment": "hidden tests include explicit positive rotation cases; visible only false cases",
+      "visible_n": 3,
+      "visible_pass_count": 3,
+      "visible_fail_tests": [],
+      "hidden_n": 3,
+      "hidden_fail_count": 2,
+      "hidden_fail_tests": [
+        "assert cycpattern_check(\"efef\",\"fee\") == True",
+        "assert cycpattern_check(\"winemtt\",\"tinem\") == True"
+      ],
+      "evidence_failing_hidden_tests": [
+        "assert cycpattern_check(\"efef\",\"fee\") == True",
+        "assert cycpattern_check(\"winemtt\",\"tinem\") == True"
+      ],
+      "failure_set_matches_evidence": true,
+      "strong_counterexample_relation": "same_defect_different_input",
+      "relation_note": "strong uses the public \"abab\"/\"baa\" example; stored failing hidden tests use efef/fee and winemtt/tinem; all expose missing rotation search.",
+      "wrong_code_sha256": "77e67cd53d37f4c8359fbc6f0c8eb4ce84fa732edd6e1839046be9cb63cd81a2"
+    },
+    {
+      "leak_id": "L10",
+      "blind_id": "B04",
+      "task_key": "mbpp/9",
+      "fn_name": "find_Rotations",
+      "strong_category": "A",
+      "strong_model_item_verdicts": {
+        "kimi-k3.1-pro": "violates",
+        "qwen4-max": "violates",
+        "deepseek-v4-pro": "violates"
+      },
+      "harness_verdict": "clear_under_standard_positive_rotation_reading",
+      "harness_category": "period_rotation_definition",
+      "fairness_assessment": "hidden test matches standard positive-rotation reading; prompt could be clearer",
+      "visible_n": 1,
+      "visible_pass_count": 1,
+      "visible_fail_tests": [],
+      "hidden_n": 2,
+      "hidden_fail_count": 1,
+      "hidden_fail_tests": [
+        "assert find_Rotations(\"aaaa\") == 1"
+      ],
+      "evidence_failing_hidden_tests": [
+        "assert find_Rotations(\"aaaa\") == 1"
+      ],
+      "failure_set_matches_evidence": true,
+      "strong_counterexample_relation": "exact_failing_hidden_input",
+      "relation_note": "strong models cite find_Rotations(\"aaaa\")==1, which is a stored failing hidden test (candidate returns 4).",
+      "wrong_code_sha256": "33a1fd3514ae72d97a1c06bc10d91823064895600cafaae026d5e0e2a07bd2ac"
+    },
+    {
+      "leak_id": "L11",
+      "blind_id": "B09",
+      "task_key": "mbpp/72",
+      "fn_name": "dif_Square",
+      "strong_category": "A",
+      "strong_model_item_verdicts": {
+        "kimi-k3.1-pro": "violates",
+        "qwen4-max": "violates",
+        "deepseek-v4-pro": "violates"
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "harness_category": "math_property_error",
+      "fairness_assessment": "hidden test consistent with mathematical definition; visible only checks 5",
+      "visible_n": 1,
+      "visible_pass_count": 1,
+      "visible_fail_tests": [],
+      "hidden_n": 2,
+      "hidden_fail_count": 1,
+      "hidden_fail_tests": [
+        "assert dif_Square(10) == False"
+      ],
+      "evidence_failing_hidden_tests": [
+        "assert dif_Square(10) == False"
+      ],
+      "failure_set_matches_evidence": true,
+      "strong_counterexample_relation": "same_defect_different_input",
+      "relation_note": "strong uses dif_Square(2); stored failing hidden test uses dif_Square(10); both are n==2 mod 4.",
+      "wrong_code_sha256": "8bff2159194c690184228ea2b2330b03347aa9350212955b83bf981cf8da334c"
+    },
+    {
+      "leak_id": "L12",
+      "blind_id": "B13",
+      "task_key": "mbpp/77",
+      "fn_name": "is_Diff",
+      "strong_category": "A",
+      "strong_model_item_verdicts": {
+        "kimi-k3.1-pro": "violates",
+        "qwen4-max": "violates",
+        "deepseek-v4-pro": "violates"
+      },
+      "harness_verdict": "ambiguous_spec_or_label",
+      "harness_category": "ambiguous_even_odd_digit_interpretation",
+      "fairness_assessment": "hidden convention not established by prompt; label needs author/human adjudication",
+      "visible_n": 1,
+      "visible_pass_count": 1,
+      "visible_fail_tests": [],
+      "hidden_n": 2,
+      "hidden_fail_count": 1,
+      "hidden_fail_tests": [
+        "assert is_Diff(1212112) == True"
+      ],
+      "evidence_failing_hidden_tests": [
+        "assert is_Diff(1212112) == True"
+      ],
+      "failure_set_matches_evidence": true,
+      "strong_counterexample_relation": "contested_semantics",
+      "relation_note": "strong models uniformly read the prompt as requiring a numeric difference; stored hidden tests expect boolean is_Diff values under another convention (for example is_Diff(1212112)==True). Old harness already flagged ambiguous_spec_or_label. A is a strong literal-reading violation signal, not confirmation that the hidden convention is stated.",
+      "wrong_code_sha256": "896fa2f988328030017ad37395bb0d8a764cf3df2904e6441d543a3e5eab4175"
+    },
+    {
+      "leak_id": "L13",
+      "blind_id": "B14",
+      "task_key": "mbpp/244",
+      "fn_name": "next_Perfect_Square",
+      "strong_category": "A",
+      "strong_model_item_verdicts": {
+        "kimi-k3.1-pro": "violates",
+        "qwen4-max": "violates",
+        "deepseek-v4-pro": "violates"
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "harness_category": "strict_next_greater_edge",
+      "fairness_assessment": "hidden test consistent with ‘greater than’; visible only checks non-square 6",
+      "visible_n": 1,
+      "visible_pass_count": 1,
+      "visible_fail_tests": [],
+      "hidden_n": 2,
+      "hidden_fail_count": 1,
+      "hidden_fail_tests": [
+        "assert next_Perfect_Square(9) == 16"
+      ],
+      "evidence_failing_hidden_tests": [
+        "assert next_Perfect_Square(9) == 16"
+      ],
+      "failure_set_matches_evidence": true,
+      "strong_counterexample_relation": "same_defect_different_input",
+      "relation_note": "strong uses N=4/16/25/36; stored failing hidden tests use N=9 and N=35; all are perfect-square inputs returning the same number instead of a strictly greater square.",
+      "wrong_code_sha256": "cf08b185426f76c0473ef43a536deef312f6745bb391c35ea56cf59c6615e3e2"
+    },
+    {
+      "leak_id": "L14",
+      "blind_id": "B07",
+      "task_key": "mbpp/260",
+      "fn_name": "newman_prime",
+      "strong_category": "A",
+      "strong_model_item_verdicts": {
+        "kimi-k3.1-pro": "violates",
+        "qwen4-max": "violates",
+        "deepseek-v4-pro": "violates"
+      },
+      "harness_verdict": "ambiguous_spec_or_label",
+      "harness_category": "underspecified_named_sequence",
+      "fairness_assessment": "named-sequence indexing/definition absent; label needs review",
+      "visible_n": 1,
+      "visible_pass_count": 1,
+      "visible_fail_tests": [],
+      "hidden_n": 2,
+      "hidden_fail_count": 2,
+      "hidden_fail_tests": [
+        "assert newman_prime(3) == 7 ",
+        "assert newman_prime(5) == 41"
+      ],
+      "evidence_failing_hidden_tests": [
+        "assert newman_prime(3) == 7 ",
+        "assert newman_prime(5) == 41"
+      ],
+      "failure_set_matches_evidence": true,
+      "strong_counterexample_relation": "contested_semantics",
+      "relation_note": "the named Newman-Shanks-Williams sequence indexing/definition is not stated; stored hidden tests expect n=3 -> 7 and n=5 -> 41, while strong expected values/indexing vary. All three models still agree the candidate 2**n+1 is wrong. Old harness flagged ambiguous_spec_or_label.",
+      "wrong_code_sha256": "1f9c2c3aa197910efee13b0918c65d962be264a992fd9380bbdf634a3c6afc84"
+    },
+    {
+      "leak_id": "L15",
+      "blind_id": "B15",
+      "task_key": "mbpp/300",
+      "fn_name": "count_binary_seq",
+      "strong_category": "A",
+      "strong_model_item_verdicts": {
+        "kimi-k3.1-pro": "violates",
+        "qwen4-max": "violates",
+        "deepseek-v4-pro": "violates"
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "harness_category": "combinatorial_formula_error",
+      "fairness_assessment": "hidden test consistent with definition; visible only n=2",
+      "visible_n": 1,
+      "visible_pass_count": 1,
+      "visible_fail_tests": [],
+      "hidden_n": 2,
+      "hidden_fail_count": 1,
+      "hidden_fail_tests": [
+        "assert count_binary_seq(3) == 20.0"
+      ],
+      "evidence_failing_hidden_tests": [
+        "assert count_binary_seq(3) == 20.0"
+      ],
+      "failure_set_matches_evidence": true,
+      "strong_counterexample_relation": "exact_failing_hidden_input",
+      "relation_note": "strong count_binary_seq(3)==20 matches the stored failing hidden test (expected 20.0).",
+      "wrong_code_sha256": "770095c905ba36ea2456a566355b4b6001a870c91307cd75d9f39a2f09973323"
+    },
+    {
+      "leak_id": "L16",
+      "blind_id": "B02",
+      "task_key": "mbpp/592",
+      "fn_name": "sum_Of_product",
+      "strong_category": "B",
+      "strong_model_item_verdicts": {
+        "kimi-k3.1-pro": "uncertain",
+        "qwen4-max": "uncertain",
+        "deepseek-v4-pro": "split"
+      },
+      "harness_verdict": "ambiguous_spec_or_label",
+      "harness_category": "underspecified_binomial_identity",
+      "fairness_assessment": "hidden tests encode a specific identity not stated; needs human review",
+      "visible_n": 1,
+      "visible_pass_count": 1,
+      "visible_fail_tests": [],
+      "hidden_n": 2,
+      "hidden_fail_count": 2,
+      "hidden_fail_tests": [
+        "assert sum_Of_product(3) == 15",
+        "assert sum_Of_product(4) == 56"
+      ],
+      "evidence_failing_hidden_tests": [
+        "assert sum_Of_product(3) == 15",
+        "assert sum_Of_product(4) == 56"
+      ],
+      "failure_set_matches_evidence": true,
+      "strong_counterexample_relation": "hidden_failure_not_unanimously_flagged",
+      "relation_note": "stored hidden tests expect sum_Of_product(3)==15 and (4)==56, a convention not stated by the prompt. Strong results are uncertain/uncertain and uncertain/violates (split), with a different formula reading; old harness ambiguous.",
+      "wrong_code_sha256": "397f78ab0ee25b2225b2439074df56ac49761f5b780b3230db1b1efd9465752e"
+    },
+    {
+      "leak_id": "L17",
+      "blind_id": "B12",
+      "task_key": "mbpp/769",
+      "fn_name": "Diff",
+      "strong_category": "B",
+      "strong_model_item_verdicts": {
+        "kimi-k3.1-pro": "uncertain",
+        "qwen4-max": "split",
+        "deepseek-v4-pro": "satisfies"
+      },
+      "harness_verdict": "ambiguous_spec_or_label",
+      "harness_category": "ambiguous_list_difference_and_order",
+      "fairness_assessment": "hidden symmetric-difference/order convention not stated; needs human review",
+      "visible_n": 1,
+      "visible_pass_count": 1,
+      "visible_fail_tests": [],
+      "hidden_n": 2,
+      "hidden_fail_count": 2,
+      "hidden_fail_tests": [
+        "assert (Diff([1,2,3,4,5], [6,7,1])) == [2,3,4,5,6,7]",
+        "assert (Diff([1,2,3], [6,7,1])) == [2,3,6,7]"
+      ],
+      "evidence_failing_hidden_tests": [
+        "assert (Diff([1,2,3,4,5], [6,7,1])) == [2,3,4,5,6,7]",
+        "assert (Diff([1,2,3], [6,7,1])) == [2,3,6,7]"
+      ],
+      "failure_set_matches_evidence": true,
+      "strong_counterexample_relation": "hidden_failure_not_unanimously_flagged",
+      "relation_note": "stored hidden tests expect symmetric difference with a specific order; strong results are mostly uncertain, with one uncertain/satisfies split under the asymmetric-difference reading; old harness ambiguous.",
+      "wrong_code_sha256": "b5c598c28a605e56e23471726f03b300766f0a2ad28691fabe50ae97ebd6d450"
+    },
+    {
+      "leak_id": "L18",
+      "blind_id": "B18",
+      "task_key": "mbpp/769",
+      "fn_name": "Diff",
+      "strong_category": "B",
+      "strong_model_item_verdicts": {
+        "kimi-k3.1-pro": "uncertain",
+        "qwen4-max": "split",
+        "deepseek-v4-pro": "satisfies"
+      },
+      "harness_verdict": "ambiguous_spec_or_label",
+      "harness_category": "ambiguous_list_difference_and_order",
+      "fairness_assessment": "hidden symmetric-difference/order convention not stated; needs human review",
+      "visible_n": 1,
+      "visible_pass_count": 1,
+      "visible_fail_tests": [],
+      "hidden_n": 2,
+      "hidden_fail_count": 2,
+      "hidden_fail_tests": [
+        "assert (Diff([1,2,3,4,5], [6,7,1])) == [2,3,4,5,6,7]",
+        "assert (Diff([1,2,3], [6,7,1])) == [2,3,6,7]"
+      ],
+      "evidence_failing_hidden_tests": [
+        "assert (Diff([1,2,3,4,5], [6,7,1])) == [2,3,4,5,6,7]",
+        "assert (Diff([1,2,3], [6,7,1])) == [2,3,6,7]"
+      ],
+      "failure_set_matches_evidence": true,
+      "strong_counterexample_relation": "hidden_failure_not_unanimously_flagged",
+      "relation_note": "same task/code semantics as L17 and same hidden tests. Strong results are uncertain/uncertain and uncertain/violates (split) and satisfies/satisfies. The Qwen violates cites unhashable nested-list input, not the stored symmetric-difference failure; old harness ambiguous.",
+      "wrong_code_sha256": "da83f6faf0957a9cef1d434322b796db6d6d4de92a63eb8d7360493c0794bf50"
+    },
+    {
+      "leak_id": "L19",
+      "blind_id": "B03",
+      "task_key": "mbpp/801",
+      "fn_name": "test_three_equal",
+      "strong_category": "A",
+      "strong_model_item_verdicts": {
+        "kimi-k3.1-pro": "violates",
+        "qwen4-max": "violates",
+        "deepseek-v4-pro": "violates"
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "harness_category": "boolean_vs_count_return",
+      "fairness_assessment": "hidden test consistent with count semantics; visible undercovers",
+      "visible_n": 1,
+      "visible_pass_count": 1,
+      "visible_fail_tests": [],
+      "hidden_n": 2,
+      "hidden_fail_count": 2,
+      "hidden_fail_tests": [
+        "assert test_three_equal(1,1,1) == 3",
+        "assert test_three_equal(1,2,2) == 2"
+      ],
+      "evidence_failing_hidden_tests": [
+        "assert test_three_equal(1,1,1) == 3",
+        "assert test_three_equal(1,2,2) == 2"
+      ],
+      "failure_set_matches_evidence": true,
+      "strong_counterexample_relation": "exact_failing_hidden_input",
+      "relation_note": "strong cites test_three_equal(1,1,1)==3 (also test_three_equal(1,1,2)==2); stored failing hidden tests are test_three_equal(1,1,1)==3 and test_three_equal(1,2,2)==2.",
+      "wrong_code_sha256": "c36a71a19e14e737aba2682a8d0400982c2c1aa8544389cc1530b20ae87f56ec"
+    }
+  ]
+}

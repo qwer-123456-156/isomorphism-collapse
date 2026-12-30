@@ -140,7 +140,12 @@
 - `results/pairwise_agreement.json` — 两两 exact agreement、顺序一致率
 - `results/a_item_counterexamples.json` — A 类各模型反例原文
 - `results/counterexample_spotcheck.json` — 非预注册、只读本地复现抽检
+- `results/hidden_test_crosscheck.json` — 非预注册、旧 visible/hidden 测试复执与强模型结果交叉核对
 - `results/results_manifest.json` — 结果文件 SHA-256 清单
 - `analyze_frontier_review.py`、`run_log.json`、`README.md`、`REPORT.md`
+
+## 11. 后续补充核查（post-hoc，非预注册）
+
+在主分析完成之后，另用冻结的 `gate_leak_evidence.json` 对 19 条候选复执 visible/hidden 测试（[AUDIT_CROSSCHECK.md](AUDIT_CROSSCHECK.md)、[results/hidden_test_crosscheck.json](results/hidden_test_crosscheck.json)）：19/19 通过全部 visible（41/41），19/19 至少失败 1 条 hidden（共失败 28/56），失败测试字符串集合与旧证据完全一致。**4 个 B 候选在旧 hidden 测试下仍然都是漏网**，所以 B 表示“未达强模型一致违规阈值”，不是“没有漏网”。15 个 A 中，6 个强模型反例直接用了实际失败的 hidden 测试输入，7 个识别同一缺陷但给出不同输入，2 个（L12、L14）是旧 harness 已标记的语义/下标约定争议。该补充不改变主分类、原始回答或旧核心/旧测试，也不构成人类评审。
 
 **没有真实人类评审；任何 LLM 判断（包括三模型一致）都只是待核查的证据。**
