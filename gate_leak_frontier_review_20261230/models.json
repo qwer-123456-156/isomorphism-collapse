@@ -1,0 +1,31 @@
+{
+  "accessed_via": "DSH subagent tool with explicit provider/model",
+  "models": [
+    {
+      "model_id": "kimi-k3.1-pro",
+      "label": "Kimi K3.1 Pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "vendor": "Moonshot AI (Kimi)",
+      "access": "DSH subagent tool, provider moonshotai-cn"
+    },
+    {
+      "model_id": "qwen4-max",
+      "label": "Qwen4 Max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "vendor": "Alibaba Cloud (Qwen)",
+      "access": "DSH subagent tool, provider qwen-dashscope (pay-as-you-go)"
+    },
+    {
+      "model_id": "deepseek-v4-pro",
+      "label": "DeepSeek V4 Pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "vendor": "DeepSeek",
+      "access": "DSH subagent tool, provider deepseek-account"
+    }
+  ],
+  "source_overlap": "DeepSeek is the vendor of the prior selector models; Kimi and Qwen are not the source vendors of the old candidate options (GPT-4o-mini / Llama3-8B).",
+  "interface_limit": "Each child is an agent, not a raw API request. DSH subagents inherit project memory; see experiment_spec.md."
+}

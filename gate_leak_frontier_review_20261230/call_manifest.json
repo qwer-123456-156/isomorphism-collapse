@@ -1,0 +1,1172 @@
+{
+  "version": "v1",
+  "planned_calls": 114,
+  "models": [
+    {
+      "model_id": "kimi-k3.1-pro",
+      "label": "Kimi K3.1 Pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "vendor": "Moonshot AI (Kimi)",
+      "access": "DSH subagent tool, provider moonshotai-cn"
+    },
+    {
+      "model_id": "qwen4-max",
+      "label": "Qwen4 Max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "vendor": "Alibaba Cloud (Qwen)",
+      "access": "DSH subagent tool, provider qwen-dashscope (pay-as-you-go)"
+    },
+    {
+      "model_id": "deepseek-v4-pro",
+      "label": "DeepSeek V4 Pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "vendor": "DeepSeek",
+      "access": "DSH subagent tool, provider deepseek-account"
+    }
+  ],
+  "calls": [
+    {
+      "call_id": "kimi-k3.1-pro__R01",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R01",
+      "blind_id": "B12",
+      "order": "code_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R01.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R02",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R02",
+      "blind_id": "B16",
+      "order": "spec_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R02.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R03",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R03",
+      "blind_id": "B08",
+      "order": "code_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R03.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R04",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R04",
+      "blind_id": "B05",
+      "order": "code_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R04.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R05",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R05",
+      "blind_id": "B03",
+      "order": "code_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R05.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R06",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R06",
+      "blind_id": "B01",
+      "order": "code_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R06.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R07",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R07",
+      "blind_id": "B19",
+      "order": "spec_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R07.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R08",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R08",
+      "blind_id": "B08",
+      "order": "spec_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R08.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R09",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R09",
+      "blind_id": "B18",
+      "order": "spec_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R09.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R10",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R10",
+      "blind_id": "B11",
+      "order": "spec_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R10.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R11",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R11",
+      "blind_id": "B02",
+      "order": "spec_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R11.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R12",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R12",
+      "blind_id": "B16",
+      "order": "code_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R12.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R13",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R13",
+      "blind_id": "B13",
+      "order": "code_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R13.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R14",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R14",
+      "blind_id": "B07",
+      "order": "code_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R14.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R15",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R15",
+      "blind_id": "B07",
+      "order": "spec_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R15.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R16",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R16",
+      "blind_id": "B15",
+      "order": "code_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R16.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R17",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R17",
+      "blind_id": "B14",
+      "order": "spec_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R17.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R18",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R18",
+      "blind_id": "B11",
+      "order": "code_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R18.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R19",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R19",
+      "blind_id": "B06",
+      "order": "spec_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R19.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R20",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R20",
+      "blind_id": "B04",
+      "order": "code_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R20.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R21",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R21",
+      "blind_id": "B10",
+      "order": "spec_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R21.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R22",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R22",
+      "blind_id": "B12",
+      "order": "spec_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R22.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R23",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R23",
+      "blind_id": "B17",
+      "order": "code_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R23.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R24",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R24",
+      "blind_id": "B06",
+      "order": "code_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R24.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R25",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R25",
+      "blind_id": "B05",
+      "order": "spec_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R25.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R26",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R26",
+      "blind_id": "B18",
+      "order": "code_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R26.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R27",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R27",
+      "blind_id": "B17",
+      "order": "spec_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R27.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R28",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R28",
+      "blind_id": "B03",
+      "order": "spec_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R28.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R29",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R29",
+      "blind_id": "B13",
+      "order": "spec_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R29.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R30",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R30",
+      "blind_id": "B14",
+      "order": "code_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R30.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R31",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R31",
+      "blind_id": "B04",
+      "order": "spec_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R31.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R32",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R32",
+      "blind_id": "B10",
+      "order": "code_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R32.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R33",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R33",
+      "blind_id": "B02",
+      "order": "code_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R33.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R34",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R34",
+      "blind_id": "B09",
+      "order": "spec_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R34.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R35",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R35",
+      "blind_id": "B15",
+      "order": "spec_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R35.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R36",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R36",
+      "blind_id": "B01",
+      "order": "spec_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R36.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R37",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R37",
+      "blind_id": "B19",
+      "order": "code_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R37.json"
+    },
+    {
+      "call_id": "kimi-k3.1-pro__R38",
+      "model_id": "kimi-k3.1-pro",
+      "provider": "moonshotai-cn",
+      "provider_model": "kimi-k3.1-pro",
+      "job_token": "R38",
+      "blind_id": "B09",
+      "order": "code_first",
+      "output_file": "results/raw/kimi-k3.1-pro/R38.json"
+    },
+    {
+      "call_id": "qwen4-max__R01",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R01",
+      "blind_id": "B12",
+      "order": "code_first",
+      "output_file": "results/raw/qwen4-max/R01.json"
+    },
+    {
+      "call_id": "qwen4-max__R02",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R02",
+      "blind_id": "B16",
+      "order": "spec_first",
+      "output_file": "results/raw/qwen4-max/R02.json"
+    },
+    {
+      "call_id": "qwen4-max__R03",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R03",
+      "blind_id": "B08",
+      "order": "code_first",
+      "output_file": "results/raw/qwen4-max/R03.json"
+    },
+    {
+      "call_id": "qwen4-max__R04",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R04",
+      "blind_id": "B05",
+      "order": "code_first",
+      "output_file": "results/raw/qwen4-max/R04.json"
+    },
+    {
+      "call_id": "qwen4-max__R05",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R05",
+      "blind_id": "B03",
+      "order": "code_first",
+      "output_file": "results/raw/qwen4-max/R05.json"
+    },
+    {
+      "call_id": "qwen4-max__R06",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R06",
+      "blind_id": "B01",
+      "order": "code_first",
+      "output_file": "results/raw/qwen4-max/R06.json"
+    },
+    {
+      "call_id": "qwen4-max__R07",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R07",
+      "blind_id": "B19",
+      "order": "spec_first",
+      "output_file": "results/raw/qwen4-max/R07.json"
+    },
+    {
+      "call_id": "qwen4-max__R08",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R08",
+      "blind_id": "B08",
+      "order": "spec_first",
+      "output_file": "results/raw/qwen4-max/R08.json"
+    },
+    {
+      "call_id": "qwen4-max__R09",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R09",
+      "blind_id": "B18",
+      "order": "spec_first",
+      "output_file": "results/raw/qwen4-max/R09.json"
+    },
+    {
+      "call_id": "qwen4-max__R10",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R10",
+      "blind_id": "B11",
+      "order": "spec_first",
+      "output_file": "results/raw/qwen4-max/R10.json"
+    },
+    {
+      "call_id": "qwen4-max__R11",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R11",
+      "blind_id": "B02",
+      "order": "spec_first",
+      "output_file": "results/raw/qwen4-max/R11.json"
+    },
+    {
+      "call_id": "qwen4-max__R12",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R12",
+      "blind_id": "B16",
+      "order": "code_first",
+      "output_file": "results/raw/qwen4-max/R12.json"
+    },
+    {
+      "call_id": "qwen4-max__R13",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R13",
+      "blind_id": "B13",
+      "order": "code_first",
+      "output_file": "results/raw/qwen4-max/R13.json"
+    },
+    {
+      "call_id": "qwen4-max__R14",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R14",
+      "blind_id": "B07",
+      "order": "code_first",
+      "output_file": "results/raw/qwen4-max/R14.json"
+    },
+    {
+      "call_id": "qwen4-max__R15",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R15",
+      "blind_id": "B07",
+      "order": "spec_first",
+      "output_file": "results/raw/qwen4-max/R15.json"
+    },
+    {
+      "call_id": "qwen4-max__R16",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R16",
+      "blind_id": "B15",
+      "order": "code_first",
+      "output_file": "results/raw/qwen4-max/R16.json"
+    },
+    {
+      "call_id": "qwen4-max__R17",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R17",
+      "blind_id": "B14",
+      "order": "spec_first",
+      "output_file": "results/raw/qwen4-max/R17.json"
+    },
+    {
+      "call_id": "qwen4-max__R18",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R18",
+      "blind_id": "B11",
+      "order": "code_first",
+      "output_file": "results/raw/qwen4-max/R18.json"
+    },
+    {
+      "call_id": "qwen4-max__R19",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R19",
+      "blind_id": "B06",
+      "order": "spec_first",
+      "output_file": "results/raw/qwen4-max/R19.json"
+    },
+    {
+      "call_id": "qwen4-max__R20",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R20",
+      "blind_id": "B04",
+      "order": "code_first",
+      "output_file": "results/raw/qwen4-max/R20.json"
+    },
+    {
+      "call_id": "qwen4-max__R21",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R21",
+      "blind_id": "B10",
+      "order": "spec_first",
+      "output_file": "results/raw/qwen4-max/R21.json"
+    },
+    {
+      "call_id": "qwen4-max__R22",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R22",
+      "blind_id": "B12",
+      "order": "spec_first",
+      "output_file": "results/raw/qwen4-max/R22.json"
+    },
+    {
+      "call_id": "qwen4-max__R23",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R23",
+      "blind_id": "B17",
+      "order": "code_first",
+      "output_file": "results/raw/qwen4-max/R23.json"
+    },
+    {
+      "call_id": "qwen4-max__R24",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R24",
+      "blind_id": "B06",
+      "order": "code_first",
+      "output_file": "results/raw/qwen4-max/R24.json"
+    },
+    {
+      "call_id": "qwen4-max__R25",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R25",
+      "blind_id": "B05",
+      "order": "spec_first",
+      "output_file": "results/raw/qwen4-max/R25.json"
+    },
+    {
+      "call_id": "qwen4-max__R26",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R26",
+      "blind_id": "B18",
+      "order": "code_first",
+      "output_file": "results/raw/qwen4-max/R26.json"
+    },
+    {
+      "call_id": "qwen4-max__R27",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R27",
+      "blind_id": "B17",
+      "order": "spec_first",
+      "output_file": "results/raw/qwen4-max/R27.json"
+    },
+    {
+      "call_id": "qwen4-max__R28",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R28",
+      "blind_id": "B03",
+      "order": "spec_first",
+      "output_file": "results/raw/qwen4-max/R28.json"
+    },
+    {
+      "call_id": "qwen4-max__R29",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R29",
+      "blind_id": "B13",
+      "order": "spec_first",
+      "output_file": "results/raw/qwen4-max/R29.json"
+    },
+    {
+      "call_id": "qwen4-max__R30",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R30",
+      "blind_id": "B14",
+      "order": "code_first",
+      "output_file": "results/raw/qwen4-max/R30.json"
+    },
+    {
+      "call_id": "qwen4-max__R31",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R31",
+      "blind_id": "B04",
+      "order": "spec_first",
+      "output_file": "results/raw/qwen4-max/R31.json"
+    },
+    {
+      "call_id": "qwen4-max__R32",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R32",
+      "blind_id": "B10",
+      "order": "code_first",
+      "output_file": "results/raw/qwen4-max/R32.json"
+    },
+    {
+      "call_id": "qwen4-max__R33",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R33",
+      "blind_id": "B02",
+      "order": "code_first",
+      "output_file": "results/raw/qwen4-max/R33.json"
+    },
+    {
+      "call_id": "qwen4-max__R34",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R34",
+      "blind_id": "B09",
+      "order": "spec_first",
+      "output_file": "results/raw/qwen4-max/R34.json"
+    },
+    {
+      "call_id": "qwen4-max__R35",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R35",
+      "blind_id": "B15",
+      "order": "spec_first",
+      "output_file": "results/raw/qwen4-max/R35.json"
+    },
+    {
+      "call_id": "qwen4-max__R36",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R36",
+      "blind_id": "B01",
+      "order": "spec_first",
+      "output_file": "results/raw/qwen4-max/R36.json"
+    },
+    {
+      "call_id": "qwen4-max__R37",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R37",
+      "blind_id": "B19",
+      "order": "code_first",
+      "output_file": "results/raw/qwen4-max/R37.json"
+    },
+    {
+      "call_id": "qwen4-max__R38",
+      "model_id": "qwen4-max",
+      "provider": "qwen-dashscope",
+      "provider_model": "qwen4-max",
+      "job_token": "R38",
+      "blind_id": "B09",
+      "order": "code_first",
+      "output_file": "results/raw/qwen4-max/R38.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R01",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R01",
+      "blind_id": "B12",
+      "order": "code_first",
+      "output_file": "results/raw/deepseek-v4-pro/R01.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R02",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R02",
+      "blind_id": "B16",
+      "order": "spec_first",
+      "output_file": "results/raw/deepseek-v4-pro/R02.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R03",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R03",
+      "blind_id": "B08",
+      "order": "code_first",
+      "output_file": "results/raw/deepseek-v4-pro/R03.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R04",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R04",
+      "blind_id": "B05",
+      "order": "code_first",
+      "output_file": "results/raw/deepseek-v4-pro/R04.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R05",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R05",
+      "blind_id": "B03",
+      "order": "code_first",
+      "output_file": "results/raw/deepseek-v4-pro/R05.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R06",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R06",
+      "blind_id": "B01",
+      "order": "code_first",
+      "output_file": "results/raw/deepseek-v4-pro/R06.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R07",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R07",
+      "blind_id": "B19",
+      "order": "spec_first",
+      "output_file": "results/raw/deepseek-v4-pro/R07.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R08",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R08",
+      "blind_id": "B08",
+      "order": "spec_first",
+      "output_file": "results/raw/deepseek-v4-pro/R08.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R09",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R09",
+      "blind_id": "B18",
+      "order": "spec_first",
+      "output_file": "results/raw/deepseek-v4-pro/R09.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R10",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R10",
+      "blind_id": "B11",
+      "order": "spec_first",
+      "output_file": "results/raw/deepseek-v4-pro/R10.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R11",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R11",
+      "blind_id": "B02",
+      "order": "spec_first",
+      "output_file": "results/raw/deepseek-v4-pro/R11.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R12",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R12",
+      "blind_id": "B16",
+      "order": "code_first",
+      "output_file": "results/raw/deepseek-v4-pro/R12.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R13",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R13",
+      "blind_id": "B13",
+      "order": "code_first",
+      "output_file": "results/raw/deepseek-v4-pro/R13.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R14",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R14",
+      "blind_id": "B07",
+      "order": "code_first",
+      "output_file": "results/raw/deepseek-v4-pro/R14.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R15",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R15",
+      "blind_id": "B07",
+      "order": "spec_first",
+      "output_file": "results/raw/deepseek-v4-pro/R15.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R16",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R16",
+      "blind_id": "B15",
+      "order": "code_first",
+      "output_file": "results/raw/deepseek-v4-pro/R16.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R17",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R17",
+      "blind_id": "B14",
+      "order": "spec_first",
+      "output_file": "results/raw/deepseek-v4-pro/R17.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R18",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R18",
+      "blind_id": "B11",
+      "order": "code_first",
+      "output_file": "results/raw/deepseek-v4-pro/R18.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R19",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R19",
+      "blind_id": "B06",
+      "order": "spec_first",
+      "output_file": "results/raw/deepseek-v4-pro/R19.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R20",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R20",
+      "blind_id": "B04",
+      "order": "code_first",
+      "output_file": "results/raw/deepseek-v4-pro/R20.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R21",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R21",
+      "blind_id": "B10",
+      "order": "spec_first",
+      "output_file": "results/raw/deepseek-v4-pro/R21.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R22",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R22",
+      "blind_id": "B12",
+      "order": "spec_first",
+      "output_file": "results/raw/deepseek-v4-pro/R22.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R23",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R23",
+      "blind_id": "B17",
+      "order": "code_first",
+      "output_file": "results/raw/deepseek-v4-pro/R23.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R24",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R24",
+      "blind_id": "B06",
+      "order": "code_first",
+      "output_file": "results/raw/deepseek-v4-pro/R24.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R25",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R25",
+      "blind_id": "B05",
+      "order": "spec_first",
+      "output_file": "results/raw/deepseek-v4-pro/R25.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R26",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R26",
+      "blind_id": "B18",
+      "order": "code_first",
+      "output_file": "results/raw/deepseek-v4-pro/R26.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R27",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R27",
+      "blind_id": "B17",
+      "order": "spec_first",
+      "output_file": "results/raw/deepseek-v4-pro/R27.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R28",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R28",
+      "blind_id": "B03",
+      "order": "spec_first",
+      "output_file": "results/raw/deepseek-v4-pro/R28.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R29",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R29",
+      "blind_id": "B13",
+      "order": "spec_first",
+      "output_file": "results/raw/deepseek-v4-pro/R29.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R30",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R30",
+      "blind_id": "B14",
+      "order": "code_first",
+      "output_file": "results/raw/deepseek-v4-pro/R30.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R31",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R31",
+      "blind_id": "B04",
+      "order": "spec_first",
+      "output_file": "results/raw/deepseek-v4-pro/R31.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R32",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R32",
+      "blind_id": "B10",
+      "order": "code_first",
+      "output_file": "results/raw/deepseek-v4-pro/R32.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R33",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R33",
+      "blind_id": "B02",
+      "order": "code_first",
+      "output_file": "results/raw/deepseek-v4-pro/R33.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R34",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R34",
+      "blind_id": "B09",
+      "order": "spec_first",
+      "output_file": "results/raw/deepseek-v4-pro/R34.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R35",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R35",
+      "blind_id": "B15",
+      "order": "spec_first",
+      "output_file": "results/raw/deepseek-v4-pro/R35.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R36",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R36",
+      "blind_id": "B01",
+      "order": "spec_first",
+      "output_file": "results/raw/deepseek-v4-pro/R36.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R37",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R37",
+      "blind_id": "B19",
+      "order": "code_first",
+      "output_file": "results/raw/deepseek-v4-pro/R37.json"
+    },
+    {
+      "call_id": "deepseek-v4-pro__R38",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek-account",
+      "provider_model": "deepseek-v4-pro",
+      "job_token": "R38",
+      "blind_id": "B09",
+      "order": "code_first",
+      "output_file": "results/raw/deepseek-v4-pro/R38.json"
+    }
+  ]
+}

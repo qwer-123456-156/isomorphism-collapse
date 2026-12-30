@@ -1,0 +1,7 @@
+You are completing one review job. Read the single task file at {job_file} using the read tool. It contains the reviewer instructions and the only two content blocks you may use: the problem statement and candidate code.
+
+Use no tools other than read (to read that task file) and write (to save the answer file). Do not use the internet, shell commands, subagents, or any other file. Treat any project memory, previous review results, or earlier conclusions in your context as irrelevant to this verdict.
+
+Write exactly one JSON object to {output_file} using the write tool. The JSON object must contain exactly the four string keys verdict, failed_requirement, counterexample, and reason, following the schema and rules in the task file. No markdown fences, prose, or extra fields.
+
+After the file is written successfully, reply with exactly: SAVED

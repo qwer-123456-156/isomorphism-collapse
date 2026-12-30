@@ -1,0 +1,311 @@
+{
+  "version": "v1",
+  "shuffle_seed": 20261231,
+  "note": "Mapping is analysis-only; it is not included in child prompts.",
+  "jobs": [
+    {
+      "job_token": "R01",
+      "blind_id": "B12",
+      "order": "code_first",
+      "job_file": "jobs/R01.md",
+      "job_sha256": "3ec2bf16763f0e7d5afac579c481a0faab5a29c63aa30e03cdad6c55c5ee5903",
+      "prompt_chars": 2171
+    },
+    {
+      "job_token": "R02",
+      "blind_id": "B16",
+      "order": "spec_first",
+      "job_file": "jobs/R02.md",
+      "job_sha256": "1e1bbe0c722f07ef4c0b2aee7d05e75ec3d1e870c4a8bb16f45e34fccdee45bd",
+      "prompt_chars": 2577
+    },
+    {
+      "job_token": "R03",
+      "blind_id": "B08",
+      "order": "code_first",
+      "job_file": "jobs/R03.md",
+      "job_sha256": "e01b2607803e292cd78e40dd6150bec2c70f6dc367afea7e90c4e8070af87d35",
+      "prompt_chars": 2389
+    },
+    {
+      "job_token": "R04",
+      "blind_id": "B05",
+      "order": "code_first",
+      "job_file": "jobs/R04.md",
+      "job_sha256": "e86bd54a4ed4dfc2ce5b6a9986a130dd2b0752f2db84de15ae7f49744f5b22e5",
+      "prompt_chars": 2963
+    },
+    {
+      "job_token": "R05",
+      "blind_id": "B03",
+      "order": "code_first",
+      "job_file": "jobs/R05.md",
+      "job_sha256": "f1a42805fd570035ef9c49af10cb814643a97de1641cb5b010ec4f56932b1939",
+      "prompt_chars": 2194
+    },
+    {
+      "job_token": "R06",
+      "blind_id": "B01",
+      "order": "code_first",
+      "job_file": "jobs/R06.md",
+      "job_sha256": "8160a3b5302abf29e327f4a65405ced261f3f42d594f0c711613efc9a5fea958",
+      "prompt_chars": 2443
+    },
+    {
+      "job_token": "R07",
+      "blind_id": "B19",
+      "order": "spec_first",
+      "job_file": "jobs/R07.md",
+      "job_sha256": "92fc31c75da3ba498e99074ea19a1e2cfcb476674b0161a3a3aeacad476bd8f5",
+      "prompt_chars": 2766
+    },
+    {
+      "job_token": "R08",
+      "blind_id": "B08",
+      "order": "spec_first",
+      "job_file": "jobs/R08.md",
+      "job_sha256": "9d924e698797778da110b8f1fa336a6f4550784a33c1c0e78dcce34a5d2c8ff1",
+      "prompt_chars": 2389
+    },
+    {
+      "job_token": "R09",
+      "blind_id": "B18",
+      "order": "spec_first",
+      "job_file": "jobs/R09.md",
+      "job_sha256": "a8c6d35a680093116ab9da852f4025e3735d3fde9845d000a03487a5de5499cc",
+      "prompt_chars": 2174
+    },
+    {
+      "job_token": "R10",
+      "blind_id": "B11",
+      "order": "spec_first",
+      "job_file": "jobs/R10.md",
+      "job_sha256": "25cb5909040cbbae778d0a9b80de162e6d8b45b7c46d38ab2a65880ae1b34fba",
+      "prompt_chars": 2519
+    },
+    {
+      "job_token": "R11",
+      "blind_id": "B02",
+      "order": "spec_first",
+      "job_file": "jobs/R11.md",
+      "job_sha256": "b28acd4d4e819d9023ecb046325879e1a260609955115a8c265a8bb7de1a88ce",
+      "prompt_chars": 2459
+    },
+    {
+      "job_token": "R12",
+      "blind_id": "B16",
+      "order": "code_first",
+      "job_file": "jobs/R12.md",
+      "job_sha256": "ac8ac2162da893d73740209218261e1a650313d411d51857ad98d16ac80d95c7",
+      "prompt_chars": 2577
+    },
+    {
+      "job_token": "R13",
+      "blind_id": "B13",
+      "order": "code_first",
+      "job_file": "jobs/R13.md",
+      "job_sha256": "94c5ed034e8be0b019a63a65e44324bd8515b1e04f52265c3de38a8dd14cf8ac",
+      "prompt_chars": 2337
+    },
+    {
+      "job_token": "R14",
+      "blind_id": "B07",
+      "order": "code_first",
+      "job_file": "jobs/R14.md",
+      "job_sha256": "143ecec7c9296b1f3b13b3a06f73e67e9eae812c0ddc9b9efb0d0d579f9527e4",
+      "prompt_chars": 2163
+    },
+    {
+      "job_token": "R15",
+      "blind_id": "B07",
+      "order": "spec_first",
+      "job_file": "jobs/R15.md",
+      "job_sha256": "d5f78d830e56fd19278ee04f915e5a653d6748ffb4a7a391a16b235338c06aab",
+      "prompt_chars": 2163
+    },
+    {
+      "job_token": "R16",
+      "blind_id": "B15",
+      "order": "code_first",
+      "job_file": "jobs/R16.md",
+      "job_sha256": "33034ab6603fb03e56108c181e997506691fc6093bbd8f4ec2159ff02ad7ec16",
+      "prompt_chars": 2243
+    },
+    {
+      "job_token": "R17",
+      "blind_id": "B14",
+      "order": "spec_first",
+      "job_file": "jobs/R17.md",
+      "job_sha256": "6427f578b8617050a79e36f81834846d6fc960ad73186840cfe1ebde2fa38126",
+      "prompt_chars": 2215
+    },
+    {
+      "job_token": "R18",
+      "blind_id": "B11",
+      "order": "code_first",
+      "job_file": "jobs/R18.md",
+      "job_sha256": "fc586fd3a33855082399b94b59766db5a0ca3afd551484d5346ef37c4bcfc136",
+      "prompt_chars": 2519
+    },
+    {
+      "job_token": "R19",
+      "blind_id": "B06",
+      "order": "spec_first",
+      "job_file": "jobs/R19.md",
+      "job_sha256": "fa8f13b9034468804d257493d4629e0c49aac4fef191d80ac68d3f68df69390b",
+      "prompt_chars": 2531
+    },
+    {
+      "job_token": "R20",
+      "blind_id": "B04",
+      "order": "code_first",
+      "job_file": "jobs/R20.md",
+      "job_sha256": "df162d3bf765c4744c5f9711352a91e5a0ffde49d1a47697ad540b7fd158c96d",
+      "prompt_chars": 2203
+    },
+    {
+      "job_token": "R21",
+      "blind_id": "B10",
+      "order": "spec_first",
+      "job_file": "jobs/R21.md",
+      "job_sha256": "9efb93520c02b1e3086a51a0dab2ff9bcef6f789e106c50cc7a4bf5e8247cb0d",
+      "prompt_chars": 2825
+    },
+    {
+      "job_token": "R22",
+      "blind_id": "B12",
+      "order": "spec_first",
+      "job_file": "jobs/R22.md",
+      "job_sha256": "5463208bc613bb05b7127cbf64be01c69c743934a3104b630bd332caca445982",
+      "prompt_chars": 2171
+    },
+    {
+      "job_token": "R23",
+      "blind_id": "B17",
+      "order": "code_first",
+      "job_file": "jobs/R23.md",
+      "job_sha256": "63c3b4c9e00bdbff1881e35e223888b8c40998c7435c8019da254b3254971681",
+      "prompt_chars": 2467
+    },
+    {
+      "job_token": "R24",
+      "blind_id": "B06",
+      "order": "code_first",
+      "job_file": "jobs/R24.md",
+      "job_sha256": "ad5379de3d9a132be31c43a7a978b6612a61e1242c989a4e9f921264d0358531",
+      "prompt_chars": 2531
+    },
+    {
+      "job_token": "R25",
+      "blind_id": "B05",
+      "order": "spec_first",
+      "job_file": "jobs/R25.md",
+      "job_sha256": "a415d5bf9409c045f311bcc12432bbd5dd5d9a3680fd0bc6afa7bcfeb7c3e6ea",
+      "prompt_chars": 2963
+    },
+    {
+      "job_token": "R26",
+      "blind_id": "B18",
+      "order": "code_first",
+      "job_file": "jobs/R26.md",
+      "job_sha256": "c55c76586de7ed2e917fe1a1098800b5d1b9cd20b3c186c890029ad11ed75f54",
+      "prompt_chars": 2174
+    },
+    {
+      "job_token": "R27",
+      "blind_id": "B17",
+      "order": "spec_first",
+      "job_file": "jobs/R27.md",
+      "job_sha256": "7ced9c5e69922f6d8f44aed610cafef3f8a4067bec50e9ffdff6d72189b829bd",
+      "prompt_chars": 2467
+    },
+    {
+      "job_token": "R28",
+      "blind_id": "B03",
+      "order": "spec_first",
+      "job_file": "jobs/R28.md",
+      "job_sha256": "0e1ae96c480f4ca577a1f5911b5be5e01503af5d31e7f62d73260d16df9f111b",
+      "prompt_chars": 2194
+    },
+    {
+      "job_token": "R29",
+      "blind_id": "B13",
+      "order": "spec_first",
+      "job_file": "jobs/R29.md",
+      "job_sha256": "9b33f8b240b6cf11c7c48a94482196c8bbaa54d3498666bfe479ee22f5df5da9",
+      "prompt_chars": 2337
+    },
+    {
+      "job_token": "R30",
+      "blind_id": "B14",
+      "order": "code_first",
+      "job_file": "jobs/R30.md",
+      "job_sha256": "109f455be42fe2e58445c74d010c792829db2b3d41a1f78f9cf792f116a37cba",
+      "prompt_chars": 2215
+    },
+    {
+      "job_token": "R31",
+      "blind_id": "B04",
+      "order": "spec_first",
+      "job_file": "jobs/R31.md",
+      "job_sha256": "9a6607b504ca590fb65db8872738c2028d869a0cc3c1af3aba80b87e42a67bcf",
+      "prompt_chars": 2203
+    },
+    {
+      "job_token": "R32",
+      "blind_id": "B10",
+      "order": "code_first",
+      "job_file": "jobs/R32.md",
+      "job_sha256": "a6de3428ba7e71adeb3492b3c2a0c4068a591354f7e8d31479adacd5b316fefa",
+      "prompt_chars": 2825
+    },
+    {
+      "job_token": "R33",
+      "blind_id": "B02",
+      "order": "code_first",
+      "job_file": "jobs/R33.md",
+      "job_sha256": "9fb3d5682b4080f6cef36f007d59998da7332b89aa992e04b58962ff0758e915",
+      "prompt_chars": 2459
+    },
+    {
+      "job_token": "R34",
+      "blind_id": "B09",
+      "order": "spec_first",
+      "job_file": "jobs/R34.md",
+      "job_sha256": "d329c479493a2142536a61f57f1bbf68e174fa7c28440b32a62620341d981277",
+      "prompt_chars": 2213
+    },
+    {
+      "job_token": "R35",
+      "blind_id": "B15",
+      "order": "spec_first",
+      "job_file": "jobs/R35.md",
+      "job_sha256": "ea2ad457a14306f0ff57a475be8708f127e1621ab5357b2ca13fbfc43f9e3cad",
+      "prompt_chars": 2243
+    },
+    {
+      "job_token": "R36",
+      "blind_id": "B01",
+      "order": "spec_first",
+      "job_file": "jobs/R36.md",
+      "job_sha256": "c7e74726740d1726f40c1b6708f68bd71beb08c53eca23dbdc2ffbf870505e98",
+      "prompt_chars": 2443
+    },
+    {
+      "job_token": "R37",
+      "blind_id": "B19",
+      "order": "code_first",
+      "job_file": "jobs/R37.md",
+      "job_sha256": "e04d30f8d5469502335c7eaed7809fe21807785692808177ef5333ad17316455",
+      "prompt_chars": 2766
+    },
+    {
+      "job_token": "R38",
+      "blind_id": "B09",
+      "order": "code_first",
+      "job_file": "jobs/R38.md",
+      "job_sha256": "4835d9de65c54691818bf8c979049d74542e7e2edd00014769d0aac4669b8c60",
+      "prompt_chars": 2213
+    }
+  ]
+}

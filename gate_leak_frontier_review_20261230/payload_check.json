@@ -1,0 +1,26 @@
+{
+  "checked_jobs": 38,
+  "banned_terms": [
+    "humaneval",
+    "mbpp",
+    "gpt4o",
+    "gpt-4o",
+    "llama3",
+    "llama-3",
+    "canonical",
+    "benchmark",
+    "visible",
+    "hidden",
+    "blind_id",
+    "leak_id",
+    "L01",
+    "L02",
+    "B01",
+    "B02"
+  ],
+  "content_block_hits": [],
+  "instruction_only_hits": [
+    "hidden"
+  ],
+  "note": "The fixed instructions contain the word hidden only in the phrase hidden conventions; the blinded content blocks contain none of the checked terms. Agent-mediated system context is outside this payload and is disclosed separately as a limitation."
+}
