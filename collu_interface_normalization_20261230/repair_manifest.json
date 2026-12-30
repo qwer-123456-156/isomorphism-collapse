@@ -1,0 +1,40 @@
+{
+  "experiment": "collu_interface_normalization_20261230",
+  "status": "POST_HOC_PROTOCOL_FIXED_BEFORE_LABEL_RECOMPUTE",
+  "date": "2026-12-30",
+  "base_commit": "d5cc07a5633275daa159c7a692f137216f33fded",
+  "source_holdout": "collu_fresh_holdout_20261230",
+  "no_new_model_calls": true,
+  "no_new_selector_runs": true,
+  "no_changes_to_original": true,
+  "inputs_sha256": {
+    "data/collu_fresh_holdout_120.json": "22f8a38b63a39f0569c0c91f52ea0d41957faeefbe1c1b29e365616ac603aebf",
+    "results/test_results.json": "75004b5e7e1c69f4204b4afddbfa45f66784b02575f16276b4a969e179d3ef19",
+    "results/predictions.csv": "cbf0223257b1002840e9edabc990bab55bdbc10db29934c0731baf8ae1325f22",
+    "results/deepseek-v4-pro/records_all.json": "ecb989dbd0e7702c58d037f46bcbb3aa1d5e27a1ec80ea1998e77e48e52acd38",
+    "results/deepseek-flash/records_all.json": "346c53065b0c79d5dd9530ff473655897bb2bd04e55b864bc7a748209306f6bd",
+    "results/zero_pass_audit_summary.json": "4d6e676f75a7a9d1e4f53f8fc43a41fabe0c0b85c77144cbf57dda22a3ade864",
+    "results/zero_pass_audit.csv": "360b8d72c264e2e0d3391fb895a50deb1d62eaa35d71e89e8fd0ded66e5c625e",
+    "preregistration_manifest.json": "a03e151c8fc6867f00295463cad84fe80703e6b5b9ac3eb331c5c8ffbce0079c",
+    "AUDIT_20261230.md": "665f76d19d6a796a4e5fef8e1e0d1223250bd2f7c7a2e69e189eb447687c077d"
+  },
+  "analysis_files_sha256": {
+    "PROTOCOL_20261230.md": "7790f02ac32d4b25e6240877b873ee698523c62f7d7d4e684726400bafb36873",
+    "repair_rules.json": "60957067d93ae4f2d9b45c8c1081dbebfd4027abaa22f6c220d1cea763052d21"
+  },
+  "levels": [
+    "L0_original",
+    "L1_api",
+    "L2_representation",
+    "L2b_representation_plus",
+    "L3_precision_edge"
+  ],
+  "unresolved_tasks": [
+    "mbpp/743"
+  ],
+  "notes": [
+    "All repairs are test-side and post hoc.",
+    "Selector prompts, candidate code, top1 decisions and candidate order are unchanged.",
+    "No human review and no external-model validation are claimed."
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "experiment": "collu_interface_normalization_20261230",
+  "description": "Post hoc test-side API/representation normalization rules for the 36 fresh-holdout zero-pass tasks. Candidate code is not changed; no selector calls are made.",
+  "source_holdout": "collu_fresh_holdout_20261230",
+  "base_commit": "d5cc07a5633275daa159c7a692f137216f33fded",
+  "unresolved_tasks": {
+    "mbpp/743": "The official tests themselves are inconsistent: the first hidden expected output has 9 elements and the second has 13, both from a 10-element input. No unambiguous rotation convention can be recovered. Leave this task unchanged at all repair levels."
+  },
+  "test_edits": {
+    "mbpp/137": {
+      "from_level": "L3",
+      "edit": "Round the returned ratio to two decimal places in a test-side wrapper; original assertions remain."
+    },
+    "mbpp/626": {
+      "from_level": "L3",
+      "edit": "Drop the hidden test assert triangle_area(-1) == -1 because negative input is undefined by the specification; visible triangle_area(0) and hidden triangle_area(2) remain."
+    },
+    "mbpp/742": {
+      "from_level": "L3",
+      "edit": "Replace exact float equality with math.isclose(..., rel_tol=1e-12, abs_tol=1e-12), preserving all three numeric targets."
+    }
+  },
+  "rules": {
+    "mbpp/16": {
+      "test_name": null,
+      "arg_indices": null,
+      "api_repair": false,
+      "norm_strict": "match_labels",
+      "norm_plus": "match_labels",
+      "norm_l3": null
+    },
+    "mbpp/57": {
+      "test_name": null,
+      "arg_indices": [0],
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/70": {
+      "test_name": null,
+      "arg_indices": [0],
+      "api_repair": true,
+      "norm_strict": "equal_length_labels",
+      "norm_plus": "equal_length_labels",
+      "norm_l3": null
+    },
+    "mbpp/119": {
+      "test_name": null,
+      "arg_indices": [0],
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/125": {
+      "test_name": null,
+      "arg_indices": [0],
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/137": {
+      "test_name": null,
+      "arg_indices": null,
+      "api_repair": false,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": "round2"
+    },
+    "mbpp/160": {
+      "test_name": "solution",
+      "arg_indices": null,
+      "api_repair": true,
+      "norm_strict": "solution_repr",
+      "norm_plus": "solution_repr",
+      "norm_l3": null
+    },
+    "mbpp/167": {
+      "test_name": "next_Power_Of_2",
+      "arg_indices": null,
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/245": {
+      "test_name": null,
+      "arg_indices": [0],
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/285": {
+      "test_name": null,
+      "arg_indices": null,
+      "api_repair": false,
+      "norm_strict": "match_labels",
+      "norm_plus": "match_labels",
+      "norm_l3": null
+    },
+    "mbpp/454": {
+      "test_name": null,
+      "arg_indices": null,
+      "api_repair": false,
+      "norm_strict": "match_labels",
+      "norm_plus": "match_labels",
+      "norm_l3": null
+    },
+    "mbpp/468": {
+      "test_name": null,
+      "arg_indices": [0],
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/471": {
+      "test_name": null,
+      "arg_indices": [0, 2],
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/576": {
+      "test_name": null,
+      "arg_indices": [0, 1],
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/597": {
+      "test_name": null,
+      "arg_indices": [0, 1, 4],
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/620": {
+      "test_name": null,
+      "arg_indices": [0],
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": "largest_subset_count",
+      "norm_l3": null
+    },
+    "mbpp/626": {
+      "test_name": null,
+      "arg_indices": null,
+      "api_repair": false,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/633": {
+      "test_name": "pair_OR_Sum",
+      "arg_indices": null,
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/643": {
+      "test_name": null,
+      "arg_indices": null,
+      "api_repair": false,
+      "norm_strict": "match_labels",
+      "norm_plus": "match_labels",
+      "norm_l3": null
+    },
+    "mbpp/721": {
+      "test_name": null,
+      "arg_indices": [0],
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/734": {
+      "test_name": null,
+      "arg_indices": [0],
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/737": {
+      "test_name": null,
+      "arg_indices": null,
+      "api_repair": false,
+      "norm_strict": "valid_invalid",
+      "norm_plus": "valid_invalid",
+      "norm_l3": null
+    },
+    "mbpp/742": {
+      "test_name": null,
+      "arg_indices": null,
+      "api_repair": false,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/743": {
+      "test_name": null,
+      "arg_indices": null,
+      "api_repair": false,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null,
+      "unresolved": true
+    },
+    "mbpp/751": {
+      "test_name": null,
+      "arg_indices": [0],
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/757": {
+      "test_name": null,
+      "arg_indices": null,
+      "api_repair": false,
+      "norm_strict": "count_string",
+      "norm_plus": "count_string",
+      "norm_l3": null
+    },
+    "mbpp/760": {
+      "test_name": null,
+      "arg_indices": [0],
+      "api_repair": true,
+      "norm_strict": "unique_labels",
+      "norm_plus": "unique_labels",
+      "norm_l3": null
+    },
+    "mbpp/763": {
+      "test_name": "find_Min_Diff",
+      "arg_indices": null,
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/777": {
+      "test_name": "find_Sum",
+      "arg_indices": [0],
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/781": {
+      "test_name": "count_Divisors",
+      "arg_indices": null,
+      "api_repair": true,
+      "norm_strict": "divisor_parity_strict",
+      "norm_plus": "divisor_parity_plus",
+      "norm_l3": null
+    },
+    "mbpp/782": {
+      "test_name": "Odd_Length_Sum",
+      "arg_indices": null,
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/787": {
+      "test_name": null,
+      "arg_indices": null,
+      "api_repair": false,
+      "norm_strict": "match_labels",
+      "norm_plus": "match_labels",
+      "norm_l3": null
+    },
+    "mbpp/793": {
+      "test_name": null,
+      "arg_indices": [0, 1],
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/794": {
+      "test_name": null,
+      "arg_indices": null,
+      "api_repair": false,
+      "norm_strict": "match_labels",
+      "norm_plus": "match_labels",
+      "norm_l3": null
+    },
+    "mbpp/803": {
+      "test_name": "is_Perfect_Square",
+      "arg_indices": null,
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    },
+    "mbpp/804": {
+      "test_name": "is_Product_Even",
+      "arg_indices": [0],
+      "api_repair": true,
+      "norm_strict": null,
+      "norm_plus": null,
+      "norm_l3": null
+    }
+  }
+}
