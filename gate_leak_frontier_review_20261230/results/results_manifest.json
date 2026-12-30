@@ -1,11 +1,12 @@
 {
   "experiment": "gate_leak_frontier_review_20261230",
-  "updated_at_beijing": "2026-12-30T13:32:37+08:00",
-  "scope": "all raw answers, analysis artifacts, post-hoc supplements, consolidated summary, report, README, run log and core_hash_after (excludes preregistration files and this manifest itself)",
-  "file_count": 127,
+  "updated_at_beijing": "2026-12-30T13:35:31+08:00",
+  "scope": "all raw answers, analysis artifacts, post-hoc supplements, consolidated summary, external audit brief, report, README, run log and core_hash_after (excludes preregistration files and this manifest itself)",
+  "file_count": 128,
   "files_sha256": {
     "AUDIT_CROSSCHECK.md": "350e6e0e0d45cbe7d9c4b55758633718fcf7f11f0c28a28dde3810b63a480aaa",
-    "README.md": "9fe6dfdcc644570719f58913d88926b4d81072e6325dba90f5da19badfcb63d2",
+    "EXTERNAL_AUDIT_BRIEF.md": "517c1f84d7f9ea8b52037979c432753dfd950934567d3189a470069fcc9ad8ad",
+    "README.md": "7fe296792a126e50c10216bc703f96cee0f6f58979571b07499d3abf3e2496a4",
     "REPORT.md": "ea2fbf9a07ac297783242d1522dca7b2b77126101fc6d9e72217089bb816964c",
     "SUMMARY_AND_BOUNDARIES.md": "d2d257ca939d5561cd61c2dc8bafbea3b4b75612ba5b63478e5555bd786f3fe8",
     "core_hash_after.json": "773a572ec24cc21dd104fdb560830308db730d4d6fd193dedc6b640fcfc8607f",

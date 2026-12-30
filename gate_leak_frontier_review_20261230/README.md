@@ -2,7 +2,7 @@
 
 **状态：DONE（预注册分析已完成；没有独立人工评审）。**  
 **没有独立人工评审；本目录是强模型敏感性/复核分析，不构成经独立人工确认的外部基准，不是官方 benchmark 成绩，不进入 core/Atlas，不改上一轮结果。**  
-**完整报告：[REPORT.md](REPORT.md)。汇总与边界：[SUMMARY_AND_BOUNDARIES.md](SUMMARY_AND_BOUNDARIES.md)。**
+**完整报告：[REPORT.md](REPORT.md)。汇总与边界：[SUMMARY_AND_BOUNDARIES.md](SUMMARY_AND_BOUNDARIES.md)。外部审计简报：[EXTERNAL_AUDIT_BRIEF.md](EXTERNAL_AUDIT_BRIEF.md)。**
 
 ## 结果速览
 
@@ -38,6 +38,7 @@
 
 ## 先看
 
+- [EXTERNAL_AUDIT_BRIEF.md](EXTERNAL_AUDIT_BRIEF.md) — 可直接转交外部/移动端审计的简明材料。
 - [SUMMARY_AND_BOUNDARIES.md](SUMMARY_AND_BOUNDARIES.md) — 统一成果、边界、不能支持的结论与待补工作。
 - [REPORT.md](REPORT.md) — 最终报告：结果、反例摘要、旧结果描述性比较、运行偏差与限制。
 - [AUDIT_CROSSCHECK.md](AUDIT_CROSSCHECK.md) — 后续补充核查：强模型反例与冻结 visible/hidden 测试的交叉核对。
