@@ -1,0 +1,181 @@
+{
+  "experiment": "collu_contract_pilot_20261230",
+  "description": "Explicit API/return clarifications for the 35 repairable fresh-holdout zero-pass tasks. Original task specifications are retained; these blocks are appended to them. mbpp/743 is excluded because its tests are inconsistent.",
+  "tasks": {
+    "mbpp/16": {
+      "function": "text_lowercase_underscore(text)",
+      "returns": "bool: True iff the entire string consists only of lowercase-letter runs separated by underscores.",
+      "clarification": "Do not return message strings; return a boolean."
+    },
+    "mbpp/57": {
+      "function": "find_Max_Num(arr)",
+      "returns": "int: the largest integer that can be formed by arranging all digits.",
+      "clarification": ""
+    },
+    "mbpp/70": {
+      "function": "get_equal(Input)",
+      "returns": "bool: True iff all tuples in Input have equal length.",
+      "clarification": "Return a boolean, not message strings."
+    },
+    "mbpp/119": {
+      "function": "search(arr)",
+      "returns": "int: the element that occurs exactly once in the sorted array.",
+      "clarification": ""
+    },
+    "mbpp/125": {
+      "function": "find_length(string)",
+      "returns": "int: maximum over all substrings of (#zeros - #ones).",
+      "clarification": "Do not take the absolute value; use the zero-count minus one-count direction."
+    },
+    "mbpp/137": {
+      "function": "zero_count(nums)",
+      "returns": "float: number of zeros divided by len(nums).",
+      "clarification": ""
+    },
+    "mbpp/160": {
+      "function": "find_solution(a, b, n)",
+      "returns": "tuple[int,int] or None: a nonnegative integer solution (x,y) to ax+by=n, or None.",
+      "clarification": "If multiple solutions exist, return the one with the smallest x."
+    },
+    "mbpp/167": {
+      "function": "next_power_of_2(n)",
+      "returns": "int: smallest power of two greater than or equal to n.",
+      "clarification": ""
+    },
+    "mbpp/245": {
+      "function": "max_sum(arr)",
+      "returns": "int: maximum sum of a bitonic subsequence of arr.",
+      "clarification": "A bitonic subsequence first increases and then decreases."
+    },
+    "mbpp/285": {
+      "function": "text_match_two_three(text)",
+      "returns": "bool: True iff text contains a substring 'a' followed immediately by two or three consecutive 'b's.",
+      "clarification": "Return a boolean; substring matching is intended."
+    },
+    "mbpp/454": {
+      "function": "text_match_wordz(text)",
+      "returns": "bool: True iff text contains the letter 'z'.",
+      "clarification": "Return a boolean, not a list or message string."
+    },
+    "mbpp/468": {
+      "function": "max_product(arr)",
+      "returns": "int: maximum product over nonempty increasing subsequences of arr.",
+      "clarification": "The subsequence need not be contiguous."
+    },
+    "mbpp/471": {
+      "function": "find_remainder(arr, n)",
+      "returns": "int: product of all elements of arr modulo n.",
+      "clarification": ""
+    },
+    "mbpp/576": {
+      "function": "is_Sub_Array(A, B)",
+      "returns": "bool: True iff B occurs as a contiguous subarray of A.",
+      "clarification": "Treat B as the candidate subarray of A."
+    },
+    "mbpp/597": {
+      "function": "find_kth(arr1, arr2, k)",
+      "returns": "int: the k-th smallest element of the union of the two sorted arrays.",
+      "clarification": "Use one-based indexing for k; do not use two length arguments."
+    },
+    "mbpp/620": {
+      "function": "largest_subset(a)",
+      "returns": "int: size of the largest subset in which every pair has one element dividing the other.",
+      "clarification": "Return the size, not the subset list."
+    },
+    "mbpp/626": {
+      "function": "triangle_area(r)",
+      "returns": "int: maximum area of a triangle inscribed in a semicircle of radius r.",
+      "clarification": "r is a nonnegative integer."
+    },
+    "mbpp/633": {
+      "function": "pair_xor_Sum(arr, n)",
+      "returns": "int: sum of arr[i] XOR arr[j] over all unordered pairs i<j.",
+      "clarification": ""
+    },
+    "mbpp/643": {
+      "function": "text_match_wordz_middle(text)",
+      "returns": "bool: True iff text contains 'z' not at the start or end of a word.",
+      "clarification": "Return a boolean, not a list or message string."
+    },
+    "mbpp/721": {
+      "function": "maxAverageOfPath(cost)",
+      "returns": "float: maximum average cell value over paths from top-left to bottom-right moving only right or down.",
+      "clarification": "Each path contains 2*n-1 cells for an n by n matrix."
+    },
+    "mbpp/734": {
+      "function": "sum_Of_Subarray_Prod(arr)",
+      "returns": "int: sum of products of all contiguous subarrays.",
+      "clarification": ""
+    },
+    "mbpp/737": {
+      "function": "check_str(string)",
+      "returns": "bool: True iff the first character is a vowel, case-insensitively.",
+      "clarification": "Return a boolean; uppercase vowels count."
+    },
+    "mbpp/742": {
+      "function": "area_tetrahedron(side)",
+      "returns": "float: total surface area of a regular tetrahedron with edge length side.",
+      "clarification": "Use a floating-point result."
+    },
+    "mbpp/751": {
+      "function": "check_min_heap(arr)",
+      "returns": "bool: True iff arr satisfies the min-heap property.",
+      "clarification": "Use the whole array; no additional index argument."
+    },
+    "mbpp/757": {
+      "function": "count_reverse_pairs(test_list)",
+      "returns": "int: number of unordered index pairs i<j whose strings are reverses.",
+      "clarification": "Return an integer count."
+    },
+    "mbpp/760": {
+      "function": "unique_Element(arr)",
+      "returns": "bool: True iff arr has exactly one distinct element.",
+      "clarification": "Return a boolean, not 'YES'/'NO'."
+    },
+    "mbpp/763": {
+      "function": "find_min_diff(arr, n)",
+      "returns": "int: minimum absolute difference between any two elements.",
+      "clarification": "n is len(arr)."
+    },
+    "mbpp/777": {
+      "function": "find_sum(arr)",
+      "returns": "int: sum of the distinct values in arr, each counted once.",
+      "clarification": "Do not count only values that occur once; sum every distinct value once."
+    },
+    "mbpp/781": {
+      "function": "count_divisors(n)",
+      "returns": "str: 'Even' if the number of positive divisors of n is even, otherwise 'Odd'.",
+      "clarification": "Return the strings 'Even' or 'Odd'."
+    },
+    "mbpp/782": {
+      "function": "odd_length_sum(arr)",
+      "returns": "int: sum of all contiguous subarrays of odd length.",
+      "clarification": ""
+    },
+    "mbpp/787": {
+      "function": "text_match_three(text)",
+      "returns": "bool: True iff text contains an 'a' immediately followed by at least three consecutive 'b's.",
+      "clarification": "Return a boolean; substring matching is intended."
+    },
+    "mbpp/793": {
+      "function": "last(arr, x)",
+      "returns": "int: zero-based index of the last occurrence of x in the sorted array.",
+      "clarification": "Do not use a length argument; do not return one-based positions."
+    },
+    "mbpp/794": {
+      "function": "text_starta_endb(text)",
+      "returns": "bool: True iff text contains a substring that starts with 'a' and ends with 'b' at the end of text.",
+      "clarification": "Return a boolean, not a list or match object."
+    },
+    "mbpp/803": {
+      "function": "is_perfect_square(n)",
+      "returns": "bool: True iff n is a perfect square.",
+      "clarification": "Return a boolean."
+    },
+    "mbpp/804": {
+      "function": "is_product_even(arr)",
+      "returns": "bool: True iff the product of all elements is even.",
+      "clarification": "Return a boolean; do not multiply only the first four elements."
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "experiment": "collu_contract_pilot_20261230",
+  "status": "DEVELOPMENT_PILOT_PROTOCOL_FIXED_BEFORE_GENERATION",
+  "date": "2026-12-30",
+  "base_commit": "fd655ddff9b430a24581620072f103b808d4c9bc",
+  "generators": [
+    "deepseek-v4-pro",
+    "deepseek-flash"
+  ],
+  "seeds": [
+    20261230,
+    20261231,
+    20270101
+  ],
+  "samples_per_generator_task": 2,
+  "generation_calls_planned": 140,
+  "budget_cap_cny_per_generator": 2.0,
+  "candidate_pool_rule": "all valid distinct generated codes sorted by code_sha256; take up to 3; require at least 2; no test result used",
+  "inputs_sha256": {
+    "data/collu_fresh_holdout_120.json": "22f8a38b63a39f0569c0c91f52ea0d41957faeefbe1c1b29e365616ac603aebf",
+    "results/test_results.json": "75004b5e7e1c69f4204b4afddbfa45f66784b02575f16276b4a969e179d3ef19",
+    "collu_interface_normalization/repair_rules.json": "60957067d93ae4f2d9b45c8c1081dbebfd4027abaa22f6c220d1cea763052d21"
+  },
+  "analysis_files_sha256": {
+    "PROTOCOL_20261230.md": "3da026a7975a71672e5db1fe0d910881adaacbd74812035e39a7dba834be3703",
+    "contract_specs.json": "4bbe200906ab7e42b7f636ae785da8597ec9b2b441277088c6176ea1c3ac744c",
+    "generate_candidates.py": "b0602b48ca1a7f6a47d47ef2451386d49236b9505eed804fdf394e995dee4e3c"
+  },
+  "notes": [
+    "Original specs retained; explicit contract blocks appended; tests never shown to generator or selector.",
+    "mbpp/743 excluded (inconsistent official tests).",
+    "This is a development pilot, not confirmatory and not human-reviewed.",
+    "No Kimi/Qwen cloud or other external model calls."
+  ]
+}
