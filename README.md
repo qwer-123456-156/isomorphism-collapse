@@ -1,30 +1,63 @@
 # Isomorphism-Collapse
 
-**从“相似度能不能省核验”到“同题，未必同角”——可复核、可试用的研究记录。**  
-谢佳峻 · 导航更新：2026-12-26 · 证据修订：2026-12-27
+**可复核的 AI 评测与验证机制｜独立研究作品集**  
+谢佳峻 · 独立研究  
+*Auditable AI evaluation & verification — preregistered multi-model audits, calibration studies, and interactive prototypes.*
 
-> ## 第一次来，先点这个
-> **[打开交互版《设计全景台》](https://qwer-123456-156.github.io/isomorphism-public/atlas_20261226/)**  
-> **五个并列方法/原型，共用问题意识，尚未串成端到端系统：**原始核心 / 关系判断 / 交互原型 / 合成安全治理 / 证据边界。它们没有共享 Schema、数据流或统一指标，数字不能混比。  
-> 可以直接操作：8条关系判断试用、12个合成动作badcase、三口径计算器（改数字看分母怎么骗人）。
->
-> **先读文字**：[30秒摘要](README_SUMMARY.md) · [公开站首页](https://qwer-123456-156.github.io/isomorphism-public/) · 本页下方有「非技术读者入口」
->
-> **状态**：研究原型集合，不是生产系统；不是已验证分类器；不是安全认证；不是 P=NP 证明。原核心有真实数据限制，关系研究是小样本/单人类，安全治理是**纯合成**。不要把合成算例当成真实效果。
+> **把“看起来相似”“结论一致”“已经检查过”从默认信任，变成可预注册、可复算、可审计的证据。**
 
-## 这个仓库现在在做什么
+**第一次来，先看：** [交互全景台](https://qwer-123456-156.github.io/isomorphism-public/atlas_20261226/) · [核心研究摘要](README_SUMMARY.md) · [最新强模型复核（2026-12-30）](gate_leak_frontier_review_20261230/SUMMARY_AND_BOUNDARIES.md) · [公开站](https://qwer-123456-156.github.io/isomorphism-public/)
+
+**可讨论的岗位 / 合作方向：** AI 评测 / 模型策略 / 验证基础设施 / 研究工程 / AI 安全与治理产品
+
+## 三项代表作
+
+| 方向 | 我做了什么 | 可核验的结果 | 从这里看 |
+|---|---|---|---|
+| **多模型评测复核（gate-leak）** | 针对 19 个“通过 visible 测试、却失败 hidden 测试”的候选做预注册复核；强模型轮使用 Kimi K3.1 Pro、Qwen4 Max、DeepSeek V4 Pro，三模型 × 两种顺序 | **114/114** 个强模型回答有效，0 缺失 / 0 invalid / 0 retry；**15/19** 候选在三模型双顺序下均判 `violates`；**19/19** 在冻结 hidden 测试上至少失败 1 条（visible 41/41 通过） | [边界汇总](gate_leak_frontier_review_20261230/SUMMARY_AND_BOUNDARIES.md) · [审计简报](gate_leak_frontier_review_20261230/EXTERNAL_AUDIT_BRIEF.md) |
+| **相似度门控与真实数据验证** | 2,000 条 AG News 文本、1,999,000 对；21 个划分种子；后续扩展 5 个嵌入模型 × 2 个语料 | 阈值 0.685 时留出集精度 **85.37%**、同主题召回仅 **0.2815%**；跨 21 seed 阈值 **0.58–0.73**；高精度伴随低覆盖 | [REPORT_REAL.md](REPORT_REAL.md) · [外部验证索引](v3_external_validations_20261226/README.md) |
+| **交互原型与合成安全治理** | 五页可操作设计全景台、关系判断卡、12 个合成 action badcase、action schema 与审计清单 | 可在浏览器直接试用；安全治理部分明确为**纯合成**，不是现实效果或生产系统 | [交互全景台](https://qwer-123456-156.github.io/isomorphism-public/atlas_20261226/) · [安全治理说明](synthetic_safety_governance_20261226/README.md) |
+
+**这些工作体现了什么能力：** 实验与对照设计；预注册、盲化与判分规则；Python 数据分析与可复算脚本；成本 / 误差 / 失败案例会计；交互原型与前端实现；把复杂结果写成非技术读者能读懂、审计者能复核的材料。
+
+## 招聘方 / 非技术读者阅读路径
+
+| 时间 | 建议读什么 |
+|---|---|
+| 30 秒 | 本页顶部 + [核心研究摘要](README_SUMMARY.md) |
+| 3 分钟 | [最新强模型复核边界汇总](gate_leak_frontier_review_20261230/SUMMARY_AND_BOUNDARIES.md) + [交互全景台](https://qwer-123456-156.github.io/isomorphism-public/atlas_20261226/) |
+| 10 分钟 | [真实数据验证报告](REPORT_REAL.md) + [gate-leak 主报告](gate_leak_frontier_review_20261230/REPORT.md) |
+| 技术复核 | [gate-leak 外部审计简报](gate_leak_frontier_review_20261230/EXTERNAL_AUDIT_BRIEF.md) · [证据分级表](atlas_revision_20261227/evidence_grades_20261227.md) |
+
+## 最新更新（2026-12-30）
+
+- 完成两轮预注册多模型 gate-leak 复核；强模型轮 **114/114** 有效，候选级 **A=15 / B=4 / C=0**（A=三模型双顺序均判违规；B=其余；C=三模型均判满足），任务级 **A=14 / B=3 / C=0**。
+- 冻结 hidden 测试复执：**19/19** 通过全部 visible（41/41），且至少失败 1 条 hidden（28/56）；**4 个 B 仍为漏网**，只是未达到强模型一致违规阈值。
+- 原始回答、复执对照、边界与已知操作偏差全部留档；**没有独立人工评审**，后续仍需人审、对照与重复实验。见 [边界汇总](gate_leak_frontier_review_20261230/SUMMARY_AND_BOUNDARIES.md)。
+
+## 证据状态（请先看）
+
+- 本仓库是**独立研究原型集合**，不是生产系统、不是已验证分类器、不是 P=NP 证明。
+- 多模型复核是 **payload-blind / context-exposed agent-mediated review**，不是严格盲审；没有控制 seed / temperature / reasoning_effort，没有同顺序 seed 重复。
+- **没有独立人工评审**；外部两人评审协议为 SPEC_ONLY。公开题面可能被预训练认识。
+- 原核心是真实数据与仿真混合；关系研究是小样本探索；合成安全治理是**纯合成**。不要把这些数字写成现实效果或准确率。
+- 细粒度边界见 [gate-leak 边界汇总](gate_leak_frontier_review_20261230/SUMMARY_AND_BOUNDARIES.md)、[LIMITATIONS](docs/LIMITATIONS.md) 与 [证据分级表](atlas_revision_20261227/evidence_grades_20261227.md)。
+
+---
+
+## 研究地图（五个并列部分）
 
 | 并列项 | 核心问题 | 先看这个 |
 |---|---|---|
-| **1 原始核心**（v0.3.1） | 用相似度省核验成本，什么时候会误接受？ | [30秒摘要](README_SUMMARY.md) · [同构校验台](https://qwer-123456-156.github.io/isomorphism-public/review/index.html) · [报告索引](REPORT.md) |
-| **2 关系判断**（探索性） | 同一个AI话题，评论/对话到底在不在回答同一个问题？ | [同题，未必同角](RELATION_STUDY_20261226.md) · [8条小范围试用](https://qwer-123456-156.github.io/isomorphism-public/trial_relation_20261226/) |
-| **3 交互原型**（可操作） | 不懂术语的人能自己开始、做完吗？ | [设计全景台](https://qwer-123456-156.github.io/isomorphism-public/atlas_20261226/) · [8条小范围试用](https://qwer-123456-156.github.io/isomorphism-public/trial_relation_20261226/) · [早期五类关系卡](https://qwer-123456-156.github.io/isomorphism-public/relation_app/) |
-| **4 合成安全治理**（纯合成） | 有不可逆副作用的动作，怎么分级、设门、回滚、记账？ | [12 badcase + Schema + 12对抗 + 5套利 + 审计清单](synthetic_safety_governance_20261226/README.md) |
+| **1 原始核心**（v0.3.1） | 用相似度省核验成本，什么时候会误接受？ | [核心研究摘要](README_SUMMARY.md) · [同构校验台](https://qwer-123456-156.github.io/isomorphism-public/review/index.html) · [报告索引](REPORT.md) |
+| **2 关系判断**（探索性） | 同一个 AI 话题，评论 / 对话到底在不在回答同一个问题？ | [同题，未必同角](RELATION_STUDY_20261226.md) · [8 条小范围试用](https://qwer-123456-156.github.io/isomorphism-public/trial_relation_20261226/) |
+| **3 交互原型**（可操作） | 不懂术语的人能自己开始、做完吗？ | [设计全景台](https://qwer-123456-156.github.io/isomorphism-public/atlas_20261226/) · [8 条小范围试用](https://qwer-123456-156.github.io/isomorphism-public/trial_relation_20261226/) · [早期五类关系卡](https://qwer-123456-156.github.io/isomorphism-public/relation_app/) |
+| **4 合成安全治理**（纯合成） | 有不可逆副作用的动作，怎么分级、设门、回滚、记账？ | [12 badcase + Schema + 12 对抗 + 5 套利 + 审计清单](synthetic_safety_governance_20261226/README.md) |
 | **5 全景与边界** | 上面几层怎么合起来看？哪些话不能说？ | [设计全景台](https://qwer-123456-156.github.io/isomorphism-public/atlas_20261226/) · 本页下方「非技术读者入口」 |
 
 **一句话主线：相似不是证明；同主题不是同题；同向不是同构；补了锚点也不保证一致。所以要把分母、门控、回滚和边界写清楚。**
 
-> **不是一条已打通的流水线。** 五项是并列的方法/原型，共用“相似不是证明”的问题意识。旧 V1/V2/V3 成本实验、关系判断小样本、合成安全治理各有自己的口径；**证据分层见 [2026-12-27 证据分级表](atlas_revision_20261227/evidence_grades_20261227.md) 与 [修订报告](atlas_revision_20261227/README.md)**。
+> **不是一条已打通的流水线。** 五项是并列的方法 / 原型，共用“相似不是证明”的问题意识。旧 V1 / V2 / V3 成本实验、关系判断小样本、合成安全治理各有自己的口径；**证据分层见 [2026-12-27 证据分级表](atlas_revision_20261227/evidence_grades_20261227.md) 与 [修订报告](atlas_revision_20261227/README.md)**。
 
 ## 2026-12-27 独立评审修订
 
