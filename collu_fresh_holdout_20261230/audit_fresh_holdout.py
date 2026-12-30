@@ -136,13 +136,13 @@ CLASSIFICATION = {
     "mbpp/633": {
         "primary": "题面/测试有毛病",
         "subtype": "函数名/接口名称",
-        "evidence": "题面说两两 XOR，函数名为 pair_xor_Sum；测试调用 pair_OR_Sum 并期望两两 OR 和。名称不符且 XOR/OR 语义冲突，首个异常为 NameError。",
-        "secondary": "即使添加别名，题面 XOR 与测试 OR 仍无法同时满足；llama3_8b 只累加相邻 XOR，canonical 为全部两两 XOR。",
+        "evidence": "题面说两两 XOR，函数名为 pair_xor_Sum；测试调用 pair_OR_Sum，首个异常为 NameError。测试期望值 47/12/4 实际都是两两 XOR 和，与题面一致；错的是函数名，不是 OR/XOR 语义。",
+        "secondary": "补上函数名别名后，canonical 的全部两两 XOR 可通过测试；llama3_8b 只累加相邻 XOR，仍会失败。",
     },
     "mbpp/763": {
         "primary": "题面/测试有毛病",
         "subtype": "函数名/接口名称",
-        "evidence": "候选函数名 find_min_diff，测试调用 find_Min_Diff 并多传长度参数；首个异常为 NameError；改名后仍有参数个数问题。",
+        "evidence": "候选函数名 find_min_diff，测试调用 find_Min_Diff；两者都接受 (arr, n)，参数个数一致。首个异常为 NameError，问题在函数名大小写。",
     },
     "mbpp/777": {
         "primary": "题面/测试有毛病",
@@ -181,7 +181,7 @@ CLASSIFICATION = {
         "primary": "题面/测试有毛病",
         "subtype": "返回格式未定义",
         "evidence": "测试要求 'Found a match!' / 'Not matched!' 字符串；题面未定义返回格式；候选返回 bool 或 list。",
-        "secondary": "测试输入 \"abbbba\" 有 4 个连续 b，却期望匹配；和题面的 \"a followed by two to three 'b'\" 的严格读法也冲突。gpt4o_mini 全串匹配、llama3_8b 返回 list、canonical 返回 bool。",
+        "secondary": "测试输入 \"abbbba\" 在子串匹配语义下可用 \"abbb\"（3 个 b）解释；若按整串匹配则超出题面的 2–3 个 b，题面未说明匹配范围。gpt4o_mini 用整串锚定、llama3_8b 返回 list、canonical 返回 bool。",
     },
     "mbpp/454": {
         "primary": "题面/测试有毛病",
