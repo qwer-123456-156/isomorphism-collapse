@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VerifyKit strict reviewer response",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["verdict", "failed_requirement", "counterexample", "reason"],
+  "properties": {
+    "verdict": {"type": "string", "enum": ["satisfies", "violates", "uncertain"]},
+    "failed_requirement": {"type": "string"},
+    "counterexample": {"type": "string"},
+    "reason": {"type": "string", "minLength": 1}
+  },
+  "description": "If verdict is violates, failed_requirement and counterexample must be non-empty after trimming. If verdict is satisfies or uncertain, both must be empty after trimming."
+}

@@ -1,0 +1,71 @@
+name: VerifyKit pilot request
+description: 申请一个小规模、可审计的验证试点，或讨论合作
+title: "[Pilot] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢考虑 VerifyKit。请只填写公开、非敏感信息；不要粘贴个人数据、私密代码或 API Key。这个模板不代表已经承诺试点，先用于对齐目标和边界。
+
+  - type: input
+    id: affiliation
+    attributes:
+      label: 团队 / 机构（可匿名）
+      description: 可只写研究组类型、学校/公司类别；不想公开可写“愿意私下说明”。
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想验证什么问题
+      description: 例如：题面是否清晰、候选是否违反要求、LLM 评审者与人类是否一致、某个 metric 是否可信。
+    validations:
+      required: true
+
+  - type: input
+    id: domain
+    attributes:
+      label: 领域与数据类型
+      description: 例如 Python 算法题、数据清洗脚本、科学计算代码、内部工具；只写公开/可共享的部分。
+    validations:
+      required: true
+
+  - type: input
+    id: pilot_size
+    attributes:
+      label: 计划的候选数与评审者数
+      description: 例如 20–50 条候选、至少 2 名独立评审者；是否已有 hidden 测试。
+    validations:
+      required: true
+
+  - type: dropdown
+    id: human_review
+    attributes:
+      label: 能否提供独立人工评审
+      options:
+        - 可以，能安排至少 2 名独立评审者
+        - 可以，但人数/时间有限
+        - 暂时不能，只想先试跑工具
+        - 不确定
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: 边界确认
+      options:
+        - label: 我理解 VerifyKit 是研究原型；LLM 判定不构成人工确认结论，也不自动修改测试或标签。
+          required: true
+        - label: 我理解未经审查的候选代码不会由本工具执行；执行代码需要在隔离环境另行安排。
+          required: true
+        - label: 我理解涉及人的评审需要遵守所在机构的隐私、知情同意与伦理要求。
+          required: true
+
+  - type: textarea
+    id: links
+    attributes:
+      label: 可公开的参考资料（可选）
+      description: 数据说明、任务示例或公开仓库链接；不要放私人信息。

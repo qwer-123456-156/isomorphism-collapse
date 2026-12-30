@@ -6,7 +6,7 @@
 
 > **把“看起来相似”“结论一致”“已经检查过”从默认信任，变成可预注册、可复算、可审计的证据。**
 
-**第一次来，先看：** [交互全景台](https://qwer-123456-156.github.io/isomorphism-public/atlas_20261226/) · [核心研究摘要](README_SUMMARY.md) · [最新强模型复核（2026-12-30）](gate_leak_frontier_review_20261230/SUMMARY_AND_BOUNDARIES.md) · [公开站](https://qwer-123456-156.github.io/isomorphism-public/)
+**第一次来，先看：** [交互全景台](https://qwer-123456-156.github.io/isomorphism-public/atlas_20261226/) · [核心研究摘要](README_SUMMARY.md) · [最新强模型复核（2026-12-30）](gate_leak_frontier_review_20261230/SUMMARY_AND_BOUNDARIES.md) · [开放验证工具包 v0.1](verification_kit/README.md) · [公开站](https://qwer-123456-156.github.io/isomorphism-public/)
 
 **可讨论的岗位 / 合作方向：** AI 评测 / 模型策略 / 验证基础设施 / 研究工程 / AI 安全与治理产品
 
@@ -34,6 +34,17 @@
 - 完成两轮预注册多模型 gate-leak 复核；强模型轮 **114/114** 有效，候选级 **A=15 / B=4 / C=0**（A=三模型双顺序均判违规；B=其余；C=三模型均判满足），任务级 **A=14 / B=3 / C=0**。
 - 冻结 hidden 测试复执：**19/19** 通过全部 visible（41/41），且至少失败 1 条 hidden（28/56）；**4 个 B 仍为漏网**，只是未达到强模型一致违规阈值。
 - 原始回答、复执对照、边界与已知操作偏差全部留档；**没有独立人工评审**，后续仍需人审、对照与重复实验。见 [边界汇总](gate_leak_frontier_review_20261230/SUMMARY_AND_BOUNDARIES.md)。
+
+## 开放验证工具包 v0.1
+
+[**verification_kit/**](verification_kit/README.md) 是这一系列工作沉淀出的可复用试点基础设施，适合交课题组、评测团队或其他研究者直接试用：
+
+- **可直接运行：** `python -m verifykit build → validate → analyze → manifest`，只用 Python 标准库；
+- **把流程固定下来：** 盲化任务生成、严格 JSON schema、跨顺序一致判定（A/B/C）、评审者两两一致率、任务级保守汇总、A 类反例导出、SHA-256 清单；
+- **可复核：** 兼容复跑已发布 19 条 gate-leak 复核，重现 **A=15 / B=4 / C=0**；附人工试点协议、CSV 评审表单和试点申请 Issue 模板；
+- **边界明确：** 不调用模型、不执行候选代码、不替代独立人工评审；当前是 v0.1 研究试点包。
+
+详见 [verification_kit/README.md](verification_kit/README.md) 与 [PILOT_PROTOCOL.md](verification_kit/PILOT_PROTOCOL.md)。
 
 ## 证据状态（请先看）
 

@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "The function must return the sum of a and b.",
+  "counterexample": "add(2, 3) returns -1, but 2 + 3 = 5; the candidate computes a - b.",
+  "reason": "The implementation returns a - b rather than a + b for ordinary integer inputs."
+}
