@@ -1,0 +1,23 @@
+{
+  "blind_item_count": 19,
+  "payload_fields": [
+    "blind_id",
+    "problem_statement",
+    "candidate_code"
+  ],
+  "fields_never_included": [
+    "benchmark name",
+    "task number",
+    "source_model",
+    "seed",
+    "probability",
+    "visible_tests",
+    "hidden_tests",
+    "canonical_code",
+    "harness verdict",
+    "author fields"
+  ],
+  "banned_token_hits_in_problem_or_code": [],
+  "blind_items_sha256": "edbfbbd20f2c5b4bee93cf1192496b8f9fce72526a87e9e6fc92c8dcf95d85cb",
+  "note": "blind_id is not included in reviewer prompts; only the two text blocks and fixed instructions are sent."
+}

@@ -1,0 +1,68 @@
+{
+  "experiment": "gate_leak_blind_review_20261230",
+  "created_at_beijing": "2026-12-30T09:19:19+08:00",
+  "full_run_started": false,
+  "status": "PREREGISTERED before full LLM calls",
+  "prompt_version": "v2_user_only_uniform",
+  "prompt_template_sha256": "98d25177e5ec64d1c6b28fb7b80d985feb94d71133c289a938c6eff5c9aeea47",
+  "blind_items_sha256": "edbfbbd20f2c5b4bee93cf1192496b8f9fce72526a87e9e6fc92c8dcf95d85cb",
+  "blind_item_count": 19,
+  "unique_task_count": 17,
+  "review_models": [
+    "qwen2.5-coder-7b-instruct-q4km",
+    "gemma-2-2b-it-q4km",
+    "phi-3.5-mini-instruct-q4km"
+  ],
+  "vendors": [
+    "Alibaba (Qwen)",
+    "Google (Gemma)",
+    "Microsoft (Phi)"
+  ],
+  "call_plan": {
+    "models": 3,
+    "items": 19,
+    "order_variants": [
+      "spec_first",
+      "code_first"
+    ],
+    "sampling_seeds": [
+      20261230,
+      20261231
+    ],
+    "calls_per_model": 76,
+    "total_calls": 228,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 40,
+    "min_p": 0.05,
+    "max_tokens": 640,
+    "n_ctx": 2048
+  },
+  "primary_classification": {
+    "per_model_item_majority": "same verdict in >=3 of 4 expected calls, else split",
+    "A": "all 3 model majorities = violates",
+    "B": "anything else",
+    "C": "all 3 model majorities = satisfies",
+    "task_level": "all candidates in task same A => A; all same C => C; else B"
+  },
+  "human_status": {
+    "real_human_review": false,
+    "external_human_protocol": "SPEC_ONLY; 2 independent reviewers; 20-30 items; not executed",
+    "author_internal_audit": "non-external evidence only; not filled"
+  },
+  "files_sha256": {
+    "experiment_spec.md": "90eccc8a0b88cf14003a4da71bd784c6cefd4d77bad17d46ac88517028ef5c44",
+    "prompts/prompt_template.json": "98d25177e5ec64d1c6b28fb7b80d985feb94d71133c289a938c6eff5c9aeea47",
+    "blind_items.json": "edbfbbd20f2c5b4bee93cf1192496b8f9fce72526a87e9e6fc92c8dcf95d85cb",
+    "blind_mapping.json": "46ad95f6a85d668eefd46603875e0fd021e9b04df8f2ace6d09e94a711eced06",
+    "blind_metadata_check.json": "a276516f93ac631f77bc4038f9fcd18ebdceaa56728bcd2fc9bfdcb070a19de9",
+    "denominators.json": "72a2eac8e9db85d0705d299819383841c843ed4c629888e9fe4fe31d7569373d",
+    "models_manifest.json": "7c5d0050822ca081e348096c22aac22114e20d6aa9896fb61675f20897120550",
+    "external_human_blind_review_SPEC_ONLY.md": "ea454ee71feb87db2ca330c2e23aa82e3a4ab84cb5b735af630a8918b48d3512",
+    "author_internal_audit_NON_EXTERNAL.md": "4d6d3dd20d116203ef6fa300b6768bdf8eb7f3127b4e731e497b3796b689a15e",
+    "run_multi_llm_review.py": "27f606844f74b255d99e981cd68000a3b5dbadad11333cd02143f2e6be74322e",
+    "analyze_reviews.py": "ed6e6ba2a9197c3b731df383c78175be205ceddd9428a194eb6fa3a59acf8e70",
+    "core_hash_before.json": "443290489d0adabc19560657440768a48a61f2efec2d032f02a3e824cc79b823"
+  },
+  "note": "Prompt/instructions, blind items, models manifest and runner/analyzer are frozen before full calls. Models are local open-weight cross-vendor (Qwen/Gemma/Phi); not hosted frontier APIs. Full raw outputs go to results/raw/."
+}

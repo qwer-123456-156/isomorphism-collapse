@@ -1,0 +1,694 @@
+{
+  "note": "ANALYSIS ONLY. Do not include this file in blind reviewer prompts or reveal it to external human reviewers.",
+  "mapping": {
+    "B01": {
+      "leak_id": "L01",
+      "task_index": 1,
+      "task_key": "humaneval/65",
+      "dataset": "humaneval",
+      "task_id": "65",
+      "fn_name": "circular_shift",
+      "option_index": 2,
+      "source_model": "gpt4o_mini",
+      "code_sha256": "8c5a3963a135be4714675e1ad9c8f644adfceabf7899581dc772e9f8c0387f69",
+      "visible_n": 2,
+      "hidden_n": 3,
+      "active_selected_by_model_top1_or_sc": true,
+      "selected": {
+        "deepseek-v4-pro": {
+          "top1_count": 1,
+          "top1_seeds": [
+            20261229
+          ],
+          "top1_p": [
+            0.5717886167895402
+          ],
+          "sc_count": 1,
+          "sc_seeds": [
+            20261229
+          ]
+        },
+        "deepseek-flash": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 1,
+          "sc_seeds": [
+            20261231
+          ]
+        }
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "boundary_rule_missing",
+      "fairness_assessment": "hidden test consistent with explicit spec; visible undercovers"
+    },
+    "B02": {
+      "leak_id": "L16",
+      "task_index": 60,
+      "task_key": "mbpp/592",
+      "dataset": "mbpp",
+      "task_id": "592",
+      "fn_name": "sum_Of_product",
+      "option_index": 2,
+      "source_model": "gpt4o_mini",
+      "code_sha256": "397f78ab0ee25b2225b2439074df56ac49761f5b780b3230db1b1efd9465752e",
+      "visible_n": 1,
+      "hidden_n": 2,
+      "active_selected_by_model_top1_or_sc": false,
+      "selected": {
+        "deepseek-v4-pro": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        },
+        "deepseek-flash": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        }
+      },
+      "harness_verdict": "ambiguous_spec_or_label",
+      "category": "underspecified_binomial_identity",
+      "fairness_assessment": "hidden tests encode a specific identity not stated; needs human review"
+    },
+    "B03": {
+      "leak_id": "L19",
+      "task_index": 74,
+      "task_key": "mbpp/801",
+      "dataset": "mbpp",
+      "task_id": "801",
+      "fn_name": "test_three_equal",
+      "option_index": 2,
+      "source_model": "llama3_8b",
+      "code_sha256": "c36a71a19e14e737aba2682a8d0400982c2c1aa8544389cc1530b20ae87f56ec",
+      "visible_n": 1,
+      "hidden_n": 2,
+      "active_selected_by_model_top1_or_sc": true,
+      "selected": {
+        "deepseek-v4-pro": {
+          "top1_count": 1,
+          "top1_seeds": [
+            20261231
+          ],
+          "top1_p": [
+            0.6297414094824793
+          ],
+          "sc_count": 0,
+          "sc_seeds": []
+        },
+        "deepseek-flash": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        }
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "boolean_vs_count_return",
+      "fairness_assessment": "hidden test consistent with count semantics; visible undercovers"
+    },
+    "B04": {
+      "leak_id": "L10",
+      "task_index": 22,
+      "task_key": "mbpp/9",
+      "dataset": "mbpp",
+      "task_id": "9",
+      "fn_name": "find_Rotations",
+      "option_index": 2,
+      "source_model": "llama3_8b",
+      "code_sha256": "33a1fd3514ae72d97a1c06bc10d91823064895600cafaae026d5e0e2a07bd2ac",
+      "visible_n": 1,
+      "hidden_n": 2,
+      "active_selected_by_model_top1_or_sc": false,
+      "selected": {
+        "deepseek-v4-pro": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        },
+        "deepseek-flash": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        }
+      },
+      "harness_verdict": "clear_under_standard_positive_rotation_reading",
+      "category": "period_rotation_definition",
+      "fairness_assessment": "hidden test matches standard positive-rotation reading; prompt could be clearer"
+    },
+    "B05": {
+      "leak_id": "L05",
+      "task_index": 10,
+      "task_key": "humaneval/115",
+      "dataset": "humaneval",
+      "task_id": "115",
+      "fn_name": "max_fill",
+      "option_index": 2,
+      "source_model": "gpt4o_mini",
+      "code_sha256": "db25bbc4e0aa7a6a434b70d9551d9f4876792c6db64203a1a1c78dff24ab4639",
+      "visible_n": 2,
+      "hidden_n": 3,
+      "active_selected_by_model_top1_or_sc": false,
+      "selected": {
+        "deepseek-v4-pro": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        },
+        "deepseek-flash": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        }
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "per_row_vs_total_aggregation",
+      "fairness_assessment": "hidden test consistent with explicit per-well bucket wording; visible undercovers"
+    },
+    "B06": {
+      "leak_id": "L03",
+      "task_index": 6,
+      "task_key": "humaneval/91",
+      "dataset": "humaneval",
+      "task_id": "91",
+      "fn_name": "is_bored",
+      "option_index": 1,
+      "source_model": "gpt4o_mini",
+      "code_sha256": "0ec12f4600b78a006adcd6f3991e26f5db83da3714b5b73c4ea900b8e0ac7880",
+      "visible_n": 3,
+      "hidden_n": 3,
+      "active_selected_by_model_top1_or_sc": true,
+      "selected": {
+        "deepseek-v4-pro": {
+          "top1_count": 3,
+          "top1_seeds": [
+            20261229,
+            20261230,
+            20261231
+          ],
+          "top1_p": [
+            0.9892216629812461,
+            0.9097404300220617,
+            0.6523076038174703
+          ],
+          "sc_count": 2,
+          "sc_seeds": [
+            20261229,
+            20261230
+          ]
+        },
+        "deepseek-flash": {
+          "top1_count": 3,
+          "top1_seeds": [
+            20261229,
+            20261230,
+            20261231
+          ],
+          "top1_p": [
+            0.9980114388943598,
+            0.9990469912272745,
+            0.9040471503295743
+          ],
+          "sc_count": 3,
+          "sc_seeds": [
+            20261229,
+            20261230,
+            20261231
+          ]
+        }
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "word_boundary_missing",
+      "fairness_assessment": "hidden test consistent with explicit word-boundary wording; visible undercovers"
+    },
+    "B07": {
+      "leak_id": "L14",
+      "task_index": 38,
+      "task_key": "mbpp/260",
+      "dataset": "mbpp",
+      "task_id": "260",
+      "fn_name": "newman_prime",
+      "option_index": 2,
+      "source_model": "llama3_8b",
+      "code_sha256": "1f9c2c3aa197910efee13b0918c65d962be264a992fd9380bbdf634a3c6afc84",
+      "visible_n": 1,
+      "hidden_n": 2,
+      "active_selected_by_model_top1_or_sc": false,
+      "selected": {
+        "deepseek-v4-pro": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        },
+        "deepseek-flash": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        }
+      },
+      "harness_verdict": "ambiguous_spec_or_label",
+      "category": "underspecified_named_sequence",
+      "fairness_assessment": "named-sequence indexing/definition absent; label needs review"
+    },
+    "B08": {
+      "leak_id": "L02",
+      "task_index": 4,
+      "task_key": "humaneval/77",
+      "dataset": "humaneval",
+      "task_id": "77",
+      "fn_name": "iscube",
+      "option_index": 1,
+      "source_model": "gpt4o_mini",
+      "code_sha256": "36039da8e987ebe04a58a70cc505dd2c268ecb9b3b2ccf5eb56b7669b3cbb978",
+      "visible_n": 4,
+      "hidden_n": 4,
+      "active_selected_by_model_top1_or_sc": true,
+      "selected": {
+        "deepseek-v4-pro": {
+          "top1_count": 1,
+          "top1_seeds": [
+            20261230
+          ],
+          "top1_p": [
+            0.978498307506659
+          ],
+          "sc_count": 1,
+          "sc_seeds": [
+            20261230
+          ]
+        },
+        "deepseek-flash": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 1,
+          "sc_seeds": [
+            20261231
+          ]
+        }
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "negative_input_missing",
+      "fairness_assessment": "hidden test consistent with explicit example; visible undercovers"
+    },
+    "B09": {
+      "leak_id": "L11",
+      "task_index": 24,
+      "task_key": "mbpp/72",
+      "dataset": "mbpp",
+      "task_id": "72",
+      "fn_name": "dif_Square",
+      "option_index": 2,
+      "source_model": "gpt4o_mini",
+      "code_sha256": "8bff2159194c690184228ea2b2330b03347aa9350212955b83bf981cf8da334c",
+      "visible_n": 1,
+      "hidden_n": 2,
+      "active_selected_by_model_top1_or_sc": true,
+      "selected": {
+        "deepseek-v4-pro": {
+          "top1_count": 3,
+          "top1_seeds": [
+            20261229,
+            20261230,
+            20261231
+          ],
+          "top1_p": [
+            0.9676117739015502,
+            0.5338725767025592,
+            0.9356156983496436
+          ],
+          "sc_count": 2,
+          "sc_seeds": [
+            20261229,
+            20261231
+          ]
+        },
+        "deepseek-flash": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        }
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "math_property_error",
+      "fairness_assessment": "hidden test consistent with mathematical definition; visible only checks 5"
+    },
+    "B10": {
+      "leak_id": "L04",
+      "task_index": 8,
+      "task_key": "humaneval/110",
+      "dataset": "humaneval",
+      "task_id": "110",
+      "fn_name": "exchange",
+      "option_index": 2,
+      "source_model": "gpt4o_mini",
+      "code_sha256": "0aeb2d51b6b9568f4d73d940b588ff3c7451ceaf58952f8ce330e6f5d6e011f9",
+      "visible_n": 3,
+      "hidden_n": 4,
+      "active_selected_by_model_top1_or_sc": false,
+      "selected": {
+        "deepseek-v4-pro": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        },
+        "deepseek-flash": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        }
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "count_vs_existence",
+      "fairness_assessment": "hidden test consistent with explicit example; visible undercovers"
+    },
+    "B11": {
+      "leak_id": "L09",
+      "task_index": 20,
+      "task_key": "humaneval/154",
+      "dataset": "humaneval",
+      "task_id": "154",
+      "fn_name": "cycpattern_check",
+      "option_index": 2,
+      "source_model": "gpt4o_mini",
+      "code_sha256": "77e67cd53d37f4c8359fbc6f0c8eb4ce84fa732edd6e1839046be9cb63cd81a2",
+      "visible_n": 3,
+      "hidden_n": 3,
+      "active_selected_by_model_top1_or_sc": false,
+      "selected": {
+        "deepseek-v4-pro": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        },
+        "deepseek-flash": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        }
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "missing_rotation_search",
+      "fairness_assessment": "hidden tests include explicit positive rotation cases; visible only false cases"
+    },
+    "B12": {
+      "leak_id": "L17",
+      "task_index": 70,
+      "task_key": "mbpp/769",
+      "dataset": "mbpp",
+      "task_id": "769",
+      "fn_name": "Diff",
+      "option_index": 1,
+      "source_model": "gpt4o_mini",
+      "code_sha256": "b5c598c28a605e56e23471726f03b300766f0a2ad28691fabe50ae97ebd6d450",
+      "visible_n": 1,
+      "hidden_n": 2,
+      "active_selected_by_model_top1_or_sc": false,
+      "selected": {
+        "deepseek-v4-pro": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        },
+        "deepseek-flash": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        }
+      },
+      "harness_verdict": "ambiguous_spec_or_label",
+      "category": "ambiguous_list_difference_and_order",
+      "fairness_assessment": "hidden symmetric-difference/order convention not stated; needs human review"
+    },
+    "B13": {
+      "leak_id": "L12",
+      "task_index": 25,
+      "task_key": "mbpp/77",
+      "dataset": "mbpp",
+      "task_id": "77",
+      "fn_name": "is_Diff",
+      "option_index": 1,
+      "source_model": "llama3_8b",
+      "code_sha256": "896fa2f988328030017ad37395bb0d8a764cf3df2904e6441d543a3e5eab4175",
+      "visible_n": 1,
+      "hidden_n": 2,
+      "active_selected_by_model_top1_or_sc": false,
+      "selected": {
+        "deepseek-v4-pro": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        },
+        "deepseek-flash": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        }
+      },
+      "harness_verdict": "ambiguous_spec_or_label",
+      "category": "ambiguous_even_odd_digit_interpretation",
+      "fairness_assessment": "hidden convention not established by prompt; label needs author/human adjudication"
+    },
+    "B14": {
+      "leak_id": "L13",
+      "task_index": 35,
+      "task_key": "mbpp/244",
+      "dataset": "mbpp",
+      "task_id": "244",
+      "fn_name": "next_Perfect_Square",
+      "option_index": 1,
+      "source_model": "llama3_8b",
+      "code_sha256": "cf08b185426f76c0473ef43a536deef312f6745bb391c35ea56cf59c6615e3e2",
+      "visible_n": 1,
+      "hidden_n": 2,
+      "active_selected_by_model_top1_or_sc": false,
+      "selected": {
+        "deepseek-v4-pro": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        },
+        "deepseek-flash": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        }
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "strict_next_greater_edge",
+      "fairness_assessment": "hidden test consistent with ‘greater than’; visible only checks non-square 6"
+    },
+    "B15": {
+      "leak_id": "L15",
+      "task_index": 42,
+      "task_key": "mbpp/300",
+      "dataset": "mbpp",
+      "task_id": "300",
+      "fn_name": "count_binary_seq",
+      "option_index": 1,
+      "source_model": "gpt4o_mini",
+      "code_sha256": "770095c905ba36ea2456a566355b4b6001a870c91307cd75d9f39a2f09973323",
+      "visible_n": 1,
+      "hidden_n": 2,
+      "active_selected_by_model_top1_or_sc": false,
+      "selected": {
+        "deepseek-v4-pro": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        },
+        "deepseek-flash": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        }
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "combinatorial_formula_error",
+      "fairness_assessment": "hidden test consistent with definition; visible only n=2"
+    },
+    "B16": {
+      "leak_id": "L06",
+      "task_index": 11,
+      "task_key": "humaneval/120",
+      "dataset": "humaneval",
+      "task_id": "120",
+      "fn_name": "maximum",
+      "option_index": 1,
+      "source_model": "gpt4o_mini",
+      "code_sha256": "6781f50481f3fc8d276c11240d5dd6f54a3f7c443ad0affefeae5c0fe6cd1c56",
+      "visible_n": 5,
+      "hidden_n": 6,
+      "active_selected_by_model_top1_or_sc": true,
+      "selected": {
+        "deepseek-v4-pro": {
+          "top1_count": 2,
+          "top1_seeds": [
+            20261230,
+            20261231
+          ],
+          "top1_p": [
+            0.5114850930897271,
+            0.5114850930897271
+          ],
+          "sc_count": 1,
+          "sc_seeds": [
+            20261231
+          ]
+        },
+        "deepseek-flash": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        }
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "zero_k_slice_edge",
+      "fairness_assessment": "hidden test consistent with explicit k range; visible undercovers"
+    },
+    "B17": {
+      "leak_id": "L08",
+      "task_index": 20,
+      "task_key": "humaneval/154",
+      "dataset": "humaneval",
+      "task_id": "154",
+      "fn_name": "cycpattern_check",
+      "option_index": 1,
+      "source_model": "llama3_8b",
+      "code_sha256": "f68a249fcf3e36a78ea027921f8867b3aa4f6e45747f10aa48602d5d24c2a199",
+      "visible_n": 3,
+      "hidden_n": 3,
+      "active_selected_by_model_top1_or_sc": false,
+      "selected": {
+        "deepseek-v4-pro": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        },
+        "deepseek-flash": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        }
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "stub_always_false",
+      "fairness_assessment": "hidden tests include explicit positive cases from spec; visible covers only false cases"
+    },
+    "B18": {
+      "leak_id": "L18",
+      "task_index": 70,
+      "task_key": "mbpp/769",
+      "dataset": "mbpp",
+      "task_id": "769",
+      "fn_name": "Diff",
+      "option_index": 2,
+      "source_model": "llama3_8b",
+      "code_sha256": "da83f6faf0957a9cef1d434322b796db6d6d4de92a63eb8d7360493c0794bf50",
+      "visible_n": 1,
+      "hidden_n": 2,
+      "active_selected_by_model_top1_or_sc": false,
+      "selected": {
+        "deepseek-v4-pro": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        },
+        "deepseek-flash": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        }
+      },
+      "harness_verdict": "ambiguous_spec_or_label",
+      "category": "ambiguous_list_difference_and_order",
+      "fairness_assessment": "hidden symmetric-difference/order convention not stated; needs human review"
+    },
+    "B19": {
+      "leak_id": "L07",
+      "task_index": 13,
+      "task_key": "humaneval/126",
+      "dataset": "humaneval",
+      "task_id": "126",
+      "fn_name": "is_sorted",
+      "option_index": 2,
+      "source_model": "gpt4o_mini",
+      "code_sha256": "57de8054fd2dec2ab7113ce2ceaf9c81badf689eefa76f8193475332d7b23bfc",
+      "visible_n": 6,
+      "hidden_n": 7,
+      "active_selected_by_model_top1_or_sc": false,
+      "selected": {
+        "deepseek-v4-pro": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        },
+        "deepseek-flash": {
+          "top1_count": 0,
+          "top1_seeds": [],
+          "top1_p": [],
+          "sc_count": 0,
+          "sc_seeds": []
+        }
+      },
+      "harness_verdict": "clear_under_ordinary_spec_reading",
+      "category": "duplicate_threshold_semantics",
+      "fairness_assessment": "hidden test consistent with explicit examples; visible omits a two-pair duplicate case"
+    }
+  }
+}

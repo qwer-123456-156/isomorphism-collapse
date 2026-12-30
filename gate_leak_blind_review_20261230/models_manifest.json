@@ -1,0 +1,58 @@
+{
+  "experiment": "gate_leak_blind_review_20261230",
+  "generated_at_beijing": "2026-12-30T09:14:09+08:00",
+  "role": "three local open-weight reviewer models across three vendors; not hosted frontier APIs",
+  "models": [
+    {
+      "model_id": "qwen2.5-coder-7b-instruct-q4km",
+      "vendor": "Alibaba (Qwen)",
+      "model_family": "Qwen2.5-Coder-7B-Instruct",
+      "local_path": "C:\\Users\\21182\\dsh_models\\qwen2.5-coder-7b-instruct-q4km\\qwen2.5-coder-7b-instruct-q4_k_m.gguf",
+      "filename": "qwen2.5-coder-7b-instruct-q4_k_m.gguf",
+      "size_bytes": 4683073536,
+      "sha256": "509287f78cb4d4cf6b3843734733b914b2c158e43e22a7f4bf5e963800894d3c",
+      "source_repo": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+      "source_revision": "13fb94bfda8c8cf22497dc57b78f391a9acb426a",
+      "license": "Apache-2.0",
+      "quantization": "Q4_K_M"
+    },
+    {
+      "model_id": "gemma-2-2b-it-q4km",
+      "vendor": "Google (Gemma)",
+      "model_family": "Gemma-2-2B-IT",
+      "local_path": "C:\\Users\\21182\\dsh_models\\gemma-2-2b-it-q4km\\gemma-2-2b-it-Q4_K_M.gguf",
+      "filename": "gemma-2-2b-it-Q4_K_M.gguf",
+      "size_bytes": 1708582752,
+      "sha256": "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+      "source_repo": "bartowski/gemma-2-2b-it-GGUF",
+      "source_base_model": "google/gemma-2-2b-it",
+      "source_revision": "855f67caed130e1befc571b52bd181be2e858883",
+      "license": "Gemma Terms of Use",
+      "quantization": "Q4_K_M"
+    },
+    {
+      "model_id": "phi-3.5-mini-instruct-q4km",
+      "vendor": "Microsoft (Phi)",
+      "model_family": "Phi-3.5-mini-instruct",
+      "local_path": "C:\\Users\\21182\\dsh_models\\phi-3.5-mini-instruct-q4km\\Phi-3.5-mini-instruct-Q4_K_M.gguf",
+      "filename": "Phi-3.5-mini-instruct-Q4_K_M.gguf",
+      "size_bytes": 2393232672,
+      "sha256": "e4165e3a71af97f1b4820da61079826d8752a2088e313af0c7d346796c38eff5",
+      "source_repo": "bartowski/Phi-3.5-mini-instruct-GGUF",
+      "source_base_model": "microsoft/Phi-3.5-mini-instruct",
+      "source_revision": "6d70da17e749a471ccb62ade694486011a75cda3",
+      "license": "MIT",
+      "quantization": "Q4_K_M"
+    }
+  ],
+  "excluded_vendor_sources": {
+    "deepseek": "selector model vendor; excluded from reviewer pool to reduce same-source bias",
+    "openai": "GPT-4o-mini wrong-candidate source; excluded from reviewer pool",
+    "meta": "Llama-3-8B wrong-candidate source; excluded from reviewer pool"
+  },
+  "limitations": [
+    "open-weight local models, not OpenAI/Anthropic/Google hosted APIs; no hosted credentials available",
+    "public benchmark specs may be in pretraining data; contamination cannot be excluded",
+    "model sizes 2B-7B; reviewer capability differs from frontier models"
+  ]
+}

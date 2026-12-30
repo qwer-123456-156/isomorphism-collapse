@@ -1,0 +1,175 @@
+{
+  "definitions": {
+    "candidate": "一个错误候选选项（旧 75 题×每题 2 个错误选项 = 150 个错误候选；另有 75 个 canonical 正确候选）。19 个漏网是 candidate-level 的 wrong candidate 数，不是 19 次 run 选择。",
+    "task": "一个唯一 task_key；旧 75 题中 75 个任务。同一任务若有多个候选漏网，任务级只计一次。",
+    "model_run": "一个 (selector model, seed, task) 三元组；2 models × 3 seeds × 75 tasks = 450 model-runs。"
+  },
+  "candidate_level_leaks": {
+    "wrong_candidates_total": 150,
+    "all_candidate_options_total": 225,
+    "leaked_wrong_candidates": 19,
+    "leak_rate_among_wrong": 0.12666666666666668,
+    "leak_rate_among_all_candidates": 0.08444444444444445,
+    "unique_tasks_with_any_leaked_wrong_candidate": 17,
+    "task_prevalence": 0.22666666666666666,
+    "duplicate_tasks": {
+      "humaneval/154": [
+        "L08",
+        "L09"
+      ],
+      "mbpp/769": [
+        "L17",
+        "L18"
+      ]
+    },
+    "by_source": {
+      "gpt4o_mini": 12,
+      "llama3_8b": 7
+    },
+    "by_dataset": {
+      "humaneval": 9,
+      "mbpp": 10
+    },
+    "visible_one_assertion": 10,
+    "active_selected_by_top1_or_sc_candidates": 6,
+    "note": "19 candidate-level leaks span 17 unique tasks; humaneval/154 has two leaked wrong candidates (L08,L09) and mbpp/769 has two (L17,L18)."
+  },
+  "selection_run_level": {
+    "total_model_runs": 450,
+    "total_runs_per_model": 225,
+    "by_model": {
+      "deepseek-v4-pro": {
+        "top1": {
+          "runs": 11,
+          "rate": 0.04888888888888889,
+          "unique_tasks": 6,
+          "unique_leak_candidates": 6,
+          "tasks": [
+            "humaneval/120",
+            "humaneval/65",
+            "humaneval/77",
+            "humaneval/91",
+            "mbpp/72",
+            "mbpp/801"
+          ],
+          "leak_ids": [
+            "L01",
+            "L02",
+            "L03",
+            "L06",
+            "L11",
+            "L19"
+          ]
+        },
+        "sc": {
+          "runs": 7,
+          "rate": 0.03111111111111111,
+          "unique_tasks": 5,
+          "unique_leak_candidates": 5,
+          "tasks": [
+            "humaneval/120",
+            "humaneval/65",
+            "humaneval/77",
+            "humaneval/91",
+            "mbpp/72"
+          ],
+          "leak_ids": [
+            "L01",
+            "L02",
+            "L03",
+            "L06",
+            "L11"
+          ]
+        },
+        "top1_or_sc_union": {
+          "runs": 11,
+          "rate": 0.04888888888888889,
+          "unique_tasks": 6,
+          "unique_leak_candidates": 6,
+          "tasks": [
+            "humaneval/120",
+            "humaneval/65",
+            "humaneval/77",
+            "humaneval/91",
+            "mbpp/72",
+            "mbpp/801"
+          ],
+          "leak_ids": [
+            "L01",
+            "L02",
+            "L03",
+            "L06",
+            "L11",
+            "L19"
+          ]
+        }
+      },
+      "deepseek-flash": {
+        "top1": {
+          "runs": 3,
+          "rate": 0.013333333333333334,
+          "unique_tasks": 1,
+          "unique_leak_candidates": 1,
+          "tasks": [
+            "humaneval/91"
+          ],
+          "leak_ids": [
+            "L03"
+          ]
+        },
+        "sc": {
+          "runs": 5,
+          "rate": 0.022222222222222223,
+          "unique_tasks": 3,
+          "unique_leak_candidates": 3,
+          "tasks": [
+            "humaneval/65",
+            "humaneval/77",
+            "humaneval/91"
+          ],
+          "leak_ids": [
+            "L01",
+            "L02",
+            "L03"
+          ]
+        },
+        "top1_or_sc_union": {
+          "runs": 5,
+          "rate": 0.022222222222222223,
+          "unique_tasks": 3,
+          "unique_leak_candidates": 3,
+          "tasks": [
+            "humaneval/65",
+            "humaneval/77",
+            "humaneval/91"
+          ],
+          "leak_ids": [
+            "L01",
+            "L02",
+            "L03"
+          ]
+        }
+      }
+    },
+    "combined": {
+      "top1_runs": 14,
+      "top1_rate": 0.03111111111111111,
+      "top1_unique_tasks": 6,
+      "top1_task_rate": 0.08,
+      "sc_runs": 12,
+      "sc_rate": 0.02666666666666667,
+      "sc_unique_tasks": 5,
+      "sc_task_rate": 0.06666666666666667,
+      "top1_or_sc_union_runs": 16,
+      "top1_or_sc_union_rate": 0.035555555555555556,
+      "top1_or_sc_union_unique_tasks": 6,
+      "top1_or_sc_union_task_rate": 0.08,
+      "leaked_candidates_ever_selected_top1_or_sc": 6
+    }
+  },
+  "notes": [
+    "Run-level counts use only actual model selections in the frozen API records; the 19 candidate-level leaks exist regardless of whether any model selected them.",
+    "Top-1 leak-selection counts equal I1 wrong-accepted counts for the old API pilot (11+3=14 of 450 runs).",
+    "The 19-items are not the denominator of the review; the review samples all 19 candidate-level leaks, while denominators report candidate/task/run levels separately."
+  ]
+}
