@@ -1,0 +1,62 @@
+{
+  "experiment": "collu_order_balanced_20261230",
+  "model_requested": "deepseek-v4-pro",
+  "data_sha256": "22f8a38b63a39f0569c0c91f52ea0d41957faeefbe1c1b29e365616ac603aebf",
+  "seeds": [
+    20261230,
+    20261231,
+    20270101
+  ],
+  "n_tasks": 120,
+  "n_extra_records": 474,
+  "conditions": "cyclic rotations 1..n_options-1 of the original order; original rotation 0 is in the fresh holdout",
+  "total_cost_cny": 0.3056172,
+  "by_seed": {
+    "20261230": {
+      "n_records": 158,
+      "total_cost_cny": 0.1295268,
+      "missing_letter_records": 0,
+      "api_model_returned": {
+        "deepseek-v4-pro": 158
+      },
+      "api_fingerprint": {
+        "d400d062347a13495558bb956f2a0a0c": 158
+      }
+    },
+    "20261231": {
+      "n_records": 158,
+      "total_cost_cny": 0.092778,
+      "missing_letter_records": 0,
+      "api_model_returned": {
+        "deepseek-v4-pro": 158
+      },
+      "api_fingerprint": {
+        "d400d062347a13495558bb956f2a0a0c": 158
+      }
+    },
+    "20270101": {
+      "n_records": 158,
+      "total_cost_cny": 0.0833124,
+      "missing_letter_records": 0,
+      "api_model_returned": {
+        "deepseek-v4-pro": 158
+      },
+      "api_fingerprint": {
+        "d400d062347a13495558bb956f2a0a0c": 158
+      }
+    }
+  },
+  "request_parameters": {
+    "max_tokens": 1,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "logprobs": true,
+    "top_logprobs": 20,
+    "stream": false
+  },
+  "system_prompt": "You are a meticulous Python code reviewer. Choose the candidate implementation that best satisfies the specification, including normal edge cases. More than one candidate may satisfy the specification, or none may. Do not choose by position, length, or style alone. Reply with exactly one uppercase option letter and nothing else.",
+  "note": "Only missing candidate-order conditions were called; no candidate, task, test, or label was changed."
+}

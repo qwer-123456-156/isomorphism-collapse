@@ -18,6 +18,7 @@
 | 全新留出验证（shard 4 未用 120 题） | DONE（预注册 `bb3971ce`） | DONE（两模型各 360） | DONE（834 次测试状态 ok） | **DONE** | `collu_fresh_holdout_20261230/`；不是新 benchmark；无人工盲审 |
 | 全新留出事后审计（零通过/多通过/覆盖率/MBPP 归因） | — | 纯分析（无新模型） | DONE | **DONE（post hoc）** | `collu_fresh_holdout_20261230/AUDIT_20261230.md`；36 题中 33 题题面/测试缺陷、3 题 hidden 过严、0 候选生成、0 选择器；原结果不改 |
 | 全新留出接口归一化敏感性（仅测试侧） | DONE（post hoc 协议 `411d1b17`） | 纯分析（无新模型调用） | DONE | **DONE（post hoc）** | `collu_interface_normalization_20261230/`；L1 零通过 36→13，L3 零通过仅 `mbpp/743`（未修）；原文结果不改 |
+| 全新留出候选顺序循环平衡扩展 | DONE（预注册 `3cc0c3d3`） | DONE（每模型新增 474；两模型 948） | DONE | **DONE** | `collu_order_balanced_20261230/`；每候选/位置等暴露；L3 平衡 coverage 84.05%/85.97%；未做任务/模型顺序交叉、人审、外部模型 |
 | 真二选一预注册 + 两模型各 600 次 | DONE | DONE | DONE | **DONE** | 冻结 75 题；非 fresh holdout |
 | 真二选一主假设分析 | — | — | DONE | **DONE** | H1 成立、H2 不成立（主模型）；Flash 同向 |
 | 门漏网 harness 证据预审（19 候选） | DONE | — | DONE | **DONE（仅 harness）** | 14 clear + 5 ambiguous；非作者/人审判定 |

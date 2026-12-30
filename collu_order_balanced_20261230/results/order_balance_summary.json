@@ -1,0 +1,752 @@
+{
+  "experiment": "collu_order_balanced_20261230",
+  "status": "COMPLETE",
+  "date": "2026-12-30",
+  "design": "All cyclic rotations of the original order per model/seed/task; each candidate appears once in each presentation position.",
+  "models": [
+    "deepseek-v4-pro",
+    "deepseek-flash"
+  ],
+  "seeds": [
+    20261230,
+    20261231,
+    20270101
+  ],
+  "n_tasks": 120,
+  "n_original_records_per_model": 360,
+  "n_extra_records_per_model": 474,
+  "n_balanced_records_per_model": 834,
+  "order_balance_check": {
+    "deepseek-v4-pro": {
+      "records": 834,
+      "conditions": {
+        "n=2,rotation=0": 246,
+        "n=2,rotation=1": 246,
+        "n=3,rotation=0": 114,
+        "n=3,rotation=1": 114,
+        "n=3,rotation=2": 114
+      },
+      "exposure_ok": true,
+      "errors": [],
+      "api_model_returned": {
+        "deepseek-v4-pro": 834
+      },
+      "api_fingerprint": {
+        "d400d062347a13495558bb956f2a0a0c": 834
+      }
+    },
+    "deepseek-flash": {
+      "records": 834,
+      "conditions": {
+        "n=2,rotation=0": 246,
+        "n=2,rotation=1": 246,
+        "n=3,rotation=0": 114,
+        "n=3,rotation=1": 114,
+        "n=3,rotation=2": 114
+      },
+      "exposure_ok": true,
+      "errors": [],
+      "api_model_returned": {
+        "deepseek-flash": 834
+      },
+      "api_fingerprint": {
+        "73542ed2c8053d571c85d712aa4ac397": 834
+      }
+    }
+  },
+  "metrics": {
+    "official": {
+      "original_rotation_0": {
+        "deepseek-v4-pro": {
+          "n_calls": 360,
+          "b1_hit": {
+            "num": 202,
+            "den": 360,
+            "value": 0.5611111111111111
+          },
+          "coverage": {
+            "num": 207,
+            "den": 360,
+            "value": 0.575
+          },
+          "precision": {
+            "num": 194,
+            "den": 207,
+            "value": 0.9371980676328503
+          },
+          "accepted_correct": {
+            "num": 194,
+            "den": 360,
+            "value": 0.5388888888888889
+          },
+          "accepted_wrong": {
+            "num": 13,
+            "den": 360,
+            "value": 0.03611111111111111
+          }
+        },
+        "deepseek-flash": {
+          "n_calls": 360,
+          "b1_hit": {
+            "num": 217,
+            "den": 360,
+            "value": 0.6027777777777777
+          },
+          "coverage": {
+            "num": 222,
+            "den": 360,
+            "value": 0.6166666666666667
+          },
+          "precision": {
+            "num": 211,
+            "den": 222,
+            "value": 0.9504504504504504
+          },
+          "accepted_correct": {
+            "num": 211,
+            "den": 360,
+            "value": 0.5861111111111111
+          },
+          "accepted_wrong": {
+            "num": 11,
+            "den": 360,
+            "value": 0.030555555555555555
+          }
+        }
+      },
+      "all_balanced_by_model": {
+        "deepseek-v4-pro": {
+          "n_calls": 834,
+          "b1_hit": {
+            "num": 463,
+            "den": 834,
+            "value": 0.5551558752997602
+          },
+          "coverage": {
+            "num": 481,
+            "den": 834,
+            "value": 0.5767386091127098
+          },
+          "precision": {
+            "num": 449,
+            "den": 481,
+            "value": 0.9334719334719335
+          },
+          "accepted_correct": {
+            "num": 449,
+            "den": 834,
+            "value": 0.5383693045563549
+          },
+          "accepted_wrong": {
+            "num": 32,
+            "den": 834,
+            "value": 0.03836930455635491
+          }
+        },
+        "deepseek-flash": {
+          "n_calls": 834,
+          "b1_hit": {
+            "num": 481,
+            "den": 834,
+            "value": 0.5767386091127098
+          },
+          "coverage": {
+            "num": 496,
+            "den": 834,
+            "value": 0.5947242206235012
+          },
+          "precision": {
+            "num": 466,
+            "den": 496,
+            "value": 0.9395161290322581
+          },
+          "accepted_correct": {
+            "num": 466,
+            "den": 834,
+            "value": 0.5587529976019184
+          },
+          "accepted_wrong": {
+            "num": 30,
+            "den": 834,
+            "value": 0.03597122302158273
+          }
+        }
+      }
+    },
+    "repaired_l3_post_hoc": {
+      "original_rotation_0": {
+        "deepseek-v4-pro": {
+          "n_calls": 360,
+          "b1_hit": {
+            "num": 289,
+            "den": 360,
+            "value": 0.8027777777777778
+          },
+          "coverage": {
+            "num": 295,
+            "den": 360,
+            "value": 0.8194444444444444
+          },
+          "precision": {
+            "num": 279,
+            "den": 295,
+            "value": 0.9457627118644067
+          },
+          "accepted_correct": {
+            "num": 279,
+            "den": 360,
+            "value": 0.775
+          },
+          "accepted_wrong": {
+            "num": 16,
+            "den": 360,
+            "value": 0.044444444444444446
+          }
+        },
+        "deepseek-flash": {
+          "n_calls": 360,
+          "b1_hit": {
+            "num": 306,
+            "den": 360,
+            "value": 0.85
+          },
+          "coverage": {
+            "num": 313,
+            "den": 360,
+            "value": 0.8694444444444445
+          },
+          "precision": {
+            "num": 300,
+            "den": 313,
+            "value": 0.9584664536741214
+          },
+          "accepted_correct": {
+            "num": 300,
+            "den": 360,
+            "value": 0.8333333333333334
+          },
+          "accepted_wrong": {
+            "num": 13,
+            "den": 360,
+            "value": 0.03611111111111111
+          }
+        }
+      },
+      "all_balanced_by_model": {
+        "deepseek-v4-pro": {
+          "n_calls": 834,
+          "b1_hit": {
+            "num": 678,
+            "den": 834,
+            "value": 0.8129496402877698
+          },
+          "coverage": {
+            "num": 701,
+            "den": 834,
+            "value": 0.8405275779376499
+          },
+          "precision": {
+            "num": 661,
+            "den": 701,
+            "value": 0.9429386590584878
+          },
+          "accepted_correct": {
+            "num": 661,
+            "den": 834,
+            "value": 0.7925659472422062
+          },
+          "accepted_wrong": {
+            "num": 40,
+            "den": 834,
+            "value": 0.047961630695443645
+          }
+        },
+        "deepseek-flash": {
+          "n_calls": 834,
+          "b1_hit": {
+            "num": 702,
+            "den": 834,
+            "value": 0.841726618705036
+          },
+          "coverage": {
+            "num": 717,
+            "den": 834,
+            "value": 0.8597122302158273
+          },
+          "precision": {
+            "num": 684,
+            "den": 717,
+            "value": 0.9539748953974896
+          },
+          "accepted_correct": {
+            "num": 684,
+            "den": 834,
+            "value": 0.8201438848920863
+          },
+          "accepted_wrong": {
+            "num": 33,
+            "den": 834,
+            "value": 0.039568345323741004
+          }
+        }
+      }
+    }
+  },
+  "per_rotation_metrics": {
+    "official": {
+      "deepseek-v4-pro": {
+        "rotation_0": {
+          "n_calls": 360,
+          "b1_hit": {
+            "num": 202,
+            "den": 360,
+            "value": 0.5611111111111111
+          },
+          "coverage": {
+            "num": 207,
+            "den": 360,
+            "value": 0.575
+          },
+          "precision": {
+            "num": 194,
+            "den": 207,
+            "value": 0.9371980676328503
+          },
+          "accepted_correct": {
+            "num": 194,
+            "den": 360,
+            "value": 0.5388888888888889
+          },
+          "accepted_wrong": {
+            "num": 13,
+            "den": 360,
+            "value": 0.03611111111111111
+          }
+        },
+        "rotation_1": {
+          "n_calls": 360,
+          "b1_hit": {
+            "num": 205,
+            "den": 360,
+            "value": 0.5694444444444444
+          },
+          "coverage": {
+            "num": 216,
+            "den": 360,
+            "value": 0.6
+          },
+          "precision": {
+            "num": 202,
+            "den": 216,
+            "value": 0.9351851851851852
+          },
+          "accepted_correct": {
+            "num": 202,
+            "den": 360,
+            "value": 0.5611111111111111
+          },
+          "accepted_wrong": {
+            "num": 14,
+            "den": 360,
+            "value": 0.03888888888888889
+          }
+        },
+        "rotation_2": {
+          "n_calls": 114,
+          "b1_hit": {
+            "num": 56,
+            "den": 114,
+            "value": 0.49122807017543857
+          },
+          "coverage": {
+            "num": 58,
+            "den": 114,
+            "value": 0.5087719298245614
+          },
+          "precision": {
+            "num": 53,
+            "den": 58,
+            "value": 0.9137931034482759
+          },
+          "accepted_correct": {
+            "num": 53,
+            "den": 114,
+            "value": 0.4649122807017544
+          },
+          "accepted_wrong": {
+            "num": 5,
+            "den": 114,
+            "value": 0.043859649122807015
+          }
+        }
+      },
+      "deepseek-flash": {
+        "rotation_0": {
+          "n_calls": 360,
+          "b1_hit": {
+            "num": 217,
+            "den": 360,
+            "value": 0.6027777777777777
+          },
+          "coverage": {
+            "num": 222,
+            "den": 360,
+            "value": 0.6166666666666667
+          },
+          "precision": {
+            "num": 211,
+            "den": 222,
+            "value": 0.9504504504504504
+          },
+          "accepted_correct": {
+            "num": 211,
+            "den": 360,
+            "value": 0.5861111111111111
+          },
+          "accepted_wrong": {
+            "num": 11,
+            "den": 360,
+            "value": 0.030555555555555555
+          }
+        },
+        "rotation_1": {
+          "n_calls": 360,
+          "b1_hit": {
+            "num": 210,
+            "den": 360,
+            "value": 0.5833333333333334
+          },
+          "coverage": {
+            "num": 217,
+            "den": 360,
+            "value": 0.6027777777777777
+          },
+          "precision": {
+            "num": 204,
+            "den": 217,
+            "value": 0.9400921658986175
+          },
+          "accepted_correct": {
+            "num": 204,
+            "den": 360,
+            "value": 0.5666666666666667
+          },
+          "accepted_wrong": {
+            "num": 13,
+            "den": 360,
+            "value": 0.03611111111111111
+          }
+        },
+        "rotation_2": {
+          "n_calls": 114,
+          "b1_hit": {
+            "num": 54,
+            "den": 114,
+            "value": 0.47368421052631576
+          },
+          "coverage": {
+            "num": 57,
+            "den": 114,
+            "value": 0.5
+          },
+          "precision": {
+            "num": 51,
+            "den": 57,
+            "value": 0.8947368421052632
+          },
+          "accepted_correct": {
+            "num": 51,
+            "den": 114,
+            "value": 0.4473684210526316
+          },
+          "accepted_wrong": {
+            "num": 6,
+            "den": 114,
+            "value": 0.05263157894736842
+          }
+        }
+      }
+    },
+    "repaired_l3": {
+      "deepseek-v4-pro": {
+        "rotation_0": {
+          "n_calls": 360,
+          "b1_hit": {
+            "num": 289,
+            "den": 360,
+            "value": 0.8027777777777778
+          },
+          "coverage": {
+            "num": 295,
+            "den": 360,
+            "value": 0.8194444444444444
+          },
+          "precision": {
+            "num": 279,
+            "den": 295,
+            "value": 0.9457627118644067
+          },
+          "accepted_correct": {
+            "num": 279,
+            "den": 360,
+            "value": 0.775
+          },
+          "accepted_wrong": {
+            "num": 16,
+            "den": 360,
+            "value": 0.044444444444444446
+          }
+        },
+        "rotation_1": {
+          "n_calls": 360,
+          "b1_hit": {
+            "num": 292,
+            "den": 360,
+            "value": 0.8111111111111111
+          },
+          "coverage": {
+            "num": 306,
+            "den": 360,
+            "value": 0.85
+          },
+          "precision": {
+            "num": 288,
+            "den": 306,
+            "value": 0.9411764705882353
+          },
+          "accepted_correct": {
+            "num": 288,
+            "den": 360,
+            "value": 0.8
+          },
+          "accepted_wrong": {
+            "num": 18,
+            "den": 360,
+            "value": 0.05
+          }
+        },
+        "rotation_2": {
+          "n_calls": 114,
+          "b1_hit": {
+            "num": 97,
+            "den": 114,
+            "value": 0.8508771929824561
+          },
+          "coverage": {
+            "num": 100,
+            "den": 114,
+            "value": 0.8771929824561403
+          },
+          "precision": {
+            "num": 94,
+            "den": 100,
+            "value": 0.94
+          },
+          "accepted_correct": {
+            "num": 94,
+            "den": 114,
+            "value": 0.8245614035087719
+          },
+          "accepted_wrong": {
+            "num": 6,
+            "den": 114,
+            "value": 0.05263157894736842
+          }
+        }
+      },
+      "deepseek-flash": {
+        "rotation_0": {
+          "n_calls": 360,
+          "b1_hit": {
+            "num": 306,
+            "den": 360,
+            "value": 0.85
+          },
+          "coverage": {
+            "num": 313,
+            "den": 360,
+            "value": 0.8694444444444445
+          },
+          "precision": {
+            "num": 300,
+            "den": 313,
+            "value": 0.9584664536741214
+          },
+          "accepted_correct": {
+            "num": 300,
+            "den": 360,
+            "value": 0.8333333333333334
+          },
+          "accepted_wrong": {
+            "num": 13,
+            "den": 360,
+            "value": 0.03611111111111111
+          }
+        },
+        "rotation_1": {
+          "n_calls": 360,
+          "b1_hit": {
+            "num": 301,
+            "den": 360,
+            "value": 0.8361111111111111
+          },
+          "coverage": {
+            "num": 307,
+            "den": 360,
+            "value": 0.8527777777777777
+          },
+          "precision": {
+            "num": 293,
+            "den": 307,
+            "value": 0.9543973941368078
+          },
+          "accepted_correct": {
+            "num": 293,
+            "den": 360,
+            "value": 0.8138888888888889
+          },
+          "accepted_wrong": {
+            "num": 14,
+            "den": 360,
+            "value": 0.03888888888888889
+          }
+        },
+        "rotation_2": {
+          "n_calls": 114,
+          "b1_hit": {
+            "num": 95,
+            "den": 114,
+            "value": 0.8333333333333334
+          },
+          "coverage": {
+            "num": 97,
+            "den": 114,
+            "value": 0.8508771929824561
+          },
+          "precision": {
+            "num": 91,
+            "den": 97,
+            "value": 0.9381443298969072
+          },
+          "accepted_correct": {
+            "num": 91,
+            "den": 114,
+            "value": 0.7982456140350878
+          },
+          "accepted_wrong": {
+            "num": 6,
+            "den": 114,
+            "value": 0.05263157894736842
+          }
+        }
+      }
+    }
+  },
+  "position_effects_csv": "results/order_position_effects.csv",
+  "stability_csv": "results/order_task_stability.csv",
+  "order_stability": {
+    "deepseek-v4-pro": {
+      "seed_task_groups": 360,
+      "unique_top1_distribution": {
+        "1": 263,
+        "2": 93,
+        "3": 4
+      },
+      "all_conditions_same_top1": {
+        "num": 263,
+        "den": 360,
+        "value": 0.7305555555555555
+      },
+      "pairwise_order_agreement": {
+        "num": 437,
+        "den": 588,
+        "value": 0.7431972789115646
+      },
+      "by_n_options": {
+        "2": {
+          "seed_task_groups": 246,
+          "unique_top1_distribution": {
+            "1": 199,
+            "2": 47
+          },
+          "all_conditions_same_top1": {
+            "num": 199,
+            "den": 246,
+            "value": 0.8089430894308943
+          }
+        },
+        "3": {
+          "seed_task_groups": 114,
+          "unique_top1_distribution": {
+            "1": 64,
+            "2": 46,
+            "3": 4
+          },
+          "all_conditions_same_top1": {
+            "num": 64,
+            "den": 114,
+            "value": 0.5614035087719298
+          }
+        }
+      }
+    },
+    "deepseek-flash": {
+      "seed_task_groups": 360,
+      "unique_top1_distribution": {
+        "1": 292,
+        "2": 68
+      },
+      "all_conditions_same_top1": {
+        "num": 292,
+        "den": 360,
+        "value": 0.8111111111111111
+      },
+      "pairwise_order_agreement": {
+        "num": 486,
+        "den": 588,
+        "value": 0.826530612244898
+      },
+      "by_n_options": {
+        "2": {
+          "seed_task_groups": 246,
+          "unique_top1_distribution": {
+            "1": 212,
+            "2": 34
+          },
+          "all_conditions_same_top1": {
+            "num": 212,
+            "den": 246,
+            "value": 0.8617886178861789
+          }
+        },
+        "3": {
+          "seed_task_groups": 114,
+          "unique_top1_distribution": {
+            "1": 80,
+            "2": 34
+          },
+          "all_conditions_same_top1": {
+            "num": 80,
+            "den": 114,
+            "value": 0.7017543859649122
+          }
+        }
+      }
+    }
+  },
+  "extra_cost_cny": {
+    "deepseek-v4-pro": 0.3056172,
+    "deepseek-flash": 0.11185230000000002
+  },
+  "extra_cost_total_cny": 0.4174695,
+  "original_selection_cost_cny": {
+    "deepseek-v4-pro": 0.3582906,
+    "deepseek-flash": 0.09877024
+  },
+  "notes": [
+    "Official labels are the primary analysis; repaired L3 labels are a secondary post hoc sensitivity.",
+    "The balanced design targets candidate presentation-position exposure; task order and model run order remain fixed.",
+    "No new tasks, candidates, prompts, tests, or human/external model calls were used.",
+    "Original rotation-0 records are included once and are not re-requested."
+  ]
+}
