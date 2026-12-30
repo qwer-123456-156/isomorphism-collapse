@@ -21,6 +21,7 @@ from verifykit.core import (  # noqa: E402
     build_run,
     manifest_tree,
     parse_call_file,
+    read_items,
     validate_response_object,
     validate_run,
     write_analysis,
@@ -108,6 +109,14 @@ class KitTests(unittest.TestCase):
         bad.write_text(json.dumps(items()[0]) + "\n" + json.dumps(items()[0]) + "\n", encoding="utf-8")
         with self.assertRaises(KitError):
             build_run(bad, self.tmp / "dupe-run", self.reviewers)
+
+    def test_single_item_jsonl(self) -> None:
+        one = self.tmp / "one.jsonl"
+        one.write_text(json.dumps(items()[0], ensure_ascii=False) + "\n", encoding="utf-8")
+        self.assertEqual(len(read_items(one)), 1)
+        obj = self.tmp / "one.json"
+        obj.write_text(json.dumps(items()[0], ensure_ascii=False), encoding="utf-8")
+        self.assertEqual(len(read_items(obj)), 1)
 
     def test_strict_response_schema(self) -> None:
         self.assertTrue(validate_response_object(response("violates"))["valid"])

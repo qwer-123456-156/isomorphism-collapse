@@ -18,7 +18,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 VERDICTS = ("satisfies", "violates", "uncertain")
 ORDERS = ("spec_first", "code_first")
 REQUIRED_KEYS = {"verdict", "failed_requirement", "counterexample", "reason"}
@@ -68,7 +68,8 @@ def read_items(path: Path) -> list[dict[str, Any]]:
     try:
         data = json.loads(text)
         if isinstance(data, dict):
-            data = data.get("items")
+            # A normal JSON object may be either {"items": [...]} or a single item.
+            data = data["items"] if "items" in data else [data]
     except json.JSONDecodeError:
         data = [json.loads(line) for line in text.splitlines() if line.strip()]
     if not isinstance(data, list):
