@@ -20,6 +20,8 @@
 - **完整性：** 旧核心 scope 在运行前后均为 687 个文件，tree SHA-256 均为 `6986fda614dba81995877ec875e94c996b57e02efbce17158222550a19573cdc`；旧 `gate_leak_blind_review_20261230/`、旧结果、旧测试均未改。
 - **提交记录：** 预注册 `c071fdb`；主结果 `5f38613cb33792bf9f6c8f15aebeebfde80b0780`；补充核对 `c62673fa641f933766ccefbaaccbcdb634c9651b`。
 
+> **展示更新说明（2026-12-30）：** 为 GitHub 展示优化，仓库根 `README.md`、GitHub 仓库简介 / topics 与个人主页 README 已更新；研究代码、数据、原始结果、报告、预注册文件均未改。`core_hash_before.json` / `core_hash_after.json` 是 gate-leak 复核运行时的冻结快照，早于本次展示更新；当前仓库树的哈希会因展示文档改动而变化。
+
 ## 2. 结果数字（仅在本设定内）
 
 ### 2.1 调用级与候选级
