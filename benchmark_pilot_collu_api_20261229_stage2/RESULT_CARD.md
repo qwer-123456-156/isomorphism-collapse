@@ -34,7 +34,7 @@ I1 三口径 Pro：11/225=4.9%、11/124=8.9%、11/112=9.8%；Flash：3/225=1.33%
 - 门候选级（480 候选 = 160 正确 + 320 错误）：正确 160 pass/0 fail，错误 39 pass/281 fail；pass 精度 80.40%，错误泄漏率 12.19%。门一致性 960/960，超时/错误 0。
 - 校准：Pro 平均置信 .890 / 实际 .794 / Brier .148 / ECE .115；Flash .964 / .885 / Brier .092 / ECE .086。位置均衡 B1：Pro 78.64%、Flash 88.40%。
 - 新分片 Flash−Pro B1 差 **+9.17pp**（CI +3.96 到 +14.38），I1 precision +4.06pp（+1.28 到 +7.40）；这与旧 75 题跨 0 的模型差不相同。主模型仍为 V4-Pro。
-- **同题同 seed 交集（2026-12-30 post hoc）：** 共同接受 378、仅 Pro 接受 23、仅 Flash 接受 51、都拒绝 28；所有完整测试失败都在共同接受集（Pro 20、Flash 4），独有接受集均 0 失败。共同接受中 362 个 top1 相同（358 双过、4 双败）、16 个不同（Pro 错/Flash 对）；4 个同候选双失败 cell 去重后只有 2 题（mbpp/722 task146×3 seed、humaneval/79 task28×1 seed）。按题配对 bootstrap 的整体 Flash−Pro I1 precision 差 +4.06pp（+1.28~+7.40）；共同接受集内 +4.23pp（+1.32~+7.77）。只是 post hoc，不是因果定论。
+- **同题同 seed 交集（2026-12-30 post hoc）：** 共同接受 378、仅 Pro 接受 23、仅 Flash 接受 51、都拒绝 28；所有完整测试失败都在共同接受集（Pro 20、Flash 4），独有接受集均 0 失败。共同接受中 362 个 top1 相同（358 双过、4 双败）、16 个不同（Pro 错/Flash 对）；4 个同候选双失败 cell 去重后只有 2 题（mbpp/722 task146×3 seed、humaneval/79 task28×1 seed）。按题去重，Pro 20 个失败 cell 来自 9 道题、Flash 4 个来自 2 道题。按题配对 bootstrap 的整体 Flash−Pro I1 precision 差 +4.06pp（+1.28~+7.40）；共同接受集内 +4.23pp（+1.32~+7.77）。只是 post hoc，不是因果定论。
 - 成本：Pro ¥1.4213622、Flash ¥0.32978176，合计 **¥1.75114396**。
 - **异常：** Flash 有 3/480 次生成字母为 `D`（选项只有 A/B/C）；两模型 480 次均能提取完整 A/B/C 概率、无缺失字母，评分始终取概率 argmax，不取生成字母。详见 [新分片报告](new_split_20261229/REPORT.md) 与 `results/deepseek-flash/posthoc_diagnostics.json`。
 - 独立校验 [validate_newsplit.py](new_split_20261229/validate_newsplit.py)：59 项全部通过（`results/validation_checks.json`）。

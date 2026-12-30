@@ -409,8 +409,50 @@
       "new split easier than old 75",
       "no human review",
       "official labels not human-certified",
-      "not full benchmark"
-    ]
+      "not full benchmark",
+      "candidate construction reused the same official full-test labels used for evaluation (canonical pass all; wrong fail at least one; hidden also used); labels and construction not independent"
+    ],
+    "construction_caveat_20261230": "Candidate construction reused the same official full-test labels used for evaluation (canonical pass all; wrong candidates fail at least one; hidden also used); fixed 1 correct + 2 wrong per task; not independent confirmation or real-world accuracy.",
+    "posthoc_overlap_20261230": {
+      "cells_total": 480,
+      "both_accepted": 378,
+      "pro_only_accepted": 23,
+      "flash_only_accepted": 51,
+      "neither_accepted": 28,
+      "pro_failures": 20,
+      "flash_failures": 4,
+      "all_failures_in_both_accepted": true,
+      "pro_failures_unique_tasks": 9,
+      "flash_failures_unique_tasks": 2,
+      "same_top1_candidate_cells": 362,
+      "same_top1_both_correct": 358,
+      "same_top1_both_wrong": 4,
+      "different_top1_candidate_cells": 16,
+      "different_top1_pro_wrong_flash_right": 16,
+      "different_top1_unique_tasks": 7,
+      "jointly_wrong_cells": 4,
+      "jointly_wrong_unique_tasks": 2,
+      "jointly_wrong_task_keys": [
+        "mbpp/722",
+        "humaneval/79"
+      ],
+      "paired_flash_minus_pro_precision_pp": 4.055130239668891,
+      "paired_ci95_pp": [
+        1.2807881773398977,
+        7.397738729655767
+      ],
+      "shared_accepted_precision_flash_minus_pro_pp": 4.232804232804233,
+      "shared_accepted_precision_ci95_pp": [
+        1.3192612137203241,
+        7.774798927613935
+      ],
+      "coverage_diff_flash_minus_pro_pp": 5.833333333333333,
+      "coverage_diff_ci95_pp": [
+        1.25,
+        10.416666666666668
+      ],
+      "note": "Post hoc; 160-task cluster bootstrap with all 3 runs per sampled task, 10,000 resamples, seed 20261229, percentile interval; not independent confirmation."
+    }
   },
   "binary_source": {
     "status": "DONE; frozen 75 tasks; not a fresh holdout",
@@ -832,7 +874,9 @@
     "Flash point estimates not definitive; old model difference CI crossed 0; primary model remains v4-pro",
     "semi-synthetic visible augmentation is oracle-leaking upper bound and not deployable",
     "author audit and oral scripts incomplete",
-    "API top-20 first-token measurement only; generated-letter anomalies recorded; costs exclude DSH session/human/ops"
+    "API top-20 first-token measurement only; generated-letter anomalies recorded; costs exclude DSH session/human/ops",
+    "new-split wrong candidates were filtered by the same official full tests used for evaluation (canonical pass all; wrong fail at least one; hidden also used); labels and construction are not independent",
+    "new-split I1 precision is conditional on the constructed fixed 3-choice set; not independent confirmation or real-world accuracy"
   ],
   "reproduction_commands": [
     "cd benchmark_pilot_collu_api_20261229_stage2/new_split_20261229",
@@ -867,7 +911,9 @@
     "cost_and_stability": "cost_and_stability.md",
     "presentation_sync": "presentation_sync_20261229.md",
     "public_experiment_page": "public_site_20261219/experiments/collu_api_stage2/index.html",
-    "optimization_package": "optimization_20261229/README.md"
+    "optimization_package": "optimization_20261229/README.md",
+    "posthoc_overlap_20261230": "new_split_20261229/POSTHOC_OVERLAP_AND_NEXT_ROUND_20261230.md",
+    "next_round_freeze_draft": "next_round_freeze_20261230/FREEZE_CHECKLIST_DRAFT.md"
   },
   "cost_and_stability": {
     "file": "cost_and_stability.md",
@@ -947,5 +993,7 @@
       "find two Python-literate human reviewers for a small human-review pilot; use existing protocol and consent"
     ],
     "no_new_model_calls": true
-  }
+  },
+  "date_beijing_addendum": "2026-12-30",
+  "interpretation_caveat_20261230": "New-split I1 precision 95.01% (V4-Pro) / 99.07% (Flash) is conditional precision on a constructed fixed 3-choice set, not full accuracy or real-world accuracy. Wrong candidates were filtered by the same official full tests used for evaluation: canonical must pass all tests, wrong candidates must fail at least one full test; tasks required >=2 wrong candidates from >=2 source models; visible/hidden split happened after selection, so hidden tests also participated in construction. Labels and candidate construction are not independent; no human review."
 }

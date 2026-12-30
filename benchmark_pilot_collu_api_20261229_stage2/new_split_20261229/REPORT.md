@@ -81,7 +81,7 @@ I1 = top-1 候选经 visible 单元测试，门失败才送审。precision 分�
 | 仅 Flash 接受 | 51 | Flash 0 |
 | 两模型都不接受 | 28 | — |
 
-所有完整测试失败都在共同接受的 378 个 cell 里，各自独有的接受集均为 0 失败。共同接受中 362 个 top1 候选编号相同（358 个两边通过、4 个两边失败），16 个不同（全部为 Pro 错、Flash 对）。"共同接受"不能假定候选相同。按题配对 bootstrap：整体 precision 差 Flash−Pro 为 +4.06pp（95% CI +1.28 到 +7.40）；仅共同接受集内为 +4.23pp（+1.32 到 +7.77）。4 个"同候选双失败"cell 去重后只有 2 道题（mbpp/722 task_index 146 三个 seed；humaneval/79 task_index 28 一个 seed），重复 seed 不是独立题。完整表与区间口径见追补文件。
+所有完整测试失败都在共同接受的 378 个 cell 里，各自独有的接受集均为 0 失败。共同接受中 362 个 top1 候选编号相同（358 个两边通过、4 个两边失败），16 个不同（全部为 Pro 错、Flash 对）。"共同接受"不能假定候选相同。按题配对 bootstrap：整体 precision 差 Flash−Pro 为 +4.06pp（95% CI +1.28 到 +7.40）；仅共同接受集内为 +4.23pp（+1.32 到 +7.77）。4 个"同候选双失败"cell 去重后只有 2 道题（mbpp/722 task_index 146 三个 seed；humaneval/79 task_index 28 一个 seed），重复 seed 不是独立题。按题去重，20 个 Pro 失败 cell 来自 9 道题，4 个 Flash 失败 cell 来自 2 道题。完整表与区间口径见追补文件。
 
 ## 7. 数据与运行校验
 
