@@ -1,0 +1,29 @@
+{
+  "experiment": "collu_fresh_holdout_20261230",
+  "model_requested": "deepseek-v4-pro",
+  "data": "C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\collu_fresh_holdout_20261230\\data\\collu_fresh_holdout_120.json",
+  "data_sha256": "22f8a38b63a39f0569c0c91f52ea0d41957faeefbe1c1b29e365616ac603aebf",
+  "seeds": [
+    20261230,
+    20261231,
+    20270101
+  ],
+  "n_tasks": 120,
+  "n_records": 360,
+  "total_cost_cny": 0.3582906,
+  "mean_input_tokens": 298.25,
+  "sum_forward_seconds": 387.20918480010005,
+  "request_parameters": {
+    "max_tokens": 1,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "logprobs": true,
+    "top_logprobs": 20,
+    "stream": false
+  },
+  "system_prompt": "You are a meticulous Python code reviewer. Choose the candidate implementation that best satisfies the specification, including normal edge cases. More than one candidate may satisfy the specification, or none may. Do not choose by position, length, or style alone. Reply with exactly one uppercase option letter and nothing else.",
+  "note": "This run only calls the selector. Visible/hidden tests are executed by run_tests_holdout.py after the selector calls; selector prompts contain no tests or labels."
+}

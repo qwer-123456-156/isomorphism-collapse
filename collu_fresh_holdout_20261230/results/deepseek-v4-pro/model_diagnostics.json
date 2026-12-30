@@ -1,0 +1,366 @@
+{
+  "experiment": "collu_fresh_holdout_20261230",
+  "model_requested": "deepseek-v4-pro",
+  "api_base": "https://api.deepseek.com",
+  "endpoint": "https://api.deepseek.com/chat/completions",
+  "auth_mode": "account",
+  "request_parameters": {
+    "max_tokens": 1,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "logprobs": true,
+    "top_logprobs": 20,
+    "stream": false
+  },
+  "system_prompt": "You are a meticulous Python code reviewer. Choose the candidate implementation that best satisfies the specification, including normal edge cases. More than one candidate may satisfy the specification, or none may. Do not choose by position, length, or style alone. Reply with exactly one uppercase option letter and nothing else.",
+  "price_as_of": "2026-12-29",
+  "price_source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "price_table_cny_per_million": {
+    "deepseek-flash": {
+      "offpeak": {
+        "cache_hit": 0.02,
+        "cache_miss": 1.0,
+        "output": 4.0
+      },
+      "peak": {
+        "cache_hit": 0.04,
+        "cache_miss": 2.0,
+        "output": 8.0
+      }
+    },
+    "deepseek-v4-pro": {
+      "offpeak": {
+        "cache_hit": 0.15,
+        "cache_miss": 4.5,
+        "output": 13.5
+      },
+      "peak": {
+        "cache_hit": 0.3,
+        "cache_miss": 9.0,
+        "output": 27.0
+      }
+    }
+  },
+  "data_sha256": "22f8a38b63a39f0569c0c91f52ea0d41957faeefbe1c1b29e365616ac603aebf",
+  "pipeline_probe": {
+    "task_key": "humaneval/22",
+    "order": [
+      0,
+      2,
+      1
+    ],
+    "prompt_sha256": "f2ab8b431eed33d68fe644c2ca9a7487cd1f2014e99ba56d38bb1cda5b45926d",
+    "first_input_tokens": 339,
+    "first_letter_evidence": {
+      "A": [
+        {
+          "token": "A",
+          "logprob": -2.2970412,
+          "bytes": [
+            65
+          ]
+        },
+        {
+          "token": " A",
+          "logprob": -14.701254,
+          "bytes": [
+            32,
+            65
+          ]
+        }
+      ],
+      "B": [
+        {
+          "token": "B",
+          "logprob": -7.2695885,
+          "bytes": [
+            66
+          ]
+        }
+      ],
+      "C": [
+        {
+          "token": "C",
+          "logprob": -0.10680212,
+          "bytes": [
+            67
+          ]
+        },
+        {
+          "token": " C",
+          "logprob": -13.401228,
+          "bytes": [
+            32,
+            67
+          ]
+        }
+      ]
+    },
+    "first_position_top_logprobs": [
+      {
+        "token": "C",
+        "logprob": -0.10680212,
+        "bytes": [
+          67
+        ]
+      },
+      {
+        "token": "A",
+        "logprob": -2.2970412,
+        "bytes": [
+          65
+        ]
+      },
+      {
+        "token": "B",
+        "logprob": -7.2695885,
+        "bytes": [
+          66
+        ]
+      },
+      {
+        "token": "Both",
+        "logprob": -11.169134,
+        "bytes": [
+          66,
+          111,
+          116,
+          104
+        ]
+      },
+      {
+        "token": "All",
+        "logprob": -11.213329,
+        "bytes": [
+          65,
+          108,
+          108
+        ]
+      },
+      {
+        "token": "```",
+        "logprob": -12.536848,
+        "bytes": [
+          96,
+          96,
+          96
+        ]
+      },
+      {
+        "token": "D",
+        "logprob": -12.925377,
+        "bytes": [
+          68
+        ]
+      },
+      {
+        "token": " C",
+        "logprob": -13.401228,
+        "bytes": [
+          32,
+          67
+        ]
+      },
+      {
+        "token": " ",
+        "logprob": -13.82233,
+        "bytes": [
+          32
+        ]
+      },
+      {
+        "token": "Candidate",
+        "logprob": -13.898973,
+        "bytes": [
+          67,
+          97,
+          110,
+          100,
+          105,
+          100,
+          97,
+          116,
+          101
+        ]
+      },
+      {
+        "token": "None",
+        "logprob": -13.934055,
+        "bytes": [
+          78,
+          111,
+          110,
+          101
+        ]
+      },
+      {
+        "token": "The",
+        "logprob": -14.286699,
+        "bytes": [
+          84,
+          104,
+          101
+        ]
+      },
+      {
+        "token": "<｜｜end▁of▁sentence｜｜>",
+        "logprob": -14.462225,
+        "bytes": [
+          60,
+          239,
+          189,
+          156,
+          239,
+          189,
+          156,
+          101,
+          110,
+          100,
+          226,
+          150,
+          129,
+          111,
+          102,
+          226,
+          150,
+          129,
+          115,
+          101,
+          110,
+          116,
+          101,
+          110,
+          99,
+          101,
+          239,
+          189,
+          156,
+          239,
+          189,
+          156,
+          62
+        ]
+      },
+      {
+        "token": " A",
+        "logprob": -14.701254,
+        "bytes": [
+          32,
+          65
+        ]
+      },
+      {
+        "token": "[",
+        "logprob": -14.781883,
+        "bytes": [
+          91
+        ]
+      },
+      {
+        "token": "_C",
+        "logprob": -14.870487,
+        "bytes": [
+          95,
+          67
+        ]
+      },
+      {
+        "token": "There",
+        "logprob": -14.95072,
+        "bytes": [
+          84,
+          104,
+          101,
+          114,
+          101
+        ]
+      },
+      {
+        "token": "H",
+        "logprob": -15.042477,
+        "bytes": [
+          72
+        ]
+      },
+      {
+        "token": "`",
+        "logprob": -15.222248,
+        "bytes": [
+          96
+        ]
+      },
+      {
+        "token": "Cannot",
+        "logprob": -15.302797,
+        "bytes": [
+          67,
+          97,
+          110,
+          110,
+          111,
+          116
+        ]
+      }
+    ],
+    "first_scored_probs_by_presentation": [
+      0.1005605905846011,
+      0.0006964279311057602,
+      0.8987429814842931
+    ],
+    "first_generated_token": "C",
+    "first_finish_reason": "length",
+    "first_api_meta": {
+      "url": "https://api.deepseek.com/chat/completions",
+      "model_requested": "deepseek-v4-pro",
+      "model_returned": "deepseek-v4-pro",
+      "response_id": "f353cf29-7e19-4552-b267-bfff47c0258b",
+      "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+      "response_created": 1798628818,
+      "request_parameters": {
+        "model": "deepseek-v4-pro",
+        "max_tokens": 1,
+        "temperature": 1.0,
+        "top_p": 1.0,
+        "thinking": {
+          "type": "disabled"
+        },
+        "logprobs": true,
+        "top_logprobs": 20,
+        "stream": false
+      },
+      "attempts": 1,
+      "started_at": "2026-12-30T19:06:58+08:00",
+      "usage": {
+        "prompt_tokens": 339,
+        "completion_tokens": 1,
+        "total_tokens": 340,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 339
+      },
+      "peak": false,
+      "price_bucket": "offpeak",
+      "prices": {
+        "cache_hit": 0.15,
+        "cache_miss": 4.5,
+        "output": 13.5
+      },
+      "cache_hit_tokens": 0,
+      "cache_miss_tokens": 339,
+      "prompt_tokens": 339,
+      "completion_tokens": 1,
+      "cost_cny": 0.001539,
+      "price_as_of": "2026-12-29",
+      "price_source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/"
+    }
+  }
+}

@@ -1,0 +1,958 @@
+{
+  "experiment": "collu_fresh_holdout_20261230",
+  "date": "2026-12-30",
+  "primary_label": "hidden",
+  "secondary_label": "full",
+  "n_tasks": 120,
+  "candidate_count_distribution": {
+    "2": 82,
+    "3": 38
+  },
+  "dataset_counts": {
+    "humaneval": 20,
+    "mbpp": 100
+  },
+  "judgeable_tasks_hidden": 120,
+  "judgeable_tasks_full": 120,
+  "undecided_tasks_hidden": 0,
+  "undecided_tasks_full": 0,
+  "task_classes_hidden": {
+    "0": 36,
+    "1": 50,
+    "2": 25,
+    "3": 9
+  },
+  "task_classes_full": {
+    "0": 37,
+    "1": 51,
+    "2": 23,
+    "3": 9
+  },
+  "test_status_counts": {
+    "ok": 834
+  },
+  "test_all_status_ok": true,
+  "by_model": {
+    "deepseek-v4-pro": {
+      "primary_hidden": {
+        "overall": {
+          "n_attempts": 360,
+          "judgeable_attempts": 360,
+          "b1_hit": {
+            "num": 202,
+            "den": 360,
+            "point": 0.5611111111111111
+          },
+          "i1_coverage": {
+            "num": 207,
+            "den": 360,
+            "point": 0.575
+          },
+          "i1_precision": {
+            "num": 194,
+            "den": 207,
+            "point": 0.9371980676328503
+          },
+          "zero_pass_accept": {
+            "num": 6,
+            "den": 108,
+            "point": 0.05555555555555555
+          },
+          "random_b1_baseline": 0.4638888888888889,
+          "judgeable_share": 1.0,
+          "bootstrap_ci95": {
+            "b1": {
+              "ci_low": 0.4722222222222222,
+              "ci_high": 0.6472222222222223,
+              "n": 10000
+            },
+            "coverage": {
+              "ci_low": 0.4861111111111111,
+              "ci_high": 0.6611111111111111,
+              "n": 10000
+            },
+            "precision": {
+              "ci_low": 0.8733031674208145,
+              "ci_high": 0.9854368932038835,
+              "n": 10000
+            },
+            "zero_pass_accept": {
+              "ci_low": 0.0,
+              "ci_high": 0.14285714285714285,
+              "n": 10000
+            }
+          }
+        },
+        "by_seed": [
+          {
+            "seed": 20261230,
+            "b1_hit": 0.55,
+            "i1_coverage": 0.5666666666666667,
+            "i1_precision": 0.9264705882352942,
+            "zero_pass_accept": 0.05555555555555555,
+            "n_attempts": 120
+          },
+          {
+            "seed": 20261231,
+            "b1_hit": 0.5583333333333333,
+            "i1_coverage": 0.5666666666666667,
+            "i1_precision": 0.9411764705882353,
+            "zero_pass_accept": 0.05555555555555555,
+            "n_attempts": 120
+          },
+          {
+            "seed": 20270101,
+            "b1_hit": 0.575,
+            "i1_coverage": 0.5916666666666667,
+            "i1_precision": 0.9436619718309859,
+            "zero_pass_accept": 0.05555555555555555,
+            "n_attempts": 120
+          }
+        ],
+        "by_candidate_count": {
+          "2": {
+            "n_attempts": 246,
+            "judgeable_attempts": 246,
+            "b1_hit": {
+              "num": 146,
+              "den": 246,
+              "point": 0.5934959349593496
+            },
+            "i1_coverage": {
+              "num": 147,
+              "den": 246,
+              "point": 0.5975609756097561
+            },
+            "i1_precision": {
+              "num": 140,
+              "den": 147,
+              "point": 0.9523809523809523
+            },
+            "zero_pass_accept": {
+              "num": 0,
+              "den": 54,
+              "point": 0.0
+            },
+            "random_b1_baseline": 0.4878048780487805,
+            "judgeable_share": 1.0,
+            "bootstrap_ci95": {
+              "b1": {
+                "ci_low": 0.4878048780487805,
+                "ci_high": 0.6951219512195121,
+                "n": 10000
+              },
+              "coverage": {
+                "ci_low": 0.491869918699187,
+                "ci_high": 0.6991869918699187,
+                "n": 10000
+              },
+              "precision": {
+                "ci_low": 0.8888888888888888,
+                "ci_high": 1.0,
+                "n": 10000
+              },
+              "zero_pass_accept": {
+                "ci_low": 0.0,
+                "ci_high": 0.0,
+                "n": 10000
+              }
+            }
+          },
+          "3": {
+            "n_attempts": 114,
+            "judgeable_attempts": 114,
+            "b1_hit": {
+              "num": 56,
+              "den": 114,
+              "point": 0.49122807017543857
+            },
+            "i1_coverage": {
+              "num": 60,
+              "den": 114,
+              "point": 0.5263157894736842
+            },
+            "i1_precision": {
+              "num": 54,
+              "den": 60,
+              "point": 0.9
+            },
+            "zero_pass_accept": {
+              "num": 6,
+              "den": 54,
+              "point": 0.1111111111111111
+            },
+            "random_b1_baseline": 0.41228070175438597,
+            "judgeable_share": 1.0,
+            "bootstrap_ci95": {
+              "b1": {
+                "ci_low": 0.34210526315789475,
+                "ci_high": 0.6403508771929824,
+                "n": 10000
+              },
+              "coverage": {
+                "ci_low": 0.3684210526315789,
+                "ci_high": 0.6842105263157895,
+                "n": 10000
+              },
+              "precision": {
+                "ci_low": 0.75,
+                "ci_high": 1.0,
+                "n": 10000
+              },
+              "zero_pass_accept": {
+                "ci_low": 0.0,
+                "ci_high": 0.2727272727272727,
+                "n": 10000
+              }
+            }
+          }
+        },
+        "three_candidate_subset": {
+          "n_attempts": 114,
+          "judgeable_attempts": 114,
+          "b1_hit": {
+            "num": 56,
+            "den": 114,
+            "point": 0.49122807017543857
+          },
+          "i1_coverage": {
+            "num": 60,
+            "den": 114,
+            "point": 0.5263157894736842
+          },
+          "i1_precision": {
+            "num": 54,
+            "den": 60,
+            "point": 0.9
+          },
+          "zero_pass_accept": {
+            "num": 6,
+            "den": 54,
+            "point": 0.1111111111111111
+          },
+          "random_b1_baseline": 0.41228070175438597,
+          "judgeable_share": 1.0,
+          "bootstrap_ci95": {
+            "b1": {
+              "ci_low": 0.34210526315789475,
+              "ci_high": 0.6403508771929824,
+              "n": 10000
+            },
+            "coverage": {
+              "ci_low": 0.3684210526315789,
+              "ci_high": 0.6842105263157895,
+              "n": 10000
+            },
+            "precision": {
+              "ci_low": 0.75,
+              "ci_high": 1.0,
+              "n": 10000
+            },
+            "zero_pass_accept": {
+              "ci_low": 0.0,
+              "ci_high": 0.2727272727272727,
+              "n": 10000
+            }
+          }
+        },
+        "by_dataset": {
+          "humaneval": {
+            "n_attempts": 60,
+            "judgeable_attempts": 60,
+            "b1_hit": {
+              "num": 59,
+              "den": 60,
+              "point": 0.9833333333333333
+            },
+            "i1_coverage": {
+              "num": 59,
+              "den": 60,
+              "point": 0.9833333333333333
+            },
+            "i1_precision": {
+              "num": 59,
+              "den": 59,
+              "point": 1.0
+            },
+            "zero_pass_accept": {
+              "num": 0,
+              "den": 0,
+              "point": null
+            },
+            "random_b1_baseline": 0.625,
+            "judgeable_share": 1.0
+          },
+          "mbpp": {
+            "n_attempts": 300,
+            "judgeable_attempts": 300,
+            "b1_hit": {
+              "num": 143,
+              "den": 300,
+              "point": 0.4766666666666667
+            },
+            "i1_coverage": {
+              "num": 148,
+              "den": 300,
+              "point": 0.49333333333333335
+            },
+            "i1_precision": {
+              "num": 135,
+              "den": 148,
+              "point": 0.9121621621621622
+            },
+            "zero_pass_accept": {
+              "num": 6,
+              "den": 108,
+              "point": 0.05555555555555555
+            },
+            "random_b1_baseline": 0.43166666666666664,
+            "judgeable_share": 1.0
+          }
+        },
+        "by_task_class": {
+          "0": {
+            "n_attempts": 108,
+            "judgeable_attempts": 108,
+            "b1_hit": {
+              "num": 0,
+              "den": 108,
+              "point": 0.0
+            },
+            "i1_coverage": {
+              "num": 6,
+              "den": 108,
+              "point": 0.05555555555555555
+            },
+            "i1_precision": {
+              "num": 0,
+              "den": 6,
+              "point": 0.0
+            },
+            "zero_pass_accept": {
+              "num": 6,
+              "den": 108,
+              "point": 0.05555555555555555
+            },
+            "random_b1_baseline": 0.0,
+            "judgeable_share": 1.0
+          },
+          "1": {
+            "n_attempts": 150,
+            "judgeable_attempts": 150,
+            "b1_hit": {
+              "num": 101,
+              "den": 150,
+              "point": 0.6733333333333333
+            },
+            "i1_coverage": {
+              "num": 106,
+              "den": 150,
+              "point": 0.7066666666666667
+            },
+            "i1_precision": {
+              "num": 99,
+              "den": 106,
+              "point": 0.9339622641509434
+            },
+            "zero_pass_accept": {
+              "num": 0,
+              "den": 0,
+              "point": null
+            },
+            "random_b1_baseline": 0.49333333333333335,
+            "judgeable_share": 1.0
+          },
+          "2": {
+            "n_attempts": 75,
+            "judgeable_attempts": 75,
+            "b1_hit": {
+              "num": 74,
+              "den": 75,
+              "point": 0.9866666666666667
+            },
+            "i1_coverage": {
+              "num": 68,
+              "den": 75,
+              "point": 0.9066666666666666
+            },
+            "i1_precision": {
+              "num": 68,
+              "den": 68,
+              "point": 1.0
+            },
+            "zero_pass_accept": {
+              "num": 0,
+              "den": 0,
+              "point": null
+            },
+            "random_b1_baseline": 0.88,
+            "judgeable_share": 1.0
+          },
+          "3": {
+            "n_attempts": 27,
+            "judgeable_attempts": 27,
+            "b1_hit": {
+              "num": 27,
+              "den": 27,
+              "point": 1.0
+            },
+            "i1_coverage": {
+              "num": 27,
+              "den": 27,
+              "point": 1.0
+            },
+            "i1_precision": {
+              "num": 27,
+              "den": 27,
+              "point": 1.0
+            },
+            "zero_pass_accept": {
+              "num": 0,
+              "den": 0,
+              "point": null
+            },
+            "random_b1_baseline": 1.0,
+            "judgeable_share": 1.0
+          }
+        }
+      },
+      "secondary_full": {
+        "overall": {
+          "n_attempts": 360,
+          "judgeable_attempts": 360,
+          "b1_hit": {
+            "num": 194,
+            "den": 360,
+            "point": 0.5388888888888889
+          },
+          "i1_coverage": {
+            "num": 207,
+            "den": 360,
+            "point": 0.575
+          },
+          "i1_precision": {
+            "num": 194,
+            "den": 207,
+            "point": 0.9371980676328503
+          },
+          "zero_pass_accept": {
+            "num": 6,
+            "den": 111,
+            "point": 0.05405405405405406
+          },
+          "random_b1_baseline": 0.4527777777777778,
+          "judgeable_share": 1.0,
+          "bootstrap_ci95": {
+            "b1": {
+              "ci_low": 0.45,
+              "ci_high": 0.625,
+              "n": 10000
+            },
+            "coverage": {
+              "ci_low": 0.4861111111111111,
+              "ci_high": 0.6611111111111111,
+              "n": 10000
+            },
+            "precision": {
+              "ci_low": 0.8733031674208145,
+              "ci_high": 0.9854368932038835,
+              "n": 10000
+            },
+            "zero_pass_accept": {
+              "ci_low": 0.0,
+              "ci_high": 0.1388888888888889,
+              "n": 10000
+            }
+          }
+        },
+        "by_seed": [
+          {
+            "seed": 20261230,
+            "b1_hit": 0.525,
+            "i1_coverage": 0.5666666666666667,
+            "i1_precision": 0.9264705882352942,
+            "zero_pass_accept": 0.05405405405405406,
+            "n_attempts": 120
+          },
+          {
+            "seed": 20261231,
+            "b1_hit": 0.5333333333333333,
+            "i1_coverage": 0.5666666666666667,
+            "i1_precision": 0.9411764705882353,
+            "zero_pass_accept": 0.05405405405405406,
+            "n_attempts": 120
+          },
+          {
+            "seed": 20270101,
+            "b1_hit": 0.5583333333333333,
+            "i1_coverage": 0.5916666666666667,
+            "i1_precision": 0.9436619718309859,
+            "zero_pass_accept": 0.05405405405405406,
+            "n_attempts": 120
+          }
+        ]
+      }
+    },
+    "deepseek-flash": {
+      "primary_hidden": {
+        "overall": {
+          "n_attempts": 360,
+          "judgeable_attempts": 360,
+          "b1_hit": {
+            "num": 217,
+            "den": 360,
+            "point": 0.6027777777777777
+          },
+          "i1_coverage": {
+            "num": 222,
+            "den": 360,
+            "point": 0.6166666666666667
+          },
+          "i1_precision": {
+            "num": 211,
+            "den": 222,
+            "point": 0.9504504504504504
+          },
+          "zero_pass_accept": {
+            "num": 6,
+            "den": 108,
+            "point": 0.05555555555555555
+          },
+          "random_b1_baseline": 0.4638888888888889,
+          "judgeable_share": 1.0,
+          "bootstrap_ci95": {
+            "b1": {
+              "ci_low": 0.5166666666666667,
+              "ci_high": 0.6861111111111111,
+              "n": 10000
+            },
+            "coverage": {
+              "ci_low": 0.5305555555555556,
+              "ci_high": 0.7,
+              "n": 10000
+            },
+            "precision": {
+              "ci_low": 0.8974358974358975,
+              "ci_high": 0.9904306220095693,
+              "n": 10000
+            },
+            "zero_pass_accept": {
+              "ci_low": 0.0,
+              "ci_high": 0.14285714285714285,
+              "n": 10000
+            }
+          }
+        },
+        "by_seed": [
+          {
+            "seed": 20261230,
+            "b1_hit": 0.6,
+            "i1_coverage": 0.6166666666666667,
+            "i1_precision": 0.9459459459459459,
+            "zero_pass_accept": 0.05555555555555555,
+            "n_attempts": 120
+          },
+          {
+            "seed": 20261231,
+            "b1_hit": 0.6083333333333333,
+            "i1_coverage": 0.625,
+            "i1_precision": 0.9466666666666667,
+            "zero_pass_accept": 0.05555555555555555,
+            "n_attempts": 120
+          },
+          {
+            "seed": 20270101,
+            "b1_hit": 0.6,
+            "i1_coverage": 0.6083333333333333,
+            "i1_precision": 0.958904109589041,
+            "zero_pass_accept": 0.05555555555555555,
+            "n_attempts": 120
+          }
+        ],
+        "by_candidate_count": {
+          "2": {
+            "n_attempts": 246,
+            "judgeable_attempts": 246,
+            "b1_hit": {
+              "num": 162,
+              "den": 246,
+              "point": 0.6585365853658537
+            },
+            "i1_coverage": {
+              "num": 164,
+              "den": 246,
+              "point": 0.6666666666666666
+            },
+            "i1_precision": {
+              "num": 159,
+              "den": 164,
+              "point": 0.9695121951219512
+            },
+            "zero_pass_accept": {
+              "num": 0,
+              "den": 54,
+              "point": 0.0
+            },
+            "random_b1_baseline": 0.4878048780487805,
+            "judgeable_share": 1.0,
+            "bootstrap_ci95": {
+              "b1": {
+                "ci_low": 0.556910569105691,
+                "ci_high": 0.7520325203252033,
+                "n": 10000
+              },
+              "coverage": {
+                "ci_low": 0.5650406504065041,
+                "ci_high": 0.7601626016260162,
+                "n": 10000
+              },
+              "precision": {
+                "ci_low": 0.9245283018867925,
+                "ci_high": 1.0,
+                "n": 10000
+              },
+              "zero_pass_accept": {
+                "ci_low": 0.0,
+                "ci_high": 0.0,
+                "n": 10000
+              }
+            }
+          },
+          "3": {
+            "n_attempts": 114,
+            "judgeable_attempts": 114,
+            "b1_hit": {
+              "num": 55,
+              "den": 114,
+              "point": 0.4824561403508772
+            },
+            "i1_coverage": {
+              "num": 58,
+              "den": 114,
+              "point": 0.5087719298245614
+            },
+            "i1_precision": {
+              "num": 52,
+              "den": 58,
+              "point": 0.896551724137931
+            },
+            "zero_pass_accept": {
+              "num": 6,
+              "den": 54,
+              "point": 0.1111111111111111
+            },
+            "random_b1_baseline": 0.41228070175438597,
+            "judgeable_share": 1.0,
+            "bootstrap_ci95": {
+              "b1": {
+                "ci_low": 0.32456140350877194,
+                "ci_high": 0.6403508771929824,
+                "n": 10000
+              },
+              "coverage": {
+                "ci_low": 0.3508771929824561,
+                "ci_high": 0.6666666666666666,
+                "n": 10000
+              },
+              "precision": {
+                "ci_low": 0.7428571428571429,
+                "ci_high": 1.0,
+                "n": 10000
+              },
+              "zero_pass_accept": {
+                "ci_low": 0.0,
+                "ci_high": 0.2727272727272727,
+                "n": 10000
+              }
+            }
+          }
+        },
+        "three_candidate_subset": {
+          "n_attempts": 114,
+          "judgeable_attempts": 114,
+          "b1_hit": {
+            "num": 55,
+            "den": 114,
+            "point": 0.4824561403508772
+          },
+          "i1_coverage": {
+            "num": 58,
+            "den": 114,
+            "point": 0.5087719298245614
+          },
+          "i1_precision": {
+            "num": 52,
+            "den": 58,
+            "point": 0.896551724137931
+          },
+          "zero_pass_accept": {
+            "num": 6,
+            "den": 54,
+            "point": 0.1111111111111111
+          },
+          "random_b1_baseline": 0.41228070175438597,
+          "judgeable_share": 1.0,
+          "bootstrap_ci95": {
+            "b1": {
+              "ci_low": 0.32456140350877194,
+              "ci_high": 0.6403508771929824,
+              "n": 10000
+            },
+            "coverage": {
+              "ci_low": 0.3508771929824561,
+              "ci_high": 0.6666666666666666,
+              "n": 10000
+            },
+            "precision": {
+              "ci_low": 0.7428571428571429,
+              "ci_high": 1.0,
+              "n": 10000
+            },
+            "zero_pass_accept": {
+              "ci_low": 0.0,
+              "ci_high": 0.2727272727272727,
+              "n": 10000
+            }
+          }
+        },
+        "by_dataset": {
+          "humaneval": {
+            "n_attempts": 60,
+            "judgeable_attempts": 60,
+            "b1_hit": {
+              "num": 59,
+              "den": 60,
+              "point": 0.9833333333333333
+            },
+            "i1_coverage": {
+              "num": 59,
+              "den": 60,
+              "point": 0.9833333333333333
+            },
+            "i1_precision": {
+              "num": 59,
+              "den": 59,
+              "point": 1.0
+            },
+            "zero_pass_accept": {
+              "num": 0,
+              "den": 0,
+              "point": null
+            },
+            "random_b1_baseline": 0.625,
+            "judgeable_share": 1.0
+          },
+          "mbpp": {
+            "n_attempts": 300,
+            "judgeable_attempts": 300,
+            "b1_hit": {
+              "num": 158,
+              "den": 300,
+              "point": 0.5266666666666666
+            },
+            "i1_coverage": {
+              "num": 163,
+              "den": 300,
+              "point": 0.5433333333333333
+            },
+            "i1_precision": {
+              "num": 152,
+              "den": 163,
+              "point": 0.9325153374233128
+            },
+            "zero_pass_accept": {
+              "num": 6,
+              "den": 108,
+              "point": 0.05555555555555555
+            },
+            "random_b1_baseline": 0.43166666666666664,
+            "judgeable_share": 1.0
+          }
+        },
+        "by_task_class": {
+          "0": {
+            "n_attempts": 108,
+            "judgeable_attempts": 108,
+            "b1_hit": {
+              "num": 0,
+              "den": 108,
+              "point": 0.0
+            },
+            "i1_coverage": {
+              "num": 6,
+              "den": 108,
+              "point": 0.05555555555555555
+            },
+            "i1_precision": {
+              "num": 0,
+              "den": 6,
+              "point": 0.0
+            },
+            "zero_pass_accept": {
+              "num": 6,
+              "den": 108,
+              "point": 0.05555555555555555
+            },
+            "random_b1_baseline": 0.0,
+            "judgeable_share": 1.0
+          },
+          "1": {
+            "n_attempts": 150,
+            "judgeable_attempts": 150,
+            "b1_hit": {
+              "num": 118,
+              "den": 150,
+              "point": 0.7866666666666666
+            },
+            "i1_coverage": {
+              "num": 120,
+              "den": 150,
+              "point": 0.8
+            },
+            "i1_precision": {
+              "num": 115,
+              "den": 120,
+              "point": 0.9583333333333334
+            },
+            "zero_pass_accept": {
+              "num": 0,
+              "den": 0,
+              "point": null
+            },
+            "random_b1_baseline": 0.49333333333333335,
+            "judgeable_share": 1.0
+          },
+          "2": {
+            "n_attempts": 75,
+            "judgeable_attempts": 75,
+            "b1_hit": {
+              "num": 72,
+              "den": 75,
+              "point": 0.96
+            },
+            "i1_coverage": {
+              "num": 69,
+              "den": 75,
+              "point": 0.92
+            },
+            "i1_precision": {
+              "num": 69,
+              "den": 69,
+              "point": 1.0
+            },
+            "zero_pass_accept": {
+              "num": 0,
+              "den": 0,
+              "point": null
+            },
+            "random_b1_baseline": 0.88,
+            "judgeable_share": 1.0
+          },
+          "3": {
+            "n_attempts": 27,
+            "judgeable_attempts": 27,
+            "b1_hit": {
+              "num": 27,
+              "den": 27,
+              "point": 1.0
+            },
+            "i1_coverage": {
+              "num": 27,
+              "den": 27,
+              "point": 1.0
+            },
+            "i1_precision": {
+              "num": 27,
+              "den": 27,
+              "point": 1.0
+            },
+            "zero_pass_accept": {
+              "num": 0,
+              "den": 0,
+              "point": null
+            },
+            "random_b1_baseline": 1.0,
+            "judgeable_share": 1.0
+          }
+        }
+      },
+      "secondary_full": {
+        "overall": {
+          "n_attempts": 360,
+          "judgeable_attempts": 360,
+          "b1_hit": {
+            "num": 211,
+            "den": 360,
+            "point": 0.5861111111111111
+          },
+          "i1_coverage": {
+            "num": 222,
+            "den": 360,
+            "point": 0.6166666666666667
+          },
+          "i1_precision": {
+            "num": 211,
+            "den": 222,
+            "point": 0.9504504504504504
+          },
+          "zero_pass_accept": {
+            "num": 6,
+            "den": 111,
+            "point": 0.05405405405405406
+          },
+          "random_b1_baseline": 0.4527777777777778,
+          "judgeable_share": 1.0,
+          "bootstrap_ci95": {
+            "b1": {
+              "ci_low": 0.5,
+              "ci_high": 0.6694444444444444,
+              "n": 10000
+            },
+            "coverage": {
+              "ci_low": 0.5305555555555556,
+              "ci_high": 0.7,
+              "n": 10000
+            },
+            "precision": {
+              "ci_low": 0.8974358974358975,
+              "ci_high": 0.9904306220095693,
+              "n": 10000
+            },
+            "zero_pass_accept": {
+              "ci_low": 0.0,
+              "ci_high": 0.1388888888888889,
+              "n": 10000
+            }
+          }
+        },
+        "by_seed": [
+          {
+            "seed": 20261230,
+            "b1_hit": 0.5833333333333334,
+            "i1_coverage": 0.6166666666666667,
+            "i1_precision": 0.9459459459459459,
+            "zero_pass_accept": 0.05405405405405406,
+            "n_attempts": 120
+          },
+          {
+            "seed": 20261231,
+            "b1_hit": 0.5916666666666667,
+            "i1_coverage": 0.625,
+            "i1_precision": 0.9466666666666667,
+            "zero_pass_accept": 0.05405405405405406,
+            "n_attempts": 120
+          },
+          {
+            "seed": 20270101,
+            "b1_hit": 0.5833333333333334,
+            "i1_coverage": 0.6083333333333333,
+            "i1_precision": 0.958904109589041,
+            "zero_pass_accept": 0.05405405405405406,
+            "n_attempts": 120
+          }
+        ]
+      }
+    }
+  },
+  "note": "Primary labels use hidden tests only; visible tests are gate-only. Full-test labels are a secondary sensitivity check. No human review or semantic adjudication was performed. Candidate construction did not use test outcomes."
+}

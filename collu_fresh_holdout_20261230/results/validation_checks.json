@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-30",
+  "checks_total": 38,
+  "checks_passed": 38,
+  "checks_failed": 0,
+  "all_ok": true,
+  "checks": [
+    {
+      "check": "prereg hash experiment_spec.md",
+      "ok": true,
+      "detail": "e45670077202c028e64af55efc5fbea89d1da7fa4d2c600f5f7feba686c8ae50"
+    },
+    {
+      "check": "prereg hash data/collu_fresh_holdout_120.json",
+      "ok": true,
+      "detail": "22f8a38b63a39f0569c0c91f52ea0d41957faeefbe1c1b29e365616ac603aebf"
+    },
+    {
+      "check": "prereg hash build_fresh_holdout.py",
+      "ok": true,
+      "detail": "7403fe107cad5debbf58d97fc0c780c5479b1ee320417b690b8f7c7cf02d8113"
+    },
+    {
+      "check": "prereg hash run_selector_holdout.py",
+      "ok": true,
+      "detail": "fad5353f213841cab16ebb55b95a34ede0c0cde0501c6f8c1a6ff38652812e83"
+    },
+    {
+      "check": "prereg hash run_tests_holdout.py",
+      "ok": true,
+      "detail": "a8a65511c932c733a873ccc274fba1d003fa2f0d07c756e6cf589df56977aabd"
+    },
+    {
+      "check": "prereg hash analyze_fresh_holdout.py",
+      "ok": true,
+      "detail": "8d4a5f49cf81f78c563032e1090e126dd21fa6ccf47eee99b5eb79942e94c14c"
+    },
+    {
+      "check": "prereg hash collu_common.py",
+      "ok": true,
+      "detail": "d730ee3b2d77461d5e0355a1398f575e31e98d8d7adc16aa726feff1772af424"
+    },
+    {
+      "check": "data tasks 120",
+      "ok": true,
+      "detail": 120
+    },
+    {
+      "check": "data hash matches manifest",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "candidate counts 2/3",
+      "ok": true,
+      "detail": {
+        "2": 82,
+        "3": 38
+      }
+    },
+    {
+      "check": "datasets 20/100",
+      "ok": true,
+      "detail": {
+        "humaneval": 20,
+        "mbpp": 100
+      }
+    },
+    {
+      "check": "no labels in task options",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "deepseek-v4-pro records 360",
+      "ok": true,
+      "detail": 360
+    },
+    {
+      "check": "deepseek-v4-pro unique seed-task keys",
+      "ok": true,
+      "detail": 360
+    },
+    {
+      "check": "deepseek-v4-pro seeds",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "deepseek-v4-pro candidate counts valid",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "deepseek-v4-pro top1 valid",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "deepseek-v4-pro no missing letters",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "deepseek-v4-pro no source labels in prompt",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "deepseek-flash records 360",
+      "ok": true,
+      "detail": 360
+    },
+    {
+      "check": "deepseek-flash unique seed-task keys",
+      "ok": true,
+      "detail": 360
+    },
+    {
+      "check": "deepseek-flash seeds",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "deepseek-flash candidate counts valid",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "deepseek-flash top1 valid",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "deepseek-flash no missing letters",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "deepseek-flash no source labels in prompt",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "test work items",
+      "ok": true,
+      "detail": [
+        834,
+        834
+      ]
+    },
+    {
+      "check": "all test status ok",
+      "ok": true,
+      "detail": {
+        "ok": 834
+      }
+    },
+    {
+      "check": "test data hash matches",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "summary tasks",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "all judgeable",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "zero-pass all mbpp",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "deepseek-v4-pro summary present",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "deepseek-v4-pro attempts 360",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "deepseek-v4-pro B1 denominator 360",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "deepseek-flash summary present",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "deepseek-flash attempts 360",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "deepseek-flash B1 denominator 360",
+      "ok": true,
+      "detail": null
+    }
+  ]
+}

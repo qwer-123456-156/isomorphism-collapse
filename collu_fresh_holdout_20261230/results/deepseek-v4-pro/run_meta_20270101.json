@@ -1,0 +1,22 @@
+{
+  "run_seed": 20270101,
+  "run_seconds": 135.29436039924622,
+  "n_tasks": 120,
+  "model_requested": "deepseek-v4-pro",
+  "total_input_tokens": 35790,
+  "mean_input_tokens": 298.25,
+  "total_forward_seconds": 135.2824607999064,
+  "total_completion_tokens": 120,
+  "total_cost_cny": 0.0858366,
+  "max_api_retries_observed": 1,
+  "missing_letter_records": 0,
+  "generated_letter_counts": {
+    "A": 48,
+    "B": 55,
+    "C": 17
+  },
+  "finish_reason_counts": {
+    "length": 120
+  },
+  "pipelines": null
+}

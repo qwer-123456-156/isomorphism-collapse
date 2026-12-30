@@ -28,6 +28,7 @@
 | [new_split_20261229/](new_split_20261229/) | 数据构建、预注册、两模型 480 task-runs、诊断、校验、报告 | DONE（[REPORT.md](new_split_20261229/REPORT.md)） |
 | [new_split_20261229/POSTHOC_OVERLAP_AND_NEXT_ROUND_20261230.md](new_split_20261229/POSTHOC_OVERLAP_AND_NEXT_ROUND_20261230.md) | 2026-12-30 口径追补：同题同 seed 交集、标签依赖、证据强弱、下一轮端点草案 | POST_HOC DONE |
 | [next_round_freeze_20261230/FREEZE_CHECKLIST_DRAFT.md](next_round_freeze_20261230/FREEZE_CHECKLIST_DRAFT.md) | 下一轮冻结清单草案（数据/预算留空，未冻结） | DRAFT |
+| [../collu_fresh_holdout_20261230/](../collu_fresh_holdout_20261230/) | 2026-12-30 全新留出验证：shard 4 未用 120 题；候选构造不看测试，允许 0/1/多通过候选 | DONE（[REPORT.md](../collu_fresh_holdout_20261230/REPORT.md)） |
 | [binary_source_20261229/](binary_source_20261229/) | 真实 A/B 二选一预注册、两模型各 600 次、题级 bootstrap | DONE（[REPORT.md](binary_source_20261229/REPORT.md)） |
 | [gate_leak_audit_20261229/](gate_leak_audit_20261229/) | 19 个漏网证据、harness 预审、半盲作者证据包与空白表、12 条复核队列样本、visible 加强对照 | harness DONE；**作者待填写**（[REPORT.md](gate_leak_audit_20261229/REPORT.md)） |
 | [human_review_pilot_spec.md](human_review_pilot_spec.md) | 人审试点协议（Q 40 + A 40 + 可选 R 80） | **SPEC_ONLY**，未执行 |

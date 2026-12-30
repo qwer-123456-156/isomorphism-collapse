@@ -15,6 +15,7 @@
 | 新分片独立校验 | — | — | DONE | **DONE** | 59 项全过；`new_split_20261229/results/validation_checks.json` |
 | 新分片口径追补：同题同 seed 交集、标签依赖、证据强弱 | — | 纯分析（无新模型） | DONE | **DONE（post hoc）** | `new_split_20261229/POSTHOC_OVERLAP_AND_NEXT_ROUND_20261230.md`；旧结果不改 |
 | 下一轮冻结清单草案（数据/预算留空） | DRAFT | — | — | **DRAFT（未冻结）** | `next_round_freeze_20261230/FREEZE_CHECKLIST_DRAFT.md` |
+| 全新留出验证（shard 4 未用 120 题） | DONE（预注册 `bb3971ce`） | DONE（两模型各 360） | DONE（834 次测试状态 ok） | **DONE** | `collu_fresh_holdout_20261230/`；不是新 benchmark；无人工盲审 |
 | 真二选一预注册 + 两模型各 600 次 | DONE | DONE | DONE | **DONE** | 冻结 75 题；非 fresh holdout |
 | 真二选一主假设分析 | — | — | DONE | **DONE** | H1 成立、H2 不成立（主模型）；Flash 同向 |
 | 门漏网 harness 证据预审（19 候选） | DONE | — | DONE | **DONE（仅 harness）** | 14 clear + 5 ambiguous；非作者/人审判定 |
