@@ -22,14 +22,25 @@
 - 数据：Collu-Bench shard 4 中排除旧 75 题、旧新分片 160 题后剩下的未用任务；120 题 = 20 HumanEval + 100 MBPP。
 - 候选：全部不同的 `model_output` + 一个确定性 `closest_gt` canonical；不按测试结果筛选；82 题为 2 候选，38 题为 3 候选。
 - 测试：visible = floor(n/2)，hidden = 其余；visible 只给 I1 门，hidden 才是主标签；full 仅作敏感性。
-- 选择器：`deepseek-v4-pro`、`deepseek-flash`；3 个新 seed；提示词允许"多个或没有候选满足"，不含测试和标签。
+- 选择器：`deepseek-v4-pro`、`deepseek-flash`；3 个 seed；提示词允许"多个或没有候选满足"，不含测试和标签。两个 seed 数值与上一轮重叠，但任务集不同。
 - 无人工盲审、无语义裁定；测试通过只是代理标签。
 - 完整性校验：[results/validation_checks.json](results/validation_checks.json) 38/38 通过。
+
+## 事后审计（2026-12-30）
+
+- **36 个零通过题：** 33 题主因是题面/测试缺陷（参数签名 16、函数名 9、返回格式 8），3 题是 hidden 测试过严/边界未定义；**0 题候选生成全错、0 题选择器全错**。canonical 仅 2/36 通过 visible、0/36 通过 hidden。
+- **覆盖率分母：** I1 coverage = accepted/全部 360 attempts，零通过题的 108 次 attempt 仍在分母中，错误接受也计入 accepted。57.50%/61.67% 不是“自动接受正确率”；后者是 194/360、211/360。排除零通过题后接受率会升为 79.76%/85.71%。
+- **34 个多通过题：** 按 hidden 标签，2/77 个通过候选被 visible 拒绝，top-1 误拒为 6/102、3/102；多通过题错误自动接受为 0。代码复核显示这些“标签误拒”并非都是语义上无争议的正确算法；详见审计。
+- **定位：** 精度仍高但覆盖暴露瓶颈；最直接的问题是任务/测试契约质量，不是选择器全面失效，也不是全量 Collu-Bench 成绩。
 
 ## 文件
 
 - [实验规范](experiment_spec.md)
 - [完整报告](REPORT.md)
+- [事后审计（零通过/覆盖率/多通过/MBPP 归因）](AUDIT_20261230.md)
+- [逐题零通过审计 CSV](results/zero_pass_audit.csv)
+- [逐题多通过审计 CSV](results/multi_pass_gate_audit.csv)
+- [审计汇总 JSON](results/zero_pass_audit_summary.json)
 - [预注册 manifest](preregistration_manifest.json)
 - [数据](data/collu_fresh_holdout_120.json)
 - [分析结果](results/summary_metrics.json)

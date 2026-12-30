@@ -1,0 +1,2493 @@
+[
+  {
+    "task_index": 20,
+    "task_key": "mbpp/16",
+    "fn_name": "text_lowercase_underscore",
+    "spec": "Write a function to find sequences of lowercase letters joined with an underscore.",
+    "n_options": 3,
+    "tests_total": 4,
+    "visible_n": 2,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false,
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": true,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          true,
+          true
+        ],
+        "full_results": [
+          true,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false,
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      0,
+      3
+    ],
+    "hidden_test_indices": [
+      1,
+      2
+    ]
+  },
+  {
+    "task_index": 21,
+    "task_key": "mbpp/57",
+    "fn_name": "find_Max_Num",
+    "spec": "Write a python function to find the largest number that can be formed with the given digits.",
+    "n_options": 2,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      0
+    ],
+    "hidden_test_indices": [
+      1,
+      2
+    ]
+  },
+  {
+    "task_index": 24,
+    "task_key": "mbpp/70",
+    "fn_name": "get_equal",
+    "spec": "Write a function to find whether all the given tuples have equal length or not.",
+    "n_options": 2,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      1
+    ],
+    "hidden_test_indices": [
+      0,
+      2
+    ]
+  },
+  {
+    "task_index": 33,
+    "task_key": "mbpp/119",
+    "fn_name": "search",
+    "spec": "Write a python function to find the element that appears only once in a sorted array.",
+    "n_options": 3,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      2
+    ],
+    "hidden_test_indices": [
+      0,
+      1
+    ]
+  },
+  {
+    "task_index": 34,
+    "task_key": "mbpp/125",
+    "fn_name": "find_length",
+    "spec": "Write a function to find the maximum difference between the number of 0s and number of 1s in any sub-string of the given binary string.",
+    "n_options": 2,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      0
+    ],
+    "hidden_test_indices": [
+      1,
+      2
+    ]
+  },
+  {
+    "task_index": 36,
+    "task_key": "mbpp/137",
+    "fn_name": "zero_count",
+    "spec": "Write a function to find the ration of zeroes in an array of integers.",
+    "n_options": 3,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": true,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          true
+        ],
+        "visible_results": [
+          true
+        ],
+        "full_results": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": true,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          true
+        ],
+        "visible_results": [
+          true
+        ],
+        "full_results": [
+          false,
+          true,
+          true
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      1
+    ],
+    "hidden_test_indices": [
+      0,
+      2
+    ]
+  },
+  {
+    "task_index": 37,
+    "task_key": "mbpp/160",
+    "fn_name": "find_solution",
+    "spec": "Write a function to find x and y that satisfies ax + by = n.",
+    "n_options": 2,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      0
+    ],
+    "hidden_test_indices": [
+      1,
+      2
+    ]
+  },
+  {
+    "task_index": 38,
+    "task_key": "mbpp/167",
+    "fn_name": "next_power_of_2",
+    "spec": "Write a python function to find smallest power of 2 greater than or equal to n.",
+    "n_options": 2,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      1
+    ],
+    "hidden_test_indices": [
+      0,
+      2
+    ]
+  },
+  {
+    "task_index": 40,
+    "task_key": "mbpp/245",
+    "fn_name": "max_sum",
+    "spec": "Write a function to find the maximum sum of bi-tonic sub-sequence for the given array.",
+    "n_options": 2,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      2
+    ],
+    "hidden_test_indices": [
+      0,
+      1
+    ]
+  },
+  {
+    "task_index": 46,
+    "task_key": "mbpp/285",
+    "fn_name": "text_match_two_three",
+    "spec": "Write a function that matches a string that has an a followed by two to three 'b'.",
+    "n_options": 3,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      2
+    ],
+    "hidden_test_indices": [
+      0,
+      1
+    ]
+  },
+  {
+    "task_index": 61,
+    "task_key": "mbpp/454",
+    "fn_name": "text_match_wordz",
+    "spec": "Write a function that matches a word containing 'z'.",
+    "n_options": 3,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      1
+    ],
+    "hidden_test_indices": [
+      0,
+      2
+    ]
+  },
+  {
+    "task_index": 63,
+    "task_key": "mbpp/468",
+    "fn_name": "max_product",
+    "spec": "Write a function to find the maximum product formed by multiplying numbers of an increasing subsequence of that array.",
+    "n_options": 3,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      1
+    ],
+    "hidden_test_indices": [
+      0,
+      2
+    ]
+  },
+  {
+    "task_index": 64,
+    "task_key": "mbpp/471",
+    "fn_name": "find_remainder",
+    "spec": "Write a python function to find remainder of array multiplication divided by n.",
+    "n_options": 2,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      2
+    ],
+    "hidden_test_indices": [
+      0,
+      1
+    ]
+  },
+  {
+    "task_index": 72,
+    "task_key": "mbpp/576",
+    "fn_name": "is_Sub_Array",
+    "spec": "Write a python function to check whether an array is subarray of another or not.",
+    "n_options": 3,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      0
+    ],
+    "hidden_test_indices": [
+      1,
+      2
+    ]
+  },
+  {
+    "task_index": 78,
+    "task_key": "mbpp/597",
+    "fn_name": "find_kth",
+    "spec": "Write a function to find kth element from the given two sorted arrays.",
+    "n_options": 3,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      2
+    ],
+    "hidden_test_indices": [
+      0,
+      1
+    ]
+  },
+  {
+    "task_index": 84,
+    "task_key": "mbpp/620",
+    "fn_name": "largest_subset",
+    "spec": "Write a function to find the largest subset where each pair is divisible.",
+    "n_options": 3,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      0
+    ],
+    "hidden_test_indices": [
+      1,
+      2
+    ]
+  },
+  {
+    "task_index": 85,
+    "task_key": "mbpp/626",
+    "fn_name": "triangle_area",
+    "spec": "Write a python function to find the largest triangle that can be inscribed in the semicircle.",
+    "n_options": 3,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": true,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          true
+        ],
+        "visible_results": [
+          true
+        ],
+        "full_results": [
+          true,
+          false,
+          true
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": true,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          true
+        ],
+        "full_results": [
+          true,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      0
+    ],
+    "hidden_test_indices": [
+      1,
+      2
+    ]
+  },
+  {
+    "task_index": 86,
+    "task_key": "mbpp/633",
+    "fn_name": "pair_xor_Sum",
+    "spec": "Write a python function to find the sum of xor of all pairs of numbers in the given array.",
+    "n_options": 2,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      0
+    ],
+    "hidden_test_indices": [
+      1,
+      2
+    ]
+  },
+  {
+    "task_index": 88,
+    "task_key": "mbpp/643",
+    "fn_name": "text_match_wordz_middle",
+    "spec": "Write a function that matches a word containing 'z', not at the start or end of the word.",
+    "n_options": 3,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      0
+    ],
+    "hidden_test_indices": [
+      1,
+      2
+    ]
+  },
+  {
+    "task_index": 89,
+    "task_key": "mbpp/721",
+    "fn_name": "maxAverageOfPath",
+    "spec": "Write a function to find a path with the maximum average over all existing paths for the given square matrix of size n*n.",
+    "n_options": 3,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      1
+    ],
+    "hidden_test_indices": [
+      0,
+      2
+    ]
+  },
+  {
+    "task_index": 91,
+    "task_key": "mbpp/734",
+    "fn_name": "sum_Of_Subarray_Prod",
+    "spec": "Write a python function to find sum of products of all possible subarrays.",
+    "n_options": 2,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      2
+    ],
+    "hidden_test_indices": [
+      0,
+      1
+    ]
+  },
+  {
+    "task_index": 92,
+    "task_key": "mbpp/737",
+    "fn_name": "check_str",
+    "spec": "Write a function to check whether the given string is starting with a vowel or not using regex.",
+    "n_options": 2,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      1
+    ],
+    "hidden_test_indices": [
+      0,
+      2
+    ]
+  },
+  {
+    "task_index": 95,
+    "task_key": "mbpp/742",
+    "fn_name": "area_tetrahedron",
+    "spec": "Write a function to caluclate the area of a tetrahedron.",
+    "n_options": 3,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      2
+    ],
+    "hidden_test_indices": [
+      0,
+      1
+    ]
+  },
+  {
+    "task_index": 96,
+    "task_key": "mbpp/743",
+    "fn_name": "rotate_right",
+    "spec": "Write a function to rotate a given list by specified number of items to the right direction.",
+    "n_options": 2,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      1
+    ],
+    "hidden_test_indices": [
+      0,
+      2
+    ]
+  },
+  {
+    "task_index": 98,
+    "task_key": "mbpp/751",
+    "fn_name": "check_min_heap",
+    "spec": "Write a function to check if the given array represents min heap or not.",
+    "n_options": 3,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      1
+    ],
+    "hidden_test_indices": [
+      0,
+      2
+    ]
+  },
+  {
+    "task_index": 102,
+    "task_key": "mbpp/757",
+    "fn_name": "count_reverse_pairs",
+    "spec": "Write a function to count the pairs of reverse strings in the given string list.",
+    "n_options": 2,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      0
+    ],
+    "hidden_test_indices": [
+      1,
+      2
+    ]
+  },
+  {
+    "task_index": 103,
+    "task_key": "mbpp/760",
+    "fn_name": "unique_Element",
+    "spec": "Write a python function to check whether an array contains only one distinct element or not.",
+    "n_options": 2,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      2
+    ],
+    "hidden_test_indices": [
+      0,
+      1
+    ]
+  },
+  {
+    "task_index": 105,
+    "task_key": "mbpp/763",
+    "fn_name": "find_min_diff",
+    "spec": "Write a python function to find the minimum difference between any two elements in a given array.",
+    "n_options": 3,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      0
+    ],
+    "hidden_test_indices": [
+      1,
+      2
+    ]
+  },
+  {
+    "task_index": 107,
+    "task_key": "mbpp/777",
+    "fn_name": "find_sum",
+    "spec": "Write a python function to find the sum of non-repeated elements in a given array.",
+    "n_options": 2,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      1
+    ],
+    "hidden_test_indices": [
+      0,
+      2
+    ]
+  },
+  {
+    "task_index": 109,
+    "task_key": "mbpp/781",
+    "fn_name": "count_divisors",
+    "spec": "Write a python function to check whether the count of divisors is even or odd.",
+    "n_options": 3,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      1
+    ],
+    "hidden_test_indices": [
+      0,
+      2
+    ]
+  },
+  {
+    "task_index": 110,
+    "task_key": "mbpp/782",
+    "fn_name": "odd_length_sum",
+    "spec": "Write a python function to find the sum of all odd length subarrays.",
+    "n_options": 2,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      2
+    ],
+    "hidden_test_indices": [
+      0,
+      1
+    ]
+  },
+  {
+    "task_index": 112,
+    "task_key": "mbpp/787",
+    "fn_name": "text_match_three",
+    "spec": "Write a function that matches a string that has an a followed by three 'b'.",
+    "n_options": 3,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      0
+    ],
+    "hidden_test_indices": [
+      1,
+      2
+    ]
+  },
+  {
+    "task_index": 115,
+    "task_key": "mbpp/793",
+    "fn_name": "last",
+    "spec": "Write a python function to find the last position of an element in a sorted array.",
+    "n_options": 2,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      1
+    ],
+    "hidden_test_indices": [
+      0,
+      2
+    ]
+  },
+  {
+    "task_index": 116,
+    "task_key": "mbpp/794",
+    "fn_name": "text_starta_endb",
+    "spec": "Write a function that matches a string that has an 'a' followed by anything, ending in 'b'.",
+    "n_options": 2,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      2
+    ],
+    "hidden_test_indices": [
+      0,
+      1
+    ]
+  },
+  {
+    "task_index": 117,
+    "task_key": "mbpp/803",
+    "fn_name": "is_perfect_square",
+    "spec": "Write a python function to check whether the given number is a perfect square or not.",
+    "n_options": 3,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "model_output",
+        "source_model": "gpt4o_mini",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      1
+    ],
+    "hidden_test_indices": [
+      0,
+      2
+    ]
+  },
+  {
+    "task_index": 118,
+    "task_key": "mbpp/804",
+    "fn_name": "is_product_even",
+    "spec": "Write a python function to check whether the product of numbers is even or not.",
+    "n_options": 2,
+    "tests_total": 3,
+    "visible_n": 1,
+    "hidden_n": 2,
+    "options": [
+      {
+        "candidate_index": 0,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": false,
+        "full_pass": false,
+        "hidden_results": [
+          false,
+          false
+        ],
+        "visible_results": [
+          false
+        ],
+        "full_results": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "visible_test_indices": [
+      1
+    ],
+    "hidden_test_indices": [
+      0,
+      2
+    ]
+  }
+]

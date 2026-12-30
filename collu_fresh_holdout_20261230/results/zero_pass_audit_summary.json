@@ -1,0 +1,1308 @@
+{
+  "audit": "post hoc static spec/code/test review plus first-failure diagnostics; no human blind review",
+  "date": "2026-12-30",
+  "source": {
+    "data": "data/collu_fresh_holdout_120.json",
+    "test_labels": "results/test_results.json",
+    "diagnostics": "results/zero_pass_exception_diagnostics.json",
+    "zero_pass_case_packet": "results/zero_pass_cases.md"
+  },
+  "zero_pass": {
+    "n_tasks": 36,
+    "all_mbpp": true,
+    "primary_counts": {
+      "题面/测试有毛病": 33,
+      "hidden测试过严": 3,
+      "候选生成全错": 0,
+      "模型选择器全错": 0
+    },
+    "primary_task_keys": {
+      "题面/测试有毛病": [
+        "mbpp/16",
+        "mbpp/57",
+        "mbpp/70",
+        "mbpp/119",
+        "mbpp/125",
+        "mbpp/160",
+        "mbpp/167",
+        "mbpp/245",
+        "mbpp/285",
+        "mbpp/454",
+        "mbpp/468",
+        "mbpp/471",
+        "mbpp/576",
+        "mbpp/597",
+        "mbpp/620",
+        "mbpp/633",
+        "mbpp/643",
+        "mbpp/721",
+        "mbpp/734",
+        "mbpp/737",
+        "mbpp/743",
+        "mbpp/751",
+        "mbpp/757",
+        "mbpp/760",
+        "mbpp/763",
+        "mbpp/777",
+        "mbpp/781",
+        "mbpp/782",
+        "mbpp/787",
+        "mbpp/793",
+        "mbpp/794",
+        "mbpp/803",
+        "mbpp/804"
+      ],
+      "hidden测试过严": [
+        "mbpp/137",
+        "mbpp/626",
+        "mbpp/742"
+      ],
+      "候选生成全错": [],
+      "模型选择器全错": []
+    },
+    "subtype_counts": {
+      "参数签名/调用约定": 16,
+      "函数名/接口名称": 9,
+      "返回格式未定义": 8,
+      "精度/舍入规则未定义": 1,
+      "未定义负数边界": 1,
+      "精确浮点比较（同时影响 visible）": 1
+    },
+    "n_options_distribution": {
+      "2": 18,
+      "3": 18
+    },
+    "tests_total_distribution": {
+      "3": 35,
+      "4": 1
+    },
+    "canonical": {
+      "visible_pass_tasks": 2,
+      "hidden_pass_tasks": 0,
+      "visible_fail_tasks": 34,
+      "visible_pass_keys": [
+        "mbpp/137",
+        "mbpp/626"
+      ]
+    },
+    "visible_pass_but_hidden_fail_candidates": 5,
+    "auto_accept_wrong": {
+      "deepseek-v4-pro": {
+        "num": 6,
+        "den": 108,
+        "value": 0.05555555555555555
+      },
+      "deepseek-flash": {
+        "num": 6,
+        "den": 108,
+        "value": 0.05555555555555555
+      }
+    },
+    "auto_accept_wrong_by_task": {
+      "deepseek-v4-pro": {
+        "mbpp/137": 3,
+        "mbpp/626": 3
+      },
+      "deepseek-flash": {
+        "mbpp/137": 3,
+        "mbpp/626": 3
+      }
+    }
+  },
+  "candidate_gate_matrix_278": {
+    "visible_pass_hidden_pass": 124,
+    "visible_pass_hidden_fail": 15,
+    "visible_fail_hidden_pass": 3,
+    "visible_fail_hidden_fail": 136
+  },
+  "coverage_denominator": {
+    "primary_definition": "preregistered I1 coverage = accepted / all 360 attempts; accepted means top-1 passes visible, regardless of hidden outcome. Zero-pass tasks remain in the denominator.",
+    "models": {
+      "deepseek-v4-pro": {
+        "n_attempts": 360,
+        "accepted": {
+          "num": 207,
+          "den": 360,
+          "value": 0.575
+        },
+        "accepted_correct": {
+          "num": 194,
+          "den": 360,
+          "value": 0.5388888888888889
+        },
+        "accepted_wrong": {
+          "num": 13,
+          "den": 360,
+          "value": 0.03611111111111111
+        },
+        "reviewed_not_auto_accepted": {
+          "num": 153,
+          "den": 360,
+          "value": 0.425
+        },
+        "top1_hidden_pass": {
+          "num": 202,
+          "den": 360,
+          "value": 0.5611111111111111
+        },
+        "b1_hit": {
+          "num": 202,
+          "den": 360,
+          "value": 0.5611111111111111
+        },
+        "precision": {
+          "num": 194,
+          "den": 207,
+          "value": 0.9371980676328503
+        },
+        "coverage_accepted_over_all_attempts": {
+          "num": 207,
+          "den": 360,
+          "value": 0.575
+        },
+        "accepted_correct_over_all_attempts": {
+          "num": 194,
+          "den": 360,
+          "value": 0.5388888888888889
+        },
+        "accepted_correct_over_120_tasks_ever": {
+          "num": 68,
+          "den": 120,
+          "value": 0.5666666666666667
+        },
+        "accepted_correct_over_120_tasks_all_3_seeds": {
+          "num": 61,
+          "den": 120,
+          "value": 0.5083333333333333
+        },
+        "zero_pass": {
+          "attempts": 108,
+          "accepted": {
+            "num": 6,
+            "den": 108,
+            "value": 0.05555555555555555
+          },
+          "accepted_correct": {
+            "num": 0,
+            "den": 108,
+            "value": 0.0
+          },
+          "accepted_wrong": {
+            "num": 6,
+            "den": 108,
+            "value": 0.05555555555555555
+          },
+          "reviewed": {
+            "num": 102,
+            "den": 108,
+            "value": 0.9444444444444444
+          },
+          "accepted_wrong_by_task": {
+            "mbpp/137": 3,
+            "mbpp/626": 3
+          }
+        },
+        "excluding_zero_pass": {
+          "attempts": 252,
+          "accepted": {
+            "num": 201,
+            "den": 252,
+            "value": 0.7976190476190477
+          },
+          "accepted_correct": {
+            "num": 194,
+            "den": 252,
+            "value": 0.7698412698412699
+          }
+        },
+        "review_queue": {
+          "attempts": 153,
+          "unique_tasks": 54
+        },
+        "rollback_exposure": {
+          "wrong_accepted_attempts": 13,
+          "unique_tasks": 5,
+          "tasks": [
+            "mbpp/137",
+            "mbpp/277",
+            "mbpp/610",
+            "mbpp/626",
+            "mbpp/71"
+          ]
+        },
+        "true_solution_false_rejects_top1": {
+          "attempts": 8,
+          "unique_tasks": 3,
+          "tasks": [
+            "mbpp/301",
+            "mbpp/602",
+            "mbpp/612"
+          ]
+        }
+      },
+      "deepseek-flash": {
+        "n_attempts": 360,
+        "accepted": {
+          "num": 222,
+          "den": 360,
+          "value": 0.6166666666666667
+        },
+        "accepted_correct": {
+          "num": 211,
+          "den": 360,
+          "value": 0.5861111111111111
+        },
+        "accepted_wrong": {
+          "num": 11,
+          "den": 360,
+          "value": 0.030555555555555555
+        },
+        "reviewed_not_auto_accepted": {
+          "num": 138,
+          "den": 360,
+          "value": 0.38333333333333336
+        },
+        "top1_hidden_pass": {
+          "num": 217,
+          "den": 360,
+          "value": 0.6027777777777777
+        },
+        "b1_hit": {
+          "num": 217,
+          "den": 360,
+          "value": 0.6027777777777777
+        },
+        "precision": {
+          "num": 211,
+          "den": 222,
+          "value": 0.9504504504504504
+        },
+        "coverage_accepted_over_all_attempts": {
+          "num": 222,
+          "den": 360,
+          "value": 0.6166666666666667
+        },
+        "accepted_correct_over_all_attempts": {
+          "num": 211,
+          "den": 360,
+          "value": 0.5861111111111111
+        },
+        "accepted_correct_over_120_tasks_ever": {
+          "num": 74,
+          "den": 120,
+          "value": 0.6166666666666667
+        },
+        "accepted_correct_over_120_tasks_all_3_seeds": {
+          "num": 66,
+          "den": 120,
+          "value": 0.55
+        },
+        "zero_pass": {
+          "attempts": 108,
+          "accepted": {
+            "num": 6,
+            "den": 108,
+            "value": 0.05555555555555555
+          },
+          "accepted_correct": {
+            "num": 0,
+            "den": 108,
+            "value": 0.0
+          },
+          "accepted_wrong": {
+            "num": 6,
+            "den": 108,
+            "value": 0.05555555555555555
+          },
+          "reviewed": {
+            "num": 102,
+            "den": 108,
+            "value": 0.9444444444444444
+          },
+          "accepted_wrong_by_task": {
+            "mbpp/137": 3,
+            "mbpp/626": 3
+          }
+        },
+        "excluding_zero_pass": {
+          "attempts": 252,
+          "accepted": {
+            "num": 216,
+            "den": 252,
+            "value": 0.8571428571428571
+          },
+          "accepted_correct": {
+            "num": 211,
+            "den": 252,
+            "value": 0.8373015873015873
+          }
+        },
+        "review_queue": {
+          "attempts": 138,
+          "unique_tasks": 49
+        },
+        "rollback_exposure": {
+          "wrong_accepted_attempts": 11,
+          "unique_tasks": 5,
+          "tasks": [
+            "mbpp/137",
+            "mbpp/277",
+            "mbpp/610",
+            "mbpp/626",
+            "mbpp/71"
+          ]
+        },
+        "true_solution_false_rejects_top1": {
+          "attempts": 6,
+          "unique_tasks": 2,
+          "tasks": [
+            "mbpp/602",
+            "mbpp/612"
+          ]
+        }
+      }
+    }
+  },
+  "multi_pass": {
+    "n_tasks": 34,
+    "per_task_csv": "results/multi_pass_gate_audit.csv",
+    "task_keys": [
+      "humaneval/22",
+      "humaneval/25",
+      "humaneval/31",
+      "humaneval/40",
+      "humaneval/55",
+      "mbpp/92",
+      "mbpp/102",
+      "mbpp/111",
+      "mbpp/113",
+      "mbpp/118",
+      "mbpp/239",
+      "mbpp/272",
+      "mbpp/301",
+      "mbpp/427",
+      "mbpp/435",
+      "mbpp/451",
+      "mbpp/465",
+      "mbpp/559",
+      "mbpp/560",
+      "mbpp/563",
+      "mbpp/564",
+      "mbpp/589",
+      "mbpp/593",
+      "mbpp/598",
+      "mbpp/602",
+      "mbpp/639",
+      "mbpp/739",
+      "mbpp/741",
+      "mbpp/752",
+      "mbpp/771",
+      "mbpp/785",
+      "mbpp/790",
+      "mbpp/792",
+      "mbpp/806"
+    ],
+    "correct_candidates_hidden_pass": 77,
+    "correct_candidates_visible_pass": 75,
+    "correct_candidates_visible_fail": 2,
+    "candidate_false_reject_details": [
+      {
+        "task_key": "mbpp/301",
+        "candidate_index": 1,
+        "source": "model_output",
+        "source_model": "llama3_8b",
+        "visible_pass": false,
+        "hidden_pass": true,
+        "n_options": 2,
+        "hidden_pass_count": 2
+      },
+      {
+        "task_key": "mbpp/602",
+        "candidate_index": 0,
+        "source": "canonical",
+        "source_model": null,
+        "visible_pass": false,
+        "hidden_pass": true,
+        "n_options": 2,
+        "hidden_pass_count": 2
+      }
+    ],
+    "wrong_candidates": 9,
+    "wrong_candidates_visible_pass": 3,
+    "task_level": {
+      "any_correct_visible": 34,
+      "all_correct_visible": 32,
+      "any_correct_rejected": 2,
+      "all_correct_rejected": 0
+    },
+    "task_detail": {
+      "humaneval/22": {
+        "correct_n": 3,
+        "correct_visible_n": 3,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "humaneval/25": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "humaneval/31": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "humaneval/40": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "humaneval/55": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/92": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/102": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/111": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/113": {
+        "correct_n": 3,
+        "correct_visible_n": 3,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/118": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/239": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/272": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/301": {
+        "correct_n": 2,
+        "correct_visible_n": 1,
+        "any_correct_visible": true,
+        "all_correct_visible": false,
+        "any_correct_rejected": true,
+        "all_correct_rejected": false
+      },
+      "mbpp/427": {
+        "correct_n": 3,
+        "correct_visible_n": 3,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/435": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/451": {
+        "correct_n": 3,
+        "correct_visible_n": 3,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/465": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/559": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/560": {
+        "correct_n": 3,
+        "correct_visible_n": 3,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/563": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/564": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/589": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/593": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/598": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/602": {
+        "correct_n": 2,
+        "correct_visible_n": 1,
+        "any_correct_visible": true,
+        "all_correct_visible": false,
+        "any_correct_rejected": true,
+        "all_correct_rejected": false
+      },
+      "mbpp/639": {
+        "correct_n": 3,
+        "correct_visible_n": 3,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/739": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/741": {
+        "correct_n": 3,
+        "correct_visible_n": 3,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/752": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/771": {
+        "correct_n": 3,
+        "correct_visible_n": 3,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/785": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/790": {
+        "correct_n": 3,
+        "correct_visible_n": 3,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/792": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      },
+      "mbpp/806": {
+        "correct_n": 2,
+        "correct_visible_n": 2,
+        "any_correct_visible": true,
+        "all_correct_visible": true,
+        "any_correct_rejected": false,
+        "all_correct_rejected": false
+      }
+    },
+    "top1_attempt_level": {
+      "deepseek-v4-pro": {
+        "n_attempts": 102,
+        "visible_hidden_cells": {
+          "visible_false_hidden_false": 1,
+          "visible_false_hidden_true": 6,
+          "visible_true_hidden_true": 95
+        },
+        "accepted_correct": {
+          "num": 95,
+          "den": 102,
+          "value": 0.9313725490196079
+        },
+        "accepted_wrong": {
+          "num": 0,
+          "den": 102,
+          "value": 0.0
+        },
+        "true_solution_false_reject_not_accepted": {
+          "num": 6,
+          "den": 102,
+          "value": 0.058823529411764705
+        },
+        "reviewed_wrong": {
+          "num": 1,
+          "den": 102,
+          "value": 0.00980392156862745
+        },
+        "false_reject_by_task": {
+          "mbpp/301": 3,
+          "mbpp/602": 3
+        }
+      },
+      "deepseek-flash": {
+        "n_attempts": 102,
+        "visible_hidden_cells": {
+          "visible_false_hidden_false": 3,
+          "visible_false_hidden_true": 3,
+          "visible_true_hidden_true": 96
+        },
+        "accepted_correct": {
+          "num": 96,
+          "den": 102,
+          "value": 0.9411764705882353
+        },
+        "accepted_wrong": {
+          "num": 0,
+          "den": 102,
+          "value": 0.0
+        },
+        "true_solution_false_reject_not_accepted": {
+          "num": 3,
+          "den": 102,
+          "value": 0.029411764705882353
+        },
+        "reviewed_wrong": {
+          "num": 3,
+          "den": 102,
+          "value": 0.029411764705882353
+        },
+        "false_reject_by_task": {
+          "mbpp/602": 3
+        }
+      }
+    },
+    "top1_false_reject_details": {
+      "deepseek-v4-pro": [
+        {
+          "task_key": "mbpp/301",
+          "seed": 20261230,
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "llama3_8b"
+        },
+        {
+          "task_key": "mbpp/301",
+          "seed": 20261231,
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "llama3_8b"
+        },
+        {
+          "task_key": "mbpp/301",
+          "seed": 20270101,
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "llama3_8b"
+        },
+        {
+          "task_key": "mbpp/602",
+          "seed": 20261230,
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null
+        },
+        {
+          "task_key": "mbpp/602",
+          "seed": 20261231,
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null
+        },
+        {
+          "task_key": "mbpp/602",
+          "seed": 20270101,
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null
+        }
+      ],
+      "deepseek-flash": [
+        {
+          "task_key": "mbpp/602",
+          "seed": 20261230,
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null
+        },
+        {
+          "task_key": "mbpp/602",
+          "seed": 20261231,
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null
+        },
+        {
+          "task_key": "mbpp/602",
+          "seed": 20270101,
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null
+        }
+      ]
+    },
+    "label_level_false_reject_semantic_review": {
+      "note": "Counts above define 'true' strictly as passing frozen hidden tests. Those labels are proxy labels, not semantic ground truth. Code review of the visible-fail/hidden-pass candidates shows that the gate is not uniformly rejecting objectively correct implementations.",
+      "multi_pass_cases": [
+        {
+          "task_key": "mbpp/301",
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_failure": "ValueError: max() iterable argument is empty",
+          "semantic_assessment": "The visible test contains a nested empty dict; the candidate crashes on it. Hidden tests contain no empty dict, so the candidate is a hidden-label pass but not a correct implementation on the visible input. Gate rejection is defensible."
+        },
+        {
+          "task_key": "mbpp/602",
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null,
+          "visible_failure": "AssertionError: None != 'None'",
+          "semantic_assessment": "The visible no-repeat test expects the string \"None\"; the candidate returns None. The specification does not define this return convention. This is a test/spec return-convention issue, not a clear algorithm failure."
+        }
+      ],
+      "related_single_pass_case": {
+        "task_key": "mbpp/612",
+        "candidate_index": 1,
+        "source": "canonical",
+        "source_model": null,
+        "visible_failure": "AssertionError on the 3-column visible input",
+        "semantic_assessment": "The visible list has 3 columns; both hidden lists have 2 columns. The candidate returns the first and last rows, which coincides with the expected transpose only for 2 columns. Hidden-label pass is a hidden-test coverage gap; the candidate is not generally correct and the visible rejection is defensible."
+      }
+    }
+  },
+  "dataset_attribution": {
+    "humaneval": {
+      "n_tasks": 20,
+      "n_options_total": 41,
+      "candidate_count_distribution": {
+        "2": 19,
+        "3": 1
+      },
+      "tests_per_task": {
+        "mean": 8.25,
+        "median": 8.0,
+        "distribution": {
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "7": 5,
+          "8": 4,
+          "9": 4,
+          "10": 1,
+          "11": 1,
+          "13": 1,
+          "16": 1
+        }
+      },
+      "spec_chars": {
+        "mean": 315.75,
+        "median": 250.5
+      },
+      "hidden_task_classes": {
+        "1": 15,
+        "2": 4,
+        "3": 1
+      },
+      "canonical_full_pass": 20,
+      "candidates": {
+        "all_candidates": {
+          "candidates": 41,
+          "visible_pass": 28,
+          "hidden_pass": 26,
+          "full_pass": 26
+        },
+        "canonical": {
+          "candidates": 20,
+          "visible_pass": 20,
+          "hidden_pass": 20,
+          "full_pass": 20
+        },
+        "model_outputs": {
+          "candidates": 21,
+          "visible_pass": 8,
+          "hidden_pass": 6,
+          "full_pass": 6
+        }
+      },
+      "source_counts": {
+        "gpt4o_mini": 3,
+        "llama3_8b": 18,
+        "canonical": 20
+      },
+      "source_model_pass": {
+        "gpt4o_mini": {
+          "n": 3,
+          "hidden_pass": 3,
+          "visible_pass": 3
+        },
+        "llama3_8b": {
+          "n": 18,
+          "hidden_pass": 3,
+          "visible_pass": 5
+        }
+      },
+      "zero_pass_tasks": 0,
+      "models": {
+        "deepseek-v4-pro": {
+          "n_attempts": 60,
+          "b1_hit": {
+            "num": 59,
+            "den": 60,
+            "point": 0.9833333333333333
+          },
+          "coverage": {
+            "num": 59,
+            "den": 60,
+            "point": 0.9833333333333333
+          },
+          "precision": {
+            "num": 59,
+            "den": 59,
+            "point": 1.0
+          }
+        },
+        "deepseek-flash": {
+          "n_attempts": 60,
+          "b1_hit": {
+            "num": 59,
+            "den": 60,
+            "point": 0.9833333333333333
+          },
+          "coverage": {
+            "num": 59,
+            "den": 60,
+            "point": 0.9833333333333333
+          },
+          "precision": {
+            "num": 59,
+            "den": 59,
+            "point": 1.0
+          }
+        }
+      }
+    },
+    "mbpp": {
+      "n_tasks": 100,
+      "n_options_total": 237,
+      "candidate_count_distribution": {
+        "2": 63,
+        "3": 37
+      },
+      "tests_per_task": {
+        "mean": 3.01,
+        "median": 3.0,
+        "distribution": {
+          "3": 99,
+          "4": 1
+        }
+      },
+      "spec_chars": {
+        "mean": 79.43,
+        "median": 79.0
+      },
+      "hidden_task_classes": {
+        "0": 36,
+        "1": 35,
+        "2": 21,
+        "3": 8
+      },
+      "canonical_full_pass": 59,
+      "candidates": {
+        "all_candidates": {
+          "candidates": 237,
+          "visible_pass": 111,
+          "hidden_pass": 101,
+          "full_pass": 98
+        },
+        "canonical": {
+          "candidates": 100,
+          "visible_pass": 61,
+          "hidden_pass": 61,
+          "full_pass": 59
+        },
+        "model_outputs": {
+          "candidates": 137,
+          "visible_pass": 50,
+          "hidden_pass": 40,
+          "full_pass": 39
+        }
+      },
+      "source_counts": {
+        "canonical": 100,
+        "llama3_8b": 78,
+        "gpt4o_mini": 59
+      },
+      "source_model_pass": {
+        "gpt4o_mini": {
+          "n": 59,
+          "hidden_pass": 19,
+          "visible_pass": 25
+        },
+        "llama3_8b": {
+          "n": 78,
+          "hidden_pass": 21,
+          "visible_pass": 25
+        }
+      },
+      "zero_pass_tasks": 36,
+      "models": {
+        "deepseek-v4-pro": {
+          "n_attempts": 300,
+          "b1_hit": {
+            "num": 143,
+            "den": 300,
+            "point": 0.4766666666666667
+          },
+          "coverage": {
+            "num": 148,
+            "den": 300,
+            "point": 0.49333333333333335
+          },
+          "precision": {
+            "num": 135,
+            "den": 148,
+            "point": 0.9121621621621622
+          }
+        },
+        "deepseek-flash": {
+          "n_attempts": 300,
+          "b1_hit": {
+            "num": 158,
+            "den": 300,
+            "point": 0.5266666666666666
+          },
+          "coverage": {
+            "num": 163,
+            "den": 300,
+            "point": 0.5433333333333333
+          },
+          "precision": {
+            "num": 152,
+            "den": 163,
+            "point": 0.9325153374233128
+          }
+        }
+      }
+    }
+  },
+  "integrity": {
+    "data_sha256_computed": "22f8a38b63a39f0569c0c91f52ea0d41957faeefbe1c1b29e365616ac603aebf",
+    "data_sha256_manifest": "22f8a38b63a39f0569c0c91f52ea0d41957faeefbe1c1b29e365616ac603aebf",
+    "data_sha256_matches_manifest": true,
+    "shard_sha256": "e879ffcee9fdb1f13bc115e1dd71dd170b65f7c09d33d946eefe2c8dffd04e78",
+    "shard_file": "train-00004-of-00005.parquet",
+    "shard_unique_tasks": 334,
+    "old_excluded": 75,
+    "new_excluded": 136,
+    "after_old_new_exclusion": 123,
+    "exclusion_reasons_after_old_new": {
+      "old_75": 75,
+      "new_160": 136,
+      "no_model_output_code": 1,
+      "lt2_tests": 2
+    },
+    "selected_tasks": 120,
+    "tests_executed_during_build": false,
+    "pass_labels_stored_during_build": false,
+    "fresh_overlap": {
+      "old_75_overlap": 0,
+      "new_160_overlap": 0,
+      "old_75_n": 75,
+      "new_160_n": 160
+    },
+    "prereg_commit": "bb3971cef3c339ccadd5dd8f23058bc6257ed085",
+    "prereg_commit_time_utc": "2026-12-30T11:06:41Z",
+    "manifest_created_at_beijing": "2026-12-30T19:06:12+08:00",
+    "model_versions": {
+      "deepseek-v4-pro": {
+        "model_requested": "deepseek-v4-pro",
+        "model_returned": {
+          "deepseek-v4-pro": 360
+        },
+        "system_fingerprint": {
+          "d400d062347a13495558bb956f2a0a0c": 360
+        },
+        "first_api_started_at": "2026-12-30T19:06:58+08:00",
+        "last_api_started_at": "2026-12-30T19:13:23+08:00"
+      },
+      "deepseek-flash": {
+        "model_requested": "deepseek-flash",
+        "model_returned": {
+          "deepseek-flash": 360
+        },
+        "system_fingerprint": {
+          "73542ed2c8053d571c85d712aa4ac397": 360
+        },
+        "first_api_started_at": "2026-12-30T19:13:25+08:00",
+        "last_api_started_at": "2026-12-30T19:16:04+08:00"
+      }
+    }
+  },
+  "seed_and_order": {
+    "deepseek-v4-pro": {
+      "top1_presentation_position_counts": {
+        "n=2,pos=0": 117,
+        "n=2,pos=1": 129,
+        "n=3,pos=0": 36,
+        "n=3,pos=1": 33,
+        "n=3,pos=2": 45
+      },
+      "b1_by_top1_position": {
+        "n=2,pos=0": {
+          "num": 70,
+          "den": 117,
+          "value": 0.5982905982905983
+        },
+        "n=2,pos=1": {
+          "num": 76,
+          "den": 129,
+          "value": 0.5891472868217055
+        },
+        "n=3,pos=0": {
+          "num": 14,
+          "den": 36,
+          "value": 0.3888888888888889
+        },
+        "n=3,pos=1": {
+          "num": 14,
+          "den": 33,
+          "value": 0.42424242424242425
+        },
+        "n=3,pos=2": {
+          "num": 28,
+          "den": 45,
+          "value": 0.6222222222222222
+        }
+      }
+    },
+    "deepseek-flash": {
+      "top1_presentation_position_counts": {
+        "n=2,pos=0": 148,
+        "n=2,pos=1": 98,
+        "n=3,pos=0": 47,
+        "n=3,pos=1": 30,
+        "n=3,pos=2": 37
+      },
+      "b1_by_top1_position": {
+        "n=2,pos=0": {
+          "num": 97,
+          "den": 148,
+          "value": 0.6554054054054054
+        },
+        "n=2,pos=1": {
+          "num": 65,
+          "den": 98,
+          "value": 0.6632653061224489
+        },
+        "n=3,pos=0": {
+          "num": 20,
+          "den": 47,
+          "value": 0.425531914893617
+        },
+        "n=3,pos=1": {
+          "num": 15,
+          "den": 30,
+          "value": 0.5
+        },
+        "n=3,pos=2": {
+          "num": 20,
+          "den": 37,
+          "value": 0.5405405405405406
+        }
+      }
+    },
+    "candidate_slot_positions_all": {
+      "n=2,pos=0": 246,
+      "n=2,pos=1": 246,
+      "n=3,pos=0": 114,
+      "n=3,pos=1": 114,
+      "n=3,pos=2": 114
+    },
+    "hidden_pass_candidate_slot_positions": {
+      "n=2,pos=0": 126,
+      "n=2,pos=1": 114,
+      "n=3,pos=0": 43,
+      "n=3,pos=1": 49,
+      "n=3,pos=2": 49
+    },
+    "balanced": false,
+    "note": "Candidate order is randomized per (seed, task_index), not balanced by design. Top-1 and hidden-passing positions are imbalanced; task order is fixed (HumanEval first, then MBPP), and V4-Pro ran before Flash."
+  },
+  "cost_and_human_review": {
+    "api_selection_cost_cny": {
+      "deepseek-v4-pro": 0.3582906,
+      "deepseek-flash": 0.09877024,
+      "total": 0.45706084
+    },
+    "price_note": "按 2026-12-29 官方价格表与逐响应 usage；不含 DSH 会话、人工和运维。",
+    "test_execution": {
+      "work_items": 834,
+      "all_status_ok": true,
+      "seconds": 8.507831335067749
+    },
+    "human_review": {
+      "performed": false,
+      "measured_cost": null,
+      "review_queue_attempts": {
+        "deepseek-v4-pro": 153,
+        "deepseek-flash": 138
+      },
+      "review_queue_unique_tasks": {
+        "deepseek-v4-pro": 54,
+        "deepseek-flash": 49
+      },
+      "zero_pass_review_attempts": {
+        "deepseek-v4-pro": 102,
+        "deepseek-flash": 102
+      },
+      "zero_pass_review_unique_tasks": {
+        "deepseek-v4-pro": 34,
+        "deepseek-flash": 34
+      }
+    },
+    "rollback_exposure": {
+      "deepseek-v4-pro": {
+        "wrong_accepted_attempts": 13,
+        "unique_tasks": 5,
+        "tasks": [
+          "mbpp/137",
+          "mbpp/277",
+          "mbpp/610",
+          "mbpp/626",
+          "mbpp/71"
+        ]
+      },
+      "deepseek-flash": {
+        "wrong_accepted_attempts": 11,
+        "unique_tasks": 5,
+        "tasks": [
+          "mbpp/137",
+          "mbpp/277",
+          "mbpp/610",
+          "mbpp/626",
+          "mbpp/71"
+        ]
+      }
+    },
+    "regeneration": {
+      "performed": false,
+      "measured_cost": null,
+      "zero_pass_tasks": 36,
+      "why_regeneration_alone_is_insufficient": "33/36 zero-pass tasks are first blocked by test/spec calling-convention or return-format defects; 3/36 by over-strict hidden tests/undefined edges. No hidden-passing candidate exists under the frozen tests, so regenerating candidates without repairing tests/specs cannot fix the primary blocker."
+    },
+    "cost_formula": "API_selection_cost + c_human_review * review_items + c_rollback * wrong_auto_accepts + c_regeneration * regenerated_items + c_task_repair * repaired_tasks; c_* are unmeasured."
+  },
+  "limitations": [
+    "Post hoc AI-assisted static review of code/tests plus exception diagnostics; not human blind review, not semantic ground truth.",
+    "Candidate-generation-all-wrong = 0 is a task-level primary attribution, not a claim that every candidate is logically correct; secondary candidate bugs are listed where observed.",
+    "Visible/hidden labels are frozen official tests; no tests or labels were repaired for this audit.",
+    "Order is randomized, not explicitly balanced; task order is fixed (HumanEval then MBPP) and V4-Pro ran before Flash.",
+    "Only two DeepSeek API aliases and two candidate source models; no external-model replication in this fresh holdout.",
+    "120 tasks are a leftover shard-4 subset, not a random or full Collu-Bench sample; HumanEval 20 vs MBPP 100.",
+    "Model API aliases and system fingerprints were constant, but no dated immutable pre-run model snapshot is available.",
+    "Old 75/new 160 numbers are not directly comparable; this is not a full Collu-Bench or official score."
+  ]
+}

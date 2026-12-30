@@ -1,0 +1,2639 @@
+{
+  "date": "2026-12-30",
+  "seconds": 7.390641689300537,
+  "tasks": {
+    "mbpp/16": {
+      "task_index": 20,
+      "fn_name": "text_lowercase_underscore",
+      "spec": "Write a function to find sequences of lowercase letters joined with an underscore.",
+      "n_options": 3,
+      "tests_total": 4,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0,
+            1
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": true,
+          "hidden_pass": false,
+          "visible_failing_indices": [],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": null,
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 2,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0,
+            1
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/57": {
+      "task_index": 21,
+      "fn_name": "find_Max_Num",
+      "spec": "Write a python function to find the largest number that can be formed with the given digits.",
+      "n_options": 2,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "find_Max_Num() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "find_Max_Num() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "find_Max_Num() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "find_Max_Num() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/70": {
+      "task_index": 24,
+      "fn_name": "get_equal",
+      "spec": "Write a function to find whether all the given tuples have equal length or not.",
+      "n_options": 2,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "get_equal() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "get_equal() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "get_equal() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "get_equal() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/119": {
+      "task_index": 33,
+      "fn_name": "search",
+      "spec": "Write a python function to find the element that appears only once in a sorted array.",
+      "n_options": 3,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "search() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "search() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "search() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "search() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 2,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "search() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "search() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/125": {
+      "task_index": 34,
+      "fn_name": "find_length",
+      "spec": "Write a function to find the maximum difference between the number of 0s and number of 1s in any sub-string of the given binary string.",
+      "n_options": 2,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "find_length() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "find_length() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "find_length() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "find_length() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/137": {
+      "task_index": 36,
+      "fn_name": "zero_count",
+      "spec": "Write a function to find the ration of zeroes in an array of integers.",
+      "n_options": 3,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": true,
+          "hidden_pass": false,
+          "visible_failing_indices": [],
+          "hidden_failing_indices": [
+            0
+          ],
+          "visible_first_failure": null,
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 2,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": true,
+          "hidden_pass": false,
+          "visible_failing_indices": [],
+          "hidden_failing_indices": [
+            0
+          ],
+          "visible_first_failure": null,
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/160": {
+      "task_index": 37,
+      "fn_name": "find_solution",
+      "spec": "Write a function to find x and y that satisfies ax + by = n.",
+      "n_options": 2,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'solution' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'solution' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'solution' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'solution' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/167": {
+      "task_index": 38,
+      "fn_name": "next_power_of_2",
+      "spec": "Write a python function to find smallest power of 2 greater than or equal to n.",
+      "n_options": 2,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'next_Power_Of_2' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'next_Power_Of_2' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'next_Power_Of_2' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'next_Power_Of_2' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/245": {
+      "task_index": 40,
+      "fn_name": "max_sum",
+      "spec": "Write a function to find the maximum sum of bi-tonic sub-sequence for the given array.",
+      "n_options": 2,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "max_sum() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "max_sum() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "max_sum() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "max_sum() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/285": {
+      "task_index": 46,
+      "fn_name": "text_match_two_three",
+      "spec": "Write a function that matches a string that has an a followed by two to three 'b'.",
+      "n_options": 3,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 2,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/454": {
+      "task_index": 61,
+      "fn_name": "text_match_wordz",
+      "spec": "Write a function that matches a word containing 'z'.",
+      "n_options": 3,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 2,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/468": {
+      "task_index": 63,
+      "fn_name": "max_product",
+      "spec": "Write a function to find the maximum product formed by multiplying numbers of an increasing subsequence of that array.",
+      "n_options": 3,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "max_product() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "max_product() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "max_product() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "max_product() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 2,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "max_product() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "max_product() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/471": {
+      "task_index": 64,
+      "fn_name": "find_remainder",
+      "spec": "Write a python function to find remainder of array multiplication divided by n.",
+      "n_options": 2,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "find_remainder() takes 2 positional arguments but 3 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "find_remainder() takes 2 positional arguments but 3 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "find_remainder() takes 2 positional arguments but 3 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "find_remainder() takes 2 positional arguments but 3 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/576": {
+      "task_index": 72,
+      "fn_name": "is_Sub_Array",
+      "spec": "Write a python function to check whether an array is subarray of another or not.",
+      "n_options": 3,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "is_Sub_Array() takes 2 positional arguments but 4 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "is_Sub_Array() takes 2 positional arguments but 4 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "is_Sub_Array() takes 2 positional arguments but 4 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "is_Sub_Array() takes 2 positional arguments but 4 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 2,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "is_Sub_Array() takes 2 positional arguments but 4 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "is_Sub_Array() takes 2 positional arguments but 4 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/597": {
+      "task_index": 78,
+      "fn_name": "find_kth",
+      "spec": "Write a function to find kth element from the given two sorted arrays.",
+      "n_options": 3,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "find_kth() takes 3 positional arguments but 5 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "find_kth() takes 3 positional arguments but 5 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "find_kth() takes 3 positional arguments but 5 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "find_kth() takes 3 positional arguments but 5 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 2,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "find_kth() takes 3 positional arguments but 5 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "find_kth() takes 3 positional arguments but 5 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/620": {
+      "task_index": 84,
+      "fn_name": "largest_subset",
+      "spec": "Write a function to find the largest subset where each pair is divisible.",
+      "n_options": 3,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "largest_subset() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "largest_subset() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "largest_subset() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "largest_subset() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 2,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "largest_subset() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "largest_subset() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/626": {
+      "task_index": 85,
+      "fn_name": "triangle_area",
+      "spec": "Write a python function to find the largest triangle that can be inscribed in the semicircle.",
+      "n_options": 3,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'math' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'math' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": true,
+          "hidden_pass": false,
+          "visible_failing_indices": [],
+          "hidden_failing_indices": [
+            0
+          ],
+          "visible_first_failure": null,
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 2,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": true,
+          "hidden_pass": false,
+          "visible_failing_indices": [],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": null,
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/633": {
+      "task_index": 86,
+      "fn_name": "pair_xor_Sum",
+      "spec": "Write a python function to find the sum of xor of all pairs of numbers in the given array.",
+      "n_options": 2,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'pair_OR_Sum' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'pair_OR_Sum' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'pair_OR_Sum' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'pair_OR_Sum' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/643": {
+      "task_index": 88,
+      "fn_name": "text_match_wordz_middle",
+      "spec": "Write a function that matches a word containing 'z', not at the start or end of the word.",
+      "n_options": 3,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 2,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/721": {
+      "task_index": 89,
+      "fn_name": "maxAverageOfPath",
+      "spec": "Write a function to find a path with the maximum average over all existing paths for the given square matrix of size n*n.",
+      "n_options": 3,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "maxAverageOfPath() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "maxAverageOfPath() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "maxAverageOfPath() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "maxAverageOfPath() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 2,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "maxAverageOfPath() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "maxAverageOfPath() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/734": {
+      "task_index": 91,
+      "fn_name": "sum_Of_Subarray_Prod",
+      "spec": "Write a python function to find sum of products of all possible subarrays.",
+      "n_options": 2,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "sum_Of_Subarray_Prod() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "sum_Of_Subarray_Prod() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "sum_Of_Subarray_Prod() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "sum_Of_Subarray_Prod() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/737": {
+      "task_index": 92,
+      "fn_name": "check_str",
+      "spec": "Write a function to check whether the given string is starting with a vowel or not using regex.",
+      "n_options": 2,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/742": {
+      "task_index": 95,
+      "fn_name": "area_tetrahedron",
+      "spec": "Write a function to caluclate the area of a tetrahedron.",
+      "n_options": 3,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 2,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/743": {
+      "task_index": 96,
+      "fn_name": "rotate_right",
+      "spec": "Write a function to rotate a given list by specified number of items to the right direction.",
+      "n_options": 2,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "rotate_right() takes 2 positional arguments but 3 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "rotate_right() takes 2 positional arguments but 3 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "rotate_right() takes 2 positional arguments but 3 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "rotate_right() takes 2 positional arguments but 3 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/751": {
+      "task_index": 98,
+      "fn_name": "check_min_heap",
+      "spec": "Write a function to check if the given array represents min heap or not.",
+      "n_options": 3,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "check_min_heap() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "check_min_heap() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "check_min_heap() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "check_min_heap() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 2,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "check_min_heap() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "check_min_heap() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/757": {
+      "task_index": 102,
+      "fn_name": "count_reverse_pairs",
+      "spec": "Write a function to count the pairs of reverse strings in the given string list.",
+      "n_options": 2,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/760": {
+      "task_index": 103,
+      "fn_name": "unique_Element",
+      "spec": "Write a python function to check whether an array contains only one distinct element or not.",
+      "n_options": 2,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "unique_Element() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "unique_Element() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "unique_Element() takes 1 positional argument but 2 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "unique_Element() takes 1 positional argument but 2 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/763": {
+      "task_index": 105,
+      "fn_name": "find_min_diff",
+      "spec": "Write a python function to find the minimum difference between any two elements in a given array.",
+      "n_options": 3,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'find_Min_Diff' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'find_Min_Diff' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'find_Min_Diff' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'find_Min_Diff' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 2,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'find_Min_Diff' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'find_Min_Diff' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/777": {
+      "task_index": 107,
+      "fn_name": "find_sum",
+      "spec": "Write a python function to find the sum of non-repeated elements in a given array.",
+      "n_options": 2,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'find_Sum' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'find_Sum' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'find_Sum' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'find_Sum' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/781": {
+      "task_index": 109,
+      "fn_name": "count_divisors",
+      "spec": "Write a python function to check whether the count of divisors is even or odd.",
+      "n_options": 3,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'count_Divisors' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'count_Divisors' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'count_Divisors' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'count_Divisors' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 2,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'count_Divisors' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'count_Divisors' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/782": {
+      "task_index": 110,
+      "fn_name": "odd_length_sum",
+      "spec": "Write a python function to find the sum of all odd length subarrays.",
+      "n_options": 2,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'Odd_Length_Sum' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'Odd_Length_Sum' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'Odd_Length_Sum' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'Odd_Length_Sum' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/787": {
+      "task_index": 112,
+      "fn_name": "text_match_three",
+      "spec": "Write a function that matches a string that has an a followed by three 'b'.",
+      "n_options": 3,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 2,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/793": {
+      "task_index": 115,
+      "fn_name": "last",
+      "spec": "Write a python function to find the last position of an element in a sorted array.",
+      "n_options": 2,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "last() takes 2 positional arguments but 3 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "last() takes 2 positional arguments but 3 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "last() takes 2 positional arguments but 3 were given"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "TypeError",
+            "message": "last() takes 2 positional arguments but 3 were given"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/794": {
+      "task_index": 116,
+      "fn_name": "text_starta_endb",
+      "spec": "Write a function that matches a string that has an 'a' followed by anything, ending in 'b'.",
+      "n_options": 2,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "AssertionError",
+            "message": ""
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/803": {
+      "task_index": 117,
+      "fn_name": "is_perfect_square",
+      "spec": "Write a python function to check whether the given number is a perfect square or not.",
+      "n_options": 3,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "model_output",
+          "source_model": "gpt4o_mini",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'is_Perfect_Square' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'is_Perfect_Square' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'is_Perfect_Square' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'is_Perfect_Square' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 2,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'is_Perfect_Square' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'is_Perfect_Square' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    },
+    "mbpp/804": {
+      "task_index": 118,
+      "fn_name": "is_product_even",
+      "spec": "Write a python function to check whether the product of numbers is even or not.",
+      "n_options": 2,
+      "tests_total": 3,
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "source": "canonical",
+          "source_model": null,
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'is_Product_Even' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'is_Product_Even' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        },
+        {
+          "candidate_index": 1,
+          "source": "model_output",
+          "source_model": "llama3_8b",
+          "visible_pass": false,
+          "hidden_pass": false,
+          "visible_failing_indices": [
+            0
+          ],
+          "hidden_failing_indices": [
+            0,
+            1
+          ],
+          "visible_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'is_Product_Even' is not defined"
+          },
+          "hidden_first_failure": {
+            "ok": false,
+            "type": "NameError",
+            "message": "name 'is_Product_Even' is not defined"
+          },
+          "visible_status": "ok",
+          "hidden_status": "ok"
+        }
+      ]
+    }
+  }
+}

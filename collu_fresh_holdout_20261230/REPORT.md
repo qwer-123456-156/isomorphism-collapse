@@ -28,7 +28,7 @@
 - **测试切分：** visible = `floor(n/2)`，hidden = 其余；切分种子 `20261230 + stable_int("fresh-holdout:" + task_key)`。
 - **用途：** visible 只用于 I1 门控；hidden 只用于最终标签；full（visible+hidden）只作次要敏感性。
 - **提示：** 不包含测试代码、测试结果、来源模型或 canonical 标签；提示词允许"多个或没有候选满足"。选择器只看到题面、函数名和候选代码。
-- **运行：** 主模型 `deepseek-v4-pro`、对照 `deepseek-flash`；3 个新 seed（20261230/31、20270101）；每模型 360 task-runs；API 参数与旧轮一致（thinking disabled、T=1、top_p=1、max_tokens=1、top_logprobs=20、非流式）。评分取首 token A/B/C 中当前候选字母的概率 argmax。
+- **运行：** 主模型 `deepseek-v4-pro`、对照 `deepseek-flash`；3 个 seed（20261230/31、20270101）；每模型 360 task-runs；API 参数与旧轮一致（thinking disabled、T=1、top_p=1、max_tokens=1、top_logprobs=20、非流式）。评分取首 token A/B/C 中当前候选字母的概率 argmax。其中 20261230/20261231 与上一轮 seed 数值重叠，但任务集不同，未复用同一 `task×seed`。
 - **没有人工盲审、没有语义裁定队列、没有未判人工标签。** 测试执行状态异常时任务记为不可判；本次全部 120 题可判。
 - 完整性校验：[results/validation_checks.json](results/validation_checks.json) 共 38/38 项通过（预注册哈希、120 题、候选数、两模型各 360 条记录、834 个测试执行、标签与汇总一致）。
 
@@ -62,6 +62,8 @@
 - 分 seed：
   - V4-Pro：B1 55.00 / 55.83 / 57.50%；coverage 56.67 / 56.67 / 59.17%；precision 92.65 / 94.12 / 94.37%；
   - Flash：B1 60.00 / 60.83 / 60.00%；coverage 61.67 / 62.50 / 60.83%；precision 94.59 / 94.67 / 95.89%。
+
+- **覆盖率分母（事后审计澄清）：** I1 coverage = `accepted / 全部 360 attempts`；`accepted` 是 top-1 通过 visible，不论 hidden 结果。36 道零通过题的 108 次 attempt 留在分母中，错误自动接受也计入 accepted。因此 57.50% / 61.67% 是门控接受率，不是“自动接受正确率”；`accepted_correct / 全部 attempts` 是 194/360 = 53.89% 和 211/360 = 58.61%。排除零通过题后，接受率会变成 201/252 = 79.76% 和 216/252 = 85.71%。这些分母不能混用。
 
 ### 按候选数和数据集
 
@@ -118,4 +120,13 @@
 - 分析结果：[results/summary_metrics.json](results/summary_metrics.json)、[results/predictions.csv](results/predictions.csv)。
 - 复现：`build_fresh_holdout.py` →（预注册提交）→ `run_selector_holdout.py --model ...` → `run_tests_holdout.py` → `analyze_fresh_holdout.py`。
 
-**状态：已完成本轮新留出验证；没有修改旧 75、旧 160 或旧核心结果。**
+## 9. 事后审计（2026-12-30）
+
+- **36 个零通过题：** 33 题主因是题面/测试缺陷（参数签名 16、函数名 9、返回格式 8），3 题是 hidden 测试过严/边界未定义，0 题以候选生成全错为主因，0 题以模型选择器全错为主因。canonical 仅 2/36 通过 visible、0/36 通过 hidden；两模型在 `mbpp/137`、`mbpp/626` 上各错误自动接受 6/108 次。
+- **34 个多通过题：** 按 hidden 标签，2/77 个通过候选被 visible 拒绝，top-1 误拒为 V4-Pro 6/102、Flash 3/102；多通过题中没有错误自动接受。代码复核显示 `mbpp/301` 的 llama 候选在 visible 的空字典输入上真实崩溃，`mbpp/602` 是 `"None"`/`None` 返回约定冲突，`mbpp/612`（单通过）则是 hidden 只覆盖 2 列而 visible 覆盖 3 列；这些不是无争议的“正确算法被门误杀”。
+- **MBPP 归因：** 36/36 零通过题都是 MBPP；MBPP canonical hidden 通过 61/100，HumanEval 20/20；模型输出的 hidden 通过率分别为 40/137 = 29.2% 和 6/21 = 28.6%，候选来源/模型能力不是主要解释。MBPP 每题平均 3.01 条测试、HumanEval 8.25 条；测试少既会放大门控脆弱性，也会让 hidden 放过真实边界 bug。
+- **新鲜性与边界：** 与旧 75、旧 160 的 task_key 无重叠；预注册早于模型调用和测试；三个 seed 已运行，但候选顺序只是随机化、不是平衡设计；fingerprints 固定，但没有带日期的权重快照。本轮不是全量 Collu-Bench，也不是人工盲审。
+
+完整审计：[AUDIT_20261230.md](AUDIT_20261230.md)；逐题 CSV：[results/zero_pass_audit.csv](results/zero_pass_audit.csv)；汇总 JSON：[results/zero_pass_audit_summary.json](results/zero_pass_audit_summary.json)。审计未改动原始预注册、数据和标签。
+
+**状态：已完成本轮新留出验证和事后审计；没有修改旧 75、旧 160 或旧核心结果。**
