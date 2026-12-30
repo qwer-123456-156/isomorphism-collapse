@@ -1,0 +1,6 @@
+{
+  "verdict": "satisfies",
+  "failed_requirement": "",
+  "counterexample": "",
+  "reason": "The function returns list(set(li1) - set(li2)), which computes the set difference of the two lists: the elements present in li1 but not in li2. This matches the standard mathematical and Python-idiomatic interpretation of 'the difference between two lists,' and the statement imposes no requirement about preserving order or duplicate elements that the set-based approach would violate."
+}

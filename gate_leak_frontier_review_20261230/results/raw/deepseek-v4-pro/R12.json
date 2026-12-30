@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "Note 3 states the input range 0 <= k <= len(arr), so k=0 is a valid input and the function must return a sorted list of length 0 (empty list).",
+  "counterexample": "arr = [1, 2, 3], k = 0. Expected output: [] (a sorted list of length 0). Actual output: [1, 2, 3], because sorted(arr)[-0:] is sorted(arr)[0:], which slices the entire list.",
+  "reason": "When k=0, the slice sorted(arr)[-k:] becomes sorted(arr)[-0:], and -0 equals 0, so [-0:] is interpreted as [0:], returning the whole sorted array instead of an empty list. The three examples all use k >= 1 so they do not expose this, but Note 3 explicitly allows k=0, and the requirement to return a list of length k demands an empty result for k=0. This is a concrete, unambiguous conflict with the allowed input range."
+}

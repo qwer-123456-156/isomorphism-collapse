@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "A boredom is a sentence that starts with the word \"I\"; the first word must be exactly \"I\", not merely begin with the letter 'I'.",
+  "counterexample": "is_bored(\"It is raining.\") returns 1, but the only sentence starts with the word \"It\", not the word \"I\", so the expected result is 0.",
+  "reason": "The code counts a sentence whenever sentence.startswith('I') is true, i.e. whenever its first character is 'I'. That also accepts sentences starting with other words such as \"It\", \"Is\", \"In\" or \"Ice\", which do not start with the word \"I\". Tracing is_bored(\"It is raining.\"): after replacing '!' and '?' with '.' and splitting, the sole nonempty sentence is \"It is raining\"; startswith('I') is True, so the function returns 1, whereas the statement requires 0 because the sentence starts with the word \"It\". This conflicts with the explicit requirement that a boredom starts with the word \"I\". The two given examples happen to pass, but the prefix match over-counts on valid inputs whose first word merely begins with the letter I."
+}

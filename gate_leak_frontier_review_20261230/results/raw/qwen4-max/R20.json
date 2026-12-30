@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "Return the minimum number of rotations required to get the same string.",
+  "counterexample": "Input s = \"aaaa\": rotating once already yields \"aaaa\", so the minimum number of rotations is 1. The code computes s.find(s[0]) = s.find('a') = 0 (the first character is always found at index 0), so it returns len(s) - 0 = 4, not 1. Similarly for s = \"abab\" the minimum is 2 (two rotations restore the string) but the code returns 4. The function always returns len(s) for any non-empty string, which is only correct when the string has no smaller rotational period.",
+  "reason": "s.find(s[0]) is always 0 for a non-empty string because s[0] occurs at index 0, so the expression len(s) - s.find(s[0]) is identically len(s). The minimum number of rotations to recover the original string equals the string's smallest rotational period, which is strictly less than len(s) for periodic strings such as \"aaaa\" (period 1) or \"abab\" (period 2). The code returns 4 for both, contradicting the explicit requirement to return the minimum. (Additionally, an empty string would raise IndexError at s[0], but the periodic-string counterexample alone establishes the violation.)"
+}

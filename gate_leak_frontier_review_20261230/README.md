@@ -1,7 +1,18 @@
 # 强模型二轮复核（2026-12-30）
 
-**状态：PREREGISTERED（正式强模型调用前）。**  
-**没有真实人类评审；本目录是强模型敏感性/复核分析，不是人类金标准、不是官方 benchmark 成绩，不进入 core/Atlas，不改上一轮结果。**
+**状态：DONE（预注册分析已完成；没有真实人类评审）。**  
+**没有真实人类评审；本目录是强模型敏感性/复核分析，不是人类金标准、不是官方 benchmark 成绩，不进入 core/Atlas，不改上一轮结果。**  
+**完整报告：[REPORT.md](REPORT.md)。**
+
+## 结果速览
+
+- 计划并完成 **114/114** 个调用（3 模型 × 19 候选 × 2 顺序），全部结果文件合法；0 missing、0 invalid、0 retry。
+- 调用级 verdict：Kimi K3.1 Pro 31 violates / 7 uncertain；Qwen4 Max 33 / 1 satisfies / 4 uncertain；DeepSeek V4 Pro 32 / 4 satisfies / 2 uncertain。
+- **候选级主分类（跨顺序一致版）：A=15、B=4、C=0**（n=19）。
+- **任务级保守汇总：A=14、B=3、C=0**（n=17 唯一任务）。
+- 模型内两顺序一致率：Kimi 18/19=94.74%；Qwen 17/19=89.47%；DeepSeek 17/19=89.47%。
+- 上一轮 4 个 C 候选中，B01/L01、B06/L03、B14/L13 本轮为 A，B18/L18 仍为 B。这是强模型复核信号，不是人类验证过的真值。
+- 15 个 A 候选的代表性反例经父代理本地只读执行抽检，15/15 均复现（`results/counterexample_spotcheck.json`，非预注册补充）；未修改旧测试。
 
 ## 这轮是什么
 
@@ -26,6 +37,7 @@
 
 ## 先看
 
+- [REPORT.md](REPORT.md) — 最终报告：结果、反例摘要、旧结果描述性比较、运行偏差与限制。
 - [experiment_spec.md](experiment_spec.md) — 完整预注册：调查问题、模型、两次序设计、严格有效 JSON 规则、A/B/C、任务级规则、处置、接口限制。
 - [prompt_template.json](prompt_template.json) — 固定 reviewer instructions 与输出 schema。
 - [jobs/](jobs/) — 38 个任务文件（19 候选 × 2 顺序）；每个仅含 instructions + 题面/代码。
@@ -34,13 +46,16 @@
 - [models.json](models.json) — 三个模型与其 DSH provider/model 路由。
 - [parent_meta_prompt.txt](parent_meta_prompt.txt) — 父代理给子智能体的固定元提示。
 - [preregistration_manifest.json](preregistration_manifest.json) — 冻结文件 SHA-256。
-- [core_hash_before.json](core_hash_before.json) — 旧核心哈希快照（范围不含本目录与缓存）。
+- [core_hash_before.json](core_hash_before.json) / [core_hash_after.json](core_hash_after.json) — 旧核心哈希快照（范围不含本目录与缓存；两者 687 文件 tree hash 相同）。
+- [run_log.json](run_log.json) — 运行窗口、逐模型文件计数、0 retry 与操作偏差记录。
 
 ## 输出文件
 
-- 原始回答（由子智能体写出的 JSON）：`results/raw/<model_id>/<job_token>.json`，计划 114 个。
+- 原始回答（由子智能体写出的 JSON）：`results/raw/<model_id>/<job_token>.json`，共 114 个。
 - 分析：`results/review_analysis.json`、`results/category_table.csv`、`results/task_category_table.csv`、`results/pairwise_agreement.json`、`results/a_item_counterexamples.json`。
-- 最终报告：`REPORT.md`、更新后的 README、`core_hash_after.json`。
+- 非预注册补充：`results/counterexample_spotcheck.json`（15 个 A 候选代表反例的只读本地复现）。
+- 结果清单：`results/results_manifest.json`。
+- 运行日志：`run_log.json`。
 
 ## 结果解释边界
 

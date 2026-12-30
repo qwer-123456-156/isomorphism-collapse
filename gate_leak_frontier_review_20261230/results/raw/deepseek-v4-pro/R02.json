@@ -1,0 +1,6 @@
+{
+  "verdict": "uncertain",
+  "failed_requirement": "",
+  "counterexample": "",
+  "reason": "The statement is internally contradictory about whether k may be 0. The prose says 'positive integer k' (implying k >= 1), under which the code is correct: sorted(sorted(arr)[-k:]) takes the k largest elements and returns them ascending, matching all three examples. However, Note 3 states '0 <= k <= len(arr)', which allows k = 0. For k = 0 the code returns sorted(sorted(arr)[-0:]) == sorted(sorted(arr)[0:]) == sorted(arr), i.e. the full array of length len(arr) instead of an empty list, violating 'a sorted list of length k'. Because the two constraints conflict, the contested behavior (k = 0) is ambiguous: if k >= 1 the candidate satisfies the spec; if k = 0 is a valid input the candidate fails."
+}

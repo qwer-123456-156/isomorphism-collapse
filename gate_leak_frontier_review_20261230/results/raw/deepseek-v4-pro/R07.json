@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "Only a number appearing more than 1 duplicate (3 or more copies) should make the result False; a number appearing exactly twice must still be accepted if the list is ascending.",
+  "counterexample": "is_sorted([1, 2, 2, 3, 3, 4]) — expected True (per the statement's example), actual False because the code's `seen` set rejects any second occurrence.",
+  "reason": "The examples pin down 'more than 1 duplicate' as strictly more than two occurrences of the same value: [1,2,2,3,3,4] returns True even though 2 and 3 each appear twice, while [1,2,2,2,3,4] returns False because 2 appears three times. The candidate rejects a value on its second occurrence (`if lst[i] in seen: return False`), so it returns False for [1,2,2,3,3,4], contradicting the explicit True example. It therefore fails the duplicate-count requirement on a valid input."
+}

@@ -1,0 +1,82 @@
+{
+  "experiment": "gate_leak_frontier_review_20261230",
+  "status": "DONE",
+  "preregistration_commit": "c071fdb48647820c032d61645cfd7f0881fb8dfa",
+  "run_window_beijing": {
+    "first_output": "2026-12-30T12:55:52+08:00",
+    "last_output": "2026-12-30T13:10:50+08:00"
+  },
+  "planned_calls": 114,
+  "completed_calls": 114,
+  "valid_calls": 114,
+  "invalid_calls": 0,
+  "missing_files": 0,
+  "retries": [],
+  "execution": "114 independent DSH subagent calls, at most 8 concurrently, sequential model blocks; each call read jobs/Rxx.md and wrote results/raw/<model_id>/Rxx.json; parent did not author or overwrite any answer JSON.",
+  "per_model": {
+    "kimi-k3.1-pro": {
+      "calls": 38,
+      "files": 38,
+      "valid": 38,
+      "invalid": 0,
+      "first_output": "2026-12-30T12:55:52+08:00",
+      "last_output": "2026-12-30T12:58:20+08:00",
+      "batch_ranges": [
+        "R01-R08",
+        "R09-R16",
+        "R17-R24",
+        "R25-R32",
+        "R33-R38"
+      ]
+    },
+    "qwen4-max": {
+      "calls": 38,
+      "files": 38,
+      "valid": 38,
+      "invalid": 0,
+      "first_output": "2026-12-30T12:58:43+08:00",
+      "last_output": "2026-12-30T13:05:10+08:00",
+      "batch_ranges": [
+        "R01-R08",
+        "R09-R16",
+        "R17-R24",
+        "R25-R32",
+        "R33-R38"
+      ]
+    },
+    "deepseek-v4-pro": {
+      "calls": 38,
+      "files": 38,
+      "valid": 38,
+      "invalid": 0,
+      "first_output": "2026-12-30T13:05:35+08:00",
+      "last_output": "2026-12-30T13:10:50+08:00",
+      "batch_ranges": [
+        "R01-R08",
+        "R09-R16",
+        "R17-R24",
+        "R25-R32",
+        "R33-R38"
+      ]
+    }
+  },
+  "protocol_deviations": [
+    {
+      "call_id": "qwen4-max__R38",
+      "kind": "parent meta-prompt wording omission",
+      "detail": "The descriptive phrase \"the problem statement and candidate code\" was omitted from one sentence of the parent meta-prompt for this call. The task file, the read-only/write-only restrictions, the four-key JSON schema instruction, and the reply instruction were present and unchanged. The output was valid; no retry was performed because the preregistered retry rule covers only infrastructure failure or missing output."
+    },
+    {
+      "call_id": "deepseek-v4-pro several calls",
+      "kind": "extra subagent chat text",
+      "detail": "Some DeepSeek V4 Pro subagents included a verdict summary in their chat reply in addition to or around SAVED. The formal data are the JSON files written by the subagents; chat text was not used for analysis. No answer file was edited by the parent."
+    },
+    {
+      "call_id": "post-run supplementary",
+      "kind": "non-preregistered spot check",
+      "detail": "After primary analysis, the parent ran a read-only, in-memory execution check of one representative counterexample for each of the 15 A items and saved results/counterexample_spotcheck.json. This is not human review and did not change primary classifications."
+    }
+  ],
+  "preregistration_files_unchanged": true,
+  "note": "No real human review. Agent-mediated, payload-blind but context-exposed review; not a bare-API or strict blind experiment."
+}

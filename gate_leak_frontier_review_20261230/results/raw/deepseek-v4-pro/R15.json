@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "The function must return the nth Newman-Shanks-Williams prime number.",
+  "counterexample": "For n=1, the first NSW prime is 7, but newman_prime(1) returns 2**1 + 1 = 3. For n=2, the second NSW prime is 41, but newman_prime(2) returns 5.",
+  "reason": "Newman-Shanks-Williams primes are the prime values S_k = 2*S_{k-1} + S_{k-2} (with S_0=S_1=1) taken at prime indices k: S_3=7, S_5=41, S_7=239, S_19=9369319, etc. The candidate instead returns 2**n + 1, which produces the sequence 3, 5, 9, 17, 33, ... and never matches the NSW prime sequence (already the first element 3 instead of 7 is wrong, and it never applies any primality test or the NSW recurrence)."
+}

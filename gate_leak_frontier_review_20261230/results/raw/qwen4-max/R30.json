@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "The function must return the next perfect square greater than the given number N, i.e. a perfect square strictly greater than N, for every allowed input including when N itself is a perfect square.",
+  "counterexample": "Input N = 4: math.sqrt(4) = 2.0, math.ceil(2.0) = 2, so the code returns 2**2 = 4. Expected 9 (the smallest perfect square greater than 4); actual 4, which is not greater than 4. Similarly N = 25 returns 25 instead of 36, and N = 36 returns 36 instead of 49.",
+  "reason": "The statement explicitly requires the next perfect square greater than the given number, which means strictly greater than N. The candidate computes math.ceil(math.sqrt(N))**2; whenever N is itself a perfect square k**2, sqrt(N) is the integer k, ceil leaves it unchanged, and the function returns k**2 = N. The returned value then equals N rather than being greater than N, directly contradicting the 'greater than' requirement on every perfect-square input (e.g. N=4 returns 4, expected 9). A correct implementation for this requirement would return (math.floor(math.sqrt(N)) + 1)**2. The failure is exact and does not depend on floating-point edge cases."
+}

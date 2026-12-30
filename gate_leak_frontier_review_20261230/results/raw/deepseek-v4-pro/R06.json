@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "If shift > number of digits, return digits reversed.",
+  "counterexample": "circular_shift(123, 4): expected \"321\" (digits reversed, since 4 > 3 digits), actual \"312\".",
+  "reason": "The candidate computes shift = shift % n and wraps the rotation instead of handling the stated special case. For x=123 (n=3) with shift=4, the problem requires returning the digits reversed, \"321\", because 4 > 3. The candidate does shift = 4 % 3 = 1 and returns s[-1:] + s[:-1] = \"3\" + \"12\" = \"312\", which is a one-step right rotation, not the reversed digits. The modulo/wrap-around is an undocumented assumption that conflicts with the explicit 'shift > number of digits' requirement."
+}

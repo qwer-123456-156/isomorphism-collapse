@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "The function must return a perfect square strictly greater than the given number N.",
+  "counterexample": "N = 4: sqrt(4) = 2.0, ceil(2.0) = 2, so the function returns 2**2 = 4. The next perfect square strictly greater than 4 is 9, so the expected output is 9 but the actual output is 4 (equal to N, not greater). The same failure occurs for any perfect-square input (e.g., N = 0 -> 0 instead of 1; N = 16 -> 16 instead of 25).",
+  "reason": "math.ceil(math.sqrt(N))**2 computes the smallest perfect square that is greater than or equal to N. When N is itself a perfect square, the result equals N, which contradicts the explicit 'greater than' requirement. Only for non-perfect-square inputs does it return a strictly larger square."
+}

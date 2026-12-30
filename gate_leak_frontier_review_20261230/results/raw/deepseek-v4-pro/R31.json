@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "Return the minimum number of rotations required to get the same string, i.e. the smallest positive k such that rotating the string by k positions yields the original string.",
+  "counterexample": "Input s = \"abab\". The smallest rotation reproducing the string is k = 2 (rotating \"abab\" by 2 gives \"abab\"), so the expected result is 2. The candidate computes s.find(s[0]) = s.find('a') = 0, so it returns len(s) - 0 = 4, which is wrong.",
+  "reason": "s.find(s[0]) locates the first occurrence of the first character, which is always index 0 for any non-empty string, so the function always returns len(s). This is only correct when the string has no proper period; for periodic strings such as \"abab\" (period 2) or \"aaaa\" (period 1) it over-returns len(s) instead of the period."
+}

@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "If shift > number of digits, return digits reversed.",
+  "counterexample": "circular_shift(123, 4): x=123 has 3 digits and shift=4 > 3, so the statement requires returning the digits reversed, i.e. \"321\". The code instead computes shift = 4 % 3 = 1 and returns s[-1:] + s[:-1] = \"3\" + \"12\" = \"312\", which is a rotation, not the reversal.",
+  "reason": "The problem statement explicitly mandates reversal whenever shift exceeds the number of digits, but the candidate replaces that branch with shift = shift % n followed by a circular rotation. For shift > n the code therefore returns a rotation by shift % n instead of the reversed string; e.g. circular_shift(123, 4) yields \"312\" where \"321\" is required (likewise circular_shift(1234, 5) yields \"4123\" instead of \"4321\"). The provided 2-digit examples do not expose this because for two digits a rotation by 1 coincides with reversal, and shift == n correctly returns the original string, but the explicit shift > n requirement is unambiguously violated for inputs with three or more digits."
+}

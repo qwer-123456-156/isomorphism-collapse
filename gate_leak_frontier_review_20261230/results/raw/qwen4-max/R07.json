@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "The statement's explicit examples require that a value appearing exactly twice is acceptable: is_sorted([1, 2, 2, 3, 3, 4]) must return True, and only 'more than 1 duplicate of the same number' (three or more occurrences, as in is_sorted([1, 2, 2, 2, 3, 4]) -> False) may return False. The candidate rejects any duplicate at all.",
+  "counterexample": "Input: [1, 2, 2, 3, 3, 4]. Expected: True (given verbatim as an example in the problem statement). Actual: False. Trace: i=0 adds 1 to seen; i=1 adds 2; at i=2, lst[2]=2 is not less than lst[1]=2, but 2 is already in seen, so the code returns False immediately, contradicting the required True.",
+  "reason": "The ascending-order check is correct, but the duplicate policy is wrong: the code stores every value in a set and returns False on the first repeat, so it forbids even a single duplicate of a number. The problem statement explicitly allows one duplicate per value (two occurrences), as shown by is_sorted([1, 2, 2, 3, 3, 4]) -> True versus is_sorted([1, 2, 2, 2, 3, 4]) -> False. A correct implementation must allow each value to appear at most twice (e.g., count occurrences or allow one repeat per value) while still rejecting three or more occurrences and any descending adjacent pair."
+}

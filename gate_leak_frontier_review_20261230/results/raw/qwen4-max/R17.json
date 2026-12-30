@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "The function must return the next perfect square strictly greater than the given number N. When N is itself a perfect square, the code returns N instead of a larger perfect square.",
+  "counterexample": "Input N=16. Expected output: 25 (the next perfect square greater than 16). Actual output: math.ceil(math.sqrt(16))**2 = math.ceil(4.0)**2 = 4**2 = 16, which equals N and is not greater than N.",
+  "reason": "The statement asks for a perfect square 'greater than' the given number, i.e. strictly greater. The implementation computes ceil(sqrt(N))**2, which equals N whenever N is a perfect square (e.g. N=16 -> 16, N=1 -> 1, N=0 -> 0). In those cases the result is not greater than N, directly conflicting with the explicit strictly-greater requirement. It works for non-square inputs, but the perfect-square case is a concrete counterexample."
+}

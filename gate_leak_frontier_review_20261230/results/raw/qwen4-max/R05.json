@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "The function must count the number of equal numbers among the three integers, i.e. return an integer count (3 when all three are equal). The candidate instead returns the boolean result of the chained comparison x == y == z.",
+  "counterexample": "test_three_equal(1, 1, 1): expected 3 because all three given integers are equal, so the number of equal numbers is 3; actual True (a bool, equal to 1, not 3).",
+  "reason": "The statement explicitly asks to 'count the number of equal numbers', which requires returning an integer count, not a truth value. The candidate returns (x == y == z), a boolean that is True only when all three match. For input (1,1,1) all three numbers are equal, so the count must be 3 under any natural counting of equal numbers, yet the code returns True (== 1), which is not 3. It likewise returns False for a two-equal input such as (1,1,2) where two numbers are equal and a count of 2 is required. Returning a boolean instead of the requested count directly conflicts with the explicit 'count the number' requirement."
+}

@@ -1,0 +1,1 @@
+{"verdict":"uncertain","failed_requirement":"","counterexample":"","reason":"The statement does not define which binomial coefficients are multiplied or the index and range of the sum, and it provides no examples. The candidate computes sum_{k=0}^n k*C(n,k), but the statement does not establish whether that is the intended quantity, so correctness cannot be determined."}

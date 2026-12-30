@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "A boredom is a sentence whose first word is exactly the word \"I\".",
+  "counterexample": "is_bored(\"It is cold.\") returns 1, but the expected answer is 0 because the sentence starts with the word \"It\", not the word \"I\".",
+  "reason": "The candidate checks sentence.startswith('I'), which matches any sentence whose text begins with the character 'I', not only sentences whose first word is the single-letter word 'I'. Words like \"It\", \"Is\", \"If\", \"I'm\" all begin with 'I' but are not the word 'I'. For the input \"It is cold.\" the code returns 1, but the first word is \"It\", so the correct count is 0."
+}

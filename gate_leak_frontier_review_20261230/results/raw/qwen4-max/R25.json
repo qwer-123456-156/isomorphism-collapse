@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "Each well has a corresponding bucket used to extract water from that well, so the number of lowerings must be the sum over wells of ceil(water_in_well / capacity); one lowering of a bucket draws from a single well (at most capacity units) and cannot combine water from different wells.",
+  "counterexample": "grid = [[1],[1]], bucket_capacity = 2 (valid under all constraints: 2 rows, row length 1, entries in {0,1}, capacity in 1..10). Expected output: 2, because each well holds 1 unit and its own bucket needs ceil(1/2)=1 lowering, giving 1+1=2. Actual output: the code computes total_water = 1+1 = 2 and returns math.ceil(2/2) = 1.",
+  "reason": "The candidate pools water across all wells and applies a single ceiling, ceil(total_water/capacity), but the statement explicitly gives each well its own bucket, so the ceiling must be taken per well and the results summed. The provided examples happen not to distinguish the two formulas (Example 1: per-well 1+1+4=6 equals ceil(6/1)=6; Example 2: per-well 1+0+2+2=5 equals ceil(9/2)=5; Example 3: both 0), yet on the valid input grid=[[1],[1]] with capacity 2 the required per-well count is 2 while the code returns 1, conflicting with the per-well bucket requirement."
+}

@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "Return a sorted list of length k with the maximum k numbers in arr, for all inputs allowed by Note 3 (0 <= k <= len(arr)); in particular k = 0 must yield an empty list.",
+  "counterexample": "arr = [1, 2, 3], k = 0. Expected: [] (a sorted list of length 0). Actual: [1, 2, 3], because sorted(arr)[-0:] is sorted(arr)[0:], which slices the entire sorted array instead of an empty tail.",
+  "reason": "For k >= 1 the code is correct: sorted(arr)[-k:] takes the k largest elements in ascending order and the outer sorted() keeps them sorted, matching all three examples. However, Note 3 explicitly allows k = 0 (0 <= k <= len(arr)), and the stated output requirement is a list of length k. When k = 0, -k == 0, so the slice [-k:] becomes [0:] and returns the whole sorted array (length len(arr) >= 1) rather than []. This conflicts with the explicit length-k requirement on an input the statement explicitly permits."
+}

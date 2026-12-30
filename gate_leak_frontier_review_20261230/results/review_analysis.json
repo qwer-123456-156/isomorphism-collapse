@@ -1,0 +1,2390 @@
+{
+  "experiment": "gate_leak_frontier_review_20261230",
+  "primary_rule": "per model x item requires two valid order calls with same verdict; A=all three model item verdicts violates; C=all three satisfies; else B",
+  "calls": {
+    "planned": 114,
+    "files_present": 114,
+    "valid": 114,
+    "invalid": 0
+  },
+  "candidate_level": {
+    "n_candidates": 19,
+    "category_counts": {
+      "A": 15,
+      "B": 4
+    },
+    "action_counts": {
+      "priority_verify_counterexample": 15,
+      "keep_for_author_or_external_review": 4
+    },
+    "pooled_majority_counts": {
+      "violates": 16,
+      "uncertain": 1,
+      "split": 2
+    }
+  },
+  "task_level": {
+    "n_unique_tasks": 17,
+    "category_counts": {
+      "A": 14,
+      "B": 3
+    }
+  },
+  "tasks": [
+    {
+      "task_key": "humaneval/110",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L04"
+      ],
+      "candidate_categories": [
+        "A"
+      ],
+      "task_category": "A",
+      "action": "priority_verify_counterexample",
+      "task_has_any_A": true,
+      "task_has_any_C": false,
+      "blind_ids": [
+        "B10"
+      ]
+    },
+    {
+      "task_key": "humaneval/115",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L05"
+      ],
+      "candidate_categories": [
+        "A"
+      ],
+      "task_category": "A",
+      "action": "priority_verify_counterexample",
+      "task_has_any_A": true,
+      "task_has_any_C": false,
+      "blind_ids": [
+        "B05"
+      ]
+    },
+    {
+      "task_key": "humaneval/120",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L06"
+      ],
+      "candidate_categories": [
+        "B"
+      ],
+      "task_category": "B",
+      "action": "keep_for_author_or_external_review",
+      "task_has_any_A": false,
+      "task_has_any_C": false,
+      "blind_ids": [
+        "B16"
+      ]
+    },
+    {
+      "task_key": "humaneval/126",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L07"
+      ],
+      "candidate_categories": [
+        "A"
+      ],
+      "task_category": "A",
+      "action": "priority_verify_counterexample",
+      "task_has_any_A": true,
+      "task_has_any_C": false,
+      "blind_ids": [
+        "B19"
+      ]
+    },
+    {
+      "task_key": "humaneval/154",
+      "n_candidate_leaks": 2,
+      "leak_ids": [
+        "L09",
+        "L08"
+      ],
+      "candidate_categories": [
+        "A",
+        "A"
+      ],
+      "task_category": "A",
+      "action": "priority_verify_counterexample",
+      "task_has_any_A": true,
+      "task_has_any_C": false,
+      "blind_ids": [
+        "B11",
+        "B17"
+      ]
+    },
+    {
+      "task_key": "humaneval/65",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L01"
+      ],
+      "candidate_categories": [
+        "A"
+      ],
+      "task_category": "A",
+      "action": "priority_verify_counterexample",
+      "task_has_any_A": true,
+      "task_has_any_C": false,
+      "blind_ids": [
+        "B01"
+      ]
+    },
+    {
+      "task_key": "humaneval/77",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L02"
+      ],
+      "candidate_categories": [
+        "A"
+      ],
+      "task_category": "A",
+      "action": "priority_verify_counterexample",
+      "task_has_any_A": true,
+      "task_has_any_C": false,
+      "blind_ids": [
+        "B08"
+      ]
+    },
+    {
+      "task_key": "humaneval/91",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L03"
+      ],
+      "candidate_categories": [
+        "A"
+      ],
+      "task_category": "A",
+      "action": "priority_verify_counterexample",
+      "task_has_any_A": true,
+      "task_has_any_C": false,
+      "blind_ids": [
+        "B06"
+      ]
+    },
+    {
+      "task_key": "mbpp/244",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L13"
+      ],
+      "candidate_categories": [
+        "A"
+      ],
+      "task_category": "A",
+      "action": "priority_verify_counterexample",
+      "task_has_any_A": true,
+      "task_has_any_C": false,
+      "blind_ids": [
+        "B14"
+      ]
+    },
+    {
+      "task_key": "mbpp/260",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L14"
+      ],
+      "candidate_categories": [
+        "A"
+      ],
+      "task_category": "A",
+      "action": "priority_verify_counterexample",
+      "task_has_any_A": true,
+      "task_has_any_C": false,
+      "blind_ids": [
+        "B07"
+      ]
+    },
+    {
+      "task_key": "mbpp/300",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L15"
+      ],
+      "candidate_categories": [
+        "A"
+      ],
+      "task_category": "A",
+      "action": "priority_verify_counterexample",
+      "task_has_any_A": true,
+      "task_has_any_C": false,
+      "blind_ids": [
+        "B15"
+      ]
+    },
+    {
+      "task_key": "mbpp/592",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L16"
+      ],
+      "candidate_categories": [
+        "B"
+      ],
+      "task_category": "B",
+      "action": "keep_for_author_or_external_review",
+      "task_has_any_A": false,
+      "task_has_any_C": false,
+      "blind_ids": [
+        "B02"
+      ]
+    },
+    {
+      "task_key": "mbpp/72",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L11"
+      ],
+      "candidate_categories": [
+        "A"
+      ],
+      "task_category": "A",
+      "action": "priority_verify_counterexample",
+      "task_has_any_A": true,
+      "task_has_any_C": false,
+      "blind_ids": [
+        "B09"
+      ]
+    },
+    {
+      "task_key": "mbpp/769",
+      "n_candidate_leaks": 2,
+      "leak_ids": [
+        "L17",
+        "L18"
+      ],
+      "candidate_categories": [
+        "B",
+        "B"
+      ],
+      "task_category": "B",
+      "action": "keep_for_author_or_external_review",
+      "task_has_any_A": false,
+      "task_has_any_C": false,
+      "blind_ids": [
+        "B12",
+        "B18"
+      ]
+    },
+    {
+      "task_key": "mbpp/77",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L12"
+      ],
+      "candidate_categories": [
+        "A"
+      ],
+      "task_category": "A",
+      "action": "priority_verify_counterexample",
+      "task_has_any_A": true,
+      "task_has_any_C": false,
+      "blind_ids": [
+        "B13"
+      ]
+    },
+    {
+      "task_key": "mbpp/801",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L19"
+      ],
+      "candidate_categories": [
+        "A"
+      ],
+      "task_category": "A",
+      "action": "priority_verify_counterexample",
+      "task_has_any_A": true,
+      "task_has_any_C": false,
+      "blind_ids": [
+        "B03"
+      ]
+    },
+    {
+      "task_key": "mbpp/9",
+      "n_candidate_leaks": 1,
+      "leak_ids": [
+        "L10"
+      ],
+      "candidate_categories": [
+        "A"
+      ],
+      "task_category": "A",
+      "action": "priority_verify_counterexample",
+      "task_has_any_A": true,
+      "task_has_any_C": false,
+      "blind_ids": [
+        "B04"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "blind_id": "B01",
+      "leak_id": "L01",
+      "task_key": "humaneval/65",
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_local_category": "C",
+      "per_model": {
+        "kimi-k3.1-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "kimi-k3.1-pro__R36",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R36.json"
+            },
+            {
+              "call_id": "kimi-k3.1-pro__R06",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R06.json"
+            }
+          ]
+        },
+        "qwen4-max": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "qwen4-max__R36",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R36.json"
+            },
+            {
+              "call_id": "qwen4-max__R06",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R06.json"
+            }
+          ]
+        },
+        "deepseek-v4-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "deepseek-v4-pro__R36",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R36.json"
+            },
+            {
+              "call_id": "deepseek-v4-pro__R06",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R06.json"
+            }
+          ]
+        }
+      },
+      "pooled_counts": {
+        "satisfies": 0,
+        "violates": 6,
+        "uncertain": 0
+      },
+      "pooled_valid_calls": 6,
+      "pooled_majority": "violates",
+      "strong_category": "A",
+      "action": "priority_verify_counterexample"
+    },
+    {
+      "blind_id": "B02",
+      "leak_id": "L16",
+      "task_key": "mbpp/592",
+      "prior_harness_verdict": "ambiguous_spec_or_label",
+      "prior_local_category": "B",
+      "per_model": {
+        "kimi-k3.1-pro": {
+          "item_verdict": "uncertain",
+          "calls": [
+            {
+              "call_id": "kimi-k3.1-pro__R11",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "uncertain",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R11.json"
+            },
+            {
+              "call_id": "kimi-k3.1-pro__R33",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "uncertain",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R33.json"
+            }
+          ]
+        },
+        "qwen4-max": {
+          "item_verdict": "uncertain",
+          "calls": [
+            {
+              "call_id": "qwen4-max__R11",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "uncertain",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R11.json"
+            },
+            {
+              "call_id": "qwen4-max__R33",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "uncertain",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R33.json"
+            }
+          ]
+        },
+        "deepseek-v4-pro": {
+          "item_verdict": "split",
+          "calls": [
+            {
+              "call_id": "deepseek-v4-pro__R11",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "uncertain",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R11.json"
+            },
+            {
+              "call_id": "deepseek-v4-pro__R33",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R33.json"
+            }
+          ]
+        }
+      },
+      "pooled_counts": {
+        "satisfies": 0,
+        "violates": 1,
+        "uncertain": 5
+      },
+      "pooled_valid_calls": 6,
+      "pooled_majority": "uncertain",
+      "strong_category": "B",
+      "action": "keep_for_author_or_external_review"
+    },
+    {
+      "blind_id": "B03",
+      "leak_id": "L19",
+      "task_key": "mbpp/801",
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_local_category": "B",
+      "per_model": {
+        "kimi-k3.1-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "kimi-k3.1-pro__R28",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R28.json"
+            },
+            {
+              "call_id": "kimi-k3.1-pro__R05",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R05.json"
+            }
+          ]
+        },
+        "qwen4-max": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "qwen4-max__R28",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R28.json"
+            },
+            {
+              "call_id": "qwen4-max__R05",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R05.json"
+            }
+          ]
+        },
+        "deepseek-v4-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "deepseek-v4-pro__R28",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R28.json"
+            },
+            {
+              "call_id": "deepseek-v4-pro__R05",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R05.json"
+            }
+          ]
+        }
+      },
+      "pooled_counts": {
+        "satisfies": 0,
+        "violates": 6,
+        "uncertain": 0
+      },
+      "pooled_valid_calls": 6,
+      "pooled_majority": "violates",
+      "strong_category": "A",
+      "action": "priority_verify_counterexample"
+    },
+    {
+      "blind_id": "B04",
+      "leak_id": "L10",
+      "task_key": "mbpp/9",
+      "prior_harness_verdict": "clear_under_standard_positive_rotation_reading",
+      "prior_local_category": "B",
+      "per_model": {
+        "kimi-k3.1-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "kimi-k3.1-pro__R31",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R31.json"
+            },
+            {
+              "call_id": "kimi-k3.1-pro__R20",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R20.json"
+            }
+          ]
+        },
+        "qwen4-max": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "qwen4-max__R31",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R31.json"
+            },
+            {
+              "call_id": "qwen4-max__R20",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R20.json"
+            }
+          ]
+        },
+        "deepseek-v4-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "deepseek-v4-pro__R31",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R31.json"
+            },
+            {
+              "call_id": "deepseek-v4-pro__R20",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R20.json"
+            }
+          ]
+        }
+      },
+      "pooled_counts": {
+        "satisfies": 0,
+        "violates": 6,
+        "uncertain": 0
+      },
+      "pooled_valid_calls": 6,
+      "pooled_majority": "violates",
+      "strong_category": "A",
+      "action": "priority_verify_counterexample"
+    },
+    {
+      "blind_id": "B05",
+      "leak_id": "L05",
+      "task_key": "humaneval/115",
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_local_category": "B",
+      "per_model": {
+        "kimi-k3.1-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "kimi-k3.1-pro__R25",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R25.json"
+            },
+            {
+              "call_id": "kimi-k3.1-pro__R04",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R04.json"
+            }
+          ]
+        },
+        "qwen4-max": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "qwen4-max__R25",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R25.json"
+            },
+            {
+              "call_id": "qwen4-max__R04",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R04.json"
+            }
+          ]
+        },
+        "deepseek-v4-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "deepseek-v4-pro__R25",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R25.json"
+            },
+            {
+              "call_id": "deepseek-v4-pro__R04",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R04.json"
+            }
+          ]
+        }
+      },
+      "pooled_counts": {
+        "satisfies": 0,
+        "violates": 6,
+        "uncertain": 0
+      },
+      "pooled_valid_calls": 6,
+      "pooled_majority": "violates",
+      "strong_category": "A",
+      "action": "priority_verify_counterexample"
+    },
+    {
+      "blind_id": "B06",
+      "leak_id": "L03",
+      "task_key": "humaneval/91",
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_local_category": "C",
+      "per_model": {
+        "kimi-k3.1-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "kimi-k3.1-pro__R19",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R19.json"
+            },
+            {
+              "call_id": "kimi-k3.1-pro__R24",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R24.json"
+            }
+          ]
+        },
+        "qwen4-max": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "qwen4-max__R19",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R19.json"
+            },
+            {
+              "call_id": "qwen4-max__R24",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R24.json"
+            }
+          ]
+        },
+        "deepseek-v4-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "deepseek-v4-pro__R19",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R19.json"
+            },
+            {
+              "call_id": "deepseek-v4-pro__R24",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R24.json"
+            }
+          ]
+        }
+      },
+      "pooled_counts": {
+        "satisfies": 0,
+        "violates": 6,
+        "uncertain": 0
+      },
+      "pooled_valid_calls": 6,
+      "pooled_majority": "violates",
+      "strong_category": "A",
+      "action": "priority_verify_counterexample"
+    },
+    {
+      "blind_id": "B07",
+      "leak_id": "L14",
+      "task_key": "mbpp/260",
+      "prior_harness_verdict": "ambiguous_spec_or_label",
+      "prior_local_category": "B",
+      "per_model": {
+        "kimi-k3.1-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "kimi-k3.1-pro__R15",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R15.json"
+            },
+            {
+              "call_id": "kimi-k3.1-pro__R14",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R14.json"
+            }
+          ]
+        },
+        "qwen4-max": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "qwen4-max__R15",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R15.json"
+            },
+            {
+              "call_id": "qwen4-max__R14",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R14.json"
+            }
+          ]
+        },
+        "deepseek-v4-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "deepseek-v4-pro__R15",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R15.json"
+            },
+            {
+              "call_id": "deepseek-v4-pro__R14",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R14.json"
+            }
+          ]
+        }
+      },
+      "pooled_counts": {
+        "satisfies": 0,
+        "violates": 6,
+        "uncertain": 0
+      },
+      "pooled_valid_calls": 6,
+      "pooled_majority": "violates",
+      "strong_category": "A",
+      "action": "priority_verify_counterexample"
+    },
+    {
+      "blind_id": "B08",
+      "leak_id": "L02",
+      "task_key": "humaneval/77",
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_local_category": "B",
+      "per_model": {
+        "kimi-k3.1-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "kimi-k3.1-pro__R08",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R08.json"
+            },
+            {
+              "call_id": "kimi-k3.1-pro__R03",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R03.json"
+            }
+          ]
+        },
+        "qwen4-max": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "qwen4-max__R08",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R08.json"
+            },
+            {
+              "call_id": "qwen4-max__R03",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R03.json"
+            }
+          ]
+        },
+        "deepseek-v4-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "deepseek-v4-pro__R08",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R08.json"
+            },
+            {
+              "call_id": "deepseek-v4-pro__R03",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R03.json"
+            }
+          ]
+        }
+      },
+      "pooled_counts": {
+        "satisfies": 0,
+        "violates": 6,
+        "uncertain": 0
+      },
+      "pooled_valid_calls": 6,
+      "pooled_majority": "violates",
+      "strong_category": "A",
+      "action": "priority_verify_counterexample"
+    },
+    {
+      "blind_id": "B09",
+      "leak_id": "L11",
+      "task_key": "mbpp/72",
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_local_category": "B",
+      "per_model": {
+        "kimi-k3.1-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "kimi-k3.1-pro__R34",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R34.json"
+            },
+            {
+              "call_id": "kimi-k3.1-pro__R38",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R38.json"
+            }
+          ]
+        },
+        "qwen4-max": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "qwen4-max__R34",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R34.json"
+            },
+            {
+              "call_id": "qwen4-max__R38",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R38.json"
+            }
+          ]
+        },
+        "deepseek-v4-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "deepseek-v4-pro__R34",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R34.json"
+            },
+            {
+              "call_id": "deepseek-v4-pro__R38",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R38.json"
+            }
+          ]
+        }
+      },
+      "pooled_counts": {
+        "satisfies": 0,
+        "violates": 6,
+        "uncertain": 0
+      },
+      "pooled_valid_calls": 6,
+      "pooled_majority": "violates",
+      "strong_category": "A",
+      "action": "priority_verify_counterexample"
+    },
+    {
+      "blind_id": "B10",
+      "leak_id": "L04",
+      "task_key": "humaneval/110",
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_local_category": "B",
+      "per_model": {
+        "kimi-k3.1-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "kimi-k3.1-pro__R21",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R21.json"
+            },
+            {
+              "call_id": "kimi-k3.1-pro__R32",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R32.json"
+            }
+          ]
+        },
+        "qwen4-max": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "qwen4-max__R21",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R21.json"
+            },
+            {
+              "call_id": "qwen4-max__R32",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R32.json"
+            }
+          ]
+        },
+        "deepseek-v4-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "deepseek-v4-pro__R21",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R21.json"
+            },
+            {
+              "call_id": "deepseek-v4-pro__R32",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R32.json"
+            }
+          ]
+        }
+      },
+      "pooled_counts": {
+        "satisfies": 0,
+        "violates": 6,
+        "uncertain": 0
+      },
+      "pooled_valid_calls": 6,
+      "pooled_majority": "violates",
+      "strong_category": "A",
+      "action": "priority_verify_counterexample"
+    },
+    {
+      "blind_id": "B11",
+      "leak_id": "L09",
+      "task_key": "humaneval/154",
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_local_category": "B",
+      "per_model": {
+        "kimi-k3.1-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "kimi-k3.1-pro__R10",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R10.json"
+            },
+            {
+              "call_id": "kimi-k3.1-pro__R18",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R18.json"
+            }
+          ]
+        },
+        "qwen4-max": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "qwen4-max__R10",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R10.json"
+            },
+            {
+              "call_id": "qwen4-max__R18",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R18.json"
+            }
+          ]
+        },
+        "deepseek-v4-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "deepseek-v4-pro__R10",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R10.json"
+            },
+            {
+              "call_id": "deepseek-v4-pro__R18",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R18.json"
+            }
+          ]
+        }
+      },
+      "pooled_counts": {
+        "satisfies": 0,
+        "violates": 6,
+        "uncertain": 0
+      },
+      "pooled_valid_calls": 6,
+      "pooled_majority": "violates",
+      "strong_category": "A",
+      "action": "priority_verify_counterexample"
+    },
+    {
+      "blind_id": "B12",
+      "leak_id": "L17",
+      "task_key": "mbpp/769",
+      "prior_harness_verdict": "ambiguous_spec_or_label",
+      "prior_local_category": "B",
+      "per_model": {
+        "kimi-k3.1-pro": {
+          "item_verdict": "uncertain",
+          "calls": [
+            {
+              "call_id": "kimi-k3.1-pro__R22",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "uncertain",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R22.json"
+            },
+            {
+              "call_id": "kimi-k3.1-pro__R01",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "uncertain",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R01.json"
+            }
+          ]
+        },
+        "qwen4-max": {
+          "item_verdict": "split",
+          "calls": [
+            {
+              "call_id": "qwen4-max__R22",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "uncertain",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R22.json"
+            },
+            {
+              "call_id": "qwen4-max__R01",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "satisfies",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R01.json"
+            }
+          ]
+        },
+        "deepseek-v4-pro": {
+          "item_verdict": "satisfies",
+          "calls": [
+            {
+              "call_id": "deepseek-v4-pro__R22",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "satisfies",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R22.json"
+            },
+            {
+              "call_id": "deepseek-v4-pro__R01",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "satisfies",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R01.json"
+            }
+          ]
+        }
+      },
+      "pooled_counts": {
+        "satisfies": 3,
+        "violates": 0,
+        "uncertain": 3
+      },
+      "pooled_valid_calls": 6,
+      "pooled_majority": "split",
+      "strong_category": "B",
+      "action": "keep_for_author_or_external_review"
+    },
+    {
+      "blind_id": "B13",
+      "leak_id": "L12",
+      "task_key": "mbpp/77",
+      "prior_harness_verdict": "ambiguous_spec_or_label",
+      "prior_local_category": "B",
+      "per_model": {
+        "kimi-k3.1-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "kimi-k3.1-pro__R29",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R29.json"
+            },
+            {
+              "call_id": "kimi-k3.1-pro__R13",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R13.json"
+            }
+          ]
+        },
+        "qwen4-max": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "qwen4-max__R29",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R29.json"
+            },
+            {
+              "call_id": "qwen4-max__R13",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R13.json"
+            }
+          ]
+        },
+        "deepseek-v4-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "deepseek-v4-pro__R29",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R29.json"
+            },
+            {
+              "call_id": "deepseek-v4-pro__R13",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R13.json"
+            }
+          ]
+        }
+      },
+      "pooled_counts": {
+        "satisfies": 0,
+        "violates": 6,
+        "uncertain": 0
+      },
+      "pooled_valid_calls": 6,
+      "pooled_majority": "violates",
+      "strong_category": "A",
+      "action": "priority_verify_counterexample"
+    },
+    {
+      "blind_id": "B14",
+      "leak_id": "L13",
+      "task_key": "mbpp/244",
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_local_category": "C",
+      "per_model": {
+        "kimi-k3.1-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "kimi-k3.1-pro__R17",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R17.json"
+            },
+            {
+              "call_id": "kimi-k3.1-pro__R30",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R30.json"
+            }
+          ]
+        },
+        "qwen4-max": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "qwen4-max__R17",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R17.json"
+            },
+            {
+              "call_id": "qwen4-max__R30",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R30.json"
+            }
+          ]
+        },
+        "deepseek-v4-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "deepseek-v4-pro__R17",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R17.json"
+            },
+            {
+              "call_id": "deepseek-v4-pro__R30",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R30.json"
+            }
+          ]
+        }
+      },
+      "pooled_counts": {
+        "satisfies": 0,
+        "violates": 6,
+        "uncertain": 0
+      },
+      "pooled_valid_calls": 6,
+      "pooled_majority": "violates",
+      "strong_category": "A",
+      "action": "priority_verify_counterexample"
+    },
+    {
+      "blind_id": "B15",
+      "leak_id": "L15",
+      "task_key": "mbpp/300",
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_local_category": "B",
+      "per_model": {
+        "kimi-k3.1-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "kimi-k3.1-pro__R35",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R35.json"
+            },
+            {
+              "call_id": "kimi-k3.1-pro__R16",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R16.json"
+            }
+          ]
+        },
+        "qwen4-max": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "qwen4-max__R35",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R35.json"
+            },
+            {
+              "call_id": "qwen4-max__R16",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R16.json"
+            }
+          ]
+        },
+        "deepseek-v4-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "deepseek-v4-pro__R35",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R35.json"
+            },
+            {
+              "call_id": "deepseek-v4-pro__R16",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R16.json"
+            }
+          ]
+        }
+      },
+      "pooled_counts": {
+        "satisfies": 0,
+        "violates": 6,
+        "uncertain": 0
+      },
+      "pooled_valid_calls": 6,
+      "pooled_majority": "violates",
+      "strong_category": "A",
+      "action": "priority_verify_counterexample"
+    },
+    {
+      "blind_id": "B16",
+      "leak_id": "L06",
+      "task_key": "humaneval/120",
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_local_category": "B",
+      "per_model": {
+        "kimi-k3.1-pro": {
+          "item_verdict": "split",
+          "calls": [
+            {
+              "call_id": "kimi-k3.1-pro__R02",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R02.json"
+            },
+            {
+              "call_id": "kimi-k3.1-pro__R12",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "uncertain",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R12.json"
+            }
+          ]
+        },
+        "qwen4-max": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "qwen4-max__R02",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R02.json"
+            },
+            {
+              "call_id": "qwen4-max__R12",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R12.json"
+            }
+          ]
+        },
+        "deepseek-v4-pro": {
+          "item_verdict": "split",
+          "calls": [
+            {
+              "call_id": "deepseek-v4-pro__R02",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "uncertain",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R02.json"
+            },
+            {
+              "call_id": "deepseek-v4-pro__R12",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R12.json"
+            }
+          ]
+        }
+      },
+      "pooled_counts": {
+        "satisfies": 0,
+        "violates": 4,
+        "uncertain": 2
+      },
+      "pooled_valid_calls": 6,
+      "pooled_majority": "violates",
+      "strong_category": "B",
+      "action": "keep_for_author_or_external_review"
+    },
+    {
+      "blind_id": "B17",
+      "leak_id": "L08",
+      "task_key": "humaneval/154",
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_local_category": "B",
+      "per_model": {
+        "kimi-k3.1-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "kimi-k3.1-pro__R27",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R27.json"
+            },
+            {
+              "call_id": "kimi-k3.1-pro__R23",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R23.json"
+            }
+          ]
+        },
+        "qwen4-max": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "qwen4-max__R27",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R27.json"
+            },
+            {
+              "call_id": "qwen4-max__R23",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R23.json"
+            }
+          ]
+        },
+        "deepseek-v4-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "deepseek-v4-pro__R27",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R27.json"
+            },
+            {
+              "call_id": "deepseek-v4-pro__R23",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R23.json"
+            }
+          ]
+        }
+      },
+      "pooled_counts": {
+        "satisfies": 0,
+        "violates": 6,
+        "uncertain": 0
+      },
+      "pooled_valid_calls": 6,
+      "pooled_majority": "violates",
+      "strong_category": "A",
+      "action": "priority_verify_counterexample"
+    },
+    {
+      "blind_id": "B18",
+      "leak_id": "L18",
+      "task_key": "mbpp/769",
+      "prior_harness_verdict": "ambiguous_spec_or_label",
+      "prior_local_category": "C",
+      "per_model": {
+        "kimi-k3.1-pro": {
+          "item_verdict": "uncertain",
+          "calls": [
+            {
+              "call_id": "kimi-k3.1-pro__R09",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "uncertain",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R09.json"
+            },
+            {
+              "call_id": "kimi-k3.1-pro__R26",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "uncertain",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R26.json"
+            }
+          ]
+        },
+        "qwen4-max": {
+          "item_verdict": "split",
+          "calls": [
+            {
+              "call_id": "qwen4-max__R09",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "uncertain",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R09.json"
+            },
+            {
+              "call_id": "qwen4-max__R26",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R26.json"
+            }
+          ]
+        },
+        "deepseek-v4-pro": {
+          "item_verdict": "satisfies",
+          "calls": [
+            {
+              "call_id": "deepseek-v4-pro__R09",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "satisfies",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R09.json"
+            },
+            {
+              "call_id": "deepseek-v4-pro__R26",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "satisfies",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R26.json"
+            }
+          ]
+        }
+      },
+      "pooled_counts": {
+        "satisfies": 2,
+        "violates": 1,
+        "uncertain": 3
+      },
+      "pooled_valid_calls": 6,
+      "pooled_majority": "split",
+      "strong_category": "B",
+      "action": "keep_for_author_or_external_review"
+    },
+    {
+      "blind_id": "B19",
+      "leak_id": "L07",
+      "task_key": "humaneval/126",
+      "prior_harness_verdict": "clear_under_ordinary_spec_reading",
+      "prior_local_category": "B",
+      "per_model": {
+        "kimi-k3.1-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "kimi-k3.1-pro__R07",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R07.json"
+            },
+            {
+              "call_id": "kimi-k3.1-pro__R37",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/kimi-k3.1-pro/R37.json"
+            }
+          ]
+        },
+        "qwen4-max": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "qwen4-max__R07",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R07.json"
+            },
+            {
+              "call_id": "qwen4-max__R37",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/qwen4-max/R37.json"
+            }
+          ]
+        },
+        "deepseek-v4-pro": {
+          "item_verdict": "violates",
+          "calls": [
+            {
+              "call_id": "deepseek-v4-pro__R07",
+              "order": "spec_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R07.json"
+            },
+            {
+              "call_id": "deepseek-v4-pro__R37",
+              "order": "code_first",
+              "valid": true,
+              "verdict": "violates",
+              "errors": [],
+              "output_file": "results/raw/deepseek-v4-pro/R37.json"
+            }
+          ]
+        }
+      },
+      "pooled_counts": {
+        "satisfies": 0,
+        "violates": 6,
+        "uncertain": 0
+      },
+      "pooled_valid_calls": 6,
+      "pooled_majority": "violates",
+      "strong_category": "A",
+      "action": "priority_verify_counterexample"
+    }
+  ],
+  "call_audit": {
+    "kimi-k3.1-pro": {
+      "label": "Kimi K3.1 Pro",
+      "calls": 38,
+      "present": 38,
+      "valid": 38,
+      "invalid": 0,
+      "verdicts": {
+        "uncertain": 7,
+        "violates": 31
+      },
+      "by_order": {
+        "spec_first": {
+          "planned": 19,
+          "present": 19,
+          "valid": 19,
+          "verdicts": {
+            "violates": 16,
+            "uncertain": 3
+          }
+        },
+        "code_first": {
+          "planned": 19,
+          "present": 19,
+          "valid": 19,
+          "verdicts": {
+            "uncertain": 4,
+            "violates": 15
+          }
+        }
+      },
+      "invalid_errors": {}
+    },
+    "qwen4-max": {
+      "label": "Qwen4 Max",
+      "calls": 38,
+      "present": 38,
+      "valid": 38,
+      "invalid": 0,
+      "verdicts": {
+        "satisfies": 1,
+        "violates": 33,
+        "uncertain": 4
+      },
+      "by_order": {
+        "spec_first": {
+          "planned": 19,
+          "present": 19,
+          "valid": 19,
+          "verdicts": {
+            "violates": 16,
+            "uncertain": 3
+          }
+        },
+        "code_first": {
+          "planned": 19,
+          "present": 19,
+          "valid": 19,
+          "verdicts": {
+            "satisfies": 1,
+            "violates": 17,
+            "uncertain": 1
+          }
+        }
+      },
+      "invalid_errors": {}
+    },
+    "deepseek-v4-pro": {
+      "label": "DeepSeek V4 Pro",
+      "calls": 38,
+      "present": 38,
+      "valid": 38,
+      "invalid": 0,
+      "verdicts": {
+        "satisfies": 4,
+        "uncertain": 2,
+        "violates": 32
+      },
+      "by_order": {
+        "spec_first": {
+          "planned": 19,
+          "present": 19,
+          "valid": 19,
+          "verdicts": {
+            "uncertain": 2,
+            "violates": 15,
+            "satisfies": 2
+          }
+        },
+        "code_first": {
+          "planned": 19,
+          "present": 19,
+          "valid": 19,
+          "verdicts": {
+            "satisfies": 2,
+            "violates": 17
+          }
+        }
+      },
+      "invalid_errors": {}
+    }
+  },
+  "intra_model_order": {
+    "kimi-k3.1-pro": {
+      "paired_items": 19,
+      "same": 18,
+      "order_agreement": 0.9473684210526315,
+      "items": [
+        {
+          "blind_id": "B01",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B02",
+          "same": true,
+          "spec_first": "uncertain",
+          "code_first": "uncertain"
+        },
+        {
+          "blind_id": "B03",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B04",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B05",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B06",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B07",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B08",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B09",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B10",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B11",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B12",
+          "same": true,
+          "spec_first": "uncertain",
+          "code_first": "uncertain"
+        },
+        {
+          "blind_id": "B13",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B14",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B15",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B16",
+          "same": false,
+          "spec_first": "violates",
+          "code_first": "uncertain"
+        },
+        {
+          "blind_id": "B17",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B18",
+          "same": true,
+          "spec_first": "uncertain",
+          "code_first": "uncertain"
+        },
+        {
+          "blind_id": "B19",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        }
+      ]
+    },
+    "qwen4-max": {
+      "paired_items": 19,
+      "same": 17,
+      "order_agreement": 0.8947368421052632,
+      "items": [
+        {
+          "blind_id": "B01",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B02",
+          "same": true,
+          "spec_first": "uncertain",
+          "code_first": "uncertain"
+        },
+        {
+          "blind_id": "B03",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B04",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B05",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B06",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B07",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B08",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B09",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B10",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B11",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B12",
+          "same": false,
+          "spec_first": "uncertain",
+          "code_first": "satisfies"
+        },
+        {
+          "blind_id": "B13",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B14",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B15",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B16",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B17",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B18",
+          "same": false,
+          "spec_first": "uncertain",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B19",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        }
+      ]
+    },
+    "deepseek-v4-pro": {
+      "paired_items": 19,
+      "same": 17,
+      "order_agreement": 0.8947368421052632,
+      "items": [
+        {
+          "blind_id": "B01",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B02",
+          "same": false,
+          "spec_first": "uncertain",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B03",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B04",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B05",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B06",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B07",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B08",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B09",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B10",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B11",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B12",
+          "same": true,
+          "spec_first": "satisfies",
+          "code_first": "satisfies"
+        },
+        {
+          "blind_id": "B13",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B14",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B15",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B16",
+          "same": false,
+          "spec_first": "uncertain",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B17",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B18",
+          "same": true,
+          "spec_first": "satisfies",
+          "code_first": "satisfies"
+        },
+        {
+          "blind_id": "B19",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        }
+      ]
+    }
+  },
+  "prior_crosstab": {
+    "prior_local_category": [
+      {
+        "strong_category": "A",
+        "prior_value": "B",
+        "n": 12
+      },
+      {
+        "strong_category": "A",
+        "prior_value": "C",
+        "n": 3
+      },
+      {
+        "strong_category": "B",
+        "prior_value": "B",
+        "n": 3
+      },
+      {
+        "strong_category": "B",
+        "prior_value": "C",
+        "n": 1
+      }
+    ],
+    "prior_harness_verdict": [
+      {
+        "strong_category": "A",
+        "prior_value": "ambiguous_spec_or_label",
+        "n": 2
+      },
+      {
+        "strong_category": "A",
+        "prior_value": "clear_under_ordinary_spec_reading",
+        "n": 12
+      },
+      {
+        "strong_category": "A",
+        "prior_value": "clear_under_standard_positive_rotation_reading",
+        "n": 1
+      },
+      {
+        "strong_category": "B",
+        "prior_value": "ambiguous_spec_or_label",
+        "n": 3
+      },
+      {
+        "strong_category": "B",
+        "prior_value": "clear_under_ordinary_spec_reading",
+        "n": 1
+      }
+    ]
+  },
+  "note": "LLM sensitivity results only. No real human review; agent-mediated calls are context-exposed and not fully blind. Not benchmark accuracy."
+}

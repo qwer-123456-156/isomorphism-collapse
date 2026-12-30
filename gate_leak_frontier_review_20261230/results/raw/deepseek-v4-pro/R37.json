@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "Return False only when a number has more than 1 duplicate (i.e., appears 3 or more times); values appearing exactly twice (one duplicate) must be allowed.",
+  "counterexample": "is_sorted([1, 2, 2, 3, 3, 4]) -> expected True (2 and 3 each appear exactly twice, one duplicate each), but the code returns False because the second 2 is already in `seen`.",
+  "reason": "The candidate maintains a set `seen` and returns False on the very first repeat of any value (`if lst[i] in seen: return False`). This rejects any list containing even a single duplicate, whereas the problem statement only rejects 'more than 1 duplicate of the same number' (3+ occurrences). The given example [1, 2, 2, 3, 3, 4] is declared True, but the code returns False for it, so it fails an explicit requirement."
+}

@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "Find the nth Newman–Shanks–Williams prime number.",
+  "counterexample": "For n=2 (the second NSW prime), the correct answer is 7, but newman_prime(2) returns 2**2 + 1 = 5; for n=3 the correct answer is 17, but the function returns 2**3 + 1 = 9 (which is not even prime).",
+  "reason": "The Newman–Shanks–Williams primes are the prime terms of the sequence S_0=1, S_1=1, S_{n+1}=2*S_n+S_{n-1}, giving 3, 7, 17, 41, 239, 577, ... The candidate returns 2**n + 1, producing 2, 3, 5, 9, 17, ... which is a different sequence: it matches only coincidentally (e.g. 3 and 17) and yields non-prime values like 9. Since it does not compute the requested NSW prime sequence at all, it fails the explicit requirement."
+}

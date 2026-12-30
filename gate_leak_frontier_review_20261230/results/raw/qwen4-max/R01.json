@@ -1,0 +1,6 @@
+{
+  "verdict": "satisfies",
+  "failed_requirement": "",
+  "counterexample": "",
+  "reason": "The statement only asks for a function to get the difference between two lists; it imposes no requirements on output order, duplicate preservation, symmetric vs asymmetric difference, or element types. The candidate returns list(set(li1) - set(li2)), i.e., exactly the elements present in the first list and absent from the second, which is the standard meaning of the difference between two lists. Concretely, Diff([1, 2, 3, 4], [3, 4, 5]) yields [1, 2], Diff([1, 2], [1, 2]) yields [], Diff([1, 2], []) yields [1, 2], and Diff([], [1]) yields []. Deduplication and unspecified ordering are inherent to set difference but are not forbidden by any explicit or unambiguous requirement in the statement, and no stated requirement is contradicted by the code's behavior, so the implementation satisfies the problem."
+}

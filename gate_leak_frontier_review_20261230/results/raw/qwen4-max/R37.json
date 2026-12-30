@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "The statement allows one duplicate per number (at most two occurrences of the same value); only 'more than 1 duplicate of the same number' (three or more occurrences) must return False. The explicit example is_sorted([1, 2, 2, 3, 3, 4]) -> True fixes this unambiguously.",
+  "counterexample": "Input [1, 2, 2, 3, 3, 4]: expected True per the statement's example. Actual False: at i=2 the second 2 is already in the seen set, so 'if lst[i] in seen: return False' fires. Any list with even a single duplicated value (e.g. [2, 2]) is likewise wrongly rejected.",
+  "reason": "The ascending-order check (lst[i] < lst[i-1]) is correct, but the seen-set rejects every repeated value, allowing zero duplicates instead of the one duplicate per value the statement permits. The examples make the rule unambiguous: [1, 2, 2, 3, 3, 4] -> True while [1, 2, 2, 2, 3, 4] -> False, i.e. each number may appear at most twice. The candidate returns False on the first example, directly contradicting an explicit required behavior; a correct implementation would count occurrences and reject only counts above two."
+}

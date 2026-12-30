@@ -1,0 +1,6 @@
+{
+  "verdict": "satisfies",
+  "failed_requirement": "",
+  "counterexample": "",
+  "reason": "The problem asks only to 'get the difference between two lists.' The code returns list(set(li1) - set(li2)), i.e. the elements present in li1 but not in li2, which is the standard interpretation of a list difference. The statement does not require preserving order, retaining duplicates, or computing a symmetric difference, so no explicit or unambiguous requirement is violated. Using sets correctly implements this one-sided difference interpretation for the inputs the statement allows."
+}

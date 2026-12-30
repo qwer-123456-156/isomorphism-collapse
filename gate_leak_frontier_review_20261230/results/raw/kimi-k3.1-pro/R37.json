@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "The function must return True for an ascending list when a number occurs twice, and return False only when the same number has more than one duplicate (occurs more than twice).",
+  "counterexample": "is_sorted([1, 2, 2, 3, 3, 4]) should return True according to the provided example, but the candidate returns False when it encounters the second 2.",
+  "reason": "The seen set rejects every repeated value, including a single duplicate that the problem explicitly permits. It therefore incorrectly rejects valid ascending lists such as [1, 2, 2, 3, 3, 4]."
+}

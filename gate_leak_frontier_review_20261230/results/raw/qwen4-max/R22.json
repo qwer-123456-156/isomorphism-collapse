@@ -1,0 +1,6 @@
+{
+  "verdict": "uncertain",
+  "failed_requirement": "",
+  "counterexample": "",
+  "reason": "The statement 'Write a python function to get the difference between two lists' does not specify the required difference semantics: one-way difference (elements of li1 not in li2), symmetric difference (elements in either list but not both), or an order/duplicate-preserving list difference. The candidate returns list(set(li1) - set(li2)), a valid one-way set difference, but it deduplicates, discards order, and is not symmetric: for li1=[1,2], li2=[2,3] it yields [1] while symmetric difference would yield [1,3]; for li1=[1,1,2], li2=[2] it yields [1] while a duplicate-preserving difference would yield [1,1]. It also raises TypeError on unhashable elements (e.g., lists of lists), a domain the statement neither permits nor excludes. With no examples or further constraints, the contested behavior is underspecified, so neither satisfies nor violates can be established without inventing a requirement."
+}

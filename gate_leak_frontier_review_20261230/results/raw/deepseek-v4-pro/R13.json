@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "The function must find (compute and return) the difference between the sum of even digits and the sum of odd digits, but the candidate returns a boolean indicating whether the two sums are equal instead of returning the numeric difference.",
+  "counterexample": "Input n = 12345. Even digits are 2 and 4 (sum 6); odd digits are 1, 3, 5 (sum 9). The required difference is 3 (or -3), but the candidate returns False because 6 != 9.",
+  "reason": "The problem statement asks to 'find the difference between sum of even and odd digits', which is a numeric quantity. The candidate computes sum_even and sum_odd but then returns only the boolean equality test sum_even == sum_odd, discarding the actual difference. For any input where the sums are unequal, the expected result is a number (their difference) while the actual result is False; even when the sums are equal, the candidate returns True rather than the difference 0. This is a clear mismatch between the requested output (a difference value) and the produced output (a boolean)."
+}

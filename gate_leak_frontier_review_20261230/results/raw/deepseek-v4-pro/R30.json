@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "The returned perfect square must be strictly greater than the given number N.",
+  "counterexample": "N = 16. The candidate computes math.ceil(math.sqrt(16))**2 = 4**2 = 16, which is not greater than 16. The expected next perfect square greater than 16 is 25.",
+  "reason": "For any input that is already a perfect square, math.sqrt(N) is an integer, math.ceil leaves it unchanged, and squaring returns N itself. This violates the explicit 'greater than' requirement. For example, N=16 yields 16 instead of 25 (and N=0 yields 0 instead of 1). The code only works when N is not a perfect square; to be correct it would need to compute floor(sqrt(N))+1 and square that."
+}

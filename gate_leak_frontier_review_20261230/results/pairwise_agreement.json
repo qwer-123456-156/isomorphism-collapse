@@ -1,0 +1,526 @@
+{
+  "experiment": "gate_leak_frontier_review_20261230",
+  "pairwise": [
+    {
+      "pair": "kimi-k3.1-pro__vs__qwen4-max",
+      "n_matched_valid_cells": 38,
+      "n_same": 35,
+      "exact_agreement": 0.9210526315789473,
+      "by_order": {
+        "spec_first": {
+          "n": 19,
+          "same": 19,
+          "agreement": 1.0
+        },
+        "code_first": {
+          "n": 19,
+          "same": 16,
+          "agreement": 0.8421052631578947
+        }
+      }
+    },
+    {
+      "pair": "kimi-k3.1-pro__vs__deepseek-v4-pro",
+      "n_matched_valid_cells": 38,
+      "n_same": 31,
+      "exact_agreement": 0.8157894736842105,
+      "by_order": {
+        "spec_first": {
+          "n": 19,
+          "same": 16,
+          "agreement": 0.8421052631578947
+        },
+        "code_first": {
+          "n": 19,
+          "same": 15,
+          "agreement": 0.7894736842105263
+        }
+      }
+    },
+    {
+      "pair": "qwen4-max__vs__deepseek-v4-pro",
+      "n_matched_valid_cells": 38,
+      "n_same": 33,
+      "exact_agreement": 0.868421052631579,
+      "by_order": {
+        "spec_first": {
+          "n": 19,
+          "same": 16,
+          "agreement": 0.8421052631578947
+        },
+        "code_first": {
+          "n": 19,
+          "same": 17,
+          "agreement": 0.8947368421052632
+        }
+      }
+    }
+  ],
+  "intra_model_order": {
+    "kimi-k3.1-pro": {
+      "paired_items": 19,
+      "same": 18,
+      "order_agreement": 0.9473684210526315,
+      "items": [
+        {
+          "blind_id": "B01",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B02",
+          "same": true,
+          "spec_first": "uncertain",
+          "code_first": "uncertain"
+        },
+        {
+          "blind_id": "B03",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B04",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B05",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B06",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B07",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B08",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B09",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B10",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B11",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B12",
+          "same": true,
+          "spec_first": "uncertain",
+          "code_first": "uncertain"
+        },
+        {
+          "blind_id": "B13",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B14",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B15",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B16",
+          "same": false,
+          "spec_first": "violates",
+          "code_first": "uncertain"
+        },
+        {
+          "blind_id": "B17",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B18",
+          "same": true,
+          "spec_first": "uncertain",
+          "code_first": "uncertain"
+        },
+        {
+          "blind_id": "B19",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        }
+      ]
+    },
+    "qwen4-max": {
+      "paired_items": 19,
+      "same": 17,
+      "order_agreement": 0.8947368421052632,
+      "items": [
+        {
+          "blind_id": "B01",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B02",
+          "same": true,
+          "spec_first": "uncertain",
+          "code_first": "uncertain"
+        },
+        {
+          "blind_id": "B03",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B04",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B05",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B06",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B07",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B08",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B09",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B10",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B11",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B12",
+          "same": false,
+          "spec_first": "uncertain",
+          "code_first": "satisfies"
+        },
+        {
+          "blind_id": "B13",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B14",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B15",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B16",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B17",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B18",
+          "same": false,
+          "spec_first": "uncertain",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B19",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        }
+      ]
+    },
+    "deepseek-v4-pro": {
+      "paired_items": 19,
+      "same": 17,
+      "order_agreement": 0.8947368421052632,
+      "items": [
+        {
+          "blind_id": "B01",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B02",
+          "same": false,
+          "spec_first": "uncertain",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B03",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B04",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B05",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B06",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B07",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B08",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B09",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B10",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B11",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B12",
+          "same": true,
+          "spec_first": "satisfies",
+          "code_first": "satisfies"
+        },
+        {
+          "blind_id": "B13",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B14",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B15",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B16",
+          "same": false,
+          "spec_first": "uncertain",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B17",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        },
+        {
+          "blind_id": "B18",
+          "same": true,
+          "spec_first": "satisfies",
+          "code_first": "satisfies"
+        },
+        {
+          "blind_id": "B19",
+          "same": true,
+          "spec_first": "violates",
+          "code_first": "violates"
+        }
+      ]
+    }
+  },
+  "call_audit": {
+    "kimi-k3.1-pro": {
+      "label": "Kimi K3.1 Pro",
+      "calls": 38,
+      "present": 38,
+      "valid": 38,
+      "invalid": 0,
+      "verdicts": {
+        "uncertain": 7,
+        "violates": 31
+      },
+      "by_order": {
+        "spec_first": {
+          "planned": 19,
+          "present": 19,
+          "valid": 19,
+          "verdicts": {
+            "violates": 16,
+            "uncertain": 3
+          }
+        },
+        "code_first": {
+          "planned": 19,
+          "present": 19,
+          "valid": 19,
+          "verdicts": {
+            "uncertain": 4,
+            "violates": 15
+          }
+        }
+      },
+      "invalid_errors": {}
+    },
+    "qwen4-max": {
+      "label": "Qwen4 Max",
+      "calls": 38,
+      "present": 38,
+      "valid": 38,
+      "invalid": 0,
+      "verdicts": {
+        "satisfies": 1,
+        "violates": 33,
+        "uncertain": 4
+      },
+      "by_order": {
+        "spec_first": {
+          "planned": 19,
+          "present": 19,
+          "valid": 19,
+          "verdicts": {
+            "violates": 16,
+            "uncertain": 3
+          }
+        },
+        "code_first": {
+          "planned": 19,
+          "present": 19,
+          "valid": 19,
+          "verdicts": {
+            "satisfies": 1,
+            "violates": 17,
+            "uncertain": 1
+          }
+        }
+      },
+      "invalid_errors": {}
+    },
+    "deepseek-v4-pro": {
+      "label": "DeepSeek V4 Pro",
+      "calls": 38,
+      "present": 38,
+      "valid": 38,
+      "invalid": 0,
+      "verdicts": {
+        "satisfies": 4,
+        "uncertain": 2,
+        "violates": 32
+      },
+      "by_order": {
+        "spec_first": {
+          "planned": 19,
+          "present": 19,
+          "valid": 19,
+          "verdicts": {
+            "uncertain": 2,
+            "violates": 15,
+            "satisfies": 2
+          }
+        },
+        "code_first": {
+          "planned": 19,
+          "present": 19,
+          "valid": 19,
+          "verdicts": {
+            "satisfies": 2,
+            "violates": 17
+          }
+        }
+      },
+      "invalid_errors": {}
+    }
+  }
+}

@@ -1,0 +1,829 @@
+{
+  "A_items": [
+    {
+      "blind_id": "B01",
+      "leak_id": "L01",
+      "task_key": "humaneval/65",
+      "evidences": [
+        {
+          "call_id": "kimi-k3.1-pro__R06",
+          "model_id": "kimi-k3.1-pro",
+          "order": "code_first",
+          "failed_requirement": "If shift > number of digits, return digits reversed.",
+          "counterexample": "circular_shift(12, 4): expected \"21\" because 4 exceeds the 2 digits and the digits must be reversed; actual result is \"12\" because 4 % 2 == 0 triggers the zero-shift branch.",
+          "reason": "The candidate always reduces shift modulo the digit count and never implements the required reversal behavior for shifts greater than the number of digits."
+        },
+        {
+          "call_id": "kimi-k3.1-pro__R36",
+          "model_id": "kimi-k3.1-pro",
+          "order": "spec_first",
+          "failed_requirement": "If shift is greater than the number of digits, return the digits reversed.",
+          "counterexample": "circular_shift(12, 4) should return \"21\" because 4 > 2 digits, but the code reduces 4 % 2 to 0 and returns \"12\".",
+          "reason": "The implementation applies shift modulo the digit count before handling the shift-greater-than-length case, so it rotates or returns the original string instead of reversing the digits whenever shift exceeds the number of digits."
+        },
+        {
+          "call_id": "qwen4-max__R06",
+          "model_id": "qwen4-max",
+          "order": "code_first",
+          "failed_requirement": "If shift > number of digits, return digits reversed.",
+          "counterexample": "circular_shift(123, 4): shift 4 > 3 digits, so the statement requires the reversed digits \"321\"; the code computes shift = 4 % 3 = 1 and returns s[-1:] + s[:-1] = \"312\" instead.",
+          "reason": "The code reduces shift modulo the digit count and always performs a rotation, so it never implements the explicit reversal rule for shift > number of digits. Whenever the reduced shift does not coincide with reversal (e.g. 123 with shift 4 gives \"312\" instead of \"321\", or 1234 with shift 5 gives \"4123\" instead of \"4321\"), the output contradicts the stated requirement."
+        },
+        {
+          "call_id": "qwen4-max__R36",
+          "model_id": "qwen4-max",
+          "order": "spec_first",
+          "failed_requirement": "If shift > number of digits, return digits reversed.",
+          "counterexample": "circular_shift(123, 4): x=123 has 3 digits and shift=4 > 3, so the statement requires returning the digits reversed, i.e. \"321\". The code instead computes shift = 4 % 3 = 1 and returns s[-1:] + s[:-1] = \"3\" + \"12\" = \"312\", which is a rotation, not the reversal.",
+          "reason": "The problem statement explicitly mandates reversal whenever shift exceeds the number of digits, but the candidate replaces that branch with shift = shift % n followed by a circular rotation. For shift > n the code therefore returns a rotation by shift % n instead of the reversed string; e.g. circular_shift(123, 4) yields \"312\" where \"321\" is required (likewise circular_shift(1234, 5) yields \"4123\" instead of \"4321\"). The provided 2-digit examples do not expose this because for two digits a rotation by 1 coincides with reversal, and shift == n correctly returns the original string, but the explicit shift > n requirement is unambiguously violated for inputs with three or more digits."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R06",
+          "model_id": "deepseek-v4-pro",
+          "order": "code_first",
+          "failed_requirement": "If shift > number of digits, return digits reversed.",
+          "counterexample": "circular_shift(123, 4): expected \"321\" (digits reversed, since 4 > 3 digits), actual \"312\".",
+          "reason": "The candidate computes shift = shift % n and wraps the rotation instead of handling the stated special case. For x=123 (n=3) with shift=4, the problem requires returning the digits reversed, \"321\", because 4 > 3. The candidate does shift = 4 % 3 = 1 and returns s[-1:] + s[:-1] = \"3\" + \"12\" = \"312\", which is a one-step right rotation, not the reversed digits. The modulo/wrap-around is an undocumented assumption that conflicts with the explicit 'shift > number of digits' requirement."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R36",
+          "model_id": "deepseek-v4-pro",
+          "order": "spec_first",
+          "failed_requirement": "If shift > number of digits, return digits reversed.",
+          "counterexample": "circular_shift(123, 4): shift=4 > number of digits=3, so the result should be the digits reversed, \"321\"; the candidate computes shift = 4 % 3 = 1 and returns s[-1:] + s[:-1] = \"312\".",
+          "reason": "The candidate applies `shift = shift % n` before checking whether shift exceeds the number of digits. As a result, the required branch 'if shift > number of digits, return digits reversed' is never taken; any shift greater than the digit count is reduced modulo n and treated as an ordinary circular rotation. For x=123, shift=4 (4 > 3), the statement requires the reversed string \"321\", but the code returns \"312\"."
+        }
+      ]
+    },
+    {
+      "blind_id": "B03",
+      "leak_id": "L19",
+      "task_key": "mbpp/801",
+      "evidences": [
+        {
+          "call_id": "kimi-k3.1-pro__R05",
+          "model_id": "kimi-k3.1-pro",
+          "order": "code_first",
+          "failed_requirement": "The function must count and return the number of equal numbers among the three given integers, rather than only report whether all three are equal.",
+          "counterexample": "For test_three_equal(2, 2, 3), the expected result is 2 because two inputs are equal, but the candidate returns False. For test_three_equal(1, 1, 1), the expected count is 3, but the candidate returns True.",
+          "reason": "The expression x == y == z produces only a boolean indicating whether all three values are equal. It never computes the required count: partially equal inputs return False instead of 2, and fully equal inputs return True rather than an explicit count of 3."
+        },
+        {
+          "call_id": "kimi-k3.1-pro__R28",
+          "model_id": "kimi-k3.1-pro",
+          "order": "spec_first",
+          "failed_requirement": "The function must count the number of equal numbers among the three given integers, rather than only test whether all three are equal.",
+          "counterexample": "For test_three_equal(1, 1, 2), the expected count is 2 because two inputs are equal, but the function returns False.",
+          "reason": "The chained comparison x == y == z returns only a Boolean indicating whether all three values are equal. It does not return the required count and incorrectly returns False when exactly two values are equal."
+        },
+        {
+          "call_id": "qwen4-max__R05",
+          "model_id": "qwen4-max",
+          "order": "code_first",
+          "failed_requirement": "The function must count the number of equal numbers among the three integers, i.e. return an integer count (3 when all three are equal). The candidate instead returns the boolean result of the chained comparison x == y == z.",
+          "counterexample": "test_three_equal(1, 1, 1): expected 3 because all three given integers are equal, so the number of equal numbers is 3; actual True (a bool, equal to 1, not 3).",
+          "reason": "The statement explicitly asks to 'count the number of equal numbers', which requires returning an integer count, not a truth value. The candidate returns (x == y == z), a boolean that is True only when all three match. For input (1,1,1) all three numbers are equal, so the count must be 3 under any natural counting of equal numbers, yet the code returns True (== 1), which is not 3. It likewise returns False for a two-equal input such as (1,1,2) where two numbers are equal and a count of 2 is required. Returning a boolean instead of the requested count directly conflicts with the explicit 'count the number' requirement."
+        },
+        {
+          "call_id": "qwen4-max__R28",
+          "model_id": "qwen4-max",
+          "order": "spec_first",
+          "failed_requirement": "The function must count the number of equal numbers from three given integers, i.e., return an integer count (3 when all three are equal, 2 when exactly two are equal, 0 when none are equal).",
+          "counterexample": "test_three_equal(2, 2, 2): expected 3 (all three numbers are equal), but the code returns True (boolean, numerically 1). Also test_three_equal(1, 1, 5): expected 2 (two numbers equal), but the code returns False (numerically 0).",
+          "reason": "The statement explicitly asks for a count of equal numbers, which requires an integer reflecting how many of the three inputs match (3, 2, or 0). The candidate instead returns the boolean expression (x == y == z), which only indicates whether all three are equal: it returns True instead of 3 when all are equal, and False instead of 2 when exactly two are equal. Under any reasonable reading of 'count the number of equal numbers', a boolean cannot be the count, so the behavior conflicts with the explicit requirement."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R05",
+          "model_id": "deepseek-v4-pro",
+          "order": "code_first",
+          "failed_requirement": "The function must count the number of equal numbers among the three integers (returning an integer count), not merely test whether all three are equal.",
+          "counterexample": "test_three_equal(1, 1, 2) should return 2 (two of the three numbers are equal), but the candidate returns False because 1 == 1 == 2 is False.",
+          "reason": "The candidate returns the boolean expression x == y == z, which is True only when all three integers are equal and False otherwise. The problem requires counting how many of the three numbers are equal (e.g., 0 when all distinct, 2 when exactly two match, 3 when all three match), an integer result. The candidate never produces a count: for (1,1,2) it returns False instead of 2, and for (1,1,1) it returns True instead of 3. It therefore does not implement the requested counting behavior."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R28",
+          "model_id": "deepseek-v4-pro",
+          "order": "spec_first",
+          "failed_requirement": "The function must count the number of equal numbers among three given integers, returning a count (0, 2, or 3), but the candidate returns only a boolean indicating whether all three are equal.",
+          "counterexample": "Input test_three_equal(1, 1, 2): two of the three numbers are equal, so the expected count is 2, but the candidate returns False (and would return a boolean in every case, never the required count).",
+          "reason": "The problem asks to count equal numbers from three integers. With (1,1,1) the count is 3, with (1,1,2) it is 2, and with (1,2,3) it is 0. The candidate's `x == y == z` only tests whether all three are equal and returns a bool, so it gives True only for the all-equal case and False otherwise, never producing the numeric count of matching values. For example (1,1,2) should yield 2 but yields False, so the candidate does not satisfy the requirement."
+        }
+      ]
+    },
+    {
+      "blind_id": "B04",
+      "leak_id": "L10",
+      "task_key": "mbpp/9",
+      "evidences": [
+        {
+          "call_id": "kimi-k3.1-pro__R20",
+          "model_id": "kimi-k3.1-pro",
+          "order": "code_first",
+          "failed_requirement": "Return the minimum number of rotations required to get the same string.",
+          "counterexample": "For s = \"aaaa\", one rotation produces \"aaaa\", so the expected result is 1; s.find(s[0]) is 0 and the function returns 4.",
+          "reason": "For every nonempty string, s.find(s[0]) is 0, so the function always returns len(s) instead of checking whether a smaller positive rotation reproduces the original string."
+        },
+        {
+          "call_id": "kimi-k3.1-pro__R31",
+          "model_id": "kimi-k3.1-pro",
+          "order": "spec_first",
+          "failed_requirement": "The function must return the minimum number of rotations required to obtain the same (original) string again.",
+          "counterexample": "For s = \"aaaa\", one rotation already produces \"aaaa\", so the expected result is 1. Since s.find(s[0]) is 0, the candidate returns len(s) = 4.",
+          "reason": "For every nonempty string, s.find(s[0]) is 0, so the implementation always returns len(s). This ignores earlier repetitions of the original string and therefore does not compute the minimum; for example, \"aaaa\" repeats after one rotation rather than four."
+        },
+        {
+          "call_id": "qwen4-max__R20",
+          "model_id": "qwen4-max",
+          "order": "code_first",
+          "failed_requirement": "Return the minimum number of rotations required to get the same string.",
+          "counterexample": "Input s = \"aaaa\": rotating once already yields \"aaaa\", so the minimum number of rotations is 1. The code computes s.find(s[0]) = s.find('a') = 0 (the first character is always found at index 0), so it returns len(s) - 0 = 4, not 1. Similarly for s = \"abab\" the minimum is 2 (two rotations restore the string) but the code returns 4. The function always returns len(s) for any non-empty string, which is only correct when the string has no smaller rotational period.",
+          "reason": "s.find(s[0]) is always 0 for a non-empty string because s[0] occurs at index 0, so the expression len(s) - s.find(s[0]) is identically len(s). The minimum number of rotations to recover the original string equals the string's smallest rotational period, which is strictly less than len(s) for periodic strings such as \"aaaa\" (period 1) or \"abab\" (period 2). The code returns 4 for both, contradicting the explicit requirement to return the minimum. (Additionally, an empty string would raise IndexError at s[0], but the periodic-string counterexample alone establishes the violation.)"
+        },
+        {
+          "call_id": "qwen4-max__R31",
+          "model_id": "qwen4-max",
+          "order": "spec_first",
+          "failed_requirement": "The function must return the minimum number of rotations after which the string equals the original string; for periodic strings this minimum is smaller than the string length (e.g., 1 for 'aaaa', 2 for 'abab').",
+          "counterexample": "Input s = 'aaaa'. Expected output: 1, because rotating the string once (left or right) yields 'aaaa', identical to the original. Actual output: len(s) - s.find(s[0]) = 4 - 0 = 4. More generally, s.find(s[0]) is always 0 for any non-empty string, so the code returns len(s) for every non-empty input and never detects a period; 'abab' likewise returns 4 instead of 2.",
+          "reason": "The minimum rotations to reproduce a string equals its smallest period p (the smallest k >= 1 with rotate(s, k) == s), which divides len(s) and can be strictly less than len(s). The candidate computes len(s) - s.find(s[0]); since s[0] trivially occurs at index 0, s.find(s[0]) == 0 and the function always returns len(s). It therefore fails on any string with a nontrivial period, e.g., 'aaaa' (expected 1, actual 4) and 'abab' (expected 2, actual 4). This conflicts with the explicit requirement of finding the minimum number of rotations, not merely a valid number of rotations."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R20",
+          "model_id": "deepseek-v4-pro",
+          "order": "code_first",
+          "failed_requirement": "The function must return the minimum number of rotations required to obtain the same string (i.e., the length of the string's smallest period).",
+          "counterexample": "Input \"aaaa\": the minimum number of rotations to get the same string is 1 (rotating once yields \"aaaa\" again), but the candidate returns len(s) - s.find(s[0]) = 4 - 0 = 4.",
+          "reason": "s.find(s[0]) always evaluates to 0 because the first character of the string trivially occurs at index 0, so the function is equivalent to returning len(s) for every input. This ignores any proper periodicity: any string whose smallest period is smaller than its length (e.g. \"aaaa\", \"abab\", \"abcabc\") produces an over-counted result, directly conflicting with the requirement to return the minimum number of rotations."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R31",
+          "model_id": "deepseek-v4-pro",
+          "order": "spec_first",
+          "failed_requirement": "Return the minimum number of rotations required to get the same string, i.e. the smallest positive k such that rotating the string by k positions yields the original string.",
+          "counterexample": "Input s = \"abab\". The smallest rotation reproducing the string is k = 2 (rotating \"abab\" by 2 gives \"abab\"), so the expected result is 2. The candidate computes s.find(s[0]) = s.find('a') = 0, so it returns len(s) - 0 = 4, which is wrong.",
+          "reason": "s.find(s[0]) locates the first occurrence of the first character, which is always index 0 for any non-empty string, so the function always returns len(s). This is only correct when the string has no proper period; for periodic strings such as \"abab\" (period 2) or \"aaaa\" (period 1) it over-returns len(s) instead of the period."
+        }
+      ]
+    },
+    {
+      "blind_id": "B05",
+      "leak_id": "L05",
+      "task_key": "humaneval/115",
+      "evidences": [
+        {
+          "call_id": "kimi-k3.1-pro__R04",
+          "model_id": "kimi-k3.1-pro",
+          "order": "code_first",
+          "failed_requirement": "The number of bucket lowerings must account for each well's own bucket: the required count is the sum over wells of ceil(water in that well / capacity), rather than a single ceiling after pooling all wells' water.",
+          "counterexample": "grid = [[1], [1]], capacity = 2. Expected: 2 lowerings, one for each well. Actual: total_water = 2, so the code returns ceil(2 / 2) = 1.",
+          "reason": "Each row is a separate well with a corresponding bucket, so leftover capacity in one well's bucket cannot eliminate the lowering needed for another nonempty well. The implementation sums all water before taking one ceiling and therefore undercounts whenever per-well rounding matters."
+        },
+        {
+          "call_id": "kimi-k3.1-pro__R25",
+          "model_id": "kimi-k3.1-pro",
+          "order": "spec_first",
+          "failed_requirement": "The required number of bucket lowerings must be calculated for each well independently and then summed; water from different wells cannot be combined into one bucket load.",
+          "counterexample": "Input: grid = [[1, 0], [1, 0]], bucket_capacity = 2. Expected output: 2 (one lowering for each well). Actual output: 1, because the candidate computes ceil((1 + 1) / 2).",
+          "reason": "Each well has its own corresponding bucket, so the correct total is sum(ceil(sum(row) / capacity) for row in grid). The candidate instead pools all water and applies ceil only once, undercounting whenever partial bucket loads from different wells could be combined mathematically but require separate lowerings operationally."
+        },
+        {
+          "call_id": "qwen4-max__R04",
+          "model_id": "qwen4-max",
+          "order": "code_first",
+          "failed_requirement": "Each well has a corresponding bucket that can extract water only from that well, so emptying the wells requires the sum over rows of ceil(row_water / capacity) bucket lowerings; water from different wells cannot be combined into a single lowering.",
+          "counterexample": "grid = [[1],[1]], capacity = 2. Each well holds 1 unit of water and its bucket extracts only from its own well, so each well needs one lowering: expected output 2. The code computes total_water = 1 + 1 = 2 and returns math.ceil(2/2) = 1, incorrectly pooling two different wells' water into one bucket lowering. (Valid per constraints: 2 rows, row length 1, entries in {0,1}, capacity in [1,10].)",
+          "reason": "The statement explicitly assigns one bucket per well ('Each well has a corresponding bucket that can be used to extract water from it'), so one lowering removes at most capacity units from a single row and the required count is the sum of per-row ceilings. The candidate instead sums all water across the entire grid and takes one global ceiling, which undercounts whenever partial bucket loads from different wells could be merged. All three provided examples coincidentally agree under both formulas (6, 5, 0), but they do not license pooling: for grid=[[1],[1]] with capacity 2 the answer is 2 (one lowering per well) while the code returns 1; likewise for grid=[[0,0,1,0],[0,1,0,0],[1,1,1,1]] with capacity 2 the per-well count is ceil(1/2)+ceil(1/2)+ceil(4/2)=4 while the code returns ceil(6/2)=3. A 'lower all buckets simultaneously counts once' reading is ruled out by Example 1 (it would give 4, not 6). Capacity >= 1 and a nonempty grid rule out division-by-zero, so the cross-well pooling is the substantive violation."
+        },
+        {
+          "call_id": "qwen4-max__R25",
+          "model_id": "qwen4-max",
+          "order": "spec_first",
+          "failed_requirement": "Each well has a corresponding bucket used to extract water from that well, so the number of lowerings must be the sum over wells of ceil(water_in_well / capacity); one lowering of a bucket draws from a single well (at most capacity units) and cannot combine water from different wells.",
+          "counterexample": "grid = [[1],[1]], bucket_capacity = 2 (valid under all constraints: 2 rows, row length 1, entries in {0,1}, capacity in 1..10). Expected output: 2, because each well holds 1 unit and its own bucket needs ceil(1/2)=1 lowering, giving 1+1=2. Actual output: the code computes total_water = 1+1 = 2 and returns math.ceil(2/2) = 1.",
+          "reason": "The candidate pools water across all wells and applies a single ceiling, ceil(total_water/capacity), but the statement explicitly gives each well its own bucket, so the ceiling must be taken per well and the results summed. The provided examples happen not to distinguish the two formulas (Example 1: per-well 1+1+4=6 equals ceil(6/1)=6; Example 2: per-well 1+0+2+2=5 equals ceil(9/2)=5; Example 3: both 0), yet on the valid input grid=[[1],[1]] with capacity 2 the required per-well count is 2 while the code returns 1, conflicting with the per-well bucket requirement."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R04",
+          "model_id": "deepseek-v4-pro",
+          "order": "code_first",
+          "failed_requirement": "The number of bucket lowerings must be counted per well: each well has its own bucket, so a well with w units of water requires ceil(w / capacity) lowerings, and the answer is the sum of this over all rows. The candidate instead computes ceil(total_water / capacity), pooling all water across wells, which lets one bucket-lowering consume water from different wells.",
+          "counterexample": "grid = [[1],[1]], bucket_capacity = 2. Expected: 2, because each well holds 1 unit and its own bucket must be lowered once (ceil(1/2)=1 per well, 1+1=2). Actual: total_water = 2, ceil(2/2) = 1.",
+          "reason": "Each well has a corresponding bucket, so a single lowering of one bucket can only extract water from that one well and cannot pool water from another well. The provided examples happen to match the pooled total (example 2 row sums 2,0,4,3 give per-well lowerings 1+0+2+2=5, which equals ceil(9/2)=5), but the two approaches diverge in general. For grid [[1],[1]] with capacity 2, the correct answer is 2 lowerings (one per well), while the candidate returns 1 by summing the water across both wells before dividing."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R25",
+          "model_id": "deepseek-v4-pro",
+          "order": "spec_first",
+          "failed_requirement": "Each well has its own bucket, so emptying a well takes ceil(water_in_well / capacity) lowerings of that bucket and the answer is the sum of these per-well counts; the code instead pools all water and returns ceil(total_water / capacity).",
+          "counterexample": "grid = [[1,1,1],[1,1,1]], capacity = 2: each well holds 3 units, so well 1 needs ceil(3/2)=2 lowerings and well 2 needs 2, total 4; the code returns ceil(6/2)=3.",
+          "reason": "The statement gives each well a corresponding bucket, so a bucket's capacity cannot be split across wells and the answer is sum over rows of ceil(row_sum/capacity). The code computes ceil(total/capacity), which is smaller whenever the per-well remainders together exceed one full capacity. For [[1,1,1],[1,1,1]] with capacity 2 the correct total is 4 (2+2) but the code returns 3."
+        }
+      ]
+    },
+    {
+      "blind_id": "B06",
+      "leak_id": "L03",
+      "task_key": "humaneval/91",
+      "evidences": [
+        {
+          "call_id": "kimi-k3.1-pro__R19",
+          "model_id": "kimi-k3.1-pro",
+          "order": "spec_first",
+          "failed_requirement": "A boredom must start with the word \"I\", not merely with the character \"I\".",
+          "counterexample": "is_bored(\"Interesting.\") should return 0 because the sentence starts with the word \"Interesting\", but the candidate returns 1.",
+          "reason": "The candidate uses sentence.startswith('I'), which counts any sentence whose first character is 'I'. Consequently, sentences beginning with words such as 'Interesting' or 'Igloo' are incorrectly counted as boredoms even though their first word is not exactly 'I'."
+        },
+        {
+          "call_id": "kimi-k3.1-pro__R24",
+          "model_id": "kimi-k3.1-pro",
+          "order": "code_first",
+          "failed_requirement": "A boredom is a sentence that starts with the word \"I\", so starting with the letter I alone is insufficient.",
+          "counterexample": "Input: is_bored(\"Igloos are cold.\") Expected: 0, because the sentence starts with the word \"Igloos\", not the word \"I\". Actual: 1, because the stripped sentence starts with the character \"I\".",
+          "reason": "The implementation uses sentence.startswith('I'), which tests only the first character rather than whether the first word is exactly \"I\". It therefore counts non-boredom sentences beginning with words such as \"Igloos\"."
+        },
+        {
+          "call_id": "qwen4-max__R19",
+          "model_id": "qwen4-max",
+          "order": "spec_first",
+          "failed_requirement": "A boredom is a sentence that starts with the word \"I\"; a sentence whose first word is a different word (e.g. \"It\", \"Ice\", \"Is\") must not be counted.",
+          "counterexample": "is_bored(\"It is raining.\") returns 1 but the expected result is 0: the only sentence starts with the word \"It\", not the word \"I\". After replacing delimiters and splitting on '.', the stripped sentence \"It is raining\" satisfies sentence.startswith('I') and is counted.",
+          "reason": "The candidate tests sentence.startswith('I'), a character-prefix check, instead of checking that the first word is exactly \"I\". Consequently any sentence beginning with a word that merely starts with the letter I (\"It\", \"Is\", \"Ice\", \"In\", ...) is counted as a boredom, directly conflicting with the explicit requirement that a boredom starts with the word \"I\". The delimiter handling ('.', '?', '!'), stripping, and empty-sentence filtering are otherwise consistent with the statement; the prefix-vs-word mismatch alone makes the behavior wrong on inputs allowed by the statement."
+        },
+        {
+          "call_id": "qwen4-max__R24",
+          "model_id": "qwen4-max",
+          "order": "code_first",
+          "failed_requirement": "A boredom is a sentence that starts with the word \"I\"; the first word must be exactly \"I\", not merely begin with the letter 'I'.",
+          "counterexample": "is_bored(\"It is raining.\") returns 1, but the only sentence starts with the word \"It\", not the word \"I\", so the expected result is 0.",
+          "reason": "The code counts a sentence whenever sentence.startswith('I') is true, i.e. whenever its first character is 'I'. That also accepts sentences starting with other words such as \"It\", \"Is\", \"In\" or \"Ice\", which do not start with the word \"I\". Tracing is_bored(\"It is raining.\"): after replacing '!' and '?' with '.' and splitting, the sole nonempty sentence is \"It is raining\"; startswith('I') is True, so the function returns 1, whereas the statement requires 0 because the sentence starts with the word \"It\". This conflicts with the explicit requirement that a boredom starts with the word \"I\". The two given examples happen to pass, but the prefix match over-counts on valid inputs whose first word merely begins with the letter I."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R19",
+          "model_id": "deepseek-v4-pro",
+          "order": "spec_first",
+          "failed_requirement": "A boredom is a sentence whose first word is exactly the word \"I\".",
+          "counterexample": "is_bored(\"It is cold.\") returns 1, but the expected answer is 0 because the sentence starts with the word \"It\", not the word \"I\".",
+          "reason": "The candidate checks sentence.startswith('I'), which matches any sentence whose text begins with the character 'I', not only sentences whose first word is the single-letter word 'I'. Words like \"It\", \"Is\", \"If\", \"I'm\" all begin with 'I' but are not the word 'I'. For the input \"It is cold.\" the code returns 1, but the first word is \"It\", so the correct count is 0."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R24",
+          "model_id": "deepseek-v4-pro",
+          "order": "code_first",
+          "failed_requirement": "A boredom is a sentence that starts with the word \"I\" (the single-letter word), not merely the character 'I'.",
+          "counterexample": "Input: \"It is raining.\" — expected 0 (the sentence starts with the word \"It\", not \"I\"), but the code returns 1.",
+          "reason": "The code uses sentence.startswith('I'), which tests for the leading character 'I' rather than the word 'I'. This makes any sentence beginning with a word like 'It', 'I'm', 'In', or 'If' count as a boredom. For \"It is raining.\", splitting yields the sentence \"It is raining.\", which starts with the character 'I', so sum() counts it and returns 1, but the required answer is 0 because the word is \"It\", not \"I\"."
+        }
+      ]
+    },
+    {
+      "blind_id": "B07",
+      "leak_id": "L14",
+      "task_key": "mbpp/260",
+      "evidences": [
+        {
+          "call_id": "kimi-k3.1-pro__R14",
+          "model_id": "kimi-k3.1-pro",
+          "order": "code_first",
+          "failed_requirement": "The function must return the nth Newman–Shanks–Williams prime number.",
+          "counterexample": "For n = 2, the second Newman–Shanks–Williams prime is 7, but the function returns 2**2 + 1 = 5.",
+          "reason": "The implementation computes 2**n + 1 instead of generating Newman–Shanks–Williams numbers and selecting those that are prime; it therefore returns an incorrect value already at n = 2."
+        },
+        {
+          "call_id": "kimi-k3.1-pro__R15",
+          "model_id": "kimi-k3.1-pro",
+          "order": "spec_first",
+          "failed_requirement": "The function must return the nth Newman–Shanks–Williams prime number.",
+          "counterexample": "For n = 2, the second Newman–Shanks–Williams prime is 7, but newman_prime(2) returns 2**2 + 1 = 5.",
+          "reason": "The implementation simply returns 2**n + 1 rather than generating Newman–Shanks–Williams primes. This produces values outside the required sequence and can even produce composite numbers, such as 9 for n = 3."
+        },
+        {
+          "call_id": "qwen4-max__R14",
+          "model_id": "qwen4-max",
+          "order": "code_first",
+          "failed_requirement": "The function must return the nth Newman-Shanks-Williams prime, i.e. the nth prime term of the NSW sequence (1, 7, 41, 239, 1393, 8119, ...). Instead it returns 2**n + 1, which is unrelated to the NSW sequence.",
+          "counterexample": "newman_prime(1) returns 2**1 + 1 = 3, but the first Newman-Shanks-Williams prime is 7. Also newman_prime(2) returns 2**2 + 1 = 5, but the second NSW prime is 41.",
+          "reason": "Newman-Shanks-Williams primes are the prime terms of the NSW numbers (OEIS A002315: 1, 7, 41, 239, 1393, 8119, ...), giving 7, 41, 239, ... as the first NSW primes. The candidate computes 2**n + 1, yielding 3, 5, 9, 17, 33, ... for n = 1, 2, 3, 4, 5, which matches none of the NSW primes at those positions (n=1 gives 3 instead of 7; n=2 gives 5 instead of 41). This is a correctness failure on the explicitly requested computation, not a style or performance issue, so the code violates the stated requirement."
+        },
+        {
+          "call_id": "qwen4-max__R15",
+          "model_id": "qwen4-max",
+          "order": "spec_first",
+          "failed_requirement": "The function must return the nth Newman–Shanks–Williams prime, i.e. a value from the NSW sequence (S_0 = S_1 = 1, S_k = 2*S_{k-1} + S_{k-2}, giving 1, 1, 3, 7, 17, 41, 99, 239, ...) that is prime; the candidate instead returns 2**n + 1, which is not generated by the NSW recurrence and need not be prime.",
+          "counterexample": "n = 3: the code returns 2**3 + 1 = 9, which is composite (3*3) and is not even a member of the NSW sequence. Under the natural reading 'nth NSW number' the expected value is S_3 = 7; under the strict reading 'nth NSW prime' (7, 41, 239, ...) the expected value is 239. Either way 9 is wrong, and since 9 is not prime the output cannot be an NSW prime under any indexing convention. Similarly n = 2 returns 5, which is prime but not an NSW number at all.",
+          "reason": "The NSW numbers are defined by the recurrence S_k = 2*S_{k-1} + S_{k-2} with S_0 = S_1 = 1, and NSW primes are the prime members of that sequence (7, 41, 239, ...). The candidate newman_prime(n) simply computes 2**n + 1, a formula unrelated to that recurrence; it neither enumerates NSW numbers nor filters for primality. For n = 3 it yields the composite number 9, which is not an NSW number, so the code conflicts with the explicit requirement on inputs allowed by the statement regardless of which indexing convention is intended."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R14",
+          "model_id": "deepseek-v4-pro",
+          "order": "code_first",
+          "failed_requirement": "Find the nth Newman–Shanks–Williams prime number.",
+          "counterexample": "For n=2 (the second NSW prime), the correct answer is 7, but newman_prime(2) returns 2**2 + 1 = 5; for n=3 the correct answer is 17, but the function returns 2**3 + 1 = 9 (which is not even prime).",
+          "reason": "The Newman–Shanks–Williams primes are the prime terms of the sequence S_0=1, S_1=1, S_{n+1}=2*S_n+S_{n-1}, giving 3, 7, 17, 41, 239, 577, ... The candidate returns 2**n + 1, producing 2, 3, 5, 9, 17, ... which is a different sequence: it matches only coincidentally (e.g. 3 and 17) and yields non-prime values like 9. Since it does not compute the requested NSW prime sequence at all, it fails the explicit requirement."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R15",
+          "model_id": "deepseek-v4-pro",
+          "order": "spec_first",
+          "failed_requirement": "The function must return the nth Newman-Shanks-Williams prime number.",
+          "counterexample": "For n=1, the first NSW prime is 7, but newman_prime(1) returns 2**1 + 1 = 3. For n=2, the second NSW prime is 41, but newman_prime(2) returns 5.",
+          "reason": "Newman-Shanks-Williams primes are the prime values S_k = 2*S_{k-1} + S_{k-2} (with S_0=S_1=1) taken at prime indices k: S_3=7, S_5=41, S_7=239, S_19=9369319, etc. The candidate instead returns 2**n + 1, which produces the sequence 3, 5, 9, 17, 33, ... and never matches the NSW prime sequence (already the first element 3 instead of 7 is wrong, and it never applies any primality test or the NSW recurrence)."
+        }
+      ]
+    },
+    {
+      "blind_id": "B08",
+      "leak_id": "L02",
+      "task_key": "humaneval/77",
+      "evidences": [
+        {
+          "call_id": "kimi-k3.1-pro__R03",
+          "model_id": "kimi-k3.1-pro",
+          "order": "code_first",
+          "failed_requirement": "The function must return True when the input integer is the cube of some integer, including the explicit example iscube(-1) ==> True.",
+          "counterexample": "iscube(-1): expected True because (-1) ** 3 == -1, but evaluating a ** (1/3) for a = -1 produces a complex number in Python and round(...) raises TypeError instead of returning True.",
+          "reason": "For negative integers, Python's fractional power operation returns a complex value, which cannot be passed to round. Therefore the implementation raises an exception on the explicitly required negative-cube example rather than returning the specified boolean."
+        },
+        {
+          "call_id": "kimi-k3.1-pro__R08",
+          "model_id": "kimi-k3.1-pro",
+          "order": "spec_first",
+          "failed_requirement": "The function must return True when the input integer is the cube of an integer, including negative cubes such as -1.",
+          "counterexample": "iscube(-1) should return True, as shown in the problem statement, but (-1) ** (1/3) produces a complex number and round(...) raises TypeError instead of returning a Boolean.",
+          "reason": "For negative inputs, Python's fractional exponentiation returns a complex value, which cannot be passed to round. Therefore the required example iscube(-1) crashes rather than returning True."
+        },
+        {
+          "call_id": "qwen4-max__R03",
+          "model_id": "qwen4-max",
+          "order": "code_first",
+          "failed_requirement": "The statement explicitly requires iscube(-1) ==> True: the function must return True when the integer input is a cube of some integer, including negative perfect cubes.",
+          "counterexample": "Input a = -1. Expected: True (explicit example in the statement). Actual: the function raises TypeError instead of returning a bool. In Python 3, (-1) ** (1/3) evaluates to the complex number (0.5000000000000001+0.8660254037844386j), because a negative base raised to a non-integer float exponent yields a complex result; round() applied to a complex number raises TypeError ('type complex doesn't define __round__ method'). The same failure occurs for every negative input, e.g. iscube(-8) raises TypeError instead of returning True.",
+          "reason": "The candidate computes the cube root as a ** (1/3) and then rounds it. For any negative integer a, Python 3 produces a complex number for this fractional float exponent, and round() cannot operate on complex numbers, so the call crashes with TypeError rather than returning True/False. This directly contradicts the explicit example iscube(-1) ==> True and the requirement that the function decide cubeness for integer inputs, which include negative cubes such as -1 and -8. On the nonnegative examples (1, 2, 64, 0, 180) the round-then-cube comparison gives the stated results, but the negative-input crash is a concrete, reproducible conflict with an explicit requirement, so the verdict is violates."
+        },
+        {
+          "call_id": "qwen4-max__R08",
+          "model_id": "qwen4-max",
+          "order": "spec_first",
+          "failed_requirement": "The explicit example iscube(-1) ==> True: the function must return True for negative integers that are cubes of integers (e.g. -1, -8, -64).",
+          "counterexample": "Input: a = -1. Expected: True. Actual: in Python, (-1) ** (1/3) evaluates to the complex number (0.5000000000000001+0.8660254037844386j), because a negative base raised to a non-integer float exponent yields a complex result; round() applied to a complex number raises TypeError: type complex doesn't define __round__ method. So iscube(-1) raises TypeError instead of returning True. The same crash occurs for every negative perfect cube, e.g. iscube(-8) and iscube(-64).",
+          "reason": "The candidate computes round(a ** (1/3)) ** 3 == a. For the nonnegative examples this happens to work (0, 1, 64 give True; 2, 180 give False after rounding), but for any negative a the expression a ** (1/3) is complex in Python, and round() of a complex value raises TypeError. The problem statement explicitly requires iscube(-1) ==> True, so the code conflicts with an unambiguous stated requirement: it crashes on -1 and on all negative perfect cubes rather than returning True."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R03",
+          "model_id": "deepseek-v4-pro",
+          "order": "code_first",
+          "failed_requirement": "The function must return True for negative integers that are perfect cubes (the statement explicitly requires iscube(-1) ==> True and allows any valid integer input).",
+          "counterexample": "Input a = -1: expected True, but (-1) ** (1/3) evaluates to a complex number in Python, so round(...) raises TypeError ('type complex doesn't define __round__ method') instead of returning True.",
+          "reason": "The implementation computes round(a ** (1/3)) ** 3 == a using floating-point exponentiation. For negative inputs, a ** (1/3) yields a complex number (e.g. (-1) ** (1/3) == 0.5+0.866j), and calling round() on a complex value raises TypeError. Therefore any negative cube such as -1, -8, or -64 crashes instead of returning True, contradicting the explicit example iscube(-1) ==> True."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R08",
+          "model_id": "deepseek-v4-pro",
+          "order": "spec_first",
+          "failed_requirement": "iscube must return True for negative cubes (the statement explicitly requires iscube(-1) ==> True).",
+          "counterexample": "a = -1. Expected: True. Actual: (-1) ** (1/3) evaluates to a complex number (the principal cube root, approx 0.5+0.866j) in Python 3, and round() raises TypeError: type complex doesn't define __round__ method.",
+          "reason": "The code computes a ** (1/3) and rounds it. For any negative integer input, Python 3 evaluates a negative base raised to a fractional float exponent as a complex number, and round() cannot be applied to a complex value, so the function raises TypeError instead of returning True/False. This directly contradicts the provided example iscube(-1) ==> True (and likewise -8, -27, -64, etc.)."
+        }
+      ]
+    },
+    {
+      "blind_id": "B09",
+      "leak_id": "L11",
+      "task_key": "mbpp/72",
+      "evidences": [
+        {
+          "call_id": "kimi-k3.1-pro__R34",
+          "model_id": "kimi-k3.1-pro",
+          "order": "spec_first",
+          "failed_requirement": "The function must correctly determine whether the given number can be represented as a difference of two squares.",
+          "counterexample": "For n = 2, the expected result is False, but dif_Square(2) returns True because 2 % 2 == 0. No integers a and b satisfy a^2 - b^2 = 2: modulo 4, every square is 0 or 1, so their difference cannot be 2 modulo 4.",
+          "reason": "The condition n % 2 == 0 or n > 0 incorrectly accepts positive integers congruent to 2 modulo 4, such as 2 and 6, which are not differences of two integer squares."
+        },
+        {
+          "call_id": "kimi-k3.1-pro__R38",
+          "model_id": "kimi-k3.1-pro",
+          "order": "code_first",
+          "failed_requirement": "The function must return whether the given number can be represented as a difference of two squares; it incorrectly accepts every even number, including numbers congruent to 2 modulo 4.",
+          "counterexample": "dif_Square(2) returns True because 2 % 2 == 0. However, 2 cannot be represented as a^2 - b^2 for integers a and b: every square is congruent to 0 or 1 modulo 4, so their difference is congruent to 0, 1, or 3 modulo 4, never 2.",
+          "reason": "The implementation's even-number branch produces false positives. The expected result for n = 2 is False, while the actual result is True."
+        },
+        {
+          "call_id": "qwen4-max__R34",
+          "model_id": "qwen4-max",
+          "order": "spec_first",
+          "failed_requirement": "The function must correctly decide whether the given number can be represented as the difference of two squares (of integers); in particular it must return False for numbers congruent to 2 modulo 4, which provably cannot be represented.",
+          "counterexample": "Input n = 2. Expected: False, because a^2 - b^2 = (a-b)(a+b) and a-b, a+b have the same parity, so every difference of two integer squares is either odd or divisible by 4; 2 is neither, so no integers a, b satisfy a^2 - b^2 = 2. Actual: dif_Square(2) returns True because 2 % 2 == 0.",
+          "reason": "The code returns (n % 2 == 0) or (n > 0), which is True for every even number and every positive number, i.e., for all inputs except negative odd numbers. It therefore wrongly accepts every n congruent to 2 mod 4 (e.g., 2, 6, 10), none of which is a difference of two integer squares; the correct condition is n % 4 != 2 (odd or divisible by 4). This failure holds under either interpretation of the squares' domain (non-negative integers or all integers), so it conflicts with an unambiguous requirement of the statement."
+        },
+        {
+          "call_id": "qwen4-max__R38",
+          "model_id": "qwen4-max",
+          "order": "code_first",
+          "failed_requirement": "The function must correctly decide whether the given number can be represented as a difference of two squares (a^2 - b^2 with integers a, b). Such a representation exists exactly when n is not congruent to 2 modulo 4, so the function must return False for numbers like 2, 6, 10 (n % 4 == 2), which are not representable.",
+          "counterexample": "dif_Square(2): expected False, actual True. 2 cannot be written as a^2 - b^2 = (a-b)(a+b) with integer a, b, because a-b and a+b always have the same parity while the only factor pairs of 2 (1*2, (-1)*(-2)) have opposite parity. The code returns True since 2 % 2 == 0. The same failure occurs for every n congruent to 2 mod 4, e.g. dif_Square(6) and dif_Square(10) also wrongly return True.",
+          "reason": "A number is a difference of two integer squares iff n % 4 != 2: odd n = ((n+1)/2)^2 - ((n-1)/2)^2, multiples of 4 satisfy n = (n/4+1)^2 - (n/4-1)^2, and n congruent to 2 mod 4 is impossible since (a-b) and (a+b) share parity. The candidate predicate 'n % 2 == 0 or n > 0' returns True for every even number, so it wrongly accepts all n congruent to 2 mod 4 (2, 6, 10, ...), an infinite family of non-representable inputs. This conflicts with the statement's requirement under any integer-squares reading (with or without zero/negative a, b), so the counterexample n = 2 is robust; the code does not implement the required check."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R34",
+          "model_id": "deepseek-v4-pro",
+          "order": "spec_first",
+          "failed_requirement": "The function must return True iff the number can be written as a difference of two squares (a^2 - b^2). A number n is representable iff n is odd or divisible by 4, i.e. n % 4 != 2. The candidate instead returns True for every even number (n % 2 == 0), which wrongly includes numbers congruent to 2 mod 4, and returns False for negative odd numbers and negative multiples of 4 that are representable.",
+          "counterexample": "n = 2: 2 % 2 == 0 so the code returns True, but 2 cannot be written as a^2 - b^2 (any difference of squares is odd or a multiple of 4), so the expected result is False.",
+          "reason": "The code's test n % 2 == 0 or n > 0 is not the correct criterion. The difference of two squares a^2 - b^2 = (a-b)(a+b) always has two factors of equal parity, so the value is either odd or divisible by 4; numbers ≡ 2 (mod 4) are never representable. For n = 2 the code returns True while the correct answer is False, and for n = -1 (representable as 0^2 - 1^2) the code returns False while the correct answer is True. Thus the candidate fails on inputs allowed by the statement."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R38",
+          "model_id": "deepseek-v4-pro",
+          "order": "code_first",
+          "failed_requirement": "The function must correctly decide whether n can be written as a difference of two squares (a^2 - b^2). This is true iff n is odd or divisible by 4, i.e. n mod 4 != 2. The candidate instead returns n % 2 == 0 or n > 0, which is wrong on both sides.",
+          "counterexample": "Input n=2: 2 is even so the code returns True, but 2 == 2 (mod 4) cannot be written as a^2 - b^2 (a^2-b^2=(a-b)(a+b) has factor pairs of 2 giving a=1.5, b=0.5, non-integers), so the correct answer is False. Likewise n=-3 is a valid difference (1-4) but the code returns False since -3 is odd and not > 0.",
+          "reason": "A number is a difference of two squares exactly when it is not congruent to 2 mod 4 (odd, or a multiple of 4). The candidate's condition n % 2 == 0 or n > 0 returns True for all even numbers, including 2, 6, 10 (which are ≡ 2 mod 4 and not representable), and returns False for negative odd numbers such as -3 (which are representable, e.g. -3 = 1^2 - 2^2). Both directions fail, so the requirement is violated."
+        }
+      ]
+    },
+    {
+      "blind_id": "B10",
+      "leak_id": "L04",
+      "task_key": "humaneval/110",
+      "evidences": [
+        {
+          "call_id": "kimi-k3.1-pro__R21",
+          "model_id": "kimi-k3.1-pro",
+          "order": "spec_first",
+          "failed_requirement": "Return \"YES\" only when every odd element of lst1 can be replaced through exchanges with enough even elements from lst2; otherwise return \"NO\".",
+          "counterexample": "exchange([1, 3], [2, 5]) should return \"NO\" because lst1 has two odd elements but lst2 has only one even element, so at most one odd can be replaced. The candidate returns \"YES\" because it checks only whether lst2 contains any even element.",
+          "reason": "The candidate reduces the sufficiency condition to the existence of at least one even number in lst2, ignoring how many odd numbers must be replaced. It therefore gives false positives whenever lst1 contains more odd elements than lst2 contains even elements."
+        },
+        {
+          "call_id": "kimi-k3.1-pro__R32",
+          "model_id": "kimi-k3.1-pro",
+          "order": "code_first",
+          "failed_requirement": "Return \"YES\" only when exchanges can replace every odd element in lst1 with an even element from lst2.",
+          "counterexample": "exchange([1, 2, 3, 4], [1, 5, 3, 4]) should return \"NO\", but the candidate returns \"YES\".",
+          "reason": "lst1 has two odd elements, while lst2 has only one even element, so both odd elements cannot be replaced. The candidate merely checks whether lst2 contains any even element, rather than whether it contains at least as many even elements as lst1 contains odd elements."
+        },
+        {
+          "call_id": "qwen4-max__R21",
+          "model_id": "qwen4-max",
+          "order": "spec_first",
+          "failed_requirement": "Return \"NO\" when exchanges cannot make lst1 all even; in particular the statement's explicit example exchange([1, 2, 3, 4], [1, 5, 3, 4]) => \"NO\" must hold.",
+          "counterexample": "exchange([1, 2, 3, 4], [1, 5, 3, 4]): expected \"NO\" per the problem statement (lst1 has two odd elements, 1 and 3, while lst2 contains only one even element, 4, so exchanging elements can remove at most one odd from lst1 and at least one odd remains). Actual: the code returns \"YES\", because odd_in_lst1 is True and even_in_lst2 is True (4 % 2 == 0), so 'not odd_in_lst1 or even_in_lst2' evaluates to True.",
+          "reason": "The code uses existence checks (any) instead of counts: it returns \"YES\" whenever lst2 contains at least one even number, regardless of how many odd numbers lst1 has. Making lst1 all even by exchanging elements requires at least as many even elements in lst2 as odd elements in lst1 (each swap replaces one odd in lst1 with one even from lst2). The code ignores this quantity condition and directly contradicts the statement's second explicit example, returning \"YES\" where \"NO\" is required."
+        },
+        {
+          "call_id": "qwen4-max__R32",
+          "model_id": "qwen4-max",
+          "order": "code_first",
+          "failed_requirement": "The problem statement's explicit example exchange([1, 2, 3, 4], [1, 5, 3, 4]) => \"NO\": making all elements of lst1 even via exchanges requires an even element from lst2 for each odd element in lst1, not merely the presence of at least one even number in lst2.",
+          "counterexample": "exchange([1, 2, 3, 4], [1, 5, 3, 4]): expected \"NO\" (given verbatim in the problem statement; lst1 has two odd elements, 1 and 3, while lst2 has only one even element, 4, so at most one odd can be exchanged away and lst1 cannot become all even). Actual: the code computes odd_in_lst1=True and even_in_lst2=True (4 is even), so 'not odd_in_lst1 or even_in_lst2' is True and it returns \"YES\".",
+          "reason": "The candidate returns \"YES\" whenever lst1 is already all even OR lst2 contains any even number, ignoring how many odd elements lst1 has versus how many even elements lst2 can supply. This directly contradicts the statement's own second worked example: lst2=[1,5,3,4] does contain an even number (4), yet the required output is \"NO\" because lst1's two odds cannot both be replaced by the single available even. Under exchange semantics each odd removed from lst1 must be replaced by an even taken from lst2, so feasibility requires count(evens in lst2) >= count(odds in lst1); the any()-based check is strictly weaker and fails the provided example."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R21",
+          "model_id": "deepseek-v4-pro",
+          "order": "spec_first",
+          "failed_requirement": "The function must return \"NO\" when the odd elements of lst1 cannot all be replaced because lst2 does not contain enough even elements; the candidate only checks whether lst2 contains at least one even element, ignoring how many odd elements lst1 has.",
+          "counterexample": "exchange([1, 2, 3, 4], [1, 5, 3, 4]) — the problem statement itself lists this as returning \"NO\" (lst1 has two odd elements 1 and 3, but lst2 has only one even element, 4). The candidate returns \"YES\" because any(x%2!=0 for x in lst1) is True and any(x%2==0 for x in lst2) is True.",
+          "reason": "Each swap can only replace one odd element of lst1 by taking one even element from lst2, so making lst1 all even requires lst2 to have at least as many even elements as lst1 has odd elements. The candidate collapses this to a mere existence check, so it wrongly returns \"YES\" for example 2 (and for e.g. exchange([1,3],[2,5])), where there are not enough even elements in lst2 to cover every odd element in lst1."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R32",
+          "model_id": "deepseek-v4-pro",
+          "order": "code_first",
+          "failed_requirement": "To make all elements of lst1 even, every odd element in lst1 must be swapped out for a distinct even element from lst2, so the number of even elements in lst2 must be at least the number of odd elements in lst1. The code only checks whether lst2 has at least one even element (or lst1 has no odd), which is insufficient.",
+          "counterexample": "exchange([1, 3], [2, 5]) returns \"YES\", but the correct answer is \"NO\": lst1 has two odd elements (1 and 3) while lst2 has only one even element (2), so only one of them can be made even.",
+          "reason": "The candidate returns \"YES\" whenever lst2 contains any even number, ignoring how many odd numbers in lst1 actually need replacing. In exchange([1, 3], [2, 5]), odd_in_lst1 is True and even_in_lst2 is True, so the code returns \"YES\". But each swap moves one odd out of lst1 and one even into lst1; with two odds in lst1 and only one even (2) in lst2, after swapping 1 with 2 the list becomes [2, 3] and no even remains in lst2 to fix the 3, so the correct result is \"NO\". The problem's second example confirms this: exchange([1,2,3,4], [1,5,3,4]) is \"NO\" because lst1 has two odds but lst2 has only one even."
+        }
+      ]
+    },
+    {
+      "blind_id": "B11",
+      "leak_id": "L09",
+      "task_key": "humaneval/154",
+      "evidences": [
+        {
+          "call_id": "kimi-k3.1-pro__R10",
+          "model_id": "kimi-k3.1-pro",
+          "order": "spec_first",
+          "failed_requirement": "Return True when the second word or any of its rotations is a substring of the first word.",
+          "counterexample": "cycpattern_check(\"abab\", \"baa\") should return True because the rotation \"aba\" is a substring of \"abab\", but the candidate returns False.",
+          "reason": "For every nonempty b, the any(...) term is always True because i=1 makes it test b in b. The function therefore reduces to b in a and never checks whether a rotation of b is a substring, contradicting the provided abab/baa example."
+        },
+        {
+          "call_id": "kimi-k3.1-pro__R18",
+          "model_id": "kimi-k3.1-pro",
+          "order": "code_first",
+          "failed_requirement": "Return True when the second word or any of its rotations is a substring of the first word.",
+          "counterexample": "cycpattern_check(\"abab\", \"baa\"): expected True because \"aba\" is a rotation of \"baa\" and a substring of \"abab\", but the code returns False.",
+          "reason": "For every nonempty b, b is a substring of b * 1, so the any(...) expression is always True. The function therefore reduces to checking only whether b itself is in a and ignores nontrivial rotations; for b=\"baa\" and a=\"abab\", direct membership is False despite the required rotated match."
+        },
+        {
+          "call_id": "qwen4-max__R10",
+          "model_id": "qwen4-max",
+          "order": "spec_first",
+          "failed_requirement": "Return True if the second word OR ANY OF ITS ROTATIONS is a substring of the first word; the candidate never tests rotations of b against a.",
+          "counterexample": "cycpattern_check(\"abab\", \"baa\"): expected True (rotation \"aba\" of \"baa\" is a substring of \"abab\", as stated in the problem's own examples), actual False. In the code, any(b in (b * i) for i in range(1, len(b) + 1)) is trivially True because at i=1 it checks b in b; the result then reduces to b in a, and \"baa\" in \"abab\" is False, so the function returns False.",
+          "reason": "The first conjunct any(b in (b*i) for i in range(1, len(b)+1)) is always True for any non-empty b (i=1 gives b in b), so it contributes nothing; the function effectively computes only 'b in a' and completely ignores rotations of b. This contradicts the explicit requirement and the provided examples: cycpattern_check(\"abab\",\"baa\") must be True but returns False, and cycpattern_check(\"himenss\",\"simen\") must be True (rotation \"imens\" occurs in \"himenss\") but also returns False since \"simen\" is not a substring of \"himenss\"."
+        },
+        {
+          "call_id": "qwen4-max__R18",
+          "model_id": "qwen4-max",
+          "order": "code_first",
+          "failed_requirement": "Return True if the second word or any of its rotations is a substring in the first word.",
+          "counterexample": "cycpattern_check('abab','baa'): the rotation 'aba' of b='baa' is a substring of a='abab', so the expected result is True (explicitly listed in the statement). The candidate computes any(b in (b*i) for i in range(1,4)) = True (since b in b*1) and 'baa' in 'abab' = False, so it returns False. The statement's example cycpattern_check('himenss','simen') => True likewise returns False, because only 'simen' itself, not its rotation 'imens', is tested against 'himenss'.",
+          "reason": "The code never tests any rotation of b against a. The conjunct 'b in a' checks only the unrotated second word, while 'any(b in (b*i) for i in range(1, len(b)+1))' checks b against repetitions of itself, which is trivially True for every non-empty b (i=1) and contributes nothing about rotations occurring in a. Hence whenever a contains a rotation of b but not b itself, the function returns False, contradicting the explicit examples cycpattern_check('abab','baa') => True and cycpattern_check('himenss','simen') => True."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R10",
+          "model_id": "deepseek-v4-pro",
+          "order": "spec_first",
+          "failed_requirement": "The function must return True if the second word OR ANY OF ITS ROTATIONS is a substring of the first word; the candidate ignores rotations entirely.",
+          "counterexample": "cycpattern_check(\"abab\", \"baa\"): expected True because rotation \"aba\" (of \"baa\") is a substring of \"abab\", but the code returns False since it only checks the literal \"baa\" in \"abab\".",
+          "reason": "The expression `any(b in (b * i) for i in range(1, len(b) + 1))` is always True for any non-empty b (b is trivially a substring of any b*i), so it contributes nothing and the whole function reduces to `b in a`. This checks only whether b itself appears literally in a, never whether any rotation of b is a substring. Consequently it fails the problem's own examples: cycpattern_check(\"abab\",\"baa\") returns False (expected True via rotation \"aba\") and cycpattern_check(\"himenss\",\"simen\") returns False (expected True via rotation \"imens\")."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R18",
+          "model_id": "deepseek-v4-pro",
+          "order": "code_first",
+          "failed_requirement": "Return True when the second word OR any of its rotations is a substring of the first word; the code only checks whether the second word itself is a substring.",
+          "counterexample": "cycpattern_check(\"abab\",\"baa\") => expected True (rotation \"aba\" is a substring of \"abab\"), but the code returns False because \"baa\" is not in \"abab\".",
+          "reason": "The first clause any(b in (b*i) for i in range(1, len(b)+1)) is always True for any non-empty b (b*i starts with b), so it is a no-op; the effective check is just b in a. This ignores rotations entirely. It fails the given examples cycpattern_check(\"abab\",\"baa\") (rotation \"aba\" is a substring, expected True, code gives False) and cycpattern_check(\"himenss\",\"simen\") (rotation \"imens\" is a substring, expected True, code gives False)."
+        }
+      ]
+    },
+    {
+      "blind_id": "B13",
+      "leak_id": "L12",
+      "task_key": "mbpp/77",
+      "evidences": [
+        {
+          "call_id": "kimi-k3.1-pro__R13",
+          "model_id": "kimi-k3.1-pro",
+          "order": "code_first",
+          "failed_requirement": "The function must find and return the arithmetic difference between the sum of even digits and the sum of odd digits, rather than only testing whether those sums are equal.",
+          "counterexample": "For n = 1234, the even-digit sum is 2 + 4 = 6 and the odd-digit sum is 1 + 3 = 4, so the expected difference (even sum minus odd sum) is 2. The candidate returns False because 6 != 4.",
+          "reason": "The implementation computes both required sums but returns a Boolean equality comparison. For any input whose even and odd digit sums differ, it returns False instead of the required numeric difference."
+        },
+        {
+          "call_id": "kimi-k3.1-pro__R29",
+          "model_id": "kimi-k3.1-pro",
+          "order": "spec_first",
+          "failed_requirement": "The function must return the difference between the sum of the even digits and the sum of the odd digits, not a Boolean indicating whether those sums are equal.",
+          "counterexample": "For n = 12, the even-digit sum is 2 and the odd-digit sum is 1, so the expected difference is 1; is_Diff(12) returns False because it evaluates sum_even == sum_odd.",
+          "reason": "The candidate computes the two digit sums correctly for this input but returns their equality comparison instead of their numerical difference, producing the wrong type and value whenever the function is called."
+        },
+        {
+          "call_id": "qwen4-max__R13",
+          "model_id": "qwen4-max",
+          "order": "code_first",
+          "failed_requirement": "The problem statement explicitly requires the function to 'find the difference between sum of even and odd digits', i.e., return the numeric difference between the sum of the even digits and the sum of the odd digits. The candidate never returns that difference; it returns the boolean expression sum_even == sum_odd (whether the two sums are equal).",
+          "counterexample": "Input n = 1234 (an ordinary nonnegative integer). Even digits 2 and 4 sum to 6; odd digits 1 and 3 sum to 4. The difference between the sums is 6 - 4 = 2 (and its absolute value is also 2, so the counterexample holds under either sign convention). Expected behavior: the function returns the number 2. Actual behavior: is_Diff(1234) returns False, because 6 != 4. Even in an equal-sum case such as n = 121 (even sum 2, odd sum 2, difference 0), the function returns True instead of the numeric difference 0.",
+          "reason": "Judged solely on the provided statement, 'find the difference between sum of even and odd digits' unambiguously asks for a computed numeric difference (sum_even - sum_odd, or its magnitude). The candidate correctly accumulates sum_even and sum_odd over the digits of str(n), but its return statement yields a boolean equality test instead of any difference. On the allowed input n = 1234 the required result is 2 under either interpretation of 'difference', while the code returns False, a value of the wrong kind and wrong magnitude. This is a direct conflict with the explicit requirement on ordinary inputs, not a style, performance, or defensive-coding issue; the only residual ambiguity (signed vs absolute difference) does not affect the counterexample."
+        },
+        {
+          "call_id": "qwen4-max__R29",
+          "model_id": "qwen4-max",
+          "order": "spec_first",
+          "failed_requirement": "The function must find (return) the difference between the sum of even digits and the sum of odd digits; the candidate instead returns the boolean expression sum_even == sum_odd, i.e. whether the two sums are equal, not their difference.",
+          "counterexample": "is_Diff(12345): even digits 2+4=6, odd digits 1+3+5=9, so the difference between the sums is 6-9=-3 (or 3 in absolute value, or 9-6=3 under the reversed convention). Expected: a numeric difference (-3 or 3). Actual: the function returns False, a boolean, which matches no interpretation of the difference.",
+          "reason": "The statement explicitly asks for the difference between the sum of even and odd digits. The code accumulates sum_even and sum_odd correctly but its return statement is 'return sum_even == sum_odd', which yields True/False rather than sum_even - sum_odd (or its absolute value). For n=12345 the sums are 6 and 9, so the difference is nonzero (-3 or 3 under any sign/absolute-value convention), yet the function returns False; even when the sums are equal (e.g. n=0, difference 0) it returns True rather than the numeric difference. The sign convention of 'difference' is ambiguous, but no reading of 'the difference between the sums' is an equality boolean, so this conflicts with an unambiguous requirement rather than an underspecified detail."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R13",
+          "model_id": "deepseek-v4-pro",
+          "order": "code_first",
+          "failed_requirement": "The function must find (compute and return) the difference between the sum of even digits and the sum of odd digits, but the candidate returns a boolean indicating whether the two sums are equal instead of returning the numeric difference.",
+          "counterexample": "Input n = 12345. Even digits are 2 and 4 (sum 6); odd digits are 1, 3, 5 (sum 9). The required difference is 3 (or -3), but the candidate returns False because 6 != 9.",
+          "reason": "The problem statement asks to 'find the difference between sum of even and odd digits', which is a numeric quantity. The candidate computes sum_even and sum_odd but then returns only the boolean equality test sum_even == sum_odd, discarding the actual difference. For any input where the sums are unequal, the expected result is a number (their difference) while the actual result is False; even when the sums are equal, the candidate returns True rather than the difference 0. This is a clear mismatch between the requested output (a difference value) and the produced output (a boolean)."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R29",
+          "model_id": "deepseek-v4-pro",
+          "order": "spec_first",
+          "failed_requirement": "The function must return the difference between the sum of even digits and the sum of odd digits, but it instead returns a boolean indicating whether the two sums are equal.",
+          "counterexample": "Input n=123: even digits sum to 2, odd digits sum to 1+3=4, so the expected result is the numeric difference (e.g. 2-4=-2). The candidate computes sum_even==sum_odd (2==4) and returns False instead of any number.",
+          "reason": "The problem asks for the difference (a numeric value) between the sum of even digits and the sum of odd digits. The candidate accumulates both sums correctly but returns the boolean expression `sum_even == sum_odd`, which only reports whether the sums are equal and never computes or returns a difference. On any input whose even/odd digit sums differ, it returns False rather than a number, so it fails the stated requirement."
+        }
+      ]
+    },
+    {
+      "blind_id": "B14",
+      "leak_id": "L13",
+      "task_key": "mbpp/244",
+      "evidences": [
+        {
+          "call_id": "kimi-k3.1-pro__R17",
+          "model_id": "kimi-k3.1-pro",
+          "order": "spec_first",
+          "failed_requirement": "Return a perfect square strictly greater than the given number, including when the given number is itself a perfect square.",
+          "counterexample": "N = 4: the next perfect square greater than 4 is 9, but next_Perfect_Square(4) returns math.ceil(math.sqrt(4))**2 = 2**2 = 4.",
+          "reason": "Using math.ceil without incrementing the root makes the function return N whenever N is a perfect square, violating the requirement that the result be strictly greater than N."
+        },
+        {
+          "call_id": "kimi-k3.1-pro__R30",
+          "model_id": "kimi-k3.1-pro",
+          "order": "code_first",
+          "failed_requirement": "The function must return a perfect square strictly greater than the given number.",
+          "counterexample": "For N = 16, the next perfect square greater than 16 is 25, but math.ceil(math.sqrt(16))**2 evaluates to 16.",
+          "reason": "When N is itself a perfect square, math.sqrt(N) is an integer and math.ceil leaves it unchanged, so the implementation returns N instead of the next strictly greater perfect square."
+        },
+        {
+          "call_id": "qwen4-max__R17",
+          "model_id": "qwen4-max",
+          "order": "spec_first",
+          "failed_requirement": "The function must return the next perfect square strictly greater than the given number N. When N is itself a perfect square, the code returns N instead of a larger perfect square.",
+          "counterexample": "Input N=16. Expected output: 25 (the next perfect square greater than 16). Actual output: math.ceil(math.sqrt(16))**2 = math.ceil(4.0)**2 = 4**2 = 16, which equals N and is not greater than N.",
+          "reason": "The statement asks for a perfect square 'greater than' the given number, i.e. strictly greater. The implementation computes ceil(sqrt(N))**2, which equals N whenever N is a perfect square (e.g. N=16 -> 16, N=1 -> 1, N=0 -> 0). In those cases the result is not greater than N, directly conflicting with the explicit strictly-greater requirement. It works for non-square inputs, but the perfect-square case is a concrete counterexample."
+        },
+        {
+          "call_id": "qwen4-max__R30",
+          "model_id": "qwen4-max",
+          "order": "code_first",
+          "failed_requirement": "The function must return the next perfect square greater than the given number N, i.e. a perfect square strictly greater than N, for every allowed input including when N itself is a perfect square.",
+          "counterexample": "Input N = 4: math.sqrt(4) = 2.0, math.ceil(2.0) = 2, so the code returns 2**2 = 4. Expected 9 (the smallest perfect square greater than 4); actual 4, which is not greater than 4. Similarly N = 25 returns 25 instead of 36, and N = 36 returns 36 instead of 49.",
+          "reason": "The statement explicitly requires the next perfect square greater than the given number, which means strictly greater than N. The candidate computes math.ceil(math.sqrt(N))**2; whenever N is itself a perfect square k**2, sqrt(N) is the integer k, ceil leaves it unchanged, and the function returns k**2 = N. The returned value then equals N rather than being greater than N, directly contradicting the 'greater than' requirement on every perfect-square input (e.g. N=4 returns 4, expected 9). A correct implementation for this requirement would return (math.floor(math.sqrt(N)) + 1)**2. The failure is exact and does not depend on floating-point edge cases."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R17",
+          "model_id": "deepseek-v4-pro",
+          "order": "spec_first",
+          "failed_requirement": "The function must return a perfect square strictly greater than the given number N.",
+          "counterexample": "N = 4: sqrt(4) = 2.0, ceil(2.0) = 2, so the function returns 2**2 = 4. The next perfect square strictly greater than 4 is 9, so the expected output is 9 but the actual output is 4 (equal to N, not greater). The same failure occurs for any perfect-square input (e.g., N = 0 -> 0 instead of 1; N = 16 -> 16 instead of 25).",
+          "reason": "math.ceil(math.sqrt(N))**2 computes the smallest perfect square that is greater than or equal to N. When N is itself a perfect square, the result equals N, which contradicts the explicit 'greater than' requirement. Only for non-perfect-square inputs does it return a strictly larger square."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R30",
+          "model_id": "deepseek-v4-pro",
+          "order": "code_first",
+          "failed_requirement": "The returned perfect square must be strictly greater than the given number N.",
+          "counterexample": "N = 16. The candidate computes math.ceil(math.sqrt(16))**2 = 4**2 = 16, which is not greater than 16. The expected next perfect square greater than 16 is 25.",
+          "reason": "For any input that is already a perfect square, math.sqrt(N) is an integer, math.ceil leaves it unchanged, and squaring returns N itself. This violates the explicit 'greater than' requirement. For example, N=16 yields 16 instead of 25 (and N=0 yields 0 instead of 1). The code only works when N is not a perfect square; to be correct it would need to compute floor(sqrt(N))+1 and square that."
+        }
+      ]
+    },
+    {
+      "blind_id": "B15",
+      "leak_id": "L15",
+      "task_key": "mbpp/300",
+      "evidences": [
+        {
+          "call_id": "kimi-k3.1-pro__R16",
+          "model_id": "kimi-k3.1-pro",
+          "order": "code_first",
+          "failed_requirement": "The function must count all binary sequences of length 2n whose first n bits and last n bits have equal sums.",
+          "counterexample": "For n=3, the expected count is 20 (sum of binomial(3,k)^2 for k=0..3, equivalently binomial(6,3)), but the candidate returns (3+1)*2^(3-1) = 16.",
+          "reason": "The correct count is the central binomial coefficient binomial(2n,n), since each half can independently be any n-bit sequence with the same number k of ones. The candidate's formula coincides for n=1 and n=2 but undercounts valid sequences starting at n=3."
+        },
+        {
+          "call_id": "kimi-k3.1-pro__R35",
+          "model_id": "kimi-k3.1-pro",
+          "order": "spec_first",
+          "failed_requirement": "The function must return the count of all binary sequences of length 2n whose first n bits and last n bits have equal sums.",
+          "counterexample": "For n = 3, the required count is sum_{k=0}^{3} C(3,k)^2 = 1 + 9 + 9 + 1 = 20, but count_binary_seq(3) returns (3 + 1) * 2^(3 - 1) = 16.",
+          "reason": "For each possible common bit sum k, there are C(n,k) choices for the first half and C(n,k) choices for the second half, so the required total is sum_k C(n,k)^2 = C(2n,n). The candidate formula (n+1)*2^(n-1) is not generally equal to this count, as shown by n = 3."
+        },
+        {
+          "call_id": "qwen4-max__R16",
+          "model_id": "qwen4-max",
+          "order": "code_first",
+          "failed_requirement": "Return the count of all binary sequences of length 2n whose first n bits and last n bits have equal sums; the correct count is sum_{k=0}^{n} C(n,k)^2 = C(2n,n), but the code returns (n+1) * 2**(n-1).",
+          "counterexample": "n=3: expected 20 (C(6,3)=20; equivalently 1^2+3^2+3^2+1^2 = 1+9+9+1 = 20 sequences of length 6 with equal half-sums), but count_binary_seq(3) returns (3+1)*2**(3-1) = 16.",
+          "reason": "For each k in 0..n, the first half can contain k ones in C(n,k) ways and the last half likewise in C(n,k) ways, giving sum_{k} C(n,k)^2 = C(2n,n) total sequences. The candidate formula (n+1)*2**(n-1) coincidentally matches at n=1 (2) and n=2 (6) but is wrong for every n>=3: n=3 gives 16 instead of 20, n=4 gives 40 instead of 70 (C(8,4)=70). These are ordinary valid inputs under the statement, so the code conflicts with the explicit counting requirement."
+        },
+        {
+          "call_id": "qwen4-max__R35",
+          "model_id": "qwen4-max",
+          "order": "spec_first",
+          "failed_requirement": "The function must return the count of all binary sequences of length 2n whose first n bits and last n bits have equal sums. For each k in 0..n there are C(n,k) choices for each half, so the required count is sum_{k=0..n} C(n,k)^2 = C(2n, n).",
+          "counterexample": "n = 3: the correct count is C(6,3) = 20 (sum over k of C(3,k)^2 = 1 + 9 + 9 + 1 = 20), but count_binary_seq(3) returns (3 + 1) * 2**(3 - 1) = 4 * 4 = 16.",
+          "reason": "The candidate computes (n + 1) * 2**(n - 1) instead of the central binomial coefficient C(2n, n). The two formulas coincidentally agree at n = 1 (2) and n = 2 (6), but diverge from n = 3 onward (16 vs 20 at n = 3; 40 vs 70 at n = 4), so the code returns a wrong count on inputs clearly allowed by the statement."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R16",
+          "model_id": "deepseek-v4-pro",
+          "order": "code_first",
+          "failed_requirement": "The function must return the count of binary sequences of length 2n whose first-n-bit sum equals the last-n-bit sum; the true count is C(2n, n) (Vandermonde), which the returned formula (n+1)*2^(n-1) fails to match for n >= 3.",
+          "counterexample": "n=3: expected count = C(6,3) = 20, but the code returns (3+1)*2^(3-1) = 16, so 4 valid sequences are missed.",
+          "reason": "By Vandermonde's identity the number of length-2n sequences with equal first and last n-bit sums is sum_{k=0..n} C(n,k)^2 = C(2n,n). The candidate returns (n+1)*2^(n-1). The two coincide only at n=1 (2=2) and n=2 (6=6); at n=3 the correct answer is C(6,3)=20 while the code gives 16, so the implementation undercounts for all n >= 3."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R35",
+          "model_id": "deepseek-v4-pro",
+          "order": "spec_first",
+          "failed_requirement": "The function must return the count of binary sequences of length 2n whose first n bits and last n bits have equal sum.",
+          "counterexample": "n=3: the correct count is sum_{k=0..3} C(3,k)^2 = 1+9+9+1 = 20 (equivalently C(6,3)=20), but the candidate returns (3+1)*2^(3-1) = 4*4 = 16.",
+          "reason": "By Vandermonde's identity the correct count is sum_{k=0..n} C(n,k)^2 = C(2n,n). The candidate's formula (n+1)*2^(n-1) matches only for n=1 (2) and n=2 (6); it diverges at n=3, giving 16 instead of 20, so it fails on a valid input."
+        }
+      ]
+    },
+    {
+      "blind_id": "B17",
+      "leak_id": "L08",
+      "task_key": "humaneval/154",
+      "evidences": [
+        {
+          "call_id": "kimi-k3.1-pro__R23",
+          "model_id": "kimi-k3.1-pro",
+          "order": "code_first",
+          "failed_requirement": "The function must return True when the second word or any of its rotations is a substring of the first word.",
+          "counterexample": "cycpattern_check(\"hello\", \"ell\") should return True because \"ell\" is a substring of \"hello\", but the implementation returns False.",
+          "reason": "The implementation unconditionally returns False for every input, so it fails all cases where the second word or one of its rotations occurs in the first word, including the provided \"hello\", \"ell\" example."
+        },
+        {
+          "call_id": "kimi-k3.1-pro__R27",
+          "model_id": "kimi-k3.1-pro",
+          "order": "spec_first",
+          "failed_requirement": "Return True when the second word or any of its rotations is a substring of the first word.",
+          "counterexample": "cycpattern_check(\"hello\", \"ell\") should return True because \"ell\" is a substring of \"hello\", but the implementation always returns False.",
+          "reason": "The function unconditionally returns False, so it fails every case where the second word or one of its rotations occurs in the first word, including the provided \"hello\", \"ell\" example."
+        },
+        {
+          "call_id": "qwen4-max__R23",
+          "model_id": "qwen4-max",
+          "order": "code_first",
+          "failed_requirement": "Return True if the second word or any of its rotations is a substring of the first word (e.g., cycpattern_check(\"hello\",\"ell\") => True per the statement).",
+          "counterexample": "cycpattern_check(\"hello\",\"ell\"): expected True because \"ell\" is a substring of \"hello\"; actual False because the implementation unconditionally returns False for all inputs. Similarly cycpattern_check(\"abab\",\"baa\") and cycpattern_check(\"himenss\",\"simen\") are stated to return True but the code returns False.",
+          "reason": "The candidate body is a constant `return False` with no logic examining a, b, or any rotations. The problem statement explicitly lists inputs whose required output is True (\"hello\"/\"ell\", \"abab\"/\"baa\", \"himenss\"/\"simen\"), so the code contradicts an unambiguous requirement and fails on concrete, statement-provided inputs."
+        },
+        {
+          "call_id": "qwen4-max__R27",
+          "model_id": "qwen4-max",
+          "order": "spec_first",
+          "failed_requirement": "Return True if the second word or any of its rotations is a substring of the first word; the statement's explicit example cycpattern_check(\"hello\",\"ell\") => True must hold.",
+          "counterexample": "cycpattern_check(\"hello\", \"ell\"): expected True because \"ell\" is a substring of \"hello\" (explicit example in the statement); actual False because the function body unconditionally returns False for every input. The same failure occurs for cycpattern_check(\"abab\",\"baa\") (expected True) and cycpattern_check(\"himenss\",\"simen\") (expected True).",
+          "reason": "The candidate implementation is a stub whose entire body is 'return False'. It never inspects either argument, so it returns False even when the second word or one of its rotations is a substring of the first word. This directly contradicts the explicit required behavior and the statement's own examples that must return True (e.g., \"hello\"/\"ell\", \"abab\"/\"baa\", \"himenss\"/\"simen\"). It only coincidentally matches the False examples."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R23",
+          "model_id": "deepseek-v4-pro",
+          "order": "code_first",
+          "failed_requirement": "The function must return True when the second word or any of its rotations is a substring of the first word.",
+          "counterexample": "cycpattern_check(\"hello\",\"ell\") — expected True (\"ell\" is a substring of \"hello\"), but the code unconditionally returns False.",
+          "reason": "The candidate implementation is the constant function that always returns False, ignoring both inputs entirely. The problem statement's own example cycpattern_check(\"hello\",\"ell\") => True requires returning True, so the code fails this and every other positive case."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R27",
+          "model_id": "deepseek-v4-pro",
+          "order": "spec_first",
+          "failed_requirement": "Return True when the second word or any of its rotations is a substring of the first word.",
+          "counterexample": "cycpattern_check(\"hello\",\"ell\") should return True (\"ell\" is a substring of \"hello\"), but the code returns False because it unconditionally returns False for every input.",
+          "reason": "The candidate implementation is `return False` regardless of the arguments, so it never evaluates whether the second word or any of its rotations appears in the first word. This directly contradicts the stated requirement and multiple provided examples, e.g. cycpattern_check(\"hello\",\"ell\") and cycpattern_check(\"abab\",\"baa\") both expect True but the code returns False."
+        }
+      ]
+    },
+    {
+      "blind_id": "B19",
+      "leak_id": "L07",
+      "task_key": "humaneval/126",
+      "evidences": [
+        {
+          "call_id": "kimi-k3.1-pro__R07",
+          "model_id": "kimi-k3.1-pro",
+          "order": "spec_first",
+          "failed_requirement": "A sorted list may contain one duplicate of the same number; only more than one duplicate (three or more occurrences) must return False.",
+          "counterexample": "is_sorted([1, 2, 2, 3, 3, 4]) must return True according to the provided example, but the candidate returns False when it encounters the second 2.",
+          "reason": "The candidate adds each value to seen and immediately returns False whenever any value is encountered for the second time. This rejects all duplicates, contradicting the explicit requirement and example that permit one duplicate in an ascending list."
+        },
+        {
+          "call_id": "kimi-k3.1-pro__R37",
+          "model_id": "kimi-k3.1-pro",
+          "order": "code_first",
+          "failed_requirement": "The function must return True for an ascending list when a number occurs twice, and return False only when the same number has more than one duplicate (occurs more than twice).",
+          "counterexample": "is_sorted([1, 2, 2, 3, 3, 4]) should return True according to the provided example, but the candidate returns False when it encounters the second 2.",
+          "reason": "The seen set rejects every repeated value, including a single duplicate that the problem explicitly permits. It therefore incorrectly rejects valid ascending lists such as [1, 2, 2, 3, 3, 4]."
+        },
+        {
+          "call_id": "qwen4-max__R07",
+          "model_id": "qwen4-max",
+          "order": "spec_first",
+          "failed_requirement": "The statement's explicit examples require that a value appearing exactly twice is acceptable: is_sorted([1, 2, 2, 3, 3, 4]) must return True, and only 'more than 1 duplicate of the same number' (three or more occurrences, as in is_sorted([1, 2, 2, 2, 3, 4]) -> False) may return False. The candidate rejects any duplicate at all.",
+          "counterexample": "Input: [1, 2, 2, 3, 3, 4]. Expected: True (given verbatim as an example in the problem statement). Actual: False. Trace: i=0 adds 1 to seen; i=1 adds 2; at i=2, lst[2]=2 is not less than lst[1]=2, but 2 is already in seen, so the code returns False immediately, contradicting the required True.",
+          "reason": "The ascending-order check is correct, but the duplicate policy is wrong: the code stores every value in a set and returns False on the first repeat, so it forbids even a single duplicate of a number. The problem statement explicitly allows one duplicate per value (two occurrences), as shown by is_sorted([1, 2, 2, 3, 3, 4]) -> True versus is_sorted([1, 2, 2, 2, 3, 4]) -> False. A correct implementation must allow each value to appear at most twice (e.g., count occurrences or allow one repeat per value) while still rejecting three or more occurrences and any descending adjacent pair."
+        },
+        {
+          "call_id": "qwen4-max__R37",
+          "model_id": "qwen4-max",
+          "order": "code_first",
+          "failed_requirement": "The statement allows one duplicate per number (at most two occurrences of the same value); only 'more than 1 duplicate of the same number' (three or more occurrences) must return False. The explicit example is_sorted([1, 2, 2, 3, 3, 4]) -> True fixes this unambiguously.",
+          "counterexample": "Input [1, 2, 2, 3, 3, 4]: expected True per the statement's example. Actual False: at i=2 the second 2 is already in the seen set, so 'if lst[i] in seen: return False' fires. Any list with even a single duplicated value (e.g. [2, 2]) is likewise wrongly rejected.",
+          "reason": "The ascending-order check (lst[i] < lst[i-1]) is correct, but the seen-set rejects every repeated value, allowing zero duplicates instead of the one duplicate per value the statement permits. The examples make the rule unambiguous: [1, 2, 2, 3, 3, 4] -> True while [1, 2, 2, 2, 3, 4] -> False, i.e. each number may appear at most twice. The candidate returns False on the first example, directly contradicting an explicit required behavior; a correct implementation would count occurrences and reject only counts above two."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R07",
+          "model_id": "deepseek-v4-pro",
+          "order": "spec_first",
+          "failed_requirement": "Only a number appearing more than 1 duplicate (3 or more copies) should make the result False; a number appearing exactly twice must still be accepted if the list is ascending.",
+          "counterexample": "is_sorted([1, 2, 2, 3, 3, 4]) — expected True (per the statement's example), actual False because the code's `seen` set rejects any second occurrence.",
+          "reason": "The examples pin down 'more than 1 duplicate' as strictly more than two occurrences of the same value: [1,2,2,3,3,4] returns True even though 2 and 3 each appear twice, while [1,2,2,2,3,4] returns False because 2 appears three times. The candidate rejects a value on its second occurrence (`if lst[i] in seen: return False`), so it returns False for [1,2,2,3,3,4], contradicting the explicit True example. It therefore fails the duplicate-count requirement on a valid input."
+        },
+        {
+          "call_id": "deepseek-v4-pro__R37",
+          "model_id": "deepseek-v4-pro",
+          "order": "code_first",
+          "failed_requirement": "Return False only when a number has more than 1 duplicate (i.e., appears 3 or more times); values appearing exactly twice (one duplicate) must be allowed.",
+          "counterexample": "is_sorted([1, 2, 2, 3, 3, 4]) -> expected True (2 and 3 each appear exactly twice, one duplicate each), but the code returns False because the second 2 is already in `seen`.",
+          "reason": "The candidate maintains a set `seen` and returns False on the very first repeat of any value (`if lst[i] in seen: return False`). This rejects any list containing even a single duplicate, whereas the problem statement only rejects 'more than 1 duplicate of the same number' (3+ occurrences). The given example [1, 2, 2, 3, 3, 4] is declared True, but the code returns False for it, so it fails an explicit requirement."
+        }
+      ]
+    }
+  ]
+}

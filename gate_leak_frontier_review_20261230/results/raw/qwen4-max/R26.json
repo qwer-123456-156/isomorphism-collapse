@@ -1,0 +1,6 @@
+{
+  "verdict": "violates",
+  "failed_requirement": "The function must get the difference between two lists for any two input lists; the problem statement imposes no restriction on the element types of the lists.",
+  "counterexample": "Diff([[1], [2]], [[2]]): expected [[1]] (the element [1] of the first list is not present in the second; the symmetric-difference and multiset readings also yield [[1]]), but the code raises TypeError: unhashable type: 'list' because set(li1) requires every element to be hashable.",
+  "reason": "The implementation converts both inputs to sets, which only works when all elements are hashable. The statement asks for the difference between two lists without restricting element types, so lists containing lists (or dicts/sets) are permitted inputs. On such inputs the code crashes instead of returning any difference. This failure is independent of the behaviors the statement leaves unspecified (directional vs symmetric difference, ordering, duplicate handling): every reasonable interpretation of 'difference' gives a well-defined list for the counterexample, while the code raises TypeError. The unspecified behaviors are not used as grounds for the verdict; only the interpretation-independent crash on allowed inputs is."
+}

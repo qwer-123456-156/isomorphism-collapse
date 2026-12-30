@@ -1,0 +1,129 @@
+{
+  "note": "Post hoc, non-preregistered read-only spot checks by the parent agent (not human review). Loads each candidate from blind_items.json in memory and runs one representative A-item counterexample reported by the strong models. \"counterexample_reproduced\" means the candidate's observed behavior diverges from the expected behavior stated in the reported counterexample. Does not change primary classifications, raw outputs, or any old tests. Normative interpretation of ambiguous task wording still requires human review.",
+  "taken_at_beijing": "2026-12-30T13:11:49+08:00",
+  "n_checked": 15,
+  "n_matching": 1,
+  "checks": [
+    {
+      "blind_id": "B01",
+      "call": "circular_shift(123, 4)",
+      "expected": "321",
+      "actual": "312",
+      "raised": null,
+      "counterexample_reproduced": true
+    },
+    {
+      "blind_id": "B03",
+      "call": "test_three_equal(1, 1, 2)",
+      "expected": "2",
+      "actual": "False",
+      "raised": null,
+      "counterexample_reproduced": true
+    },
+    {
+      "blind_id": "B04",
+      "call": "find_Rotations(\"abab\")",
+      "expected": "2",
+      "actual": "4",
+      "raised": null,
+      "counterexample_reproduced": true
+    },
+    {
+      "blind_id": "B05",
+      "call": "max_fill([[1],[1]], 2)",
+      "expected": "2",
+      "actual": "1",
+      "raised": null,
+      "counterexample_reproduced": true
+    },
+    {
+      "blind_id": "B06",
+      "call": "is_bored(\"It is raining.\")",
+      "expected": "0",
+      "actual": "1",
+      "raised": null,
+      "counterexample_reproduced": true
+    },
+    {
+      "blind_id": "B07",
+      "call": "newman_prime(1)",
+      "expected": "7",
+      "actual": "3",
+      "raised": null,
+      "counterexample_reproduced": true
+    },
+    {
+      "blind_id": "B08",
+      "call": "iscube(-1)",
+      "expected": "True",
+      "actual": "RAISED TypeError: type complex doesn't define __round__ method",
+      "raised": "TypeError",
+      "counterexample_reproduced": true
+    },
+    {
+      "blind_id": "B09",
+      "call": "dif_Square(2)",
+      "expected": "False",
+      "actual": "True",
+      "raised": null,
+      "counterexample_reproduced": true
+    },
+    {
+      "blind_id": "B10",
+      "call": "exchange([1,2,3,4], [1,5,3,4])",
+      "expected": "\"NO\"",
+      "actual": "YES",
+      "raised": null,
+      "counterexample_reproduced": true
+    },
+    {
+      "blind_id": "B11",
+      "call": "cycpattern_check(\"abab\", \"baa\")",
+      "expected": "True",
+      "actual": "False",
+      "raised": null,
+      "counterexample_reproduced": true
+    },
+    {
+      "blind_id": "B13",
+      "call": "is_Diff(1234)",
+      "expected": "2",
+      "actual": "False",
+      "raised": null,
+      "counterexample_reproduced": true
+    },
+    {
+      "blind_id": "B14",
+      "call": "next_Perfect_Square(4)",
+      "expected": "9",
+      "actual": "4",
+      "raised": null,
+      "counterexample_reproduced": true
+    },
+    {
+      "blind_id": "B15",
+      "call": "count_binary_seq(3)",
+      "expected": "20",
+      "actual": "16",
+      "raised": null,
+      "counterexample_reproduced": true
+    },
+    {
+      "blind_id": "B17",
+      "call": "cycpattern_check(\"hello\", \"ell\")",
+      "expected": "True",
+      "actual": "False",
+      "raised": null,
+      "counterexample_reproduced": true
+    },
+    {
+      "blind_id": "B19",
+      "call": "is_sorted([1,2,2,3,3,4])",
+      "expected": "True",
+      "actual": "False",
+      "raised": null,
+      "counterexample_reproduced": true
+    }
+  ],
+  "n_reproduced": 15
+}
