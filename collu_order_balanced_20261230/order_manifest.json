@@ -1,0 +1,36 @@
+{
+  "experiment": "collu_order_balanced_20261230",
+  "status": "PREREGISTERED_BEFORE_EXTENSION_API_CALLS",
+  "date": "2026-12-30",
+  "base_commit": "25353d104902429433cf86aca5aeea0c9aa7fbe3",
+  "source_holdout": "collu_fresh_holdout_20261230",
+  "models": [
+    "deepseek-v4-pro",
+    "deepseek-flash"
+  ],
+  "seeds": [
+    20261230,
+    20261231,
+    20270101
+  ],
+  "extra_calls_per_model": 474,
+  "extra_calls_total": 948,
+  "expected_balanced_calls_per_model": 834,
+  "budget_cap_cny_per_model": 1.0,
+  "inputs_sha256": {
+    "data/collu_fresh_holdout_120.json": "22f8a38b63a39f0569c0c91f52ea0d41957faeefbe1c1b29e365616ac603aebf",
+    "results/deepseek-v4-pro/records_all.json": "ecb989dbd0e7702c58d037f46bcbb3aa1d5e27a1ec80ea1998e77e48e52acd38",
+    "results/deepseek-flash/records_all.json": "346c53065b0c79d5dd9530ff473655897bb2bd04e55b864bc7a748209306f6bd",
+    "results/test_results.json": "75004b5e7e1c69f4204b4afddbfa45f66784b02575f16276b4a969e179d3ef19",
+    "results/repair_candidate_labels.csv": "b3307254142f481c051897ad259d29a095a0bb522c15ca463e6b01aea2d69bf3"
+  },
+  "analysis_files_sha256": {
+    "PROTOCOL_20261230.md": "535a12ede5e61a66b22d6b8e93523e5f5661fc614146cae7a4dc790375ad86db",
+    "run_order_extension.py": "4b5425d356e27b9a6dd2076b7bd33bebc26ec686f1109de831c056e5c43952aa"
+  },
+  "notes": [
+    "Only missing cyclic rotations are called; original rotation 0 records are reused exactly once.",
+    "Position balance is per model, seed, task; task and model run order remain fixed.",
+    "Official fresh-holdout labels are primary; repaired L3 labels are secondary post hoc."
+  ]
+}
