@@ -1,0 +1,7 @@
+model,presentation_position,calls_where_position_exists,selected_count,selection_rate_given_position_exists
+deepseek-v4-pro,0,270,29,0.10740740740740741
+deepseek-v4-pro,1,270,87,0.32222222222222224
+deepseek-v4-pro,2,234,154,0.6581196581196581
+deepseek-flash,0,270,142,0.5259259259259259
+deepseek-flash,1,270,50,0.18518518518518517
+deepseek-flash,2,234,78,0.3333333333333333

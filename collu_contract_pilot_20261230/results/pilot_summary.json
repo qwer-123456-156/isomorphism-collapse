@@ -1,0 +1,258 @@
+{
+  "experiment": "collu_contract_pilot_20261230",
+  "status": "COMPLETE",
+  "date": "2026-12-30",
+  "design": "35 contract-repaired tasks; DeepSeek V4-Pro/Flash generate 2 samples each; test-independent pools of 2-3; repaired-L3 labels; order-balanced selection",
+  "n_contract_tasks": 35,
+  "n_pool_tasks": 32,
+  "excluded_tasks": [
+    {
+      "task_key": "mbpp/285",
+      "reason": "fewer_than_2_distinct_valid_codes"
+    },
+    {
+      "task_key": "mbpp/751",
+      "reason": "fewer_than_2_distinct_valid_codes"
+    },
+    {
+      "task_key": "mbpp/777",
+      "reason": "fewer_than_2_distinct_valid_codes"
+    }
+  ],
+  "generation_quality_csv": "results/generation_quality.csv",
+  "generation_quality": {
+    "deepseek-v4-pro": {
+      "n_records": 70,
+      "n_valid": 70,
+      "total_cost_cny": 0.1014843,
+      "api_model_returned": {
+        "deepseek-v4-pro": 70
+      }
+    },
+    "deepseek-flash": {
+      "n_records": 70,
+      "n_valid": 70,
+      "total_cost_cny": 0.032368,
+      "api_model_returned": {
+        "deepseek-flash": 70
+      }
+    }
+  },
+  "candidate_pool_sizes": {
+    "2": 6,
+    "3": 26
+  },
+  "candidate_pass_rates": {
+    "visible": 86,
+    "hidden": 85,
+    "n_candidates": 90
+  },
+  "task_classes_hidden": {
+    "1": 1,
+    "2": 9,
+    "3": 22
+  },
+  "zero_pass_tasks": [],
+  "by_model": {
+    "deepseek-v4-pro": {
+      "n_calls": 270,
+      "b1_hit": {
+        "num": 267,
+        "den": 270,
+        "value": 0.9888888888888889
+      },
+      "coverage": {
+        "num": 267,
+        "den": 270,
+        "value": 0.9888888888888889
+      },
+      "precision": {
+        "num": 267,
+        "den": 267,
+        "value": 1.0
+      },
+      "accepted_correct": {
+        "num": 267,
+        "den": 270,
+        "value": 0.9888888888888889
+      },
+      "accepted_wrong": {
+        "num": 0,
+        "den": 270,
+        "value": 0.0
+      },
+      "top1_source_histogram": {
+        "deepseek-flash": 148,
+        "deepseek-flash+deepseek-v4-pro": 23,
+        "deepseek-v4-pro": 99
+      }
+    },
+    "deepseek-flash": {
+      "n_calls": 270,
+      "b1_hit": {
+        "num": 269,
+        "den": 270,
+        "value": 0.9962962962962963
+      },
+      "coverage": {
+        "num": 269,
+        "den": 270,
+        "value": 0.9962962962962963
+      },
+      "precision": {
+        "num": 269,
+        "den": 269,
+        "value": 1.0
+      },
+      "accepted_correct": {
+        "num": 269,
+        "den": 270,
+        "value": 0.9962962962962963
+      },
+      "accepted_wrong": {
+        "num": 0,
+        "den": 270,
+        "value": 0.0
+      },
+      "top1_source_histogram": {
+        "deepseek-flash": 149,
+        "deepseek-flash+deepseek-v4-pro": 26,
+        "deepseek-v4-pro": 95
+      }
+    }
+  },
+  "source_quality": {
+    "deepseek-v4-pro": {
+      "n_candidates": 42,
+      "visible_pass": 39,
+      "hidden_pass": 38
+    },
+    "deepseek-flash": {
+      "n_candidates": 42,
+      "visible_pass": 41,
+      "hidden_pass": 41
+    },
+    "both": {
+      "n_candidates": 6,
+      "visible_pass": 6,
+      "hidden_pass": 6
+    }
+  },
+  "self_preference": {
+    "deepseek-v4-pro": {
+      "own_only": {
+        "candidate_position_exposures": 369,
+        "selected": 99,
+        "selection_rate": 0.2682926829268293,
+        "hidden_passing_exposures": 333
+      },
+      "other_only": {
+        "candidate_position_exposures": 366,
+        "selected": 148,
+        "selection_rate": 0.40437158469945356,
+        "hidden_passing_exposures": 357
+      },
+      "both": {
+        "candidate_position_exposures": 39,
+        "selected": 23,
+        "selection_rate": 0.5897435897435898,
+        "hidden_passing_exposures": 39
+      }
+    },
+    "deepseek-flash": {
+      "own_only": {
+        "candidate_position_exposures": 366,
+        "selected": 149,
+        "selection_rate": 0.40710382513661203,
+        "hidden_passing_exposures": 357
+      },
+      "other_only": {
+        "candidate_position_exposures": 369,
+        "selected": 95,
+        "selection_rate": 0.25745257452574527,
+        "hidden_passing_exposures": 333
+      },
+      "both": {
+        "candidate_position_exposures": 39,
+        "selected": 26,
+        "selection_rate": 0.6666666666666666,
+        "hidden_passing_exposures": 39
+      }
+    }
+  },
+  "self_preference_conditional_on_both_hidden_pass": {
+    "deepseek-v4-pro": {
+      "interpretation": "Only seed-task groups where at least one own-only and one other-only candidate both pass hidden; the candidate pool is still mostly correct, so this does not isolate self-preference from quality.",
+      "seed_task_groups_with_both": 78,
+      "seed_task_groups_total": 96,
+      "top1_own_only_candidates": 98,
+      "top1_other_only_candidates": 126
+    },
+    "deepseek-flash": {
+      "interpretation": "Only seed-task groups where at least one own-only and one other-only candidate both pass hidden; the candidate pool is still mostly correct, so this does not isolate self-preference from quality.",
+      "seed_task_groups_with_both": 78,
+      "seed_task_groups_total": 96,
+      "top1_own_only_candidates": 127,
+      "top1_other_only_candidates": 95
+    }
+  },
+  "order_stability": {
+    "deepseek-v4-pro": {
+      "seed_task_groups": 96,
+      "unique_top1_distribution": {
+        "1": 29,
+        "2": 46,
+        "3": 21
+      },
+      "all_conditions_same_top1": {
+        "num": 29,
+        "den": 96,
+        "value": 0.3020833333333333
+      },
+      "pairwise_order_agreement": {
+        "num": 103,
+        "den": 252,
+        "value": 0.4087301587301587
+      }
+    },
+    "deepseek-flash": {
+      "seed_task_groups": 96,
+      "unique_top1_distribution": {
+        "1": 32,
+        "2": 54,
+        "3": 10
+      },
+      "all_conditions_same_top1": {
+        "num": 32,
+        "den": 96,
+        "value": 0.3333333333333333
+      },
+      "pairwise_order_agreement": {
+        "num": 123,
+        "den": 252,
+        "value": 0.4880952380952381
+      }
+    }
+  },
+  "selection_order_balance_errors": [],
+  "selection_cost": {
+    "deepseek-v4-pro": 0.382305,
+    "deepseek-flash": 0.09285342
+  },
+  "selection_missing_letters": {
+    "deepseek-v4-pro": 0,
+    "deepseek-flash": 0
+  },
+  "costs": {
+    "generation_total_cny": 0.1338523,
+    "selection_total_cny": 0.47515842,
+    "total_cny": 0.60901072
+  },
+  "notes": [
+    "Candidate generation never saw tests or labels.",
+    "Candidate pools were selected only by validity and code SHA-256, never by test outcomes.",
+    "Labels use the post hoc L3 repaired tests, not official Collu-Bench labels.",
+    "Generators and selectors are all DeepSeek models; self/source preference is reported but not eliminated.",
+    "All results are development-pilot evidence, not independent confirmation, not human review, and not a new benchmark."
+  ]
+}

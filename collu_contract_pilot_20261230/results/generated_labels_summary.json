@@ -1,0 +1,19 @@
+{
+  "experiment": "collu_contract_pilot_20261230",
+  "label_source": "repair_sensitivity L3_precision_edge",
+  "n_tasks": 32,
+  "n_candidates": 90,
+  "visible_pass_candidates": 86,
+  "hidden_pass_candidates": 85,
+  "zero_pass_tasks": [],
+  "task_hidden_class_distribution": {
+    "1": 1,
+    "2": 9,
+    "3": 22
+  },
+  "status_counts": {
+    "hidden:ok": 90,
+    "visible:ok": 90
+  },
+  "candidate_labels": "results/generated_candidate_labels.json"
+}

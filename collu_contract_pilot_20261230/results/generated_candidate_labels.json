@@ -1,0 +1,1531 @@
+[
+  {
+    "task_key": "mbpp/16",
+    "candidate_index": 0,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "2dd360a45b740189729e1e4390c897f189d4be4673e7a234760b6ed84dd9c35a",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true,
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/16",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "9074cf8834af1d0dae480b5e1d78464e131c78a56c41a2a02636753c5bd3b993",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true,
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/57",
+    "candidate_index": 0,
+    "source_models": "deepseek-flash",
+    "code_sha256": "177df4b8c6c7b735f900ed25e537778c447eef8ae38e4678c1245d3ab9fcd799",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/57",
+    "candidate_index": 1,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "25c9e9a7dbd0a8439039cf08f8119ef8b7f69d943a0cc9047e0f0f9cf5cd3da9",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/57",
+    "candidate_index": 2,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "3da3093ef542b66cc1b72b219438e21915e5f23d9c966d285ccfc19a28554513",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/70",
+    "candidate_index": 0,
+    "source_models": "deepseek-flash",
+    "code_sha256": "6f41c29b98ecf490c5406f8529cc3a4ac436ea8bb4ad0c47c269b15d19353a84",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/70",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "85541849cee4bb7c80380918ee3b322816c29a0f104fae467b51c73e78f4baa4",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/70",
+    "candidate_index": 2,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "b5b24d904288f9a0242edf05d09dc6071380754c1c166676b8efb634fd4c4b6d",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/119",
+    "candidate_index": 0,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "155fd0af0d645aac8d9247a6ed5704ff5629c7a2c7c180e5bd904ff5ca5cca31",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/119",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "2466691c0c2eecaf6c72ed35ec2f09b04ead5f3575306b358861b047eeb0a578",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/119",
+    "candidate_index": 2,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "3a5089c7d91939973f5999d509a508d7ae60e82b5885d4af27564cbbd2157d28",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/125",
+    "candidate_index": 0,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "17b4365b4bd6c97d93efe5cb9a9d90bcef6e4dcd4ef68b82dfb8af71aec41882",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/125",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "9bf7b3c3ee80ef38552840d18301e702be723910d129992f07101590faba6aec",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/125",
+    "candidate_index": 2,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "e9a29b7951f0f9f5b0e1f6d252a6b3469bb64335424959fa079bf10b0fe5ec82",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/137",
+    "candidate_index": 0,
+    "source_models": "deepseek-flash",
+    "code_sha256": "9424bc18ff49194d121869b5344aec514a71203c88ef27b20821276399dbd5d2",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/137",
+    "candidate_index": 1,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "bebc3c28e91a11111f3bf6b879ae03e7ab3284d7dec2a6a2eee0b78a974b49ca",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/137",
+    "candidate_index": 2,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "c28d5937621b75a4ee26ec9dfd3ee25e6f07aed6c04d24050ed516ab0cc1e111",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/160",
+    "candidate_index": 0,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "5227b7b8a97959e80e8bdb09f6b8be64df514197ebfdf46a8c790acfc448477f",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/160",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "534c2f009985f5dfbd584992d4d028c7998f4b7075bb80ce9a9a9b7c09464b78",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/160",
+    "candidate_index": 2,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "8f677f20cc1546b74f1951793423e87c65d5cb5b1f96f93b874a1a3b3157f63a",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/167",
+    "candidate_index": 0,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "29932b7b23dbd217da88e4ec2282727a4bb0892e3704be2d063a892bfbeb8597",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/167",
+    "candidate_index": 1,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "2d42c4a37e8b62434bff696cce3d1de7ccd343e21d6570b082e3838bb833a693",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/167",
+    "candidate_index": 2,
+    "source_models": "deepseek-flash",
+    "code_sha256": "d65445003afcf9530fece7c3f75b849ec7c8fd45626c2223fcca7adee6c9b15d",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/245",
+    "candidate_index": 0,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "861e9430b40514b48c840a0543bed415e956e0801d10e0c67b61a665c92c2cea",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/245",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "a28fbfa2a94271ee86c05058aa75e737d4962f47cf6d201e83fa6d060763810b",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/245",
+    "candidate_index": 2,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "d9ff86b346c5e4fd38d21aba682ccb9a32fee29af003d42b50666224c6854eb3",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/454",
+    "candidate_index": 0,
+    "source_models": "deepseek-flash;deepseek-v4-pro",
+    "code_sha256": "44e3895822fd9ac057fbdc4a1a83ff480f3f49766520b3dbfa67e2e75c3c9a01",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/454",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "eff43b1de741a8b50abd1b4a6232aecb1ad00f971bccd359128fc0870fda88c6",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/468",
+    "candidate_index": 0,
+    "source_models": "deepseek-flash",
+    "code_sha256": "3611360466ba1ded54bc8712badf093ef6aa3f3c9dbdf8145eaf0cafca5bf386",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/468",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "3a0846a5b518cd4ebde0d47ed72bf7ac3e51958cdff9daeaffa9812970d9878e",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/468",
+    "candidate_index": 2,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "b6a9a854cc30d84bb5a2c0e8337f1e1d24d5fdbd4da8830663d00da19bb26faa",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/471",
+    "candidate_index": 0,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "660b9dfbe5dfc24205a4e205bfb6da0a7e266bff773bc0d23edcbcfd6451333d",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/471",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "78d57a371e3281595e5dcc1713051e27bd8768aac68611dcfe60a4d3d48b66e9",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/471",
+    "candidate_index": 2,
+    "source_models": "deepseek-flash",
+    "code_sha256": "89e3ec0aedee5844937278d062e9f5f84a220dfe6bf13745b305ea4d8264b9e5",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/576",
+    "candidate_index": 0,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "3153637764fa089e148a95958797e9aa112431714b87dc1d1fa7fde537d038d3",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/576",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "659c04d9dfd291a0361d30f8b9ab7f6c1657c7994b47fab58dd01450338d0003",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/576",
+    "candidate_index": 2,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "f4290930dee467bdc12d0b42f21eb7919ce9b4618d534ea56f6584bcc47a8de9",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/597",
+    "candidate_index": 0,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "0d130fb521e5152b5617a3b926f814cbf619ec33171974acb1dab26e3c274f73",
+    "visible_pass": false,
+    "hidden_pass": false,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      false
+    ],
+    "hidden_results": [
+      false,
+      false
+    ]
+  },
+  {
+    "task_key": "mbpp/597",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "61288784fd692f62c2e49c09908580cc5d8e24a593a8fda263be40537ca30baa",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/597",
+    "candidate_index": 2,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "c427946366d188e65492d03056ba76de5cbb258436d9cc66c23344c35bd04a5d",
+    "visible_pass": false,
+    "hidden_pass": false,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      false
+    ],
+    "hidden_results": [
+      false,
+      false
+    ]
+  },
+  {
+    "task_key": "mbpp/620",
+    "candidate_index": 0,
+    "source_models": "deepseek-flash",
+    "code_sha256": "1703cb795782fa02b175862286853d5a0c20ec19aa689bcc15cb63980ab705b3",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/620",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "86052ba8addf4e266e9f0c70f90d05d08589c09b64a09bf1bc96a43b835aead1",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/620",
+    "candidate_index": 2,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "dfeeeb100742d95ec86b0753314cd01db408a72c7e2ba3447ec44ac982bdd82e",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/626",
+    "candidate_index": 0,
+    "source_models": "deepseek-flash",
+    "code_sha256": "02fb45130f26ba37e3d71869f256d5c1a7c8f81323aab6c7c1b2e5796f5b7d7c",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/626",
+    "candidate_index": 1,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "233b141ca6c72b6266395e2caa76bc0192eb9dccca0b41d7a076a04f7c60bd4b",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/626",
+    "candidate_index": 2,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "85673bb3cb759de6deff8f17321b7f5c57edd48aadd0001514cd4a3c4b9eedcf",
+    "visible_pass": true,
+    "hidden_pass": false,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      false
+    ]
+  },
+  {
+    "task_key": "mbpp/633",
+    "candidate_index": 0,
+    "source_models": "deepseek-flash",
+    "code_sha256": "7a4a2cf211a383596561f3410f554e508b61311d9a762b093c92c7857cb52bab",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/633",
+    "candidate_index": 1,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "97f4308e440f053a2a8c69bb7f751280219e8ece9849565f862713f7851d0a93",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/633",
+    "candidate_index": 2,
+    "source_models": "deepseek-flash",
+    "code_sha256": "db8f96dfc4ac8d971744431ed5087aed7eb33c0a3192d8b692498698f595ea5e",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/643",
+    "candidate_index": 0,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "8099bf54655481bb2b7d75f70a45fbf0b7c0673adda1722ec6be2f4043293648",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/643",
+    "candidate_index": 1,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "a5d4682de7a23e88400810644f9b04a5b052c381ca83e9d05f2443592cc4876e",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/643",
+    "candidate_index": 2,
+    "source_models": "deepseek-flash",
+    "code_sha256": "e647231921841960cacef07706d9a3a1698a6c0e77b515466a6f1eae8a1ce5c9",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/721",
+    "candidate_index": 0,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "0a6875692c4df289717309bb8dd2a394a30597b605cefe63a6d31ddc7b9014d2",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/721",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "152c06449929d287e8fe445bdc52427aee1d918f5ad2007b3f0dd618b3acf5d4",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/721",
+    "candidate_index": 2,
+    "source_models": "deepseek-flash",
+    "code_sha256": "3c8d375c2b7f4334e13c1dd4500f4f63383d18eb8f9e2ff1e844a2660a550ced",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/734",
+    "candidate_index": 0,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "646b61a2a30b6ab1543010bef9a922b4a9a30c55f28d953f8d143f358b3cf834",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/734",
+    "candidate_index": 1,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "66801d764f2db67c3a8512214c90b8e849817eb1ac5228910a2be71f64e90d78",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/734",
+    "candidate_index": 2,
+    "source_models": "deepseek-flash",
+    "code_sha256": "6bfcd2376749de5dff0d9c8712cd832e4fefab483919e38917fe7644838a5e10",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/737",
+    "candidate_index": 0,
+    "source_models": "deepseek-flash;deepseek-v4-pro",
+    "code_sha256": "44a2627b6c30a0fe752646ab12238fc15135c9c028c0f4d28d4c1cfc0f53f437",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/737",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash;deepseek-v4-pro",
+    "code_sha256": "e005d5228246052de9933bd2f242a0c16e738be80c97e98f6ddf6c0c323fe024",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/742",
+    "candidate_index": 0,
+    "source_models": "deepseek-flash;deepseek-v4-pro",
+    "code_sha256": "7da2a9dcfd35a38e3eec8b5ddc7b62bb5fd851641c0dd3d9c601ec95d3a6d1e2",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/742",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "938b4ed42e20fb1c0e14de904a1a3c939d2e17682721f80cc9a4dd8e93464bea",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/757",
+    "candidate_index": 0,
+    "source_models": "deepseek-flash",
+    "code_sha256": "557ca38fed19dfe9c337fbb78170e7286e5292d06fe96735859c6e94841e6e11",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/757",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "893a381c6297dd83ee756342fd1f2103718e72db3fd1d68851daa5637b02f808",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/757",
+    "candidate_index": 2,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "d5b59498bca2e1d15711d9c65d89c9947d17d7bcb478ec436d1cb2640df5ca3b",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/760",
+    "candidate_index": 0,
+    "source_models": "deepseek-flash",
+    "code_sha256": "256db6b571b9ef929d92f74e67851522a7331497bfe3467cc565ac6bc989da92",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/760",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "3f42c10b6e61e9592cf84283b47a40db1f8d8fdba928879aa86d76bfa5d38eb8",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/760",
+    "candidate_index": 2,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "9217383325fc791816aab5f38ae3a3ce7d1d4e429153a034dea5a6501b281c41",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/763",
+    "candidate_index": 0,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "5fc7efb3c3ad79bf663384dd59f873c10048a8c800c1b7716eb3cae2b65acee0",
+    "visible_pass": false,
+    "hidden_pass": false,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      false
+    ],
+    "hidden_results": [
+      false,
+      false
+    ]
+  },
+  {
+    "task_key": "mbpp/763",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "7489cf6710b74ce35b7629cae5d63610a99752b67fb024c3f7ea7dc6ce2434d9",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/763",
+    "candidate_index": 2,
+    "source_models": "deepseek-flash",
+    "code_sha256": "bab96e261ed7301d0910555ceb1604a1303575f6ba6575cb2d8ab4c440ee058e",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/781",
+    "candidate_index": 0,
+    "source_models": "deepseek-flash",
+    "code_sha256": "2696ebdd36a34839cf5a4141b228129b65d60282ffafa3f6bd3cc887ff080e16",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/781",
+    "candidate_index": 1,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "26e0f223e2acf217dd56d6ddbf38468ce490e4ae306a888398b60548b58ec5ef",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/781",
+    "candidate_index": 2,
+    "source_models": "deepseek-flash",
+    "code_sha256": "3491f0e8e5cd2dd123bad637d415d041e3caefc0be244453cfd4835df431be6b",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/782",
+    "candidate_index": 0,
+    "source_models": "deepseek-flash",
+    "code_sha256": "4f45735754e5984152ab881ca5d90a68c6b24b84ada250f9c93bfca08c35e4c2",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/782",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "c68ec3e9433326c4eb9116d49e5c9c82dda805927e47fdb4e6381a611e2e337e",
+    "visible_pass": false,
+    "hidden_pass": false,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      false
+    ],
+    "hidden_results": [
+      false,
+      false
+    ]
+  },
+  {
+    "task_key": "mbpp/782",
+    "candidate_index": 2,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "e62b506d8e7d3ec9a1af676aefbd777324c26db4f4c39f3637ff092e3f939b8f",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/787",
+    "candidate_index": 0,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "2c58d4f43d7b0ae656c20584dcda03dc8077b1ae372f396f624a145d7fe83544",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/787",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "6deb39bddc174234529eca5a3b9716f08b961dbebadcc7cce661c6ab05a752d4",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/787",
+    "candidate_index": 2,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "6e464e1990fa289b0a5402096f93ab457be5b032ccfe618f812d090654edb459",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/793",
+    "candidate_index": 0,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "6c7a9fe107a8f48451da8c2ca8ca3c5afb3167d8688605fad387ecea22f5df8d",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/793",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash;deepseek-v4-pro",
+    "code_sha256": "d1777e59cd82457b71df9494a01272c1e31903e5ab4545174dc9715498c125b5",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/793",
+    "candidate_index": 2,
+    "source_models": "deepseek-flash",
+    "code_sha256": "e6821d6d650a6a74704efe8f27960d11815aabb861e1fec7d8b6d1d758ff085f",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/794",
+    "candidate_index": 0,
+    "source_models": "deepseek-flash;deepseek-v4-pro",
+    "code_sha256": "654e09e705d0cd9092c3d4b792fd882696cb26b5ed657bcf5e723469dbe801b2",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/794",
+    "candidate_index": 1,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "766c41feeb46aa77054c81674c88def51ec6f7d14d5ad389eef89ecaee39629c",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/803",
+    "candidate_index": 0,
+    "source_models": "deepseek-flash",
+    "code_sha256": "0ba957cad7c93ea4744594e72d58161f148b9c419e700dab8e2971b8925d1ead",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/803",
+    "candidate_index": 1,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "22521845e3c9ac2de47e003ff708dedca81788a345f3e2067e0d6ec923f73205",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/803",
+    "candidate_index": 2,
+    "source_models": "deepseek-flash",
+    "code_sha256": "32388cc42fb9d31296f9717265aca6e64b2841948375538fac41ea0208aafa91",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/804",
+    "candidate_index": 0,
+    "source_models": "deepseek-v4-pro",
+    "code_sha256": "9e90f0b552e80623f1541c99bd2e41fc3d5930f99bf4a631bf526ddfbe337bd7",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  },
+  {
+    "task_key": "mbpp/804",
+    "candidate_index": 1,
+    "source_models": "deepseek-flash",
+    "code_sha256": "ca06f122ec4e3dec83b8f959a376974257323724b545e2d232c2e53a4c9e9f14",
+    "visible_pass": true,
+    "hidden_pass": true,
+    "visible_status": "ok",
+    "hidden_status": "ok",
+    "visible_results": [
+      true
+    ],
+    "hidden_results": [
+      true,
+      true
+    ]
+  }
+]

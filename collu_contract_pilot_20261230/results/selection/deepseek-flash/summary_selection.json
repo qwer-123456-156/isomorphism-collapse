@@ -1,0 +1,16 @@
+{
+  "experiment": "collu_contract_pilot_20261230",
+  "model": "deepseek-flash",
+  "n_seeds": 3,
+  "n_pool_tasks": 32,
+  "n_records": 270,
+  "total_cost_cny": 0.09285342,
+  "budget_cap_cny": 1.0,
+  "missing_letter_records": 0,
+  "api_model_returned": {
+    "deepseek-flash": 270
+  },
+  "api_fingerprint": {
+    "73542ed2c8053d571c85d712aa4ac397": 270
+  }
+}

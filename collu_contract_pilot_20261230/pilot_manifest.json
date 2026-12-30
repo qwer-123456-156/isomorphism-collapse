@@ -19,7 +19,7 @@
   "inputs_sha256": {
     "data/collu_fresh_holdout_120.json": "22f8a38b63a39f0569c0c91f52ea0d41957faeefbe1c1b29e365616ac603aebf",
     "results/test_results.json": "75004b5e7e1c69f4204b4afddbfa45f66784b02575f16276b4a969e179d3ef19",
-    "collu_interface_normalization/repair_rules.json": "60957067d93ae4f2d9b45c8c1081dbebfd4027abaa22f6c220d1cea763052d21"
+    "collu_interface_normalization_20261230/repair_rules.json": "60957067d93ae4f2d9b45c8c1081dbebfd4027abaa22f6c220d1cea763052d21"
   },
   "analysis_files_sha256": {
     "PROTOCOL_20261230.md": "3da026a7975a71672e5db1fe0d910881adaacbd74812035e39a7dba834be3703",
