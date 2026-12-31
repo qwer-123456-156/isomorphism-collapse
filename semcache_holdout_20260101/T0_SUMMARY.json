@@ -1,0 +1,223 @@
+{
+  "schema_version": "1.0",
+  "experiment": "semcache_holdout_20260101",
+  "t0_stage": "T0.3",
+  "date": "2026-12-31",
+  "base_seed": 20270101,
+  "generation_method": "deterministic Python templates; zero LLM/API calls",
+  "total_tasks": 200,
+  "category_counts": {
+    "改数字": 50,
+    "改实体": 50,
+    "改条件": 50,
+    "改否定": 50
+  },
+  "answer_type_by_category": {
+    "改数字": {
+      "日期": 10,
+      "数值": 20,
+      "字符串": 10,
+      "集合": 10
+    },
+    "改实体": {
+      "数值": 30,
+      "集合": 10,
+      "字符串": 10
+    },
+    "改条件": {
+      "数值": 50
+    },
+    "改否定": {
+      "日期": 10,
+      "数值": 30,
+      "布尔": 10
+    }
+  },
+  "answer_type_overall": {
+    "日期": 20,
+    "数值": 130,
+    "字符串": 20,
+    "集合": 20,
+    "布尔": 10
+  },
+  "templates": {
+    "num_date_workday": {
+      "category": "改数字",
+      "domain": "日期推算",
+      "answer_type": "日期",
+      "answer_dimension": "日期",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    },
+    "num_unit_hours_minutes": {
+      "category": "改数字",
+      "domain": "单位换算",
+      "answer_type": "数值",
+      "answer_dimension": "分钟",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    },
+    "num_tier_usage": {
+      "category": "改数字",
+      "domain": "阶梯计费",
+      "answer_type": "数值",
+      "answer_dimension": "元",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    },
+    "num_string_rotate": {
+      "category": "改数字",
+      "domain": "字符串变换",
+      "answer_type": "字符串",
+      "answer_dimension": "字符串",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    },
+    "num_set_multiples": {
+      "category": "改数字",
+      "domain": "计数统计",
+      "answer_type": "集合",
+      "answer_dimension": "整数列表",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    },
+    "ent_table_lookup": {
+      "category": "改实体",
+      "domain": "表格条件取数",
+      "answer_type": "数值",
+      "answer_dimension": "表内数值",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    },
+    "ent_list_remove": {
+      "category": "改实体",
+      "domain": "列表变换",
+      "answer_type": "集合",
+      "answer_dimension": "名单列表",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    },
+    "ent_category_discount": {
+      "category": "改实体",
+      "domain": "规则套用",
+      "answer_type": "数值",
+      "answer_dimension": "元",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    },
+    "ent_word_count": {
+      "category": "改实体",
+      "domain": "计数统计",
+      "answer_type": "数值",
+      "answer_dimension": "次",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    },
+    "ent_city_code": {
+      "category": "改实体",
+      "domain": "表格条件取数",
+      "answer_type": "字符串",
+      "answer_dimension": "城市代码",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    },
+    "cond_table_threshold": {
+      "category": "改条件",
+      "domain": "表格条件取数",
+      "answer_type": "数值",
+      "answer_dimension": "科目数",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    },
+    "cond_range_count": {
+      "category": "改条件",
+      "domain": "计数统计",
+      "answer_type": "数值",
+      "answer_dimension": "个数",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    },
+    "cond_full_reduction": {
+      "category": "改条件",
+      "domain": "规则套用",
+      "answer_type": "数值",
+      "answer_dimension": "元",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    },
+    "cond_tier_threshold": {
+      "category": "改条件",
+      "domain": "阶梯计费",
+      "answer_type": "数值",
+      "answer_dimension": "元",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    },
+    "cond_date_range": {
+      "category": "改条件",
+      "domain": "日期推算",
+      "answer_type": "数值",
+      "answer_dimension": "天",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    },
+    "neg_weekend_skip": {
+      "category": "改否定",
+      "domain": "日期推算",
+      "answer_type": "日期",
+      "answer_dimension": "日期",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    },
+    "neg_range_inclusive": {
+      "category": "改否定",
+      "domain": "日期推算",
+      "answer_type": "数值",
+      "answer_dimension": "天",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    },
+    "neg_exclude_abandoned": {
+      "category": "改否定",
+      "domain": "计数统计",
+      "answer_type": "数值",
+      "answer_dimension": "条",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    },
+    "neg_at_least": {
+      "category": "改否定",
+      "domain": "计数统计",
+      "answer_type": "数值",
+      "answer_dimension": "个数",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    },
+    "neg_exists": {
+      "category": "改否定",
+      "domain": "规则套用",
+      "answer_type": "布尔",
+      "answer_dimension": "布尔",
+      "n_tasks": 10,
+      "n_phrasings": 50
+    }
+  },
+  "phrasing_rule": "5/5 phrasings must parse to exactly params and solve(parse)==answer; otherwise the whole task is redone and reasons are recorded",
+  "summary": {
+    "tasks": 200,
+    "with_all_5_passed": 200,
+    "total_phrasings_passed": 1000,
+    "total_phrasings_generated": 1005,
+    "total_discarded": 5,
+    "attempts_gt1": 21,
+    "task_retry_count": 46,
+    "retry_reason_counts": {
+      "task_uniqueness:duplicate_params": 45,
+      "q_prime:q_prime_answer_equal": 1
+    },
+    "t0_3_phrasing_failure_events": 0,
+    "final_phrasings_passed": 1000,
+    "q_prime_answer_differs": 200,
+    "q_prime_single_slot_changed": 200
+  }
+}

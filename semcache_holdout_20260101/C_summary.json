@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-31",
+  "condition": "C",
+  "definition": "no cache; each of the 5 phrasings is parsed then solved; task-level requires all 5 correct",
+  "baseline": {
+    "改数字": {
+      "n_tasks": 50,
+      "n_queries": 250,
+      "correct": 250,
+      "correct_rate": 1.0,
+      "task_level_correct": 50,
+      "task_level_den": 50,
+      "task_level_rate": 1.0,
+      "direct_solve_params_correct": 50,
+      "direct_solve_params_den": 50
+    },
+    "改实体": {
+      "n_tasks": 50,
+      "n_queries": 250,
+      "correct": 250,
+      "correct_rate": 1.0,
+      "task_level_correct": 50,
+      "task_level_den": 50,
+      "task_level_rate": 1.0,
+      "direct_solve_params_correct": 50,
+      "direct_solve_params_den": 50
+    },
+    "改条件": {
+      "n_tasks": 50,
+      "n_queries": 250,
+      "correct": 250,
+      "correct_rate": 1.0,
+      "task_level_correct": 50,
+      "task_level_den": 50,
+      "task_level_rate": 1.0,
+      "direct_solve_params_correct": 50,
+      "direct_solve_params_den": 50
+    },
+    "改否定": {
+      "n_tasks": 50,
+      "n_queries": 250,
+      "correct": 250,
+      "correct_rate": 1.0,
+      "task_level_correct": 50,
+      "task_level_den": 50,
+      "task_level_rate": 1.0,
+      "direct_solve_params_correct": 50,
+      "direct_solve_params_den": 50
+    },
+    "ALL": {
+      "n_tasks": 200,
+      "n_queries": 1000,
+      "correct": 1000,
+      "correct_rate": 1.0,
+      "task_level_correct": 200,
+      "task_level_den": 200,
+      "task_level_rate": 1.0,
+      "direct_solve_params_correct": 200,
+      "direct_solve_params_den": 200
+    }
+  },
+  "contamination_cost_definition": "C correct delivery rate - B correct delivery rate (same denominator)",
+  "headline_0.70_G0": {
+    "bge-small-zh-v1.5": {
+      "c_correct": "1000/1000",
+      "b_correct": "13/1000",
+      "contamination_cost_rate": 0.987,
+      "contamination_cost_pp": 98.7
+    },
+    "bge-m3": {
+      "c_correct": "1000/1000",
+      "b_correct": "23/1000",
+      "contamination_cost_rate": 0.977,
+      "contamination_cost_pp": 97.7
+    }
+  },
+  "notes": [
+    "C has no embedding and no threshold; the same C baseline is reused for both embeddings.",
+    "Because per-task C has 5 queries and B also has 5, the difference in correct counts has denominator equal to the query denominator."
+  ]
+}

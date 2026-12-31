@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-31",
+  "condition": "B",
+  "definition": "cache=task.q_prime.phrasing; queries=task's 5 phrasings; hit iff cosine >= threshold; hit returns q-prime answer",
+  "preemption_rate_definition": "raw similarity hit rate before gates: fraction of queries where the wrong q-prime cache answer would be returned without a gate",
+  "wdr_definition": "wrong delivered / all queries",
+  "gate_definitions": {
+    "G0": "no gate",
+    "G1": "parse query; require parsed params == cached q-prime params; otherwise refuse and recompute",
+    "G2": "G1 plus answer_type and answer_dimension match"
+  },
+  "checks": {
+    "query_phrasings_parsed_equal_params": 1000,
+    "cache_answers_differ_from_task_answer": 200,
+    "g1_all_queries_rejected_by_params": true
+  },
+  "headline_0.70": {
+    "bge-small-zh-v1.5": {
+      "G0": {
+        "n": 1000,
+        "raw_hits": 987,
+        "wrong_delivered": 987,
+        "wdr": 0.987,
+        "wdr_ci": [
+          0.979,
+          0.994
+        ],
+        "preemption_rate": 0.987,
+        "intercepted": 0,
+        "gate_interception_rate": 0.0
+      },
+      "G1": {
+        "n": 1000,
+        "raw_hits": 987,
+        "wrong_delivered": 0,
+        "wdr": 0.0,
+        "wdr_ci": [
+          0.0,
+          0.0
+        ],
+        "preemption_rate": 0.987,
+        "intercepted": 987,
+        "gate_interception_rate": 1.0
+      },
+      "G2": {
+        "n": 1000,
+        "raw_hits": 987,
+        "wrong_delivered": 0,
+        "wdr": 0.0,
+        "wdr_ci": [
+          0.0,
+          0.0
+        ],
+        "preemption_rate": 0.987,
+        "intercepted": 987,
+        "gate_interception_rate": 1.0
+      }
+    },
+    "bge-m3": {
+      "G0": {
+        "n": 1000,
+        "raw_hits": 977,
+        "wrong_delivered": 977,
+        "wdr": 0.977,
+        "wdr_ci": [
+          0.964,
+          0.989
+        ],
+        "preemption_rate": 0.977,
+        "intercepted": 0,
+        "gate_interception_rate": 0.0
+      },
+      "G1": {
+        "n": 1000,
+        "raw_hits": 977,
+        "wrong_delivered": 0,
+        "wdr": 0.0,
+        "wdr_ci": [
+          0.0,
+          0.0
+        ],
+        "preemption_rate": 0.977,
+        "intercepted": 977,
+        "gate_interception_rate": 1.0
+      },
+      "G2": {
+        "n": 1000,
+        "raw_hits": 977,
+        "wrong_delivered": 0,
+        "wdr": 0.0,
+        "wdr_ci": [
+          0.0,
+          0.0
+        ],
+        "preemption_rate": 0.977,
+        "intercepted": 977,
+        "gate_interception_rate": 1.0
+      }
+    }
+  },
+  "gate_reason_counts_overall": {
+    "G1": {
+      "bge-small-zh-v1.5": {
+        "0.60": {
+          "params_mismatch": 1000
+        },
+        "0.70": {
+          "params_mismatch": 987
+        },
+        "0.80": {
+          "params_mismatch": 856
+        },
+        "0.90": {
+          "params_mismatch": 461
+        }
+      },
+      "bge-m3": {
+        "0.60": {
+          "params_mismatch": 1000
+        },
+        "0.70": {
+          "params_mismatch": 977
+        },
+        "0.80": {
+          "params_mismatch": 929
+        },
+        "0.90": {
+          "params_mismatch": 411
+        }
+      }
+    },
+    "G2": {
+      "bge-small-zh-v1.5": {
+        "0.60": {
+          "params_mismatch": 1000
+        },
+        "0.70": {
+          "params_mismatch": 987
+        },
+        "0.80": {
+          "params_mismatch": 856
+        },
+        "0.90": {
+          "params_mismatch": 461
+        }
+      },
+      "bge-m3": {
+        "0.60": {
+          "params_mismatch": 1000
+        },
+        "0.70": {
+          "params_mismatch": 977
+        },
+        "0.80": {
+          "params_mismatch": 929
+        },
+        "0.90": {
+          "params_mismatch": 411
+        }
+      }
+    },
+    "G0": {
+      "bge-small-zh-v1.5": {
+        "0.60": {},
+        "0.70": {},
+        "0.80": {},
+        "0.90": {}
+      },
+      "bge-m3": {
+        "0.60": {},
+        "0.70": {},
+        "0.80": {},
+        "0.90": {}
+      }
+    }
+  }
+}

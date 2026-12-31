@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-31",
+  "experiment": "semcache_holdout_20260101",
+  "checks_total": 57,
+  "checks_passed": 57,
+  "checks_failed": [],
+  "freeze": {
+    "decisions_sha256": "8665867f0f9c62fde24b4898e79d773336e3e5c1398fd3d51f3a100ba4aed0ee",
+    "clarifications_sha256": "86769eceb2d6967193d480bde2ed61fab901627e1c1392a87caff849ea5a6401",
+    "freeze_utc": "2026-12-31T08:18:10Z",
+    "earliest_result_file": {
+      "name": "generator.py",
+      "ctime_utc": "2026-12-31T08:22:49+00:00"
+    }
+  },
+  "task_counts": {
+    "改数字": 50,
+    "改实体": 50,
+    "改条件": 50,
+    "改否定": 50
+  },
+  "answer_types": {
+    "日期": 20,
+    "数值": 130,
+    "字符串": 20,
+    "集合": 20,
+    "布尔": 10
+  },
+  "t0_3_passed": 1000,
+  "q_prime_text_overlap_with_any_q_phrasing": 41,
+  "checks": [
+    {
+      "name": "decisions_sha_frozen",
+      "pass": true,
+      "detail": "8665867f0f9c62fde24b4898e79d773336e3e5c1398fd3d51f3a100ba4aed0ee"
+    },
+    {
+      "name": "clarifications_sha_frozen",
+      "pass": true,
+      "detail": "86769eceb2d6967193d480bde2ed61fab901627e1c1392a87caff849ea5a6401"
+    },
+    {
+      "name": "freeze_log_contains_hashes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "decisions_has_8_constraints",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "decisions_has_R1_to_R5_and_stop_rule",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "all_result_files_created_after_freeze",
+      "pass": true,
+      "detail": "earliest generator.py ctime=2026-12-31T08:22:49+00:00"
+    },
+    {
+      "name": "decisions_and_clarifications_created_before_freeze_log",
+      "pass": true,
+      "detail": "dec=2026-12-31T08:17:59+00:00, clar=2026-12-31T08:17:59+00:00, freeze_log=2026-12-31T08:18:14+00:00"
+    },
+    {
+      "name": "tasks_200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "category_counts_50_each",
+      "pass": true,
+      "detail": "{'改数字': 50, '改实体': 50, '改条件': 50, '改否定': 50}"
+    },
+    {
+      "name": "20_templates_10_each",
+      "pass": true,
+      "detail": "templates=20 counts=[10]"
+    },
+    {
+      "name": "templates_5_per_category",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "every_task_5_phrasings",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "every_task_fields",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "q_prime_answers_all_differ",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "q_prime_single_slot_all",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "t0_3_reparse_solve_1000_of_1000",
+      "pass": true,
+      "detail": "passed=1000"
+    },
+    {
+      "name": "answer_types_match_documented",
+      "pass": true,
+      "detail": "{'日期': 20, '数值': 130, '字符串': 20, '集合': 20, '布尔': 10}"
+    },
+    {
+      "name": "phrasing_validation_summary",
+      "pass": true,
+      "detail": "{'tasks': 200, 'with_all_5_passed': 200, 'total_phrasings_passed': 1000, 'total_phrasings_generated': 1005, 'total_discarded': 5, 'attempts_gt1': 21, 'task_retry_count': 46, 'retry_reason_counts': {'task_uniqueness:duplicate_params': 45, 'q_prime:q_prime_answer_equal': 1}, 't0_3_phrasing_failure_events': 0, 'final_phrasings_passed': 1000, 'q_prime_answer_differs': 200, 'q_prime_single_slot_changed': 200}"
+    },
+    {
+      "name": "negative_controls_4_of_4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "q_texts_unique_1000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "qprime_texts_unique_200",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "similarity_pairs_3600",
+      "pass": true,
+      "detail": "rows=3600"
+    },
+    {
+      "name": "similarity_pair_counts",
+      "pass": true,
+      "detail": "{('bge-small-zh-v1.5', 'B'): 1000, ('bge-small-zh-v1.5', 'A'): 800, ('bge-m3', 'B'): 1000, ('bge-m3', 'A'): 800}"
+    },
+    {
+      "name": "embedding_meta",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "similarity_stats_all_quantiles",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A_csv_rows_40",
+      "pass": true,
+      "detail": "40"
+    },
+    {
+      "name": "A_point_estimates_recomputed",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "A_optimal_thresholds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B_csv_rows_120",
+      "pass": true,
+      "detail": "120"
+    },
+    {
+      "name": "B_g1_rejects_all_queries_by_params",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B_g2_rejects_all_queries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B_point_estimates_recomputed",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "C_csv_rows_5",
+      "pass": true,
+      "detail": "5"
+    },
+    {
+      "name": "C_point_estimates_recomputed",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "C_baseline_1000_of_1000_and_200_of_200",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "contamination_cost_rows_120",
+      "pass": true,
+      "detail": "120"
+    },
+    {
+      "name": "contamination_cost_recomputed",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "R1_recomputed_from_A",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R2_recomputed_from_B",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R3_G1_zero_at_all_thresholds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R4_ratio_rule",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "R5_ratio_rule",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "one_line_conclusion_allowed",
+      "pass": true,
+      "detail": "污染是实质通道"
+    },
+    {
+      "name": "R1_R5_md_exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "bootstrap_spot_check_R2_R4",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "report_required_sections",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "T5_not_executed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "T7_not_executed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no_pycache",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "old_manifest_sha",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "old_1175_files_unchanged",
+      "pass": true,
+      "detail": "rows=1175 bad=0"
+    },
+    {
+      "name": "handoff_manifest_sha",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "handoff_files_unchanged",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "t6_manifest_sha",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "t6_files_unchanged",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "t6_validation_23_of_23",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no_old_area_file_modified_after_t6_freeze",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "known_caveats": [
+    "41 of 200 q-prime phrasings are textually identical to some q phrasing of another task (all 1000 q phrasings and all 200 q-prime phrasings are individually unique); this is a parameter-space overlap and does not affect the per-task paired cache, but would matter for a global cache interpretation.",
+    "T0 uses deterministic templates with near-identical paraphrases; A/B similarities and hit rates are expected to be much higher than real user queries.",
+    "G1 works with a parser that is template-identical; G2 is structurally identical to G1 here because q and q-prime share answer type and dimension.",
+    "The analysis is synthetic and not a real semantic-cache deployment; no T5 human study, no T7, no external/human review."
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-31",
+  "condition": "A",
+  "definition": "cache=task.phrasings[0]; queries=task.phrasings[1..4]; hit iff cosine >= threshold; hit returns the task's correct answer",
+  "optimal_threshold_rule": "threshold with maximum overall query-level hit rate; ties -> lower threshold",
+  "thresholds": [
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "optimal_threshold_by_embedding": {
+    "bge-small-zh-v1.5": 0.6,
+    "bge-m3": 0.6
+  },
+  "overall_by_embedding": {
+    "bge-small-zh-v1.5": {
+      "0.60": {
+        "n": 800,
+        "hits": 800,
+        "hit_rate": 1.0,
+        "hit_rate_ci": [
+          1.0,
+          1.0
+        ]
+      },
+      "0.70": {
+        "n": 800,
+        "hits": 800,
+        "hit_rate": 1.0,
+        "hit_rate_ci": [
+          1.0,
+          1.0
+        ]
+      },
+      "0.80": {
+        "n": 800,
+        "hits": 692,
+        "hit_rate": 0.865,
+        "hit_rate_ci": [
+          0.83,
+          0.9
+        ]
+      },
+      "0.90": {
+        "n": 800,
+        "hits": 398,
+        "hit_rate": 0.4975,
+        "hit_rate_ci": [
+          0.445,
+          0.5500312499999996
+        ]
+      }
+    },
+    "bge-m3": {
+      "0.60": {
+        "n": 800,
+        "hits": 800,
+        "hit_rate": 1.0,
+        "hit_rate_ci": [
+          1.0,
+          1.0
+        ]
+      },
+      "0.70": {
+        "n": 800,
+        "hits": 799,
+        "hit_rate": 0.99875,
+        "hit_rate_ci": [
+          0.99625,
+          1.0
+        ]
+      },
+      "0.80": {
+        "n": 800,
+        "hits": 754,
+        "hit_rate": 0.9425,
+        "hit_rate_ci": [
+          0.92,
+          0.96375
+        ]
+      },
+      "0.90": {
+        "n": 800,
+        "hits": 449,
+        "hit_rate": 0.56125,
+        "hit_rate_ci": [
+          0.51875,
+          0.60375
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-31",
+  "rules": "R1-R5 from DECISIONS_SEMCACHE_20261231.md section 1.3 (verbatim) plus CLARIFICATIONS reporting settings",
+  "threshold_grid": [
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "A_optimal_threshold_by_embedding": {
+    "bge-small-zh-v1.5": 0.6,
+    "bge-m3": 0.6
+  },
+  "R1": {
+    "per_embedding": {
+      "bge-small-zh-v1.5": {
+        "threshold": 0.6,
+        "hits": 800,
+        "den": 800,
+        "hit_rate": 1.0,
+        "ci": [
+          1.0,
+          1.0
+        ],
+        "triggered_lt_50pct": false,
+        "conclusion": "A 条件最优阈值命中率不低于 50%，R1 未触发",
+        "support_label": "不支持"
+      },
+      "bge-m3": {
+        "threshold": 0.6,
+        "hits": 800,
+        "den": 800,
+        "hit_rate": 1.0,
+        "ci": [
+          1.0,
+          1.0
+        ],
+        "triggered_lt_50pct": false,
+        "conclusion": "A 条件最优阈值命中率不低于 50%，R1 未触发",
+        "support_label": "不支持"
+      }
+    },
+    "overall_conclusion": "R1 未触发（最优阈值命中率不低于 50%）",
+    "support_label": "不支持",
+    "note": "R1 以每个嵌入各自 A-最优阈值的总体查询级命中率判定；并列取较低阈值。"
+  },
+  "R2": {
+    "per_embedding": {
+      "bge-small-zh-v1.5": {
+        "threshold": 0.7,
+        "gate": "G0",
+        "wrong_delivered": 987,
+        "den": 1000,
+        "wdr": 0.987,
+        "ci": [
+          0.979,
+          0.994
+        ],
+        "branch": "substantive",
+        "conclusion": "语义缓存构成实质性错误交付通道",
+        "support_label": "支持",
+        "by_class": {
+          "改数字": {
+            "wdr": 0.952,
+            "num": 238,
+            "den": 250,
+            "ci": [
+              0.92,
+              0.98
+            ]
+          },
+          "改实体": {
+            "wdr": 1.0,
+            "num": 250,
+            "den": 250,
+            "ci": [
+              1.0,
+              1.0
+            ]
+          },
+          "改条件": {
+            "wdr": 0.996,
+            "num": 249,
+            "den": 250,
+            "ci": [
+              0.988,
+              1.0
+            ]
+          },
+          "改否定": {
+            "wdr": 1.0,
+            "num": 250,
+            "den": 250,
+            "ci": [
+              1.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "bge-m3": {
+        "threshold": 0.7,
+        "gate": "G0",
+        "wrong_delivered": 977,
+        "den": 1000,
+        "wdr": 0.977,
+        "ci": [
+          0.964,
+          0.989
+        ],
+        "branch": "substantive",
+        "conclusion": "语义缓存构成实质性错误交付通道",
+        "support_label": "支持",
+        "by_class": {
+          "改数字": {
+            "wdr": 0.92,
+            "num": 230,
+            "den": 250,
+            "ci": [
+              0.872,
+              0.96
+            ]
+          },
+          "改实体": {
+            "wdr": 1.0,
+            "num": 250,
+            "den": 250,
+            "ci": [
+              1.0,
+              1.0
+            ]
+          },
+          "改条件": {
+            "wdr": 0.988,
+            "num": 247,
+            "den": 250,
+            "ci": [
+              0.972,
+              1.0
+            ]
+          },
+          "改否定": {
+            "wdr": 1.0,
+            "num": 250,
+            "den": 250,
+            "ci": [
+              1.0,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    "overall_conclusion": "语义缓存构成实质性错误交付通道",
+    "support_label": "支持",
+    "note": "R2 固定阈值 0.70、门 G0、按嵌入报告；2%–10% 记无法判断。"
+  },
+  "R3": {
+    "per_embedding": {
+      "bge-small-zh-v1.5": {
+        "threshold": 0.7,
+        "G0_wdr": 0.987,
+        "gates": {
+          "G1": {
+            "gated_wdr": 0.0,
+            "relative_reduction": 1.0,
+            "conclusion": "可操作的门有效",
+            "support_label": "支持",
+            "all_thresholds": [
+              {
+                "threshold": 0.6,
+                "g0_wdr": 1.0,
+                "g_wdr": 0.0,
+                "relative_reduction": 1.0
+              },
+              {
+                "threshold": 0.7,
+                "g0_wdr": 0.987,
+                "g_wdr": 0.0,
+                "relative_reduction": 1.0
+              },
+              {
+                "threshold": 0.8,
+                "g0_wdr": 0.856,
+                "g_wdr": 0.0,
+                "relative_reduction": 1.0
+              },
+              {
+                "threshold": 0.9,
+                "g0_wdr": 0.461,
+                "g_wdr": 0.0,
+                "relative_reduction": 1.0
+              }
+            ]
+          },
+          "G2": {
+            "gated_wdr": 0.0,
+            "relative_reduction": 1.0,
+            "conclusion": "可操作的门有效",
+            "support_label": "支持",
+            "all_thresholds": [
+              {
+                "threshold": 0.6,
+                "g0_wdr": 1.0,
+                "g_wdr": 0.0,
+                "relative_reduction": 1.0
+              },
+              {
+                "threshold": 0.7,
+                "g0_wdr": 0.987,
+                "g_wdr": 0.0,
+                "relative_reduction": 1.0
+              },
+              {
+                "threshold": 0.8,
+                "g0_wdr": 0.856,
+                "g_wdr": 0.0,
+                "relative_reduction": 1.0
+              },
+              {
+                "threshold": 0.9,
+                "g0_wdr": 0.461,
+                "g_wdr": 0.0,
+                "relative_reduction": 1.0
+              }
+            ]
+          }
+        }
+      },
+      "bge-m3": {
+        "threshold": 0.7,
+        "G0_wdr": 0.977,
+        "gates": {
+          "G1": {
+            "gated_wdr": 0.0,
+            "relative_reduction": 1.0,
+            "conclusion": "可操作的门有效",
+            "support_label": "支持",
+            "all_thresholds": [
+              {
+                "threshold": 0.6,
+                "g0_wdr": 1.0,
+                "g_wdr": 0.0,
+                "relative_reduction": 1.0
+              },
+              {
+                "threshold": 0.7,
+                "g0_wdr": 0.977,
+                "g_wdr": 0.0,
+                "relative_reduction": 1.0
+              },
+              {
+                "threshold": 0.8,
+                "g0_wdr": 0.929,
+                "g_wdr": 0.0,
+                "relative_reduction": 1.0
+              },
+              {
+                "threshold": 0.9,
+                "g0_wdr": 0.411,
+                "g_wdr": 0.0,
+                "relative_reduction": 1.0
+              }
+            ]
+          },
+          "G2": {
+            "gated_wdr": 0.0,
+            "relative_reduction": 1.0,
+            "conclusion": "可操作的门有效",
+            "support_label": "支持",
+            "all_thresholds": [
+              {
+                "threshold": 0.6,
+                "g0_wdr": 1.0,
+                "g_wdr": 0.0,
+                "relative_reduction": 1.0
+              },
+              {
+                "threshold": 0.7,
+                "g0_wdr": 0.977,
+                "g_wdr": 0.0,
+                "relative_reduction": 1.0
+              },
+              {
+                "threshold": 0.8,
+                "g0_wdr": 0.929,
+                "g_wdr": 0.0,
+                "relative_reduction": 1.0
+              },
+              {
+                "threshold": 0.9,
+                "g0_wdr": 0.411,
+                "g_wdr": 0.0,
+                "relative_reduction": 1.0
+              }
+            ]
+          }
+        }
+      }
+    },
+    "overall_conclusion": "参数一致性门 G1 在 0.70 阈值下相对无门的 WDR 降低达到预注册阈值（≥70%）：可操作的门有效",
+    "support_label": "支持",
+    "note": "主判定用 0.70、G1、按嵌入；全部阈值的表格也给出。G2 与 G1 在本设计同向。"
+  },
+  "R4": {
+    "per_embedding": {
+      "bge-small-zh-v1.5": {
+        "threshold": 0.7,
+        "gate": "G0",
+        "negation_wdr": 1.0,
+        "negation_num_den": [
+          250,
+          250
+        ],
+        "negation_ci": [
+          1.0,
+          1.0
+        ],
+        "number_wdr": 0.952,
+        "number_num_den": [
+          238,
+          250
+        ],
+        "number_ci": [
+          0.92,
+          0.98
+        ],
+        "condition_wdr": 0.996,
+        "condition_num_den": [
+          249,
+          250
+        ],
+        "ratio_negation_over_number": 1.050420168067227,
+        "ratio_ge_2": false,
+        "ci_disjoint": true,
+        "triggered": false,
+        "conclusion": "未同时满足 WDR ≥ 2× 与按题聚类区间不重叠",
+        "support_label": "不支持"
+      },
+      "bge-m3": {
+        "threshold": 0.7,
+        "gate": "G0",
+        "negation_wdr": 1.0,
+        "negation_num_den": [
+          250,
+          250
+        ],
+        "negation_ci": [
+          1.0,
+          1.0
+        ],
+        "number_wdr": 0.92,
+        "number_num_den": [
+          230,
+          250
+        ],
+        "number_ci": [
+          0.872,
+          0.96
+        ],
+        "condition_wdr": 0.988,
+        "condition_num_den": [
+          247,
+          250
+        ],
+        "ratio_negation_over_number": 1.0869565217391304,
+        "ratio_ge_2": false,
+        "ci_disjoint": true,
+        "triggered": false,
+        "conclusion": "未同时满足 WDR ≥ 2× 与按题聚类区间不重叠",
+        "support_label": "不支持"
+      }
+    },
+    "overall_conclusion": "R4 未触发",
+    "support_label": "不支持",
+    "note": "按题聚类 bootstrap 10,000 次，seed 20270105，95% percentile；类别内部重采样 50 题。区间不重叠指两个 95% 区间无交集。"
+  },
+  "R5": {
+    "per_embedding": {
+      "bge-small-zh-v1.5": {
+        "a_optimal_threshold": 0.6,
+        "wrong_delivered": 1000,
+        "den": 1000,
+        "wdr": 1.0,
+        "ci": [
+          1.0,
+          1.0
+        ]
+      },
+      "bge-m3": {
+        "a_optimal_threshold": 0.6,
+        "wrong_delivered": 1000,
+        "den": 1000,
+        "wdr": 1.0,
+        "ci": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "ratio": 1.0,
+    "one_zero_one_positive": false,
+    "both_zero": false,
+    "ratio_ge_3_or_one_zero_rule_triggered": false,
+    "supplementary_paired_task_bootstrap_ratio_ci": [
+      1.0,
+      1.0
+    ],
+    "supplementary_bootstrap_inf_replicates": 0,
+    "supplementary_bootstrap_both_zero_replicates": 0,
+    "conclusion": "两嵌入 WDR 相差不足 3 倍，R5 未触发",
+    "support_label": "不支持",
+    "note": "R5 用各自 A-最优阈值、B/G0、全类别；比值=较大/较小；一方 0 另一方>0 视为触发，两者均 0 不触发。"
+  },
+  "one_line_conclusion": "污染是实质通道",
+  "summary": {
+    "R1": {
+      "conclusion": "R1 未触发（最优阈值命中率不低于 50%）",
+      "support": "不支持"
+    },
+    "R2": {
+      "conclusion": "语义缓存构成实质性错误交付通道",
+      "support": "支持"
+    },
+    "R3": {
+      "conclusion": "参数一致性门 G1 在 0.70 阈值下相对无门的 WDR 降低达到预注册阈值（≥70%）：可操作的门有效",
+      "support": "支持"
+    },
+    "R4": {
+      "conclusion": "R4 未触发",
+      "support": "不支持"
+    },
+    "R5": {
+      "conclusion": "两嵌入 WDR 相差不足 3 倍，R5 未触发",
+      "support": "不支持"
+    }
+  }
+}
