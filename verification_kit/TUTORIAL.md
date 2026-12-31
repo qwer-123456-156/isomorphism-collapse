@@ -5,7 +5,7 @@
 ## 1. 打开 PowerShell，进入工具目录
 
 ```powershell
-cd C:\Users\21182\Documents\deepseek-harness\default-workspace\isomorphism_collapse\verification_kit
+cd <你 clone 下来的仓库目录>/verification_kit
 python --version
 ```
 
@@ -15,7 +15,7 @@ Python 需要 3.10 或以上；这个工具没有第三方依赖。
 
 ```powershell
 python -m unittest discover -s tests -v
-python examples\run_smoke.py
+python examples/run_smoke.py
 ```
 
 预期：
@@ -43,7 +43,7 @@ run/
 ## 3. 可选：用已发布的 19 条复核做兼容复跑
 
 ```powershell
-python examples\check_published_frontier.py
+python examples/check_published_frontier.py
 ```
 
 预期得到 `A=15 / B=4 / C=0`、任务级 `A=14 / B=3 / C=0`。这是只读兼容性检查，不改旧结果，也不是新证据。
@@ -68,8 +68,8 @@ python examples\check_published_frontier.py
 
 ```powershell
 python -m verifykit build `
-  --items .\my_items.jsonl `
-  --out .\my_run `
+  --items ./my_items.jsonl `
+  --out ./my_run `
   --reviewers reviewer-a reviewer-b reviewer-c `
   --seed 20261230
 ```
@@ -115,9 +115,9 @@ my_run\responses\<reviewer>\<job_token>.json
 ### 4.4 校验、分析和生成清单
 
 ```powershell
-python -m verifykit validate --run .\my_run
-python -m verifykit analyze  --run .\my_run
-python -m verifykit manifest --run .\my_run
+python -m verifykit validate --run ./my_run
+python -m verifykit analyze  --run ./my_run
+python -m verifykit manifest --run ./my_run
 ```
 
 先看 `validate` 的输出：如果 `missing_files` 或 `invalid` 不为 0，先打开 `my_run\validation.json` 看每条错误，不要急着解读 A/B/C。

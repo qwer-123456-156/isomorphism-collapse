@@ -4,7 +4,7 @@
 
 | 档位 | 目录 | 一句话说明 | 该读哪一个文件 |
 |---|---|---|---|
-| 主结果（可引用） | [gate_leak_frontier_review_20261230](../gate_leak_frontier_review_20261230/README.md) | 强模型二轮复核：预注册分析已完成；没有独立人工评审；目录自述为强模型敏感性/复核分析，不构成经独立人工确认的外部基准。 | [REPORT.md](../gate_leak_frontier_review_20261230/REPORT.md) |
+| 主结果（可引用，未人工确认） | [gate_leak_frontier_review_20261230](../gate_leak_frontier_review_20261230/README.md) | 强模型二轮复核：预注册分析已完成；没有独立人工评审；目录自述为强模型敏感性/复核分析，不构成经独立人工确认的外部基准。 | [REPORT.md](../gate_leak_frontier_review_20261230/REPORT.md) |
 | 事后敏感性（非确认性） | [classeval_zero_pass_audit_20261231](../classeval_zero_pass_audit_20261231/README.md) | ClassEval 零通过任务作者侧事后审计；离线、零 API、无独立人工评审。 | [REPORT_20261231.md](../classeval_zero_pass_audit_20261231/REPORT_20261231.md) |
 | 事后敏感性（非确认性） | [code_line_desk_20261231](../code_line_desk_20261231/README.md) | T6 Code-Line Desk Analysis (D1/D2)；post hoc desk analysis；零新增 API、非确认性。 | [D1.md](../code_line_desk_20261231/D1.md) · [D2.md](../code_line_desk_20261231/D2.md) |
 | 事后敏感性（非确认性） | [collu_author_confirmed_20261230](../collu_author_confirmed_20261230/README.md) | 确认后的严格契约与标签重算：事后应用确认；非独立人工审核、非确认性验证。 | [REPORT_20261230.md](../collu_author_confirmed_20261230/REPORT_20261230.md) |

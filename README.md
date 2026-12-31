@@ -95,7 +95,7 @@ python examples/check_published_frontier.py
 - 完成**接口归一化事后敏感性**（不调用新模型、不重跑选择器，只用原 top-1 重算标签）：只修函数名/冗余参数，36 个零通过题降到 **13**，coverage 升至 **72.78%/76.67%**；较宽接口/表示/精度修复后零通过只剩 **`mbpp/743`**（测试自身不一致，未修），coverage **81.94%/86.94%**、precision **94.58%/95.85%**。这说明原 coverage 瓶颈很大一部分来自测试/题面接口，不是选择器本身；但这是事后敏感性，不能替代原始主结果或当作确认性验证。未做人审/外部模型复验。见 [接口归一化敏感性](collu_interface_normalization_20261230/REPORT_20261230.md)。
 - 完成**候选呈现顺序循环平衡扩展**（同一 120 题，仅 DeepSeek 两模型，额外 948 次调用、¥0.4174695；预注册 `3cc0c3d3`）：官方标签平衡后 B1/coverage/precision 为 **55.52%/57.67%/93.35%**（Pro）与 **57.67%/59.47%/93.95%**（Flash），与原始单顺序接近但 Flash 略低；top-1 全顺序一致率 **73.06% / 81.11%**，位置偏好方向相反。接口归一化 L3 标签下平衡 coverage 仍为 **84.05% / 85.97%**，说明覆盖提升不是原顺序偶然，但顺序敏感性仍是限制；未做人审/外部模型。见 [顺序平衡扩展](collu_order_balanced_20261230/REPORT_20261230.md)。
 - 完成**契约修复开发试点**（35 题、仅 DeepSeek；开发性/非确认性）：140/140 生成样本有效；32 题形成候选池（3 题因去重后不足 2 个不同实现被剔除），90 个候选 85 个 hidden 通过、0 个零通过题。平衡顺序下 B1/coverage/precision：V4-Pro **98.89%/98.89%/100%**，Flash **99.63%/99.63%/100%**；但 22/32 题的 3 个候选全对，选择区分度不足，且 top-1 全顺序一致率仅 30.21%/33.33%。契约与测试修复是事后作者侧产物，未做人审/外部模型；不能当确认性验证。见 [契约试点报告](collu_contract_pilot_20261230/REPORT_20261230.md)。
-- 收到**作者本人确认（非独立、非盲审，不构成外部验证）对 36 个零通过题的签字确认**：35 题接受、`mbpp/743` 排除；见 [确认记录](author_confirmation_20261230/CONFIRMATION_RECORD.md) 与 [逐题签核表](author_confirmation_20261230/author_review_form.csv)。确认者是作者本人，不是 MBPP 原始出题作者，也不是独立盲审。原确认包的离线一致性检查仍为 **61/61 PASS**。<br>完成**确认后的严格契约与标签重算**（纯离线，无新 API）：35 题按严格原生返回类型评测；旧 35 题 88 个候选中 18 个标签改变、hidden 通过从 54/88 降到 40/88，并新增 3 个零通过题（`mbpp/737`、`mbpp/787`、`mbpp/794`）；契约试点新生成的 90 个候选标签与 L3 完全一致、仍无零通过题。35 题旧候选平衡 B1/coverage/precision 为 Pro **67.05%/69.32%/95.08%**、Flash **70.08%/73.48%/93.81%**。附带 119 题事后视图（743 排除）原始顺序 B1/coverage/precision 为 Pro **77.03%/77.03%/96.36%**、Flash **81.23%/82.35%/96.60%**。严格校验 **43/43 PASS**。见 [严格契约报告](collu_author_confirmed_20261230/REPORT_20261230.md)。
+- 收到**作者本人对 36 个零通过题的签字确认（非独立、非盲审，不构成外部验证）**：35 题接受、`mbpp/743` 排除；见 [确认记录](author_confirmation_20261230/CONFIRMATION_RECORD.md) 与 [逐题签核表](author_confirmation_20261230/author_review_form.csv)。确认者是作者本人，不是 MBPP 原始出题作者，也不是独立盲审。原确认包的离线一致性检查仍为 **61/61 PASS**。<br>完成**确认后的严格契约与标签重算**（纯离线，无新 API）：35 题按严格原生返回类型评测；旧 35 题 88 个候选中 18 个标签改变、hidden 通过从 54/88 降到 40/88，并新增 3 个零通过题（`mbpp/737`、`mbpp/787`、`mbpp/794`）；契约试点新生成的 90 个候选标签与 L3 完全一致、仍无零通过题。35 题旧候选平衡 B1/coverage/precision 为 Pro **67.05%/69.32%/95.08%**、Flash **70.08%/73.48%/93.81%**。附带 119 题事后视图（743 排除）原始顺序 B1/coverage/precision 为 Pro **77.03%/77.03%/96.36%**、Flash **81.23%/82.35%/96.60%**。严格校验 **43/43 PASS**。见 [严格契约报告](collu_author_confirmed_20261230/REPORT_20261230.md)。
 
 </details>
 
@@ -103,7 +103,7 @@ python examples/check_published_frontier.py
 
 [**verification_kit/**](verification_kit/README.md) 是这一系列工作沉淀出的可复用试点基础设施，适合交课题组、评测团队或其他研究者直接试用：
 
-- **可直接运行：** `python -m verifykit build → validate → analyze → manifest`，只用 Python 标准库；
+- **可直接运行：** `python -m verifykit build --items <items.jsonl> --out <新目录> --reviewers <r1> <r2>`，随后 `validate`、`analyze`、`manifest`；只用 Python 标准库。完整参数见 [TUTORIAL.md](verification_kit/TUTORIAL.md)。
 - **把流程固定下来：** 盲化任务生成、严格 JSON schema、跨顺序一致判定（A/B/C）、评审者两两一致率、任务级保守汇总、A 类反例导出、SHA-256 清单；
 - **可复核：** 兼容复跑已发布 19 条 gate-leak 复核，重现 **A=15 / B=4 / C=0**；附人工试点协议、CSV 评审表单和试点申请 Issue 模板；
 - **边界明确：** 不调用模型、不执行候选代码、不替代独立人工评审；当前是 v0.1 研究试点包。
