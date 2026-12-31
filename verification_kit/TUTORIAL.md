@@ -52,7 +52,7 @@ python examples/check_published_frontier.py
 
 ### 4.1 准备 items 文件
 
-复制 `examples\smoke\items.jsonl`（或新建一个 `.jsonl`），每行一个候选，至少包含：
+复制 `examples/smoke/items.jsonl`（或新建一个 `.jsonl`），每行一个候选，至少包含：
 
 ```json
 {"item_id":"my-001","task_id":"my-task-1","problem_statement":"Write add(a, b) returning a+b.","candidate_code":"def add(a,b):\n    return a-b\n"}
