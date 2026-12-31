@@ -1,19 +1,36 @@
 # VerifyKit
 
-**原 Isomorphism-Collapse（历史名）｜可复核的 AI 评测与验证机制｜独立研究作品集**  
+**原 Isomorphism-Collapse（历史名）｜可复核的 AI 评测与验证机制｜独立研究**  
 谢佳峻 · 独立研究  
 *Auditable AI evaluation & verification — preregistered multi-model audits, calibration studies, and interactive prototypes.*
 
 **因为**“看起来相似”“结论一致”“已经检查过”都不等于验证，**所以**把“看起来相似”“结论一致”“已经检查过”从默认信任，变成可预注册、可复算、可审计的证据。
 
+在 `verification_kit` 目录下执行：
+
 ```bash
-python verification_kit/examples/check_published_frontier.py
+python examples/check_published_frontier.py
 ```
+
+**期望输出：候选级 A=15 / B=4 / C=0。**
 
 **三个带池子名的数字（四个数不同池，禁止横比；详见“数字地图”）：**
 - **114/114** 个强模型回答有效（池子：19 个候选 × 3 个模型 × 2 种顺序 = 114 次回答；agent-mediated review，无独立人工评审、无严格盲审）。
 - **27/133 = 20.30%** 个 public 通过候选在 private 失败（池子：ClassEval 87 题、257 个测试盲候选中的 133 个 public 通过候选）。
 - **27/27** 道 zero-pass 题存在题面/测试歧义（池子：ClassEval 87 题中的 27 道 zero-pass 题；作者侧事后审计，非独立、非人审、非确认性）。
+
+## 数字地图（四个数不同池，禁止横比）
+
+| 数字 | 出自哪个池 | 它能说明什么 | 它不能说明什么 |
+|---|---|---|---|
+| 20.30%（27/133） | ClassEval 257 候选 | 可见测试通过、隐藏测试失败 | 不是模型正确率 |
+| 27/27（11 冲突 + 16 未定义边界） | ClassEval 零通过题，作者侧归因 | 零通过题里判据存在缺口 | 不是“模型能力为零”，也非独立人审 |
+| 114/114，A=15 / B=4 / C=0 | gate-leak 19 候选，三模型两顺序 | 多模型复判可复跑、4 个 B 仍漏网 | 不是严格盲审，非人工确认 |
+| 85.37% | AG News 2,000 条 | 相似度阈值筛选的精度 | 不适用于代码判定 |
+
+**以上四个数来自四个不同池子，禁止相加、相除或横比；跨池比较只在同一行内做。**
+
+> 注：数字地图中的 ClassEval 27/27 项为作者侧事后判定。
 
 **诚实度：** 研究原型，不是生产系统或已验证分类器；多模型复核无独立人工评审、无严格盲审；零通过归因是作者侧事后审计、非确认性；合成安全治理为纯合成；“事后敏感性”与“非确认性”的原文边界保留在下方。
 
@@ -21,20 +38,19 @@ python verification_kit/examples/check_published_frontier.py
 
 ## 3 分钟自己跑一遍
 
-只依赖 Python 标准库；不调用模型、不执行候选代码。以下命令从仓库根目录开始执行（第一行进入 verification_kit），实际耗时取决于机器。
+要求：Python 3.10+，无网络。
 
-```bash
-cd verification_kit
-python examples/check_published_frontier.py
-python examples/run_smoke.py
-python -m unittest discover -s tests -v
-```
+1. git clone 本仓库
+2. 进入 `verification_kit`，执行 `python examples/check_published_frontier.py`
+3. 应输出候选级 **A=15 / B=4 / C=0**、任务级 **A=14 / B=3 / C=0**
 
-- `check_published_frontier.py`：只读兼容性复跑已公开 19 条 gate-leak 复核，应输出候选级 **A=15 / B=4 / C=0**、任务级 **A=14 / B=3 / C=0**；它是同一规则可被通用工具复现的检查，不是新证据。
-- `run_smoke.py`：合成机制演示，只演示 build → validate → analyze，不是真实证据。
-- `unittest`：内置单元测试；更多说明见 [verification_kit/README.md](verification_kit/README.md) 与 [TUTORIAL.md](verification_kit/TUTORIAL.md)。
+只依赖 Python 标准库；不调用模型、不执行候选代码；实际耗时取决于机器。
 
-**第一次来，先看：** [交互全景台](https://qwer-123456-156.github.io/isomorphism-public/atlas_20261226/) · [核心研究摘要](README_SUMMARY.md) · [最新强模型复核（2026-12-30）](gate_leak_frontier_review_20261230/SUMMARY_AND_BOUNDARIES.md) · [开放验证工具包 v0.1](verification_kit/README.md) · [公开站](https://qwer-123456-156.github.io/isomorphism-public/)
+跑不通时先看 `verification_kit/README.md`「已知失败」；仍不通请开 Issue 并附脚本输出的前 20 行。
+
+内置单元测试；更多说明见 [verification_kit/README.md](verification_kit/README.md) 与 [TUTORIAL.md](verification_kit/TUTORIAL.md)。
+
+**第一次来，先看：** [交互全景台](https://qwer-123456-156.github.io/isomorphism-public/atlas_20261226/) · [核心研究摘要](README_SUMMARY.md) · [最新强模型复核（2026-12-30）](gate_leak_frontier_review_20261230/SUMMARY_AND_BOUNDARIES.md) · [开放验证工具包 v0.1](verification_kit/README.md) · [公开站](https://qwer-123456-156.github.io/isomorphism-public/) · [全部实验目录一览](reports/INDEX.md)
 
 ## 三项代表作
 
@@ -45,11 +61,9 @@ python -m unittest discover -s tests -v
 | **ClassEval 零通过归因（作者侧事后审计）** | 对 27 道 zero-pass 题逐题做事后审计：检查题面/测试契约、共享隐藏测试失败与候选分布 | **27/27** 题存在题面/测试歧义（**11** 题直接契约冲突、**16** 题题面未定义边界）；**76/80** 个候选共享该共同阻塞；离线、0 API、不改冻结标签与主指标；作者侧事后审计，非独立、非人审、非确认性；不是原 ClassEval 作者或测试一定有错，不能外推全部 87 题 | [作者侧事后审计报告](classeval_zero_pass_audit_20261231/REPORT_20261231.md) |
 
 <details>
-<summary><b>移出的原第三项：交互原型与合成安全治理（内容保留，仅移位）</b></summary>
+<summary><b>已移出的重复项（完整内容见下方“研究地图”第 3、4 项）</b></summary>
 
-| 方向 | 我做了什么 | 可核验的结果 | 从这里看 |
-|---|---|---|---|
-| **交互原型与合成安全治理** | 五页可操作设计全景台、关系判断卡、12 个合成 action badcase、action schema 与审计清单 | 可在浏览器直接试用；安全治理部分明确为**纯合成**，不是现实效果或生产系统 | [交互全景台](https://qwer-123456-156.github.io/isomorphism-public/atlas_20261226/) · [安全治理说明](synthetic_safety_governance_20261226/README.md) |
+安全治理部分明确为**纯合成**，不是现实效果或生产系统。
 
 </details>
 
@@ -66,9 +80,18 @@ python -m unittest discover -s tests -v
 
 ## 最新更新（2026-12-31）
 
+- **A 多模型复核：** 19 候选、三模型两顺序、**114/114** 调用有效；候选级 **A=15 / B=4 / C=0**；**4 个 B 仍为漏网**，未达到强模型一致违规阈值（payload-blind / context-exposed，非严格盲审）。
+- **B 20.30%：** ClassEval 池 257 个候选中 **27/133（20.30%）** 出现可见测试通过、隐藏测试失败；87 题中 27 题零通过（ClassEval 是公开的早期数据，没有时间索引防污染）。
+- **C 零通过归因：** ClassEval **27/27** 题存在题面/测试歧义（**11** 题直接契约冲突、**16** 题题面未定义边界）；**76/80** 个候选共享该共同阻塞；作者侧事后审计，非独立、非人审、非确认性，不能外推全部 87 题。
+
+<details>
+<summary><b>A/B/C 展开说明（从明面压缩移入；原文保留）</b></summary>
+
 - **A 多模型复核：** 完成两轮预注册多模型 gate-leak 复核；强模型轮 **114/114** 个回答有效，候选级 **A=15 / B=4 / C=0**（A=三模型双顺序均判违规；B=其余；C=三模型均判满足），任务级 **A=14 / B=3 / C=0**。冻结 hidden 测试复执：**19/19** 通过全部 visible（41/41），且至少失败 1 条 hidden（28/56）；**4 个 B 仍为漏网**，只是未达到强模型一致违规阈值。原始回答、复执对照、边界与已知操作偏差全部留档；**没有独立人工评审**，后续仍需人审、对照与重复实验。见 [边界汇总](gate_leak_frontier_review_20261230/SUMMARY_AND_BOUNDARIES.md)。
 - **B 20.30%：** 完成 **ClassEval 类级新留出实验**（87 题、257 个测试盲候选；本项目首次使用这类任务；非官方成绩、无人工审查）：每题 3 seeds 且候选顺序完全循环平衡，V4-Pro B1/coverage/precision 为 **59.53%/70.30%/77.68%**，Flash 为 **61.35%/71.98%/77.12%**；27/87 题零通过，零通过题上仍分别接受 **37.92%/42.50%**；**27/133 个 public 通过候选在 private 失败（20.30%）**。完整性校验 **40/40 PASS**。ClassEval 是公开的早期数据，没有时间索引防污染，不能与 Collu-Bench 旧结果直接比较。见 [ClassEval 新留出报告](classeval_fresh_holdout_20261230/REPORT_20261231.md)。
 - **C 零通过归因：** 完成 **ClassEval 27 道 zero-pass 题的作者侧事后审计**（离线、0 API、非独立、非人审，不改冻结标签与主指标）：Qwen4 Max 与 Kimi K3.1 Pro 在 **27/27** 题上共享至少一个隐藏测试失败；作者侧判定 **27/27 存在题面/测试歧义**（**11** 题直接契约冲突、**16** 题题面未定义边界）；76/80 个候选共享该共同阻塞。这只说明这些 zero-pass 不能直接当作“模型能力为零”，不是说原 ClassEval 作者或测试一定有错，也不能外推全部 87 题。见 [作者侧事后审计报告](classeval_zero_pass_audit_20261231/REPORT_20261231.md)。
+
+</details>
 
 <details>
 <summary><b>其余 5 条更新（原样保留，点击展开）</b></summary>
@@ -80,17 +103,6 @@ python -m unittest discover -s tests -v
 - 收到**作者本人确认（非独立、非盲审，不构成外部验证）对 36 个零通过题的签字确认**：35 题接受、`mbpp/743` 排除；见 [确认记录](author_confirmation_20261230/CONFIRMATION_RECORD.md) 与 [逐题签核表](author_confirmation_20261230/author_review_form.csv)。确认者是作者本人，不是 MBPP 原始出题作者，也不是独立盲审。原确认包的离线一致性检查仍为 **61/61 PASS**。<br>完成**确认后的严格契约与标签重算**（纯离线，无新 API）：35 题按严格原生返回类型评测；旧 35 题 88 个候选中 18 个标签改变、hidden 通过从 54/88 降到 40/88，并新增 3 个零通过题（`mbpp/737`、`mbpp/787`、`mbpp/794`）；契约试点新生成的 90 个候选标签与 L3 完全一致、仍无零通过题。35 题旧候选平衡 B1/coverage/precision 为 Pro **67.05%/69.32%/95.08%**、Flash **70.08%/73.48%/93.81%**。附带 119 题事后视图（743 排除）原始顺序 B1/coverage/precision 为 Pro **77.03%/77.03%/96.36%**、Flash **81.23%/82.35%/96.60%**。严格校验 **43/43 PASS**。见 [严格契约报告](collu_author_confirmed_20261230/REPORT_20261230.md)。
 
 </details>
-
-## 数字地图（四个数不同池，禁止横比）
-
-**四个数来自四个不同池子：分母、对象、模型/流程不同；禁止横向比较，不能拼接成一个总分或趋势。**
-
-| 数字 | 它是什么（池子 / 分母） | 不能怎么用 |
-|---|---|---|
-| **0.0207%**（414/1,999,000） | AG News 2,000 条文本、1,999,000 个无序对中，cosine ≥0.85 的文档对占比；all-MiniLM-L6-v2（384 维）；文档—文档 | 不能当作查询—缓存命中率或模型正确率；不能与其他三行横比 |
-| **114/114** | 19 个候选 × 3 个强模型 × 2 种顺序 = 114 个强模型回答有效的数量；agent-mediated review | 不是 114 个独立人工评审，不是严格盲审，不是选择器正确率 |
-| **27/133 = 20.30%** | ClassEval 87 题、257 个测试盲候选中的 133 个 public 通过候选里，27 个在 private 失败 | 分母是 public 通过候选，不是全部候选/全部题；不能写成“模型总体错误率 20.30%” |
-| **27/27** | ClassEval 87 题中的 27 道 zero-pass 题里，作者侧事后判定 27 道存在题面/测试歧义 | 作者侧事后审计，非独立、非人审、非确认性；不是原出题方确认，不能外推全部 87 题或全部 benchmark |
 
 ## 开放验证工具包 v0.1
 
