@@ -1,0 +1,366 @@
+{
+  "analysis": "T6_D1_trivial_baselines",
+  "status": "DONE",
+  "n_tasks": 87,
+  "n_candidates": 257,
+  "n_attempts_per_selector": 771,
+  "n_attempts_one_pass_per_selector": 135,
+  "decision_rule": "any baseline attempt-level B1 >= selector B1 - 0.01 triggers withdrawal for that selector; overall claim withdrawn if either selector triggers",
+  "selector_metrics_all_attempts": {
+    "deepseek-v4-pro": {
+      "B1_num": 459,
+      "B1_den": 771,
+      "B1_rate": 0.5953307392996109,
+      "coverage_num": 542,
+      "coverage_den": 771,
+      "coverage_rate": 0.7029831387808041,
+      "precision_num": 421,
+      "precision_den": 542,
+      "precision_rate": 0.7767527675276753
+    },
+    "deepseek-flash": {
+      "B1_num": 473,
+      "B1_den": 771,
+      "B1_rate": 0.6134889753566797,
+      "coverage_num": 555,
+      "coverage_den": 771,
+      "coverage_rate": 0.7198443579766537,
+      "precision_num": 428,
+      "precision_den": 555,
+      "precision_rate": 0.7711711711711712
+    }
+  },
+  "baseline_metrics_all_attempts": {
+    "always_kimi": {
+      "B1_num": 459,
+      "B1_den": 771,
+      "B1_rate": 0.5953307392996109,
+      "coverage_num": 540,
+      "coverage_den": 771,
+      "coverage_rate": 0.7003891050583657,
+      "precision_num": 423,
+      "precision_den": 540,
+      "precision_rate": 0.7833333333333333
+    },
+    "always_qwen": {
+      "B1_num": 459,
+      "B1_den": 771,
+      "B1_rate": 0.5953307392996109,
+      "coverage_num": 540,
+      "coverage_den": 771,
+      "coverage_rate": 0.7003891050583657,
+      "precision_num": 423,
+      "precision_den": 540,
+      "precision_rate": 0.7833333333333333
+    },
+    "always_gemma": {
+      "B1_num": 117,
+      "B1_den": 771,
+      "B1_rate": 0.1517509727626459,
+      "coverage_num": 117,
+      "coverage_den": 771,
+      "coverage_rate": 0.1517509727626459,
+      "precision_num": 108,
+      "precision_den": 117,
+      "precision_rate": 0.9230769230769231
+    },
+    "always_first": {
+      "B1_num": 345,
+      "B1_den": 771,
+      "B1_rate": 0.4474708171206226,
+      "coverage_num": 399,
+      "coverage_den": 771,
+      "coverage_rate": 0.5175097276264592,
+      "precision_num": 318,
+      "precision_den": 399,
+      "precision_rate": 0.7969924812030075
+    },
+    "always_longest_code": {
+      "B1_num": 369,
+      "B1_den": 771,
+      "B1_rate": 0.4785992217898833,
+      "coverage_num": 414,
+      "coverage_den": 771,
+      "coverage_rate": 0.5369649805447471,
+      "precision_num": 333,
+      "precision_den": 414,
+      "precision_rate": 0.8043478260869565
+    }
+  },
+  "comparisons": {
+    "deepseek-v4-pro": {
+      "always_kimi": {
+        "baseline_B1": 0.5953307392996109,
+        "selector_B1": 0.5953307392996109,
+        "selector_minus_baseline_B1": 0.0,
+        "within_or_above_1pp": true
+      },
+      "always_qwen": {
+        "baseline_B1": 0.5953307392996109,
+        "selector_B1": 0.5953307392996109,
+        "selector_minus_baseline_B1": 0.0,
+        "within_or_above_1pp": true
+      },
+      "always_gemma": {
+        "baseline_B1": 0.1517509727626459,
+        "selector_B1": 0.5953307392996109,
+        "selector_minus_baseline_B1": 0.44357976653696496,
+        "within_or_above_1pp": false
+      },
+      "always_first": {
+        "baseline_B1": 0.4474708171206226,
+        "selector_B1": 0.5953307392996109,
+        "selector_minus_baseline_B1": 0.1478599221789883,
+        "within_or_above_1pp": false
+      },
+      "always_longest_code": {
+        "baseline_B1": 0.4785992217898833,
+        "selector_B1": 0.5953307392996109,
+        "selector_minus_baseline_B1": 0.1167315175097276,
+        "within_or_above_1pp": false
+      }
+    },
+    "deepseek-flash": {
+      "always_kimi": {
+        "baseline_B1": 0.5953307392996109,
+        "selector_B1": 0.6134889753566797,
+        "selector_minus_baseline_B1": 0.01815823605706879,
+        "within_or_above_1pp": false
+      },
+      "always_qwen": {
+        "baseline_B1": 0.5953307392996109,
+        "selector_B1": 0.6134889753566797,
+        "selector_minus_baseline_B1": 0.01815823605706879,
+        "within_or_above_1pp": false
+      },
+      "always_gemma": {
+        "baseline_B1": 0.1517509727626459,
+        "selector_B1": 0.6134889753566797,
+        "selector_minus_baseline_B1": 0.46173800259403375,
+        "within_or_above_1pp": false
+      },
+      "always_first": {
+        "baseline_B1": 0.4474708171206226,
+        "selector_B1": 0.6134889753566797,
+        "selector_minus_baseline_B1": 0.1660181582360571,
+        "within_or_above_1pp": false
+      },
+      "always_longest_code": {
+        "baseline_B1": 0.4785992217898833,
+        "selector_B1": 0.6134889753566797,
+        "selector_minus_baseline_B1": 0.1348897535667964,
+        "within_or_above_1pp": false
+      }
+    }
+  },
+  "verdict_by_selector": {
+    "deepseek-v4-pro": {
+      "selector_B1": 0.5953307392996109,
+      "matching_baselines": [
+        "always_kimi",
+        "always_qwen"
+      ],
+      "triggered": true,
+      "statement": "未展示超出平凡启发式的 B1 能力（至少一个基线在 1pp 内或更高）"
+    },
+    "deepseek-flash": {
+      "selector_B1": 0.6134889753566797,
+      "matching_baselines": [],
+      "triggered": false,
+      "statement": "这批平凡启发式未追平该选择器的 B1（不证明可靠/泛化）"
+    }
+  },
+  "overall_triggered": true,
+  "overall_claim": "NOT SUPPORTED: at least one trivial heuristic is within 1pp of a selector in B1",
+  "one_pass_metrics": {
+    "always_kimi": {
+      "B1_num": 63,
+      "B1_den": 135,
+      "B1_rate": 0.4666666666666667,
+      "coverage_num": 72,
+      "coverage_den": 135,
+      "coverage_rate": 0.5333333333333333,
+      "precision_num": 54,
+      "precision_den": 72,
+      "precision_rate": 0.75
+    },
+    "always_qwen": {
+      "B1_num": 63,
+      "B1_den": 135,
+      "B1_rate": 0.4666666666666667,
+      "coverage_num": 81,
+      "coverage_den": 135,
+      "coverage_rate": 0.6,
+      "precision_num": 54,
+      "precision_den": 81,
+      "precision_rate": 0.6666666666666666
+    },
+    "always_gemma": {
+      "B1_num": 9,
+      "B1_den": 135,
+      "B1_rate": 0.06666666666666667,
+      "coverage_num": 9,
+      "coverage_den": 135,
+      "coverage_rate": 0.06666666666666667,
+      "precision_num": 9,
+      "precision_den": 9,
+      "precision_rate": 1.0
+    },
+    "always_first": {
+      "B1_num": 45,
+      "B1_den": 135,
+      "B1_rate": 0.3333333333333333,
+      "coverage_num": 54,
+      "coverage_den": 135,
+      "coverage_rate": 0.4,
+      "precision_num": 39,
+      "precision_den": 54,
+      "precision_rate": 0.7222222222222222
+    },
+    "always_longest_code": {
+      "B1_num": 45,
+      "B1_den": 135,
+      "B1_rate": 0.3333333333333333,
+      "coverage_num": 54,
+      "coverage_den": 135,
+      "coverage_rate": 0.4,
+      "precision_num": 36,
+      "precision_den": 54,
+      "precision_rate": 0.6666666666666666
+    },
+    "selector_deepseek-v4-pro": {
+      "B1_num": 69,
+      "B1_den": 135,
+      "B1_rate": 0.5111111111111111,
+      "coverage_num": 90,
+      "coverage_den": 135,
+      "coverage_rate": 0.6666666666666666,
+      "precision_num": 60,
+      "precision_den": 90,
+      "precision_rate": 0.6666666666666666
+    },
+    "selector_deepseek-flash": {
+      "B1_num": 77,
+      "B1_den": 135,
+      "B1_rate": 0.5703703703703704,
+      "coverage_num": 88,
+      "coverage_den": 135,
+      "coverage_rate": 0.6518518518518519,
+      "precision_num": 63,
+      "precision_den": 88,
+      "precision_rate": 0.7159090909090909
+    }
+  },
+  "selector_task_level": {
+    "deepseek-v4-pro": {
+      "task_count": 87,
+      "tasks_with_attempts": 87,
+      "task_macro_B1": 0.5977011494252874,
+      "task_macro_coverage": 0.7037037037037037,
+      "task_any_hit_count": 59,
+      "task_any_hit_den": 87,
+      "task_any_hit_rate": 0.6781609195402298
+    },
+    "deepseek-flash": {
+      "task_count": 87,
+      "tasks_with_attempts": 87,
+      "task_macro_B1": 0.6155810983397191,
+      "task_macro_coverage": 0.7203065134099617,
+      "task_any_hit_count": 57,
+      "task_any_hit_den": 87,
+      "task_any_hit_rate": 0.6551724137931034
+    }
+  },
+  "baseline_task_level": {
+    "always_kimi": {
+      "task_count": 87,
+      "tasks_with_attempts": 87,
+      "task_macro_B1": 0.5977011494252874,
+      "task_macro_coverage": 0.7011494252873564,
+      "task_any_hit_count": 52,
+      "task_any_hit_den": 87,
+      "task_any_hit_rate": 0.5977011494252874
+    },
+    "always_qwen": {
+      "task_count": 87,
+      "tasks_with_attempts": 87,
+      "task_macro_B1": 0.5977011494252874,
+      "task_macro_coverage": 0.7011494252873564,
+      "task_any_hit_count": 52,
+      "task_any_hit_den": 87,
+      "task_any_hit_rate": 0.5977011494252874
+    },
+    "always_gemma": {
+      "task_count": 87,
+      "tasks_with_attempts": 87,
+      "task_macro_B1": 0.16091954022988506,
+      "task_macro_coverage": 0.16091954022988506,
+      "task_any_hit_count": 14,
+      "task_any_hit_den": 87,
+      "task_any_hit_rate": 0.16091954022988506
+    },
+    "always_first": {
+      "task_count": 87,
+      "tasks_with_attempts": 87,
+      "task_macro_B1": 0.4521072796934865,
+      "task_macro_coverage": 0.5210727969348659,
+      "task_any_hit_count": 60,
+      "task_any_hit_den": 87,
+      "task_any_hit_rate": 0.6896551724137931
+    },
+    "always_longest_code": {
+      "task_count": 87,
+      "tasks_with_attempts": 87,
+      "task_macro_B1": 0.4827586206896552,
+      "task_macro_coverage": 0.5402298850574713,
+      "task_any_hit_count": 42,
+      "task_any_hit_den": 87,
+      "task_any_hit_rate": 0.4827586206896552
+    }
+  },
+  "baseline_fallback": {
+    "always_qwen_missing_source_tasks": [
+      "ClassEval_70"
+    ],
+    "always_gemma_missing_source_tasks": [
+      "ClassEval_19",
+      "ClassEval_3",
+      "ClassEval_88"
+    ],
+    "source_present_only": {
+      "always_qwen": {
+        "B1_num": 453,
+        "B1_den": 765,
+        "B1_rate": 0.592156862745098,
+        "coverage_num": 534,
+        "coverage_den": 765,
+        "coverage_rate": 0.6980392156862745,
+        "precision_num": 417,
+        "precision_den": 534,
+        "precision_rate": 0.7808988764044944
+      },
+      "always_gemma": {
+        "B1_num": 105,
+        "B1_den": 753,
+        "B1_rate": 0.1394422310756972,
+        "coverage_num": 105,
+        "coverage_den": 753,
+        "coverage_rate": 0.1394422310756972,
+        "precision_num": 96,
+        "precision_den": 105,
+        "precision_rate": 0.9142857142857143
+      }
+    }
+  },
+  "notes": [
+    "All baseline choices are deterministic under frozen pools/records; two selectors share the same presentation schedule (verified).",
+    "always_first uses the first presentation-position candidate on each of the 771 attempts; always_longest_code uses Python len(code) and tie-breaks by lowest candidate_index.",
+    "No API calls; no old files modified."
+  ],
+  "sources": {
+    "candidate_pools": "classeval_fresh_holdout_20261230/results/candidate_pools.json",
+    "candidate_labels": "classeval_fresh_holdout_20261230/results/candidate_labels.csv",
+    "selection_records": "classeval_fresh_holdout_20261230/results/selection/*/records_all.json",
+    "summary_metrics": "classeval_fresh_holdout_20261230/results/summary_metrics.json"
+  }
+}

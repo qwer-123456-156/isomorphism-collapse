@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "as_of_date": "2026-12-31",
+  "project": "Isomorphism-Collapse",
+  "repository": "https://github.com/qwer-123456-156/isomorphism-collapse",
+  "evidence_baseline_commit": "bf9dbcfc904c92a15716e088dfe5a70006bf722b",
+  "handoff_package": "isomorphism_collapse/handoff_20261231/",
+  "github_commit_status": "handoff files are a new local directory; not yet committed to GitHub as of this package freeze",
+  "project_status": "early_prototype/exploratory; not peer-reviewed; not production; no independent human blind review; no external replication",
+  "original_question": "When do similarity/isomorphism/test gates/LLM review reduce verification cost, and when do they disguise unverified errors as accepted? All claims must name dataset, model, threshold, denominator and conditions.",
+  "supported_claims": [
+    "On 2,000 AG News texts with all-MiniLM-L6-v2, a cached similarity threshold is not proof of equivalence: at threshold 0.685 the holdout precision is 85.37% while same-topic recall is only 0.2815%, and both threshold and precision/recall vary across 21 split seeds.",
+    "Across five embeddings and two topic corpora, low same-topic recall and unstable calibration persist, but which topic has the lowest recall changes with corpus/embedding; all labels are coarse topic proxies, not task-equivalence labels.",
+    "On the public ClassEval holdout of 87 tasks and 257 test-blind candidates, public/visible test passage does not guarantee hidden correctness: 27/133 public-pass candidates fail private; I1 precision is conditional on accepted attempts and equals 77.68% (V4-Pro) / 77.12% (Flash).",
+    "In the same ClassEval experiment, 27/87 tasks have no candidate passing private tests; nonetheless 37.92% / 42.50% of attempts on those zero-pass tasks are accepted by the public gate.",
+    "In the Collu-Bench fresh-holdout 120-task line, candidate pools were not filtered by tests: 36/120 tasks are zero-pass (all MBPP), and I1 precision/coverage are 93.72%/57.50% (V4-Pro) and 95.05%/61.67% (Flash); these are conditional exploratory results, not overall accuracy.",
+    "A post-hoc test-side interface normalization (same frozen top-1 decisions, no new API calls) reduces zero-pass tasks from 36 to 13 at L1 and to 1 unresolved task at L3; this is author-side post-hoc evidence that test/contract issues contribute to low coverage, not a replacement for the original main result.",
+    "In the preregistered 19-candidate gate-leak review, three strong models with two presentation orders produced 114/114 valid calls and candidate-level A=15/B=4/C=0; all 19 candidates pass all 41 visible tests and fail at least one hidden test (28/56 hidden failures). This is agent-mediated model review, not human review or a strict blind audit.",
+    "The 27-task ClassEval zero-pass author-side audit found that Qwen4 Max and Kimi K3.1 Pro share at least one hidden-test failure on every task (27/27); the author-side broad classification is spec_or_test_ambiguity for 27/27 (11 direct spec/test conflict, 16 underspecified hidden requirement). This does not prove original author intent or replace independent human adjudication."
+  ],
+  "unsupported_claims": [
+    "Do not claim a general, reliable automated verification or auto-scoring system.",
+    "Do not call I1 precision an overall accuracy or real-world correctness rate.",
+    "Do not claim the selectors generalize across tasks, models or datasets; ClassEval B1 is strongly shaped by task-class composition.",
+    "Do not call model verdicts, project-owner sign-off, or author-side audits human review or independent confirmation.",
+    "Do not claim real LLM long-chain reasoning error reduction; that experiment has not been done.",
+    "Do not claim external replication, time-isolation/decontamination, production deployment, or real token/wall-clock/energy/human-review costs.",
+    "Do not claim proof of P=NP or any social/military/education deployment efficacy.",
+    "Do not merge ClassEval, Collu-Bench fresh, old parsed/constructed pools, and L1-L3 repaired labels into a single trend or leaderboard."
+  ],
+  "denominators_definitions": {
+    "B1_hit": "number of valid top-1 attempts whose selected candidate passes the primary hidden label / number of valid top-1 attempts with judgeable hidden label; zero-pass tasks stay in the denominator with numerator 0",
+    "I1_coverage": "number of valid attempts accepted by the visible/public gate / all valid selection attempts; zero-pass tasks stay in the denominator",
+    "I1_precision": "number of accepted attempts whose candidate passes hidden / number of accepted attempts with judgeable hidden or full label; conditional precision, not overall accuracy",
+    "zero_pass_acceptance": "number of accepted attempts / all valid attempts on tasks where no candidate passes hidden; every such acceptance is wrong",
+    "candidate_confusion": "candidates rather than attempts: public pass/private fail, public fail/private pass, pass/pass, fail/fail",
+    "intervals": "ClassEval and fresh-holdout CIs are task-cluster bootstrap percentile 95% with all seeds/rotations on the same task moving together; zero denominators are NA and not imputed"
+  },
+  "key_metrics_with_denominators": [
+    {"experiment": "ClassEval fresh 87", "model": "deepseek-v4-pro", "metric": "B1_hit", "numerator": 459, "denominator": 771, "value": 0.5953307392996109, "source": "classeval_fresh_holdout_20261230/results/summary_metrics.json"},
+    {"experiment": "ClassEval fresh 87", "model": "deepseek-v4-pro", "metric": "I1_coverage", "numerator": 542, "denominator": 771, "value": 0.7029831387808041, "source": "classeval_fresh_holdout_20261230/results/summary_metrics.json"},
+    {"experiment": "ClassEval fresh 87", "model": "deepseek-v4-pro", "metric": "I1_precision", "numerator": 421, "denominator": 542, "value": 0.7767527675276753, "source": "classeval_fresh_holdout_20261230/results/summary_metrics.json"},
+    {"experiment": "ClassEval fresh 87", "model": "deepseek-v4-pro", "metric": "zero_pass_acceptance", "numerator": 91, "denominator": 240, "value": 0.37916666666666665, "source": "classeval_fresh_holdout_20261230/results/summary_metrics.json"},
+    {"experiment": "ClassEval fresh 87", "model": "deepseek-flash", "metric": "B1_hit", "numerator": 473, "denominator": 771, "value": 0.6134889753566797, "source": "classeval_fresh_holdout_20261230/results/summary_metrics.json"},
+    {"experiment": "ClassEval fresh 87", "model": "deepseek-flash", "metric": "I1_coverage", "numerator": 555, "denominator": 771, "value": 0.7198443579766537, "source": "classeval_fresh_holdout_20261230/results/summary_metrics.json"},
+    {"experiment": "ClassEval fresh 87", "model": "deepseek-flash", "metric": "I1_precision", "numerator": 428, "denominator": 555, "value": 0.7711711711711712, "source": "classeval_fresh_holdout_20261230/results/summary_metrics.json"},
+    {"experiment": "ClassEval fresh 87", "model": "deepseek-flash", "metric": "zero_pass_acceptance", "numerator": 102, "denominator": 240, "value": 0.425, "source": "classeval_fresh_holdout_20261230/results/summary_metrics.json"},
+    {"experiment": "ClassEval fresh 87", "model": "all task classes", "metric": "tasks with 0/1/2/3 hidden-passing candidates", "numerator": null, "denominator": 87, "value": [27, 15, 35, 10], "source": "classeval_fresh_holdout_20261230/results/summary_metrics.json"},
+    {"experiment": "ClassEval fresh 87", "model": "candidate-level", "metric": "public_pass_private_fail", "numerator": 27, "denominator": 133, "value": 0.20300751879699249, "source": "classeval_fresh_holdout_20261230/results/candidate_labels.csv"},
+    {"experiment": "Collu-Bench fresh 120", "model": "deepseek-v4-pro", "metric": "B1_hit", "numerator": 202, "denominator": 360, "value": 0.5611111111111111, "source": "collu_fresh_holdout_20261230/results/summary_metrics.json"},
+    {"experiment": "Collu-Bench fresh 120", "model": "deepseek-v4-pro", "metric": "I1_coverage", "numerator": 207, "denominator": 360, "value": 0.575, "source": "collu_fresh_holdout_20261230/results/summary_metrics.json"},
+    {"experiment": "Collu-Bench fresh 120", "model": "deepseek-v4-pro", "metric": "I1_precision", "numerator": 194, "denominator": 207, "value": 0.9371980676328503, "source": "collu_fresh_holdout_20261230/results/summary_metrics.json"},
+    {"experiment": "Collu-Bench fresh 120", "model": "deepseek-v4-pro", "metric": "zero_pass_acceptance", "numerator": 6, "denominator": 108, "value": 0.05555555555555555, "source": "collu_fresh_holdout_20261230/results/summary_metrics.json"},
+    {"experiment": "Collu-Bench fresh 120", "model": "deepseek-flash", "metric": "B1_hit", "numerator": 217, "denominator": 360, "value": 0.6027777777777777, "source": "collu_fresh_holdout_20261230/results/summary_metrics.json"},
+    {"experiment": "Collu-Bench fresh 120", "model": "deepseek-flash", "metric": "I1_coverage", "numerator": 222, "denominator": 360, "value": 0.6166666666666667, "source": "collu_fresh_holdout_20261230/results/summary_metrics.json"},
+    {"experiment": "Collu-Bench fresh 120", "model": "deepseek-flash", "metric": "I1_precision", "numerator": 211, "denominator": 222, "value": 0.9504504504504504, "source": "collu_fresh_holdout_20261230/results/summary_metrics.json"},
+    {"experiment": "Collu-Bench fresh 120", "model": "deepseek-flash", "metric": "zero_pass_acceptance", "numerator": 6, "denominator": 108, "value": 0.05555555555555555, "source": "collu_fresh_holdout_20261230/results/summary_metrics.json"},
+    {"experiment": "Collu-Bench fresh 120", "model": "task classes", "metric": "tasks with 0/1/2/3 hidden-passing candidates", "numerator": null, "denominator": 120, "value": [36, 50, 25, 9], "source": "collu_fresh_holdout_20261230/results/summary_metrics.json"},
+    {"experiment": "AG News + MiniLM", "model": "all-MiniLM-L6-v2", "metric": "holdout precision at threshold 0.685", "numerator": 140, "denominator": 164, "value": 0.8536585365853658, "source": "data/real/real_results.json"},
+    {"experiment": "AG News + MiniLM", "model": "all-MiniLM-L6-v2", "metric": "same-topic recall at threshold 0.685", "numerator": 140, "denominator": 49734, "value": 0.002814975670567419, "source": "data/real/real_results.json"},
+    {"experiment": "ClassEval zero-pass audit", "model": "author-side broad class", "metric": "tasks classified spec_or_test_ambiguity", "numerator": 27, "denominator": 27, "value": 1.0, "source": "classeval_zero_pass_audit_20261231/results/audit_summary.json"},
+    {"experiment": "ClassEval zero-pass audit", "model": "author-side subtype", "metric": "direct_spec_test_conflict / underspecified_hidden_requirement", "numerator": null, "denominator": 27, "value": [11, 16], "source": "classeval_zero_pass_audit_20261231/results/audit_summary.json"},
+    {"experiment": "gate-leak frontier review", "model": "Kimi K3.1 Pro + Qwen4 Max + DeepSeek V4 Pro", "metric": "valid calls", "numerator": 114, "denominator": 114, "value": 1.0, "source": "gate_leak_frontier_review_20261230/results/review_analysis.json"},
+    {"experiment": "gate-leak frontier review", "model": "three models", "metric": "candidate-level A/B/C", "numerator": null, "denominator": 19, "value": {"A": 15, "B": 4, "C": 0}, "source": "gate_leak_frontier_review_20261230/results/review_analysis.json"}
+  ],
+  "negative_results": [
+    "TruthfulQA multiple_choice 200-question pilot (Qwen2.5-0.5B-Instruct): intervention coverage 29.5%, precision 16.9%, 28/38 originally correct top-1 sent to review; declared negative, not proof of overall method failure.",
+    "Qwen2.5-Coder-1.5B-Instruct / 7B-Instruct local pilots on the old 75-task set: B1 top-1 25.3% / 28.0%, both below the three-option random 33.3%; visible-test gate showed a positive signal but selector capability gate failed and review burden was 65.8% / 64.4%.",
+    "Confidence threshold B2 and calibration failure: in the old 75-task API pilot B2(0.5) accepted 222/225 at 98.7% coverage with only 50.0% / 58.1% precision; V4-Pro mean confidence .869 vs actual .502, Brier .402, ECE .375; Flash .919/.573, Brier .348, ECE .346.",
+    "Collu-Bench fresh 120: 36/120 zero-pass tasks, all MBPP; zero-pass acceptance 6/108 for each model, all accepted are wrong; HumanEval 20 tasks have no zero-pass tasks.",
+    "ClassEval fresh 87: 27/87 zero-pass tasks; 27/133 public-pass candidates fail private; zero-pass acceptance 91/240 (V4-Pro) and 102/240 (Flash), all wrong.",
+    "Known visible-test coverage leaks in the old 75-task line include humaneval/91 (is_bored, startswith('I')) and mbpp/72 (dif_Square, only one visible assertion); in the later strong-model review these can be A items, but that is model sensitivity evidence, not human adjudication.",
+    "Old 75-task API pilot left 44.9% / 41.3% of task-runs for review, with 11/225 and 3/225 wrong auto-accepts; no real human review, no labor-time or dollar cost was measured."
+  ],
+  "evidence_grades": [
+    {"grade": "E1_core_simulation_and_public_embeddings", "status": "done_but_conditional", "scope": "synthetic V1/V2/V3 and AG News/MiniLM plus five-embedding addendum; topic labels are proxies; no real LLM long-chain experiment"},
+    {"grade": "E2_preregistered_exploratory_code_evaluation", "status": "done_exploratory", "scope": "Collu-Bench fresh 120, ClassEval 87, gate-leak strong-model round; public tasks; no independent human review or external replication"},
+    {"grade": "E3_post_hoc_sensitivity_and_author_side_audit", "status": "post_hoc_nonindependent", "scope": "interface normalization L1-L3, order balance, contract pilot, project-owner-signed strict recomputation, ClassEval zero-pass author-side audit"},
+    {"grade": "E4_early_pilots_and_negative_results", "status": "done_exploratory_or_negative", "scope": "TruthfulQA, local weak models, old API 75, B2/calibration diagnostics; old 75 reused many times"},
+    {"grade": "E5_exploratory_relation_prototype_and_synthetic_governance", "status": "exploratory_or_pure_synthetic", "scope": "relation study 31 public comments + 177 private messages (not redistributed), UI prototypes, synthetic safety governance; not validated classifiers / not real-world effects"},
+    {"grade": "E6_verification_kit", "status": "research_tool_prototype", "scope": "stdlib build/validate/analyze/manifest; no model calls, no code execution, no external human pilot data"},
+    {"grade": "U_not_done_or_unverifiable", "status": "not_done", "scope": "independent human blind review, external replication, time-isolated data, real LLM long-chain, real cost, production/deployment"}
+  ],
+  "unverifiable_items": [
+    "No independent human blind review or third-party adjudication has been performed; author/project-owner sign-off and LLM verdicts are not human truth.",
+    "No external team has independently reproduced the results; internal artifact checks do not establish external validity.",
+    "No time-indexed/decontamination design; public benchmarks may be in pretraining data; ClassEval is public and has no release-time index.",
+    "No real LLM long-chain reasoning experiment, no real user study or usability result, no production/engineering deployment.",
+    "No real token/wall-clock/energy/human-review cost measurement; API costs are usage/fee estimates, not invoices; local CPU costs not monetized.",
+    "Some API model versions have only route names/response fingerprints at the time, not verified date-pinned weight snapshots.",
+    "Private-chat raw text and AG News raw text/embeddings or model weights are not redistributed; third-party license review is the user's responsibility."
+  ],
+  "reproduce_cmd": [
+    "python author_confirmation_20261230/verify_saved_claims.py",
+    "python collu_author_confirmed_20261230/verify_strict_results.py",
+    "python verification_kit/examples/check_published_frontier.py",
+    "python -m unittest discover -s verification_kit/tests -v",
+    "All four were run offline on 2026-12-31: 61/61, 43/43, published-frontier reproduction A=15/B=4/C=0, and 7 tests passed. These check artifact consistency, not semantic truth or independent validity; do not run scripts that overwrite old outputs in the frozen tree."
+  ],
+  "license": {
+    "code": "AGPL-3.0-or-later on current main (v0.3.1 was published under MIT; prior MIT permissions remain)",
+    "documentation": "CC BY 4.0",
+    "third_party_data": "Per-dataset licenses apply; see local data cards/reports. ClassEval MIT; Collu-Bench BSD-3-Clause-Clear; TruthfulQA Apache-2.0; AG News and TNEWS raw text/embeddings are not redistributed; TNEWS upstream license status noted as unclear in DATA_ACCESS.md. No legal advice."
+  },
+  "contact_placeholder": "GitHub Issues: https://github.com/qwer-123456-156/isomorphism-collapse/issues",
+  "author_self_check_status": "UNFINISHED: existing author 5-question + 3 follow-up oral checks are 0/5 + 0/3; handoff AUTHOR_SELF_CHECK_CARDS.md is all [作者待口述]. No claim that the author has mastered the material.",
+  "authorship_and_ai_assistance": "AI assisted drafting, scripts, and some post-hoc analyses (including the ClassEval zero-pass classification draft); the author/project owner is responsible for final claims, sign-off, and external communication. AI outputs are not independent validation. The handoff and review cards must not be used to claim author mastery or human review without separate evidence.",
+  "handoff_file_manifest": "handoff_20261231/HANDOFF_FILES_SHA256_MANIFEST.csv",
+  "old_file_manifest": "handoff_20261231/OLD_FILES_SHA256_MANIFEST.csv",
+  "old_file_manifest_sha256": "1eadd39159702abf55f4276e30e7011ebf45602c26d96bdf3974cdf7e355763c"
+}

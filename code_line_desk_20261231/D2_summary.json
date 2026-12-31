@@ -1,0 +1,334 @@
+{
+  "analysis": "T6_D2_split_arithmetic",
+  "status": "DONE",
+  "protocol_sha256": "9f28f6af3553cc68fe02267b5bafd9ec830909745bfbe1dd5322c6d595d1ed86",
+  "n_tasks": 87,
+  "n_candidates": 257,
+  "n_test_methods_total": 1963,
+  "n_candidate_method_cells": 5809,
+  "splits": [
+    {
+      "p": "0.25",
+      "k_rule": "max(2, floor(1/4 * n_i))",
+      "seeds": [
+        20270106,
+        20270107,
+        20270108,
+        20270109,
+        20270110,
+        20270111,
+        20270112,
+        20270113,
+        20270114,
+        20270115,
+        20270116,
+        20270117,
+        20270118,
+        20270119,
+        20270120,
+        20270121,
+        20270122,
+        20270123,
+        20270124,
+        20270125
+      ],
+      "n_seeds": 20
+    },
+    {
+      "p": "1/3",
+      "k_rule": "max(2, floor(1/3 * n_i))",
+      "seeds": [
+        20270106,
+        20270107,
+        20270108,
+        20270109,
+        20270110,
+        20270111,
+        20270112,
+        20270113,
+        20270114,
+        20270115,
+        20270116,
+        20270117,
+        20270118,
+        20270119,
+        20270120,
+        20270121,
+        20270122,
+        20270123,
+        20270124,
+        20270125
+      ],
+      "n_seeds": 20
+    },
+    {
+      "p": "0.5",
+      "k_rule": "max(2, floor(1/2 * n_i))",
+      "seeds": [
+        20270106,
+        20270107,
+        20270108,
+        20270109,
+        20270110,
+        20270111,
+        20270112,
+        20270113,
+        20270114,
+        20270115,
+        20270116,
+        20270117,
+        20270118,
+        20270119,
+        20270120,
+        20270121,
+        20270122,
+        20270123,
+        20270124,
+        20270125
+      ],
+      "n_seeds": 20
+    },
+    {
+      "p": "2/3",
+      "k_rule": "max(2, floor(2/3 * n_i))",
+      "seeds": [
+        20270106,
+        20270107,
+        20270108,
+        20270109,
+        20270110,
+        20270111,
+        20270112,
+        20270113,
+        20270114,
+        20270115,
+        20270116,
+        20270117,
+        20270118,
+        20270119,
+        20270120,
+        20270121,
+        20270122,
+        20270123,
+        20270124,
+        20270125
+      ],
+      "n_seeds": 20
+    }
+  ],
+  "method_outcome_source": {
+    "primary": "one full-suite subprocess per candidate; pre-specified fallback to isolated per-method subprocesses where needed",
+    "fallback_candidates": 1,
+    "fallback_reasons": {
+      "no_runner_marker": 1
+    }
+  },
+  "label_reconstruction": {
+    "n_candidates": 257,
+    "mismatches": 0,
+    "all_public_private_match": true,
+    "mismatch_items": []
+  },
+  "primary_metric": "candidate-level leak fraction among all 257 candidates; 20-seed mean; primary denominator 257",
+  "prediction_interval_method": "exact hypergeometric mean/variance with within-task covariance for shared public subsets; normal-approx 95% interval for the mean of 20 independent splits",
+  "results_by_p": {
+    "0.25": {
+      "p": "0.25",
+      "k_rule": "max(2, floor(1/4 * n_i))",
+      "observed_leak_mean": 0.1566147859922179,
+      "observed_leak_min": 0.11673151750972763,
+      "observed_leak_max": 0.1867704280155642,
+      "expected_leak": 0.16211969614257316,
+      "prediction_interval_95_normal": [
+        0.15318956072485596,
+        0.17104983156029036
+      ],
+      "inside_prediction_interval": true,
+      "observed_minus_expected": -0.005504910150355258,
+      "expected_leak_num_equivalent": 41.6647619086413,
+      "var_single_split_total_leaks": 27.422067080430025,
+      "n_seeds": 20,
+      "attempt_level": {
+        "deepseek-v4-pro": {
+          "observed_leak_mean": 0.20590142671854733,
+          "observed_leak_min": 0.1504539559014267,
+          "observed_leak_max": 0.26329442282749677,
+          "expected_leak": 0.21282663177587566,
+          "prediction_interval_95_normal": [
+            0.20074001192259697,
+            0.22491325162915435
+          ],
+          "inside_prediction_interval": true
+        },
+        "deepseek-flash": {
+          "observed_leak_mean": 0.2105058365758755,
+          "observed_leak_min": 0.1569390402075227,
+          "observed_leak_max": 0.26588845654993515,
+          "expected_leak": 0.21908427283008566,
+          "prediction_interval_95_normal": [
+            0.2065438528173775,
+            0.23162469284279383
+          ],
+          "inside_prediction_interval": true
+        }
+      }
+    },
+    "1/3": {
+      "p": "1/3",
+      "k_rule": "max(2, floor(1/3 * n_i))",
+      "observed_leak_mean": 0.12529182879377432,
+      "observed_leak_min": 0.08560311284046693,
+      "observed_leak_max": 0.1517509727626459,
+      "expected_leak": 0.1267670318599663,
+      "prediction_interval_95_normal": [
+        0.11824113128602504,
+        0.13529293243390755
+      ],
+      "inside_prediction_interval": true,
+      "observed_minus_expected": -0.0014752030661919768,
+      "expected_leak_num_equivalent": 32.579127188011334,
+      "var_single_split_total_leaks": 24.995661065355783,
+      "n_seeds": 20,
+      "attempt_level": {
+        "deepseek-v4-pro": {
+          "observed_leak_mean": 0.16964980544747083,
+          "observed_leak_min": 0.11802853437094682,
+          "observed_leak_max": 0.21141374837872892,
+          "expected_leak": 0.1725357475262887,
+          "prediction_interval_95_normal": [
+            0.1605751420266802,
+            0.1844963530258972
+          ],
+          "inside_prediction_interval": true
+        },
+        "deepseek-flash": {
+          "observed_leak_mean": 0.1756160830090791,
+          "observed_leak_min": 0.12321660181582361,
+          "observed_leak_max": 0.22568093385214008,
+          "expected_leak": 0.17947715656540414,
+          "prediction_interval_95_normal": [
+            0.16691190072611856,
+            0.19204241240468972
+          ],
+          "inside_prediction_interval": true
+        }
+      }
+    },
+    "0.5": {
+      "p": "0.5",
+      "k_rule": "max(2, floor(1/2 * n_i))",
+      "observed_leak_mean": 0.07607003891050583,
+      "observed_leak_min": 0.042801556420233464,
+      "observed_leak_max": 0.11673151750972763,
+      "expected_leak": 0.07740746147506353,
+      "prediction_interval_95_normal": [
+        0.069876634058541,
+        0.08493828889158606
+      ],
+      "inside_prediction_interval": true,
+      "observed_minus_expected": -0.001337422564557697,
+      "expected_leak_num_equivalent": 19.893717599091328,
+      "var_single_split_total_leaks": 19.501566112186737,
+      "n_seeds": 20,
+      "attempt_level": {
+        "deepseek-v4-pro": {
+          "observed_leak_mean": 0.10992217898832686,
+          "observed_leak_min": 0.0609597924773022,
+          "observed_leak_max": 0.16990920881971466,
+          "expected_leak": 0.10958177175829285,
+          "prediction_interval_95_normal": [
+            0.0986453170783912,
+            0.1205182264381945
+          ],
+          "inside_prediction_interval": true
+        },
+        "deepseek-flash": {
+          "observed_leak_mean": 0.1158236057068742,
+          "observed_leak_min": 0.07133592736705577,
+          "observed_leak_max": 0.17898832684824903,
+          "expected_leak": 0.11452834299038699,
+          "prediction_interval_95_normal": [
+            0.1029997971267054,
+            0.12605688885406857
+          ],
+          "inside_prediction_interval": true
+        }
+      }
+    },
+    "2/3": {
+      "p": "2/3",
+      "k_rule": "max(2, floor(2/3 * n_i))",
+      "observed_leak_mean": 0.043968871595330736,
+      "observed_leak_min": 0.01556420233463035,
+      "observed_leak_max": 0.07003891050583658,
+      "expected_leak": 0.047380528953201086,
+      "prediction_interval_95_normal": [
+        0.040858551982590356,
+        0.053902505923811815
+      ],
+      "inside_prediction_interval": true,
+      "observed_minus_expected": -0.00341165735787035,
+      "expected_leak_num_equivalent": 12.17679594097268,
+      "var_single_split_total_leaks": 14.626574296846712,
+      "n_seeds": 20,
+      "attempt_level": {
+        "deepseek-v4-pro": {
+          "observed_leak_mean": 0.06199740596627756,
+          "observed_leak_min": 0.020752269779507133,
+          "observed_leak_max": 0.09987029831387809,
+          "expected_leak": 0.06858290137045545,
+          "prediction_interval_95_normal": [
+            0.058946899244070594,
+            0.0782189034968403
+          ],
+          "inside_prediction_interval": true
+        },
+        "deepseek-flash": {
+          "observed_leak_mean": 0.06588845654993515,
+          "observed_leak_min": 0.029831387808041506,
+          "observed_leak_max": 0.10894941634241245,
+          "expected_leak": 0.07149120565545301,
+          "prediction_interval_95_normal": [
+            0.06141093952720448,
+            0.08157147178370155
+          ],
+          "inside_prediction_interval": true
+        }
+      }
+    }
+  },
+  "d2_verdict": {
+    "supported_compatibility": true,
+    "statement": "本次数据与‘gate leak 主要由测试抽样算术解释’相容（四个 p 的观测均值都在 95% 预测区间内）",
+    "note": "描述性相容性检验，不证明算术是唯一原因；区间为正态近似。"
+  },
+  "frozen_original_split_reference": {
+    "candidate_leak_num": 27,
+    "candidate_leak_den": 257,
+    "candidate_leak_rate": 0.10505836575875487,
+    "attempt_leak": {
+      "deepseek-v4-pro": {
+        "num": 121,
+        "den": 771
+      },
+      "deepseek-flash": {
+        "num": 127,
+        "den": 771
+      }
+    },
+    "note": "original deterministic hash split; reference only, not one of the 20 random seeds"
+  },
+  "limitations": [
+    "Per-method labels were reconstructed from a full-suite run per candidate; if tests interact/order-depend, D2 assumption may fail despite matching frozen group labels.",
+    "Prediction interval is a normal approximation using exact moments; it is a compatibility check, not a confirmatory test.",
+    "The 20 deterministic seeds are treated as random split draws; no field/user sample was used.",
+    "D3 was not run; top1-top2 logprob median cannot establish that position preference is an artifact."
+  ],
+  "sources": {
+    "tasks": "classeval_fresh_holdout_20261230/data/classeval_tasks_87.json",
+    "pools": "classeval_fresh_holdout_20261230/results/candidate_pools.json",
+    "labels": "classeval_fresh_holdout_20261230/results/candidate_labels.csv",
+    "selection_records": "classeval_fresh_holdout_20261230/results/selection/*/records_all.json"
+  },
+  "runtime_seconds": 33.9
+}

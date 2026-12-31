@@ -1,0 +1,130 @@
+{
+  "analysis": "T6_validation",
+  "protocol_sha256": "9f28f6af3553cc68fe02267b5bafd9ec830909745bfbe1dd5322c6d595d1ed86",
+  "checks_total": 23,
+  "checks_passed": 23,
+  "checks_failed": [],
+  "checks": [
+    {
+      "name": "protocol_sha_unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "input_hashes_unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "old_manifest_sha_unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "old_files_1175_unchanged",
+      "pass": true,
+      "detail": "{'changed': [], 'missing': []}"
+    },
+    {
+      "name": "d1_selector_metrics_match_frozen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "d1_verdict_deepseek-v4-pro",
+      "pass": true,
+      "detail": "{'recomputed': ['always_kimi', 'always_qwen'], 'stored': ['always_kimi', 'always_qwen']}"
+    },
+    {
+      "name": "d1_verdict_deepseek-flash",
+      "pass": true,
+      "detail": "{'recomputed': [], 'stored': []}"
+    },
+    {
+      "name": "d1_overall_trigger_consistent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "d1_attempt_denominator_771",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "d1_one_pass_denominator_135",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "d2_method_cells_5809",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "d2_candidates_257",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "d2_rebuild_zero_mismatches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "d2_fallback_one_import_candidate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "d2_all_methods_accounted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "d2_split_rows_80",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "d2_each_p_has_20_seeds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "d2_csv_observed_matches_summary",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "d2_all_inside_prediction_interval",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "d2_independent_expected_0.25",
+      "pass": true,
+      "detail": "{'recomputed': [0.1621196961425732, 0.153189560724856, 0.1710498315602904]}"
+    },
+    {
+      "name": "d2_independent_expected_1/3",
+      "pass": true,
+      "detail": "{'recomputed': [0.12676703185996627, 0.11824113128602501, 0.13529293243390753]}"
+    },
+    {
+      "name": "d2_independent_expected_0.5",
+      "pass": true,
+      "detail": "{'recomputed': [0.07740746147506351, 0.06987663405854098, 0.08493828889158604]}"
+    },
+    {
+      "name": "d2_independent_expected_2/3",
+      "pass": true,
+      "detail": "{'recomputed': [0.04738052895320107, 0.04085855198259034, 0.0539025059238118]}"
+    }
+  ],
+  "notes": [
+    "Input/protocol/old-file hashes are checked against the frozen baseline and T6 freeze.",
+    "D1 verdict is recomputed from stored B1 rates and the pre-registered 1pp rule.",
+    "D2 expected values and normal intervals are independently recomputed from method outcomes; the split CSV is checked for 80 rows and 20 seeds/p.",
+    "Artifact consistency checks do not validate test semantics or replace human/external review."
+  ]
+}

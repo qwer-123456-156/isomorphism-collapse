@@ -1,0 +1,17 @@
+﻿scope,group,policy,model,B1_num,B1_den,B1_rate,coverage_num,coverage_den,coverage_rate,precision_num,precision_den,precision_rate,note
+all_attempts,selector,selector_deepseek-v4-pro,deepseek-v4-pro,459,771,0.5953307392996109,542,771,0.7029831387808041,421,542,0.7767527675276753,frozen top-1 record
+all_attempts,selector,selector_deepseek-flash,deepseek-flash,473,771,0.6134889753566797,555,771,0.7198443579766537,428,555,0.7711711711711712,frozen top-1 record
+all_attempts,baseline,always_kimi,common,459,771,0.5953307392996109,540,771,0.7003891050583657,423,540,0.7833333333333333,
+all_attempts,baseline,always_qwen,common,459,771,0.5953307392996109,540,771,0.7003891050583657,423,540,0.7833333333333333,source fallback candidate_index=0 where absent
+all_attempts,baseline,always_gemma,common,117,771,0.1517509727626459,117,771,0.1517509727626459,108,117,0.9230769230769231,source fallback candidate_index=0 where absent
+all_attempts,baseline,always_first,common,345,771,0.4474708171206226,399,771,0.5175097276264592,318,399,0.7969924812030075,
+all_attempts,baseline,always_longest_code,common,369,771,0.4785992217898833,414,771,0.5369649805447471,333,414,0.8043478260869565,
+one_pass,selector,selector_deepseek-v4-pro,deepseek-v4-pro,69,135,0.5111111111111111,90,135,0.6666666666666666,60,90,0.6666666666666666,15 one-pass tasks
+one_pass,selector,selector_deepseek-flash,deepseek-flash,77,135,0.5703703703703704,88,135,0.6518518518518519,63,88,0.7159090909090909,15 one-pass tasks
+one_pass,baseline,always_kimi,common,63,135,0.4666666666666667,72,135,0.5333333333333333,54,72,0.75,15 one-pass tasks
+one_pass,baseline,always_qwen,common,63,135,0.4666666666666667,81,135,0.6,54,81,0.6666666666666666,15 one-pass tasks
+one_pass,baseline,always_gemma,common,9,135,0.06666666666666667,9,135,0.06666666666666667,9,9,1.0,15 one-pass tasks
+one_pass,baseline,always_first,common,45,135,0.3333333333333333,54,135,0.4,39,54,0.7222222222222222,15 one-pass tasks
+one_pass,baseline,always_longest_code,common,45,135,0.3333333333333333,54,135,0.4,36,54,0.6666666666666666,15 one-pass tasks
+source_present_only,baseline_sensitivity,always_qwen,common,453,765,0.592156862745098,534,765,0.6980392156862745,417,534,0.7808988764044944,tasks where source exists; main decision still uses all attempts
+source_present_only,baseline_sensitivity,always_gemma,common,105,753,0.1394422310756972,105,753,0.1394422310756972,96,105,0.9142857142857143,tasks where source exists; main decision still uses all attempts
