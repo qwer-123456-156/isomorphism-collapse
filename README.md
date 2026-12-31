@@ -50,7 +50,7 @@ python examples/check_published_frontier.py
 
 内置单元测试；更多说明见 [verification_kit/README.md](verification_kit/README.md) 与 [TUTORIAL.md](verification_kit/TUTORIAL.md)。
 
-**主梁实验（语义缓存留出）**：[REPORT_SEMCACHE.md](semcache_holdout_20261231/REPORT_SEMCACHE.md) —— 纯合成（非实测）、非真实用户研究、未人工复核。
+**主梁实验（语义缓存留出）**：[REPORT_SEMCACHE.md](semcache_holdout_20261231/REPORT_SEMCACHE.md) · [R3 修正增补](reports/semcache_R3_addendum_20261231.md) —— 纯合成（非实测）、非真实用户研究、未人工复核。
 
 **第一次来，先看：** [交互全景台](https://qwer-123456-156.github.io/isomorphism-public/atlas_20261226/) · [核心研究摘要](README_SUMMARY.md) · [最新强模型复核（2026-12-30）](gate_leak_frontier_review_20261230/SUMMARY_AND_BOUNDARIES.md) · [开放验证工具包 v0.1](verification_kit/README.md) · [公开站](https://qwer-123456-156.github.io/isomorphism-public/) · [全部实验目录一览](reports/INDEX.md)
 
