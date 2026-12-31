@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_75",
+  "task_index": 61,
+  "class_name": "ShoppingCart",
+  "candidate_index": 0,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "cad1dff20edea750244f7f8cff7d16e5be08298a9feca8660e7c50044b0d8440",
+  "side": "public",
+  "status": "pass",
+  "timed_out": false,
+  "returncode": 0,
+  "result": {
+    "success": true,
+    "tests_run": 7,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 7
+  },
+  "stdout": "test_add_item_3 (classeval_candidate_under_test.ShoppingCartTestAddItem.test_add_item_3) ... ok\ntest_view_items_3 (classeval_candidate_under_test.ShoppingCartTestViewItems.test_view_items_3) ... ok\ntest_view_items_2 (classeval_candidate_under_test.ShoppingCartTestViewItems.test_view_items_2) ... ok\ntest_add_item_2 (classeval_candidate_under_test.ShoppingCartTestAddItem.test_add_item_2) ... ok\ntest_view_items_5 (classeval_candidate_under_test.ShoppingCartTestViewItems.test_view_items_5) ... ok\ntest_remove_item_2 (classeval_candidate_under_test.ShoppingCartTestRemoveItem.test_remove_item_2) ... ok\ntest_add_item_5 (classeval_candidate_under_test.ShoppingCartTestAddItem.test_add_item_5) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.000s\n\nOK\n__CLASSEVAL_RESULT__{\"success\": true, \"tests_run\": 7, \"failures\": 0, \"errors\": 0, \"skipped\": 0, \"selected_count\": 7}\n",
+  "stderr": "",
+  "frozen_label": "pass"
+}

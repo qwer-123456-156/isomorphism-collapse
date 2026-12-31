@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_75",
+  "task_index": 61,
+  "class_name": "ShoppingCart",
+  "candidate_index": 1,
+  "generator_model": "qwen4-max",
+  "code_sha256": "d0b841fe63268375f2879e9a6537ac5738d14f9c306e009633d0bf0a3e0838a7",
+  "side": "private",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 16,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 16
+  },
+  "stdout": "test_remove_item_5 (classeval_candidate_under_test.ShoppingCartTestRemoveItem.test_remove_item_5) ... ok\ntest_view_items_4 (classeval_candidate_under_test.ShoppingCartTestViewItems.test_view_items_4) ... ok\ntest_remove_item_1 (classeval_candidate_under_test.ShoppingCartTestRemoveItem.test_remove_item_1) ... ok\ntest_add_item_6 (classeval_candidate_under_test.ShoppingCartTestAddItem.test_add_item_6) ... FAIL\ntest_add_item_1 (classeval_candidate_under_test.ShoppingCartTestAddItem.test_add_item_1) ... ok\ntest_remove_item_6 (classeval_candidate_under_test.ShoppingCartTestRemoveItem.test_remove_item_6) ... ok\ntest_total_price_4 (classeval_candidate_under_test.ShoppingCartTestTotalPrice.test_total_price_4) ... ok\ntest_view_items_1 (classeval_candidate_under_test.ShoppingCartTestViewItems.test_view_items_1) ... ok\ntest_total_price_1 (classeval_candidate_under_test.ShoppingCartTestTotalPrice.test_total_price_1) ... ok\ntest_total_price_5 (classeval_candidate_under_test.ShoppingCartTestTotalPrice.test_total_price_5) ... ok\ntest_total_price_3 (classeval_candidate_under_test.ShoppingCartTestTotalPrice.test_total_price_3) ... ok\ntest_total_price_2 (classeval_candidate_under_test.ShoppingCartTestTotalPrice.test_total_price_2) ... ok\ntest_add_item_4 (classeval_candidate_under_test.ShoppingCartTestAddItem.test_add_item_4) ... ok\ntest_shoppingcart (classeval_candidate_under_test.ShoppingCartTest.test_shoppingcart) ... ok\ntest_remove_item_3 (classeval_candidate_under_test.ShoppingCartTestRemoveItem.test_remove_item_3) ... ok\ntest_remove_item_4 (classeval_candidate_under_test.ShoppingCartTestRemoveItem.test_remove_item_4) ... ok\n\n======================================================================\nFAIL: test_add_item_6 (classeval_candidate_under_test.ShoppingCartTestAddItem.test_add_item_6)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_75_c1_private\\candidate_under_test.py\", line 105, in test_add_item_6\n    self.assertEqual(shoppingcart.items, {\"apple\": {\"price\": 1, \"quantity\": 5}})\nAssertionError: {'apple': {'price': 1, 'quantity': 10}} != {'apple': {'price': 1, 'quantity': 5}}\n- {'apple': {'price': 1, 'quantity': 10}}\n?                                    ^^\n\n+ {'apple': {'price': 1, 'quantity': 5}}\n?                                    ^\n\n\n----------------------------------------------------------------------\nRan 16 tests in 0.001s\n\nFAILED (failures=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 16, \"failures\": 1, \"errors\": 0, \"skipped\": 0, \"selected_count\": 16}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

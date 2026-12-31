@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_67",
+  "task_index": 53,
+  "class_name": "Order",
+  "candidate_index": 1,
+  "generator_model": "qwen4-max",
+  "code_sha256": "39a829baf399a018b51ea59e2e3c448725f6108131d31874b97b0a5c2ee209b4",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 5,
+    "failures": 3,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 5
+  },
+  "stdout": "test_add_dish_1 (classeval_candidate_under_test.OrderTestAddDish.test_add_dish_1) ... ok\ntest_checkout_1 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_1) ... FAIL\ntest_calculate_total_5 (classeval_candidate_under_test.OrderTestCalculateTotal.test_calculate_total_5) ... ok\ntest_order (classeval_candidate_under_test.OrderTest.test_order) ... FAIL\ntest_checkout_5 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_5) ... FAIL\n\n======================================================================\nFAIL: test_checkout_1 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_1)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_67_c1_public\\candidate_under_test.py\", line 237, in test_checkout_1\n    self.assertEqual([], self.order.selected_dishes)\nAssertionError: Lists differ: [] != [{'dish': 'dish1', 'price': 10, 'count': 2[41 chars]: 2}]\n\nSecond list contains 2 additional elements.\nFirst extra element 0:\n{'dish': 'dish1', 'price': 10, 'count': 2}\n\n- []\n+ [{'count': 2, 'dish': 'dish1', 'price': 10},\n+  {'count': 2, 'dish': 'dish3', 'price': 20}]\n\n======================================================================\nFAIL: test_order (classeval_candidate_under_test.OrderTest.test_order)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_67_c1_public\\candidate_under_test.py\", line 317, in test_order\n    self.assertEqual([], self.order.selected_dishes)\nAssertionError: Lists differ: [] != [{'dish': 'dish1', 'price': 10, 'count': 2[41 chars]: 2}]\n\nSecond list contains 2 additional elements.\nFirst extra element 0:\n{'dish': 'dish1', 'price': 10, 'count': 2}\n\n- []\n+ [{'count': 2, 'dish': 'dish1', 'price': 10},\n+  {'count': 2, 'dish': 'dish3', 'price': 20}]\n\n======================================================================\nFAIL: test_checkout_5 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_5)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_67_c1_public\\candidate_under_test.py\", line 291, in test_checkout_5\n    self.assertEqual([], self.order.selected_dishes)\nAssertionError: Lists differ: [] != [{'dish': 'dish1', 'price': 10, 'count': 5[41 chars]: 5}]\n\nSecond list contains 2 additional elements.\nFirst extra element 0:\n{'dish': 'dish1', 'price': 10, 'count': 5}\n\n- []\n+ [{'count': 5, 'dish': 'dish1', 'price': 10},\n+  {'count': 5, 'dish': 'dish3', 'price': 20}]\n\n----------------------------------------------------------------------\nRan 5 tests in 0.001s\n\nFAILED (failures=3)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 5, \"failures\": 3, \"errors\": 0, \"skipped\": 0, \"selected_count\": 5}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

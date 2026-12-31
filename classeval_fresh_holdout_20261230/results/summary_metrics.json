@@ -1,0 +1,823 @@
+{
+  "experiment": "classeval_fresh_holdout_20261230",
+  "inputs": {
+    "pools_sha256": "fb204aaf85fa9308a52f2a415a0c117687d3b81c64e79f0c92e17c028ff69fed",
+    "test_results_sha256": "f081af76e61698b28ae9cfc2baa7c3722791624e73d61fe3b0e8d7664b5c2b54"
+  },
+  "n_tasks_with_pool": 87,
+  "task_class_counts": {
+    "zero_pass": 27,
+    "multi_pass": 45,
+    "one_pass": 15
+  },
+  "task_class_counts_exact": {
+    "0": 27,
+    "2": 35,
+    "3": 10,
+    "1": 15
+  },
+  "models": {
+    "deepseek-v4-pro": {
+      "model": "deepseek-v4-pro",
+      "planned_attempts": 771,
+      "observed_records": 771,
+      "valid_attempts": 771,
+      "valid_rate": 1.0,
+      "invalid_attempts": 0,
+      "missing_records": 0,
+      "primary": {
+        "B1": {
+          "num": 459,
+          "den": 771,
+          "estimate": 0.5953307392996109
+        },
+        "coverage": {
+          "num": 542,
+          "den": 771,
+          "estimate": 0.7029831387808041
+        },
+        "precision": {
+          "num": 421,
+          "den": 542,
+          "estimate": 0.7767527675276753
+        },
+        "zero_pass_acceptance": {
+          "num": 91,
+          "den": 240,
+          "estimate": 0.37916666666666665,
+          "zero_pass_tasks": 27,
+          "zero_pass_wrong_accepts": 91
+        }
+      },
+      "bootstrap": {
+        "B1": {
+          "estimate": 0.5953307392996109,
+          "ci95_low": 0.49870801033591733,
+          "ci95_high": 0.6916010498687664,
+          "n_resamples": 10000,
+          "n_non_na": 10000,
+          "n_na": 0,
+          "point_num": 459,
+          "point_den": 771
+        },
+        "coverage": {
+          "estimate": 0.7029831387808041,
+          "ci95_low": 0.6130718954248366,
+          "ci95_high": 0.7871822308690012,
+          "n_resamples": 10000,
+          "n_non_na": 10000,
+          "n_na": 0,
+          "point_num": 542,
+          "point_den": 771
+        },
+        "precision": {
+          "estimate": 0.7767527675276753,
+          "ci95_low": 0.6726285491491215,
+          "ci95_high": 0.874099359057027,
+          "n_resamples": 10000,
+          "n_non_na": 10000,
+          "n_na": 0,
+          "point_num": 421,
+          "point_den": 542
+        },
+        "zero_pass_acceptance": {
+          "estimate": 0.37916666666666665,
+          "ci95_low": 0.205761316872428,
+          "ci95_high": 0.5541666666666667,
+          "n_resamples": 10000,
+          "n_non_na": 10000,
+          "n_na": 0,
+          "point_num": 91,
+          "point_den": 240
+        }
+      },
+      "full_sensitivity": {
+        "undecided_as_fail": {
+          "B1": {
+            "num": 459,
+            "den": 771,
+            "estimate": 0.5953307392996109
+          },
+          "coverage": {
+            "num": 542,
+            "den": 771,
+            "estimate": 0.7029831387808041
+          },
+          "precision": {
+            "num": 421,
+            "den": 542,
+            "estimate": 0.7767527675276753
+          },
+          "zero_pass_acceptance": {
+            "num": 91,
+            "den": 240,
+            "estimate": 0.37916666666666665,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 91
+          }
+        },
+        "undecided_as_pass": {
+          "B1": {
+            "num": 459,
+            "den": 771,
+            "estimate": 0.5953307392996109
+          },
+          "coverage": {
+            "num": 542,
+            "den": 771,
+            "estimate": 0.7029831387808041
+          },
+          "precision": {
+            "num": 421,
+            "den": 542,
+            "estimate": 0.7767527675276753
+          },
+          "zero_pass_acceptance": {
+            "num": 91,
+            "den": 240,
+            "estimate": 0.37916666666666665,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 91
+          }
+        }
+      },
+      "judgeability": {
+        "tasks_with_candidate_pool": 87,
+        "tasks_all_candidates_final_conclusive": 87,
+        "task_final_judgeable_share": 1.0,
+        "candidate_final_conclusive": 257,
+        "candidate_total": 257,
+        "candidate_final_judgeable_share": 1.0,
+        "valid_attempt_top1_final_conclusive": 771,
+        "valid_attempt_top1_final_judgeable_share": 1.0,
+        "valid_attempt_top1_gate_conclusive": 771,
+        "gate_judgeable_share": 1.0,
+        "accepted_final_undecided": 0,
+        "accepted_final_fail": 121
+      },
+      "random_baseline_expected_B1_on_classified_attempts": 0.4474708171206226,
+      "by_seed": {
+        "20270101": {
+          "B1": {
+            "num": 153,
+            "den": 257,
+            "estimate": 0.5953307392996109
+          },
+          "coverage": {
+            "num": 183,
+            "den": 257,
+            "estimate": 0.7120622568093385
+          },
+          "precision": {
+            "num": 140,
+            "den": 183,
+            "estimate": 0.7650273224043715
+          },
+          "zero_pass_acceptance": {
+            "num": 32,
+            "den": 80,
+            "estimate": 0.4,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 32
+          }
+        },
+        "20270102": {
+          "B1": {
+            "num": 152,
+            "den": 257,
+            "estimate": 0.5914396887159533
+          },
+          "coverage": {
+            "num": 180,
+            "den": 257,
+            "estimate": 0.7003891050583657
+          },
+          "precision": {
+            "num": 140,
+            "den": 180,
+            "estimate": 0.7777777777777778
+          },
+          "zero_pass_acceptance": {
+            "num": 29,
+            "den": 80,
+            "estimate": 0.3625,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 29
+          }
+        },
+        "20270103": {
+          "B1": {
+            "num": 154,
+            "den": 257,
+            "estimate": 0.5992217898832685
+          },
+          "coverage": {
+            "num": 179,
+            "den": 257,
+            "estimate": 0.6964980544747081
+          },
+          "precision": {
+            "num": 141,
+            "den": 179,
+            "estimate": 0.7877094972067039
+          },
+          "zero_pass_acceptance": {
+            "num": 30,
+            "den": 80,
+            "estimate": 0.375,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 30
+          }
+        }
+      },
+      "by_n_options": {
+        "2": {
+          "B1": {
+            "num": 18,
+            "den": 24,
+            "estimate": 0.75
+          },
+          "coverage": {
+            "num": 18,
+            "den": 24,
+            "estimate": 0.75
+          },
+          "precision": {
+            "num": 18,
+            "den": 18,
+            "estimate": 1.0
+          },
+          "zero_pass_acceptance": {
+            "num": 0,
+            "den": 6,
+            "estimate": 0.0,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 0
+          }
+        },
+        "3": {
+          "B1": {
+            "num": 441,
+            "den": 747,
+            "estimate": 0.5903614457831325
+          },
+          "coverage": {
+            "num": 524,
+            "den": 747,
+            "estimate": 0.7014725568942436
+          },
+          "precision": {
+            "num": 403,
+            "den": 524,
+            "estimate": 0.7690839694656488
+          },
+          "zero_pass_acceptance": {
+            "num": 91,
+            "den": 234,
+            "estimate": 0.3888888888888889,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 91
+          }
+        }
+      },
+      "by_task_class": {
+        "zero_pass": {
+          "B1": {
+            "num": 0,
+            "den": 240,
+            "estimate": 0.0
+          },
+          "coverage": {
+            "num": 91,
+            "den": 240,
+            "estimate": 0.37916666666666665
+          },
+          "precision": {
+            "num": 0,
+            "den": 91,
+            "estimate": 0.0
+          },
+          "zero_pass_acceptance": {
+            "num": 91,
+            "den": 240,
+            "estimate": 0.37916666666666665,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 91
+          }
+        },
+        "one_pass": {
+          "B1": {
+            "num": 69,
+            "den": 135,
+            "estimate": 0.5111111111111111
+          },
+          "coverage": {
+            "num": 90,
+            "den": 135,
+            "estimate": 0.6666666666666666
+          },
+          "precision": {
+            "num": 60,
+            "den": 90,
+            "estimate": 0.6666666666666666
+          },
+          "zero_pass_acceptance": {
+            "num": 0,
+            "den": 0,
+            "estimate": null,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 0
+          }
+        },
+        "multi_pass": {
+          "B1": {
+            "num": 390,
+            "den": 396,
+            "estimate": 0.9848484848484849
+          },
+          "coverage": {
+            "num": 361,
+            "den": 396,
+            "estimate": 0.9116161616161617
+          },
+          "precision": {
+            "num": 361,
+            "den": 361,
+            "estimate": 1.0
+          },
+          "zero_pass_acceptance": {
+            "num": 0,
+            "den": 0,
+            "estimate": null,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 0
+          }
+        },
+        "unclassified": {
+          "B1": {
+            "num": 0,
+            "den": 0,
+            "estimate": null
+          },
+          "coverage": {
+            "num": 0,
+            "den": 0,
+            "estimate": null
+          },
+          "precision": {
+            "num": 0,
+            "den": 0,
+            "estimate": null
+          },
+          "zero_pass_acceptance": {
+            "num": 0,
+            "den": 0,
+            "estimate": null,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 0
+          }
+        }
+      },
+      "all_planned_conservative": {
+        "planned_attempts": 771,
+        "observed_records": 771,
+        "missing_records": 0,
+        "invalid_records": 0,
+        "B1_missing_as_miss": {
+          "num": 459,
+          "den": 771,
+          "estimate": 0.5953307392996109
+        },
+        "coverage_missing_as_not_accepted": {
+          "num": 542,
+          "den": 771,
+          "estimate": 0.7029831387808041
+        }
+      },
+      "selection_cost_cny": 4.7670108
+    },
+    "deepseek-flash": {
+      "model": "deepseek-flash",
+      "planned_attempts": 771,
+      "observed_records": 771,
+      "valid_attempts": 771,
+      "valid_rate": 1.0,
+      "invalid_attempts": 0,
+      "missing_records": 0,
+      "primary": {
+        "B1": {
+          "num": 473,
+          "den": 771,
+          "estimate": 0.6134889753566797
+        },
+        "coverage": {
+          "num": 555,
+          "den": 771,
+          "estimate": 0.7198443579766537
+        },
+        "precision": {
+          "num": 428,
+          "den": 555,
+          "estimate": 0.7711711711711712
+        },
+        "zero_pass_acceptance": {
+          "num": 102,
+          "den": 240,
+          "estimate": 0.425,
+          "zero_pass_tasks": 27,
+          "zero_pass_wrong_accepts": 102
+        }
+      },
+      "bootstrap": {
+        "B1": {
+          "estimate": 0.6134889753566797,
+          "ci95_low": 0.514209153249851,
+          "ci95_high": 0.7131782945736435,
+          "n_resamples": 10000,
+          "n_non_na": 10000,
+          "n_na": 0,
+          "point_num": 473,
+          "point_den": 771
+        },
+        "coverage": {
+          "estimate": 0.7198443579766537,
+          "ci95_low": 0.6276003370098039,
+          "ci95_high": 0.8057796608431758,
+          "n_resamples": 10000,
+          "n_non_na": 10000,
+          "n_na": 0,
+          "point_num": 555,
+          "point_den": 771
+        },
+        "precision": {
+          "estimate": 0.7711711711711712,
+          "ci95_low": 0.663495292057124,
+          "ci95_high": 0.869245260917947,
+          "n_resamples": 10000,
+          "n_non_na": 10000,
+          "n_na": 0,
+          "point_num": 428,
+          "point_den": 555
+        },
+        "zero_pass_acceptance": {
+          "estimate": 0.425,
+          "ci95_low": 0.24166666666666667,
+          "ci95_high": 0.6083333333333333,
+          "n_resamples": 10000,
+          "n_non_na": 10000,
+          "n_na": 0,
+          "point_num": 102,
+          "point_den": 240
+        }
+      },
+      "full_sensitivity": {
+        "undecided_as_fail": {
+          "B1": {
+            "num": 473,
+            "den": 771,
+            "estimate": 0.6134889753566797
+          },
+          "coverage": {
+            "num": 555,
+            "den": 771,
+            "estimate": 0.7198443579766537
+          },
+          "precision": {
+            "num": 428,
+            "den": 555,
+            "estimate": 0.7711711711711712
+          },
+          "zero_pass_acceptance": {
+            "num": 102,
+            "den": 240,
+            "estimate": 0.425,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 102
+          }
+        },
+        "undecided_as_pass": {
+          "B1": {
+            "num": 473,
+            "den": 771,
+            "estimate": 0.6134889753566797
+          },
+          "coverage": {
+            "num": 555,
+            "den": 771,
+            "estimate": 0.7198443579766537
+          },
+          "precision": {
+            "num": 428,
+            "den": 555,
+            "estimate": 0.7711711711711712
+          },
+          "zero_pass_acceptance": {
+            "num": 102,
+            "den": 240,
+            "estimate": 0.425,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 102
+          }
+        }
+      },
+      "judgeability": {
+        "tasks_with_candidate_pool": 87,
+        "tasks_all_candidates_final_conclusive": 87,
+        "task_final_judgeable_share": 1.0,
+        "candidate_final_conclusive": 257,
+        "candidate_total": 257,
+        "candidate_final_judgeable_share": 1.0,
+        "valid_attempt_top1_final_conclusive": 771,
+        "valid_attempt_top1_final_judgeable_share": 1.0,
+        "valid_attempt_top1_gate_conclusive": 771,
+        "gate_judgeable_share": 1.0,
+        "accepted_final_undecided": 0,
+        "accepted_final_fail": 127
+      },
+      "random_baseline_expected_B1_on_classified_attempts": 0.4474708171206226,
+      "by_seed": {
+        "20270101": {
+          "B1": {
+            "num": 158,
+            "den": 257,
+            "estimate": 0.6147859922178989
+          },
+          "coverage": {
+            "num": 185,
+            "den": 257,
+            "estimate": 0.7198443579766537
+          },
+          "precision": {
+            "num": 143,
+            "den": 185,
+            "estimate": 0.772972972972973
+          },
+          "zero_pass_acceptance": {
+            "num": 33,
+            "den": 80,
+            "estimate": 0.4125,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 33
+          }
+        },
+        "20270102": {
+          "B1": {
+            "num": 157,
+            "den": 257,
+            "estimate": 0.6108949416342413
+          },
+          "coverage": {
+            "num": 184,
+            "den": 257,
+            "estimate": 0.7159533073929961
+          },
+          "precision": {
+            "num": 141,
+            "den": 184,
+            "estimate": 0.7663043478260869
+          },
+          "zero_pass_acceptance": {
+            "num": 35,
+            "den": 80,
+            "estimate": 0.4375,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 35
+          }
+        },
+        "20270103": {
+          "B1": {
+            "num": 158,
+            "den": 257,
+            "estimate": 0.6147859922178989
+          },
+          "coverage": {
+            "num": 186,
+            "den": 257,
+            "estimate": 0.7237354085603113
+          },
+          "precision": {
+            "num": 144,
+            "den": 186,
+            "estimate": 0.7741935483870968
+          },
+          "zero_pass_acceptance": {
+            "num": 34,
+            "den": 80,
+            "estimate": 0.425,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 34
+          }
+        }
+      },
+      "by_n_options": {
+        "2": {
+          "B1": {
+            "num": 18,
+            "den": 24,
+            "estimate": 0.75
+          },
+          "coverage": {
+            "num": 18,
+            "den": 24,
+            "estimate": 0.75
+          },
+          "precision": {
+            "num": 18,
+            "den": 18,
+            "estimate": 1.0
+          },
+          "zero_pass_acceptance": {
+            "num": 0,
+            "den": 6,
+            "estimate": 0.0,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 0
+          }
+        },
+        "3": {
+          "B1": {
+            "num": 455,
+            "den": 747,
+            "estimate": 0.6091030789825971
+          },
+          "coverage": {
+            "num": 537,
+            "den": 747,
+            "estimate": 0.7188755020080321
+          },
+          "precision": {
+            "num": 410,
+            "den": 537,
+            "estimate": 0.7635009310986964
+          },
+          "zero_pass_acceptance": {
+            "num": 102,
+            "den": 234,
+            "estimate": 0.4358974358974359,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 102
+          }
+        }
+      },
+      "by_task_class": {
+        "zero_pass": {
+          "B1": {
+            "num": 0,
+            "den": 240,
+            "estimate": 0.0
+          },
+          "coverage": {
+            "num": 102,
+            "den": 240,
+            "estimate": 0.425
+          },
+          "precision": {
+            "num": 0,
+            "den": 102,
+            "estimate": 0.0
+          },
+          "zero_pass_acceptance": {
+            "num": 102,
+            "den": 240,
+            "estimate": 0.425,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 102
+          }
+        },
+        "one_pass": {
+          "B1": {
+            "num": 77,
+            "den": 135,
+            "estimate": 0.5703703703703704
+          },
+          "coverage": {
+            "num": 88,
+            "den": 135,
+            "estimate": 0.6518518518518519
+          },
+          "precision": {
+            "num": 63,
+            "den": 88,
+            "estimate": 0.7159090909090909
+          },
+          "zero_pass_acceptance": {
+            "num": 0,
+            "den": 0,
+            "estimate": null,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 0
+          }
+        },
+        "multi_pass": {
+          "B1": {
+            "num": 396,
+            "den": 396,
+            "estimate": 1.0
+          },
+          "coverage": {
+            "num": 365,
+            "den": 396,
+            "estimate": 0.9217171717171717
+          },
+          "precision": {
+            "num": 365,
+            "den": 365,
+            "estimate": 1.0
+          },
+          "zero_pass_acceptance": {
+            "num": 0,
+            "den": 0,
+            "estimate": null,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 0
+          }
+        },
+        "unclassified": {
+          "B1": {
+            "num": 0,
+            "den": 0,
+            "estimate": null
+          },
+          "coverage": {
+            "num": 0,
+            "den": 0,
+            "estimate": null
+          },
+          "precision": {
+            "num": 0,
+            "den": 0,
+            "estimate": null
+          },
+          "zero_pass_acceptance": {
+            "num": 0,
+            "den": 0,
+            "estimate": null,
+            "zero_pass_tasks": 27,
+            "zero_pass_wrong_accepts": 0
+          }
+        }
+      },
+      "all_planned_conservative": {
+        "planned_attempts": 771,
+        "observed_records": 771,
+        "missing_records": 0,
+        "invalid_records": 0,
+        "B1_missing_as_miss": {
+          "num": 473,
+          "den": 771,
+          "estimate": 0.6134889753566797
+        },
+        "coverage_missing_as_not_accepted": {
+          "num": 555,
+          "den": 771,
+          "estimate": 0.7198443579766537
+        }
+      },
+      "selection_cost_cny": 0.94142852
+    }
+  },
+  "generation": {
+    "kimi-k3.1-pro": {
+      "planned": 87,
+      "records": 87,
+      "ok": 87,
+      "valid": 87,
+      "finish_reason_counts": {
+        "stop": 87
+      },
+      "estimated_cost_cny": 10.55204
+    },
+    "qwen4-max": {
+      "planned": 87,
+      "records": 87,
+      "ok": 87,
+      "valid": 87,
+      "finish_reason_counts": {
+        "stop": 87
+      },
+      "estimated_cost_cny": 2.48403
+    },
+    "gemma-2-2b-it-q4km": {
+      "planned": 87,
+      "records": 87,
+      "ok": 87,
+      "valid": 84,
+      "finish_reason_counts": {
+        "stop": 87
+      },
+      "estimated_cost_cny": 0.0
+    }
+  },
+  "sampling": {
+    "bootstrap_unit": "task; all seeds/rotations/attempts travel together",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20270104,
+    "ci": "percentile 95%",
+    "zero_denominator": "NA; no imputation"
+  },
+  "notes": [
+    "No old Collu-Bench results were used as inputs or backfilled.",
+    "No human review was performed.",
+    "Tests are official ClassEval tests split at method level before candidate generation."
+  ]
+}

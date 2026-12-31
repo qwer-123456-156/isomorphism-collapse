@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_88",
+  "task_index": 75,
+  "class_name": "TriCalculator",
+  "candidate_index": 0,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "3d1c7ebcce2e0199da0382da2ac044719e6bf3136cda85370a4cde9883c10934",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 8,
+    "failures": 0,
+    "errors": 1,
+    "skipped": 0,
+    "selected_count": 8
+  },
+  "stdout": "test_sin_4 (classeval_candidate_under_test.TriCalculatorTestSin.test_sin_4) ... ok\ntest_factorial_2 (classeval_candidate_under_test.TriCalculatorTestFactorial.test_factorial_2) ... ok\ntest_taylor_2 (classeval_candidate_under_test.TriCalculatorTestTaylor.test_taylor_2) ... ok\ntest_tan_2 (classeval_candidate_under_test.TriCalculatorTestTan.test_tan_2) ... ERROR\ntest_sin_2 (classeval_candidate_under_test.TriCalculatorTestSin.test_sin_2) ... ok\ntest_sin_5 (classeval_candidate_under_test.TriCalculatorTestSin.test_sin_5) ... ok\ntest_cos_4 (classeval_candidate_under_test.TriCalculatorTestCos.test_cos_4) ... ok\ntest_sin_1 (classeval_candidate_under_test.TriCalculatorTestSin.test_sin_1) ... ok\n\n======================================================================\nERROR: test_tan_2 (classeval_candidate_under_test.TriCalculatorTestTan.test_tan_2)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_88_c0_public\\candidate_under_test.py\", line 174, in test_tan_2\n    self.assertEqual(tricalculator.tan(90), False)\n                     ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_88_c0_public\\candidate_under_test.py\", line 73, in tan\n    return round(self.sin(x) / self.cos(x), 10)\n                 ~~~~~~~~~~~~^~~~~~~~~~~~~\nZeroDivisionError: float division by zero\n\n----------------------------------------------------------------------\nRan 8 tests in 0.001s\n\nFAILED (errors=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 8, \"failures\": 0, \"errors\": 1, \"skipped\": 0, \"selected_count\": 8}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_23",
+  "task_index": 14,
+  "class_name": "CombinationCalculator",
+  "candidate_index": 0,
+  "generator_model": "qwen4-max",
+  "code_sha256": "1d22ae75eaa6d1c96dec9b276174651381e391cb1a93a58dc62448a1e850daaa",
+  "side": "public",
+  "status": "pass",
+  "timed_out": false,
+  "returncode": 0,
+  "result": {
+    "success": true,
+    "tests_run": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 8
+  },
+  "stdout": "test_count (classeval_candidate_under_test.CombinationCalculatorTestCount.test_count) ... ok\ntest_select2 (classeval_candidate_under_test.CombinationCalculatorTestSelect2.test_select2) ... ok\ntest_select_5 (classeval_candidate_under_test.CombinationCalculatorTestSelect.test_select_5) ... ok\ntest_select_2 (classeval_candidate_under_test.CombinationCalculatorTestSelect.test_select_2) ... ok\ntest_select2_3 (classeval_candidate_under_test.CombinationCalculatorTestSelect2.test_select2_3) ... ok\ntest_count_all_2 (classeval_candidate_under_test.CombinationCalculatorTestCountAll.test_count_all_2) ... ok\ntest_count_3 (classeval_candidate_under_test.CombinationCalculatorTestCount.test_count_3) ... ok\ntest_count_5 (classeval_candidate_under_test.CombinationCalculatorTestCount.test_count_5) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.000s\n\nOK\n__CLASSEVAL_RESULT__{\"success\": true, \"tests_run\": 8, \"failures\": 0, \"errors\": 0, \"skipped\": 0, \"selected_count\": 8}\n",
+  "stderr": "",
+  "frozen_label": "pass"
+}

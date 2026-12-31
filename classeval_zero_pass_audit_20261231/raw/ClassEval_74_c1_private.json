@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_74",
+  "task_index": 60,
+  "class_name": "Server",
+  "candidate_index": 1,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "485c64b36d489e40a42ffe07425256baae8f12ff7345e2fa3d59b6bd7a180c85",
+  "side": "private",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 18,
+    "failures": 2,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 18
+  },
+  "stdout": "test_del_white_list_4 (classeval_candidate_under_test.ServerTestDelWhiteList.test_del_white_list_4) ... ok\ntest_add_white_list_2 (classeval_candidate_under_test.ServerTestAddWhiteList.test_add_white_list_2) ... ok\ntest_add_white_list_3 (classeval_candidate_under_test.ServerTestAddWhiteList.test_add_white_list_3) ... ok\ntest_recv_5 (classeval_candidate_under_test.ServerTestRecv.test_recv_5) ... FAIL\ntest_add_white_list_1 (classeval_candidate_under_test.ServerTestAddWhiteList.test_add_white_list_1) ... ok\ntest_send_1 (classeval_candidate_under_test.ServerTestSend.test_send_1) ... ok\ntest_add_white_list_5 (classeval_candidate_under_test.ServerTestAddWhiteList.test_add_white_list_5) ... ok\ntest_send_4 (classeval_candidate_under_test.ServerTestSend.test_send_4) ... ok\ntest_recv_1 (classeval_candidate_under_test.ServerTestRecv.test_recv_1) ... ok\ntest_recv_3 (classeval_candidate_under_test.ServerTestRecv.test_recv_3) ... FAIL\ntest_show_2 (classeval_candidate_under_test.ServerTestShow.test_show_2) ... ok\ntest_show_3 (classeval_candidate_under_test.ServerTestShow.test_show_3) ... ok\ntest_add_white_list_4 (classeval_candidate_under_test.ServerTestAddWhiteList.test_add_white_list_4) ... ok\ntest_del_white_list_3 (classeval_candidate_under_test.ServerTestDelWhiteList.test_del_white_list_3) ... ok\ntest_show_4 (classeval_candidate_under_test.ServerTestShow.test_show_4) ... ok\ntest_send_2 (classeval_candidate_under_test.ServerTestSend.test_send_2) ... ok\ntest_send_5 (classeval_candidate_under_test.ServerTestSend.test_send_5) ... ok\ntest_send_3 (classeval_candidate_under_test.ServerTestSend.test_send_3) ... ok\n\n======================================================================\nFAIL: test_recv_5 (classeval_candidate_under_test.ServerTestRecv.test_recv_5)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_74_c1_private\\candidate_under_test.py\", line 167, in test_recv_5\n    self.assertEqual(flag, -1)\nAssertionError: False != -1\n\n======================================================================\nFAIL: test_recv_3 (classeval_candidate_under_test.ServerTestRecv.test_recv_3)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_74_c1_private\\candidate_under_test.py\", line 155, in test_recv_3\n    self.assertEqual(flag, -1)\nAssertionError: False != -1\n\n----------------------------------------------------------------------\nRan 18 tests in 0.001s\n\nFAILED (failures=2)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 18, \"failures\": 2, \"errors\": 0, \"skipped\": 0, \"selected_count\": 18}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

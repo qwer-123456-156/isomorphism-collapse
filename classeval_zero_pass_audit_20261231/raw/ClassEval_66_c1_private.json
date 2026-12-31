@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_66",
+  "task_index": 52,
+  "class_name": "NumericEntityUnescaper",
+  "candidate_index": 1,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "c5f6bc837e8c57cba7ece09dbb83de078428d67e6958ac70db3b3212340b00e5",
+  "side": "private",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 12,
+    "failures": 3,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 12
+  },
+  "stdout": "test_numericentityunescaper (classeval_candidate_under_test.unescaperTest.test_numericentityunescaper) ... ok\ntest_replace_1 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_1) ... ok\ntest_is_hex_char_5 (classeval_candidate_under_test.NumericEntityUnescaperTestIsHexChar.test_is_hex_char_5) ... ok\ntest_replace_5 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_5) ... ok\ntest_replace_3 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_3) ... ok\ntest_replace_10 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_10) ... FAIL\ntest_replace_11 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_11) ... FAIL\ntest_is_hex_char_4 (classeval_candidate_under_test.NumericEntityUnescaperTestIsHexChar.test_is_hex_char_4) ... ok\ntest_is_hex_char_1 (classeval_candidate_under_test.NumericEntityUnescaperTestIsHexChar.test_is_hex_char_1) ... ok\ntest_replace_4 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_4) ... ok\ntest_replace_9 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_9) ... FAIL\ntest_is_hex_char_3 (classeval_candidate_under_test.NumericEntityUnescaperTestIsHexChar.test_is_hex_char_3) ... ok\n\n======================================================================\nFAIL: test_replace_10 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_10)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_66_c1_private\\candidate_under_test.py\", line 99, in test_replace_10\n    self.assertEqual(res, \"\")\nAssertionError: '&#X' != ''\n- &#X\n\n\n======================================================================\nFAIL: test_replace_11 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_11)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_66_c1_private\\candidate_under_test.py\", line 104, in test_replace_11\n    self.assertEqual(res, \"\")\nAssertionError: '&#c1d;BC' != ''\n- &#c1d;BC\n\n\n======================================================================\nFAIL: test_replace_9 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_9)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_66_c1_private\\candidate_under_test.py\", line 94, in test_replace_9\n    self.assertEqual(res, \"CCC\")\nAssertionError: 'CCC;' != 'CCC'\n- CCC;\n?    -\n+ CCC\n\n\n----------------------------------------------------------------------\nRan 12 tests in 0.002s\n\nFAILED (failures=3)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 12, \"failures\": 3, \"errors\": 0, \"skipped\": 0, \"selected_count\": 12}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

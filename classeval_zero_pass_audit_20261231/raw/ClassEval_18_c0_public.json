@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_18",
+  "task_index": 9,
+  "class_name": "CamelCaseMap",
+  "candidate_index": 0,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "04394c08224e83fa44b06e9c534c56dd1c0b80fac230675c3110984716d43c67",
+  "side": "public",
+  "status": "pass",
+  "timed_out": false,
+  "returncode": 0,
+  "result": {
+    "success": true,
+    "tests_run": 12,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 12
+  },
+  "stdout": "test_convert_key_3 (classeval_candidate_under_test.CamelCaseMapTestConvertKey.test_convert_key_3) ... ok\ntest_iter_2 (classeval_candidate_under_test.CamelCaseMapTestIter.test_iter_2) ... ok\ntest_setitem_4 (classeval_candidate_under_test.CamelCaseMapTestSetitem.test_setitem_4) ... ok\ntest_setitem_3 (classeval_candidate_under_test.CamelCaseMapTestSetitem.test_setitem_3) ... ok\ntest_getitem_3 (classeval_candidate_under_test.CamelCaseMapTestGetitem.test_getitem_3) ... ok\ntest_to_camel_case_2 (classeval_candidate_under_test.CamelCaseMapTestToCamelCase.test_to_camel_case_2) ... ok\ntest_len_3 (classeval_candidate_under_test.CamelCaseMapTestLen.test_len_3) ... ok\ntest_setitem_2 (classeval_candidate_under_test.CamelCaseMapTestSetitem.test_setitem_2) ... ok\ntest_delitem_3 (classeval_candidate_under_test.CamelCaseMapTestDelitem.test_delitem_3) ... ok\ntest_convert_key_2 (classeval_candidate_under_test.CamelCaseMapTestConvertKey.test_convert_key_2) ... ok\ntest_to_camel_case_4 (classeval_candidate_under_test.CamelCaseMapTestToCamelCase.test_to_camel_case_4) ... ok\ntest_iter_5 (classeval_candidate_under_test.CamelCaseMapTestIter.test_iter_5) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 0.000s\n\nOK\n__CLASSEVAL_RESULT__{\"success\": true, \"tests_run\": 12, \"failures\": 0, \"errors\": 0, \"skipped\": 0, \"selected_count\": 12}\n",
+  "stderr": "",
+  "frozen_label": "pass"
+}

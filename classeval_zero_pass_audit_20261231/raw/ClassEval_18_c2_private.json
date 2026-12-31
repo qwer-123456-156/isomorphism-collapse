@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_18",
+  "task_index": 9,
+  "class_name": "CamelCaseMap",
+  "candidate_index": 2,
+  "generator_model": "qwen4-max",
+  "code_sha256": "b55615e3d40ea144c9c2cc0c47496ef27553c3727001a3bebb21dade71d64e18",
+  "side": "private",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 25,
+    "failures": 0,
+    "errors": 1,
+    "skipped": 0,
+    "selected_count": 25
+  },
+  "stdout": "test_len_5 (classeval_candidate_under_test.CamelCaseMapTestLen.test_len_5) ... ok\ntest_getitem_5 (classeval_candidate_under_test.CamelCaseMapTestGetitem.test_getitem_5) ... ok\ntest_iter_3 (classeval_candidate_under_test.CamelCaseMapTestIter.test_iter_3) ... ok\ntest_setitem_5 (classeval_candidate_under_test.CamelCaseMapTestSetitem.test_setitem_5) ... ok\ntest_CamelCaseMap (classeval_candidate_under_test.CamelCaseMapTest.test_CamelCaseMap) ... ok\ntest_delitem_2 (classeval_candidate_under_test.CamelCaseMapTestDelitem.test_delitem_2) ... ok\ntest_to_camel_case_1 (classeval_candidate_under_test.CamelCaseMapTestToCamelCase.test_to_camel_case_1) ... ok\ntest_convert_key_6 (classeval_candidate_under_test.CamelCaseMapTestConvertKey.test_convert_key_6) ... ERROR\ntest_len_4 (classeval_candidate_under_test.CamelCaseMapTestLen.test_len_4) ... ok\ntest_len_2 (classeval_candidate_under_test.CamelCaseMapTestLen.test_len_2) ... ok\ntest_iter_1 (classeval_candidate_under_test.CamelCaseMapTestIter.test_iter_1) ... ok\ntest_delitem_4 (classeval_candidate_under_test.CamelCaseMapTestDelitem.test_delitem_4) ... ok\ntest_convert_key_1 (classeval_candidate_under_test.CamelCaseMapTestConvertKey.test_convert_key_1) ... ok\ntest_getitem_1 (classeval_candidate_under_test.CamelCaseMapTestGetitem.test_getitem_1) ... ok\ntest_convert_key_4 (classeval_candidate_under_test.CamelCaseMapTestConvertKey.test_convert_key_4) ... ok\ntest_iter_4 (classeval_candidate_under_test.CamelCaseMapTestIter.test_iter_4) ... ok\ntest_to_camel_case_5 (classeval_candidate_under_test.CamelCaseMapTestToCamelCase.test_to_camel_case_5) ... ok\ntest_getitem_4 (classeval_candidate_under_test.CamelCaseMapTestGetitem.test_getitem_4) ... ok\ntest_len_1 (classeval_candidate_under_test.CamelCaseMapTestLen.test_len_1) ... ok\ntest_convert_key_5 (classeval_candidate_under_test.CamelCaseMapTestConvertKey.test_convert_key_5) ... ok\ntest_delitem_5 (classeval_candidate_under_test.CamelCaseMapTestDelitem.test_delitem_5) ... ok\ntest_getitem_2 (classeval_candidate_under_test.CamelCaseMapTestGetitem.test_getitem_2) ... ok\ntest_to_camel_case_3 (classeval_candidate_under_test.CamelCaseMapTestToCamelCase.test_to_camel_case_3) ... ok\ntest_delitem_1 (classeval_candidate_under_test.CamelCaseMapTestDelitem.test_delitem_1) ... ok\ntest_setitem_1 (classeval_candidate_under_test.CamelCaseMapTestSetitem.test_setitem_1) ... ok\n\n======================================================================\nERROR: test_convert_key_6 (classeval_candidate_under_test.CamelCaseMapTestConvertKey.test_convert_key_6)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_18_c2_private\\candidate_under_test.py\", line 310, in test_convert_key_6\n    self.assertEqual(camelize_map._convert_key(1234), 1234)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_18_c2_private\\candidate_under_test.py\", line 89, in _convert_key\n    return self._to_camel_case(key)\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_18_c2_private\\candidate_under_test.py\", line 101, in _to_camel_case\n    components = key.split('_')\n                 ^^^^^^^^^\nAttributeError: 'int' object has no attribute 'split'\n\n----------------------------------------------------------------------\nRan 25 tests in 0.001s\n\nFAILED (errors=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 25, \"failures\": 0, \"errors\": 1, \"skipped\": 0, \"selected_count\": 25}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

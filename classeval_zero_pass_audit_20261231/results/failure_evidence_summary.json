@@ -1,0 +1,21 @@
+{
+  "experiment": "classeval_zero_pass_audit_20261231",
+  "status": "OFFLINE_FAILURE_EVIDENCE_EXTRACTED",
+  "n_tasks": 27,
+  "n_candidates": 80,
+  "n_test_groups_rerun": 160,
+  "label_mismatches_vs_frozen": [],
+  "status_counts": {
+    "public": {
+      "fail": 59,
+      "pass": 21
+    },
+    "private": {
+      "fail": 80
+    }
+  },
+  "tasks_with_no_failure_headers": [
+    "ClassEval_39"
+  ],
+  "note": "No API calls; only frozen candidates, tests, spec and label records were used."
+}

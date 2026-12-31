@@ -1,0 +1,103 @@
+{
+  "experiment": "new_holdout_design_20261230",
+  "status": "DRAFT_NOT_FROZEN",
+  "created_at_beijing": "2026-12-30T22:05:00+08:00",
+  "measurement_status_at_manifest": {
+    "new_dataset_downloaded": false,
+    "candidate_generation_calls": 0,
+    "selector_calls": 0,
+    "candidate_tests_executed": false,
+    "pass_labels_stored": false,
+    "old_api_rerun": false
+  },
+  "design_boundaries": {
+    "prior_collu_task_sets_reused": false,
+    "same_benchmark_relabel_as_fresh": false,
+    "candidate_generation_uses_tests": false,
+    "candidate_pool_selected_by_tests": false,
+    "candidate_tests_before_selector_freeze": false,
+    "old_results_backfilled": false,
+    "ability_gate": "NONE",
+    "human_blind_review_claimed": false
+  },
+  "proposed_defaults": {
+    "task_source_status": "NOT_SELECTED",
+    "task_source_preference": "time-indexed Python code-generation benchmark with native public/private tests; exact source, revision and window must be frozen before calls",
+    "target_n_tasks": 120,
+    "candidate_count_range": [
+      2,
+      3
+    ],
+    "generator_family_count": 3,
+    "generator_family_minimum": 2,
+    "generator_families_must_exclude_selector_families": true,
+    "generator_samples_per_task": 2,
+    "selector_models": [
+      "deepseek-v4-pro",
+      "deepseek-flash"
+    ],
+    "run_seeds": [
+      20270101,
+      20270102,
+      20270103
+    ],
+    "candidate_order": "all_cyclic_rotations_for_every_task_seed_model",
+    "gate_label": "public_visible_tests",
+    "primary_label": "private_hidden_tests",
+    "secondary_label": "full_tests",
+    "bootstrap_unit": "task_with_all_seeds_rotations_and_attempts",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20270104,
+    "ci": "percentile_95",
+    "zero_denominator": "NA",
+    "primary_endpoints": [
+      "B1 hit: top-1 L=pass / valid attempts with top-1 L conclusive",
+      "I1 coverage: accepted / all valid attempts",
+      "I1 precision: accepted and L=pass / accepted with L conclusive",
+      "zero-pass acceptance: accepted / valid attempts on fully judgeable zero-pass tasks",
+      "judgeable share, undecided reasons, and accepted-undecided counts"
+    ],
+    "full_sensitivity": [
+      "all undecided L/G treated as fail",
+      "all undecided L/G treated as pass"
+    ],
+    "blind_review": "separate post-primary stage; no primary-label changes"
+  },
+  "to_freeze_before_any_new_api_call": {
+    "source_name": null,
+    "source_revision": null,
+    "source_license": null,
+    "source_snapshot_sha256": null,
+    "release_window": null,
+    "task_ids_sha256": null,
+    "n_tasks": null,
+    "public_private_split_sha256": null,
+    "reference_solution_provenance": null,
+    "overlap_audit_sha256": null,
+    "contract_signoff_sha256": null,
+    "generator_models": null,
+    "selector_model_snapshots": null,
+    "run_seeds": null,
+    "bootstrap_seed": null,
+    "budget_caps_cny": null,
+    "price_table_date": null,
+    "reviewer_availability": null
+  },
+  "phase_locks": [
+    "design_approval",
+    "source_and_task_freeze",
+    "candidate_pool_freeze",
+    "selector_records_freeze",
+    "candidate_tests_freeze",
+    "analysis_freeze",
+    "separate_blind_review"
+  ],
+  "known_non_claims": [
+    "not a new benchmark or official benchmark score",
+    "not confirmatory validation",
+    "not real-world accuracy",
+    "not independent human blind review",
+    "public benchmark tasks/tests may be known to models",
+    "not comparable to prior Collu-Bench numbers"
+  ]
+}

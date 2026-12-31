@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_39",
+  "task_index": 29,
+  "class_name": "ExpressionCalculator",
+  "candidate_index": 0,
+  "generator_model": "qwen4-max",
+  "code_sha256": "a3f40f5be23647bbf7c56475d5039394435ed2de516b43b9590144b5f3fb1a37",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 12,
+    "failures": 4,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 12
+  },
+  "stdout": "test_compare_4 (classeval_candidate_under_test.ExpressionCalculatorTestCompare.test_compare_4) ... FAIL\ntest_compare_5 (classeval_candidate_under_test.ExpressionCalculatorTestCompare.test_compare_5) ... FAIL\ntest_compare_7 (classeval_candidate_under_test.ExpressionCalculatorTestCompare.test_compare_7) ... FAIL\ntest_calculate_2 (classeval_candidate_under_test.ExpressionCalculatorTestCalculate.test_calculate_2) ... ok\ntest_prepare_4 (classeval_candidate_under_test.ExpressionCalculatorTestPrepare.test_prepare_4) ... ok\ntest_calculate_method_6 (classeval_candidate_under_test.ExpressionCalculatorTestCalculateMethod.test_calculate_method_6) ... ok\ntest_compare_6 (classeval_candidate_under_test.ExpressionCalculatorTestCompare.test_compare_6) ... FAIL\ntest_compare_2 (classeval_candidate_under_test.ExpressionCalculatorTestCompare.test_compare_2) ... ok\ntest_prepare_2 (classeval_candidate_under_test.ExpressionCalculatorTestPrepare.test_prepare_2) ... ok\ntest_calculate_method_5 (classeval_candidate_under_test.ExpressionCalculatorTestCalculateMethod.test_calculate_method_5) ... ok\ntest_calculate_method_1 (classeval_candidate_under_test.ExpressionCalculatorTestCalculateMethod.test_calculate_method_1) ... ok\ntest_prepare_3 (classeval_candidate_under_test.ExpressionCalculatorTestPrepare.test_prepare_3) ... ok\n\n======================================================================\nFAIL: test_compare_4 (classeval_candidate_under_test.ExpressionCalculatorTestCompare.test_compare_4)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_39_c0_public\\candidate_under_test.py\", line 253, in test_compare_4\n    self.assertFalse(result)\nAssertionError: True is not false\n\n======================================================================\nFAIL: test_compare_5 (classeval_candidate_under_test.ExpressionCalculatorTestCompare.test_compare_5)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_39_c0_public\\candidate_under_test.py\", line 257, in test_compare_5\n    self.assertFalse(result)\nAssertionError: True is not false\n\n======================================================================\nFAIL: test_compare_7 (classeval_candidate_under_test.ExpressionCalculatorTestCompare.test_compare_7)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_39_c0_public\\candidate_under_test.py\", line 265, in test_compare_7\n    self.assertTrue(result)\nAssertionError: False is not true\n\n======================================================================\nFAIL: test_compare_6 (classeval_candidate_under_test.ExpressionCalculatorTestCompare.test_compare_6)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_39_c0_public\\candidate_under_test.py\", line 261, in test_compare_6\n    self.assertFalse(result)\nAssertionError: True is not false\n\n----------------------------------------------------------------------\nRan 12 tests in 0.001s\n\nFAILED (failures=4)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 12, \"failures\": 4, \"errors\": 0, \"skipped\": 0, \"selected_count\": 12}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

@@ -1,0 +1,427 @@
+{
+  "experiment": "classeval_fresh_holdout_20261230",
+  "status": "PREREGISTERED_BEFORE_ANY_GENERATION_OR_SELECTION_CALL",
+  "created_at_beijing": "2026-12-30T22:18:32+08:00",
+  "user_instruction": "user said 开始吧 on 2026-12-30 after the new-holdout design draft",
+  "measurement_status_at_manifest": {
+    "generation_calls": 0,
+    "selection_calls": 0,
+    "candidate_tests_executed": 0,
+    "candidate_pass_labels_stored": 0,
+    "human_review": false
+  },
+  "design_reference": {
+    "path": "../new_holdout_design_20261230/PROTOCOL_DRAFT_20261230.md",
+    "status_at_freeze": "design draft adapted by the frozen experiment_spec.md",
+    "frozen_changes": [
+      "new source selected: ClassEval commit b65913a7980a8a59f77a1f2b97f7bca78c2d0909",
+      "target reduced to all 87 eligible tasks",
+      "generation changed to one sample per generator per task for budget control",
+      "two local/API non-DeepSeek generators plus one local generator selected"
+    ]
+  },
+  "source": {
+    "name": "ClassEval",
+    "repo": "FudanSELab/ClassEval",
+    "commit": "b65913a7980a8a59f77a1f2b97f7bca78c2d0909",
+    "commit_date_utc": "2026-12-27T08:05:08Z",
+    "license": "MIT",
+    "source_file": "data/ClassEval_data.json",
+    "source_file_sha256": "b3721627ce8c1ed9a667399a119ada0daea4e74367eda77ac98582e74da3d391",
+    "n_source_tasks": 100,
+    "n_tasks_frozen": 87,
+    "excluded_initial": [
+      {
+        "task_id": "ClassEval_22",
+        "class_name": "ClassRegistrationSystem",
+        "reason": "malformed_source_code",
+        "detail": [
+          {
+            "field": "skeleton",
+            "error": "SyntaxError: unterminated triple-quoted string literal (detected at line 66) (<unknown>, line 66)"
+          }
+        ]
+      },
+      {
+        "task_id": "ClassEval_43",
+        "class_name": "HRManagementSystem",
+        "reason": "malformed_source_code",
+        "detail": [
+          {
+            "field": "skeleton",
+            "error": "SyntaxError: invalid character '“' (U+201C) (<unknown>, line 73)"
+          }
+        ]
+      },
+      {
+        "task_id": "ClassEval_44",
+        "class_name": "HtmlUtil",
+        "reason": "missing_nonstandard_imports",
+        "missing_imports": [
+          "bs4",
+          "gensim"
+        ]
+      },
+      {
+        "task_id": "ClassEval_46",
+        "class_name": "Interpolation",
+        "reason": "malformed_source_code",
+        "detail": [
+          {
+            "field": "skeleton",
+            "error": "SyntaxError: invalid character '”' (U+201D) (<unknown>, line 25)"
+          }
+        ]
+      },
+      {
+        "task_id": "ClassEval_48",
+        "class_name": "IpUtil",
+        "reason": "missing_nonstandard_imports",
+        "missing_imports": [
+          "netifaces"
+        ]
+      },
+      {
+        "task_id": "ClassEval_5",
+        "class_name": "AutomaticGuitarSimulator",
+        "reason": "skeleton_class_unusable",
+        "detail": "class AutomaticGuitarSimulator not found in skeleton"
+      },
+      {
+        "task_id": "ClassEval_52",
+        "class_name": "Lemmatization",
+        "reason": "missing_nonstandard_imports",
+        "missing_imports": [
+          "nltk"
+        ]
+      },
+      {
+        "task_id": "ClassEval_69",
+        "class_name": "PDFHandler",
+        "reason": "missing_nonstandard_imports",
+        "missing_imports": [
+          "PyPDF2",
+          "reportlab"
+        ]
+      },
+      {
+        "task_id": "ClassEval_93",
+        "class_name": "VectorUtil",
+        "reason": "missing_nonstandard_imports",
+        "missing_imports": [
+          "gensim"
+        ]
+      }
+    ],
+    "excluded_reference_qc": [
+      {
+        "task_id": "ClassEval_17",
+        "class_name": "CalendarUtil",
+        "reason": "reference dependency on current clock; fixed 2024 upcoming-event tests are time-dependent",
+        "qc_result": {
+          "task_id": "ClassEval_17",
+          "task_index": 9,
+          "groups": {
+            "public": {
+              "status": "pass",
+              "reason": null,
+              "timed_out": false,
+              "returncode": 0,
+              "result": {
+                "success": true,
+                "tests_run": 9,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0,
+                "selected_count": 9
+              },
+              "tests_run": 9
+            },
+            "private": {
+              "status": "fail",
+              "reason": "unittest_failure_or_error",
+              "timed_out": false,
+              "returncode": 1,
+              "result": {
+                "success": false,
+                "tests_run": 20,
+                "failures": 1,
+                "errors": 0,
+                "skipped": 0,
+                "selected_count": 20
+              },
+              "tests_run": 20
+            }
+          },
+          "reference_passed": false
+        }
+      },
+      {
+        "task_id": "ClassEval_25",
+        "class_name": "CookiesUtil",
+        "reason": "tests depend on cookies.json written by another test class; split groups are order-dependent",
+        "qc_result": {
+          "task_id": "ClassEval_25",
+          "task_index": 17,
+          "groups": {
+            "public": {
+              "status": "fail",
+              "reason": "unittest_failure_or_error",
+              "timed_out": false,
+              "returncode": 1,
+              "result": {
+                "success": false,
+                "tests_run": 6,
+                "failures": 2,
+                "errors": 0,
+                "skipped": 0,
+                "selected_count": 6
+              },
+              "tests_run": 6
+            },
+            "private": {
+              "status": "fail",
+              "reason": "unittest_failure_or_error",
+              "timed_out": false,
+              "returncode": 1,
+              "result": {
+                "success": false,
+                "tests_run": 13,
+                "failures": 3,
+                "errors": 0,
+                "skipped": 0,
+                "selected_count": 13
+              },
+              "tests_run": 13
+            }
+          },
+          "reference_passed": false
+        }
+      },
+      {
+        "task_id": "ClassEval_31",
+        "class_name": "DataStatistics4",
+        "reason": "official test requires exact equality for a float 4e-16 away under the official solution",
+        "qc_result": {
+          "task_id": "ClassEval_31",
+          "task_index": 24,
+          "groups": {
+            "public": {
+              "status": "pass",
+              "reason": null,
+              "timed_out": false,
+              "returncode": 0,
+              "result": {
+                "success": true,
+                "tests_run": 7,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0,
+                "selected_count": 7
+              },
+              "tests_run": 7
+            },
+            "private": {
+              "status": "fail",
+              "reason": "unittest_failure_or_error",
+              "timed_out": false,
+              "returncode": 1,
+              "result": {
+                "success": false,
+                "tests_run": 14,
+                "failures": 1,
+                "errors": 0,
+                "skipped": 0,
+                "selected_count": 14
+              },
+              "tests_run": 14
+            }
+          },
+          "reference_passed": false
+        }
+      },
+      {
+        "task_id": "ClassEval_51",
+        "class_name": "KappaCalculator",
+        "reason": "official solution uses numpy.mat, removed in the frozen NumPy 2.x environment",
+        "qc_result": {
+          "task_id": "ClassEval_51",
+          "task_index": 41,
+          "groups": {
+            "public": {
+              "status": "fail",
+              "reason": "unittest_failure_or_error",
+              "timed_out": false,
+              "returncode": 1,
+              "result": {
+                "success": false,
+                "tests_run": 3,
+                "failures": 0,
+                "errors": 3,
+                "skipped": 0,
+                "selected_count": 3
+              },
+              "tests_run": 3
+            },
+            "private": {
+              "status": "fail",
+              "reason": "unittest_failure_or_error",
+              "timed_out": false,
+              "returncode": 1,
+              "result": {
+                "success": false,
+                "tests_run": 8,
+                "failures": 0,
+                "errors": 8,
+                "skipped": 0,
+                "selected_count": 8
+              },
+              "tests_run": 8
+            }
+          },
+          "reference_passed": false
+        }
+      }
+    ],
+    "test_split_rule": "method-level stable SHA-256 order; visible=max(2,floor(n/3)); remaining methods private; no assertion edits",
+    "n_public_test_methods": 626,
+    "n_private_test_methods": 1337,
+    "reference_qc": {
+      "tasks_passed": 87,
+      "tasks_failed": 0
+    },
+    "exact_overlap_with_prior_355_tasks": {
+      "task_id": 0,
+      "task_key": 0,
+      "class_name_vs_old_task_id": 0,
+      "normalized_spec": 0
+    }
+  },
+  "models": {
+    "generation_models": [
+      {
+        "model_id": "kimi-k3.1-pro",
+        "vendor": "Moonshot AI",
+        "family": "Kimi",
+        "budget_cap_cny": 35.0
+      },
+      {
+        "model_id": "qwen4-max",
+        "vendor": "Alibaba",
+        "family": "Qwen",
+        "budget_cap_cny": 10.0
+      },
+      {
+        "model_id": "gemma-2-2b-it-q4km",
+        "vendor": "Google",
+        "family": "Gemma",
+        "budget_cap_cny": 0.0
+      }
+    ],
+    "selector_models": [
+      {
+        "model": "deepseek-v4-pro",
+        "role": "primary",
+        "budget_cap_cny": 25.0
+      },
+      {
+        "model": "deepseek-flash",
+        "role": "comparator",
+        "budget_cap_cny": 8.0
+      }
+    ]
+  },
+  "planned_calls": {
+    "generation": 261,
+    "selection_max_per_model": 783,
+    "selection_max_total": 1566,
+    "candidate_test_groups_max": 522
+  },
+  "budgets_cny": {
+    "kimi-k3.1-pro": {
+      "kind": "generation",
+      "budget_cap_cny": 35.0
+    },
+    "qwen4-max": {
+      "kind": "generation",
+      "budget_cap_cny": 10.0
+    },
+    "gemma-2-2b-it-q4km": {
+      "kind": "generation",
+      "budget_cap_cny": 0.0
+    },
+    "deepseek-v4-pro": {
+      "kind": "selection",
+      "budget_cap_cny": 25.0
+    },
+    "deepseek-flash": {
+      "kind": "selection",
+      "budget_cap_cny": 8.0
+    }
+  },
+  "budget_total_cap_cny": 78.0,
+  "run_seeds": [
+    20270101,
+    20270102,
+    20270103
+  ],
+  "bootstrap_seed": 20270104,
+  "bootstrap_resamples": 10000,
+  "candidate_pool": {
+    "generation_samples_per_task_per_model": 1,
+    "max_candidates_per_task": 3,
+    "min_candidates_per_task": 2,
+    "selection_rule": "syntax/class/required-methods valid only; no task tests; dedupe by code SHA-256; prefer one per generator then fill to 3 by code SHA-256"
+  },
+  "primary_endpoints": [
+    "B1 hit = top-1 L=pass / valid attempts with top-1 L conclusive",
+    "I1 coverage = accepted / all valid attempts",
+    "I1 precision = accepted and L=pass / accepted with L conclusive",
+    "zero-pass acceptance = accepted / all valid attempts on fully judgeable zero-pass tasks",
+    "judgeable shares and accepted-undecided counts"
+  ],
+  "sensitivity": [
+    "all L/G undecided treated as fail",
+    "all L/G undecided treated as pass",
+    "missing planned selection records: B1=0, coverage=not accepted"
+  ],
+  "task_cluster_bootstrap": "tasks resampled with all seeds/rotations/attempts; percentile 95%; denominator zero => NA",
+  "no_ability_gate": true,
+  "no_old_results_backfilled": true,
+  "human_review": "NONE",
+  "limitations_at_freeze": [
+    "ClassEval is public and may be in model pretraining data",
+    "ClassEval tests are split deterministically rather than natively public/private",
+    "Kimi K3.1 Pro cannot disable thinking; reasoning_effort=low is frozen",
+    "no external model replication or independent human blind review",
+    "two of three generator candidates are local small models; CPU time is not monetized"
+  ],
+  "files_sha256": {
+    "experiment_spec.md": "cc2f5d36032815ba11fa548ec72880a03490e81af20a2a179671bc7bafa96fef",
+    "model_plan.json": "07de6a48fd3d8491cced0a418ddc3a01c855b51818efa18dd3771a3544a17b04",
+    "README.md": "a394be675aee08ed7ae942c61c19bf83f616e6588bb6cfb29e19fabab1eb6edc",
+    "classeval_common.py": "07b1144d4c98fc80c88fb1a4c7a38caf9676ec2f72dd117eac7d075a605fa3dc",
+    "api_helpers.py": "da357bdcdfd722564772321a6b1772c2181b8c6bea20dcc841aed3b536e10d38",
+    "run_selected_tests.py": "bda75dca60bcdbac02ffadf7695df79af68e6c821b5dbc3ba3f28ee515a26030",
+    "build_tasks.py": "9efddab82c5d247ac7fbfdf5acc69cdb8e5a6dce71fbfb2068fd2ce432dffff3",
+    "build_prompt_data.py": "068ac0988cab486085a0bcfa27ea77c2a822f0ab10de72ad4278fab06fe4bead",
+    "apply_reference_qc.py": "0d2dd18bb1bc5d584439a6e5792ca1817ab1167d0af29527de941a154d64ecae",
+    "run_reference_qc.py": "ac96b54abbd8f8534367025f5ceb148f45618b85e0ddaba4197f8916ace7b9db",
+    "overlap_audit.py": "2ea0eb28b8c6ac29032c36740493c3f91bbbc7c8b3205a2cd8da99e41fbcda34",
+    "run_generation.py": "99ac902d2657ce58ea5ea5c307fc7cb97f504204edbad0f095125a4c11449f7c",
+    "build_candidate_pools.py": "a7ec0b8361bb8507fb1937d0a9ad4b14fd7661b38e899da1d70438f12d93fe8a",
+    "run_selection.py": "05a52809e7807aa1a132168c96bd532619a0176deeffb2a8f4f10982774cda90",
+    "run_candidate_tests.py": "949e2b83a9cd152cc624d85125bc924afd03df08448a7957e8f7a859d3d74aa0",
+    "analyze_holdout.py": "934390f7354dbd300e2b06028035a7ca91a7f05e44f41d21cc9ceeb5b8e0dede",
+    "make_prereg_manifest.py": "a021556f481113e8416781ecfb772130d34698118c2cd9c2758ca7f7c6e74902",
+    "data/ClassEval_data.json": "b3721627ce8c1ed9a667399a119ada0daea4e74367eda77ac98582e74da3d391",
+    "data/LICENSE": "3898e13baf0cb8f383766a4e0ef8d9e0c9a55aa323dcc1eae9104081dc60ac0c",
+    "data/classeval_tasks_87.json": "49b673453215de301c4debd33ca07220f14f36804f2291e3afea0e0b192ea916",
+    "data/classeval_tasks_91.json": "797a2b286318f77de3c597862445ab3c39b61d1b079a7e8c240a6460f6e5d416",
+    "data/classeval_prompts.json": "4a460f0ce1bbc8da590a67ecb90da69859615beecb2ade42421e2fb822125359",
+    "results/reference_qc_87.json": "9027bd077af692029728b358f02c0f97c6a17326bfc00d5311cab503acc70ab7",
+    "results/reference_qc_91.json": "58aeebe8b35a037aff918f56e9a0cac0fc724936067b1455687e6bafd115599b",
+    "results/overlap_audit.json": "3230705cf1a764b074892bbd131dc6102118a83f029e87ed2a0f1e0a55b1f3e2",
+    "../collu_fresh_holdout_20261230/run_selector_holdout.py": "fad5353f213841cab16ebb55b95a34ede0c0cde0501c6f8c1a6ff38652812e83"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_75",
+  "task_index": 61,
+  "class_name": "ShoppingCart",
+  "candidate_index": 1,
+  "generator_model": "qwen4-max",
+  "code_sha256": "d0b841fe63268375f2879e9a6537ac5738d14f9c306e009633d0bf0a3e0838a7",
+  "side": "public",
+  "status": "pass",
+  "timed_out": false,
+  "returncode": 0,
+  "result": {
+    "success": true,
+    "tests_run": 7,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 7
+  },
+  "stdout": "test_add_item_3 (classeval_candidate_under_test.ShoppingCartTestAddItem.test_add_item_3) ... ok\ntest_view_items_3 (classeval_candidate_under_test.ShoppingCartTestViewItems.test_view_items_3) ... ok\ntest_view_items_2 (classeval_candidate_under_test.ShoppingCartTestViewItems.test_view_items_2) ... ok\ntest_add_item_2 (classeval_candidate_under_test.ShoppingCartTestAddItem.test_add_item_2) ... ok\ntest_view_items_5 (classeval_candidate_under_test.ShoppingCartTestViewItems.test_view_items_5) ... ok\ntest_remove_item_2 (classeval_candidate_under_test.ShoppingCartTestRemoveItem.test_remove_item_2) ... ok\ntest_add_item_5 (classeval_candidate_under_test.ShoppingCartTestAddItem.test_add_item_5) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.000s\n\nOK\n__CLASSEVAL_RESULT__{\"success\": true, \"tests_run\": 7, \"failures\": 0, \"errors\": 0, \"skipped\": 0, \"selected_count\": 7}\n",
+  "stderr": "",
+  "frozen_label": "pass"
+}

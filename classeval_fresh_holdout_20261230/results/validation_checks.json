@@ -1,0 +1,229 @@
+{
+  "experiment": "classeval_fresh_holdout_20261230",
+  "n_checks": 40,
+  "n_passed": 40,
+  "n_failed": 0,
+  "checks": [
+    {
+      "name": "tasks_87",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference_qc_87",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "overlap_zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "public_private_minimums",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "selection_seal_matches_pools",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "frozen_file_hashes_except_documented_amendments",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "model_plan_matches_amendment",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "generator_families_distinct_from_selectors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "generation_kimi-k3.1-pro_87_unique_tasks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "generation_kimi-k3.1-pro_all_ok",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "generation_kimi-k3.1-pro_no_test_or_solution_in_prompt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "generation_kimi-k3.1-pro_within_budget",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "generation_qwen4-max_87_unique_tasks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "generation_qwen4-max_all_ok",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "generation_qwen4-max_no_test_or_solution_in_prompt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "generation_qwen4-max_within_budget",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "generation_gemma-2-2b-it-q4km_87_unique_tasks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "generation_gemma-2-2b-it-q4km_all_ok",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "generation_gemma-2-2b-it-q4km_no_test_or_solution_in_prompt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "generation_gemma-2-2b-it-q4km_within_budget",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pools_2_or_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pool_options_unique_hashes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pool_candidate_count_matches_tests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "task_labels_cover_pool",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pool_sources_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "selection_deepseek-v4-pro_complete",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "selection_deepseek-v4-pro_valid_counts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "selection_deepseek-v4-pro_no_tests_in_prompt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "selection_deepseek-v4-pro_within_budget",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "primary_metrics_deepseek-v4-pro_recomputed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "selection_deepseek-flash_complete",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "selection_deepseek-flash_valid_counts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "selection_deepseek-flash_no_tests_in_prompt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "selection_deepseek-flash_within_budget",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "primary_metrics_deepseek-flash_recomputed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tests_all_candidates_have_three_labels",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "summary_has_both_models",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "bootstrap_declared",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "all_bootstrap_metrics_present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no_human_review_claimed",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "generation": {
+    "kimi-k3.1-pro": {
+      "n": 87,
+      "ok": 87,
+      "valid": 87,
+      "cost": 10.55204
+    },
+    "qwen4-max": {
+      "n": 87,
+      "ok": 87,
+      "valid": 87,
+      "cost": 2.48403
+    },
+    "gemma-2-2b-it-q4km": {
+      "n": 87,
+      "ok": 87,
+      "valid": 84,
+      "cost": 0.0
+    }
+  },
+  "amendment": "AMENDMENT_01_KIMI_TEMPERATURE"
+}

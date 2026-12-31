@@ -1,0 +1,16 @@
+{
+  "experiment": "classeval_fresh_holdout_20261230",
+  "method": "Compare ClassEval task IDs and class names with prior task_key/task_id values; compare exact normalized ClassEval spec SHA-256 with exact normalized Collu-Bench spec SHA-256. This is an exact-overlap audit, not a semantic duplicate detector.",
+  "old_sources": [
+    "C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\benchmark_pilot_collu_api_20261229\\data\\collu_selected_tasks.json",
+    "C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\benchmark_pilot_collu_api_20261229_stage2\\new_split_20261229\\data\\collu_newsplit_160.json",
+    "C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\collu_fresh_holdout_20261230\\data\\collu_fresh_holdout_120.json"
+  ],
+  "n_new_tasks": 87,
+  "n_old_tasks": 355,
+  "new_task_id_overlap": [],
+  "new_task_key_overlap": [],
+  "class_name_vs_old_task_id_overlap": [],
+  "exact_normalized_spec_overlap": [],
+  "n_exact_spec_overlap": 0
+}

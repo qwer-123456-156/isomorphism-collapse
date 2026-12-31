@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_66",
+  "task_index": 52,
+  "class_name": "NumericEntityUnescaper",
+  "candidate_index": 1,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "c5f6bc837e8c57cba7ece09dbb83de078428d67e6958ac70db3b3212340b00e5",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 5,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 5
+  },
+  "stdout": "test_replace_8 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_8) ... ok\ntest_is_hex_char_2 (classeval_candidate_under_test.NumericEntityUnescaperTestIsHexChar.test_is_hex_char_2) ... ok\ntest_replace_6 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_6) ... FAIL\ntest_replace_2 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_2) ... ok\ntest_replace_7 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_7) ... ok\n\n======================================================================\nFAIL: test_replace_6 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_6)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_66_c1_public\\candidate_under_test.py\", line 79, in test_replace_6\n    self.assertEqual(res, \"\")\nAssertionError: '&#' != ''\n- &#\n\n\n----------------------------------------------------------------------\nRan 5 tests in 0.001s\n\nFAILED (failures=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 5, \"failures\": 1, \"errors\": 0, \"skipped\": 0, \"selected_count\": 5}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

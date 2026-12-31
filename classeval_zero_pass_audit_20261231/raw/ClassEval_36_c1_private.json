@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_36",
+  "task_index": 26,
+  "class_name": "EmailClient",
+  "candidate_index": 1,
+  "generator_model": "qwen4-max",
+  "code_sha256": "94e2e40bd90d4eed55eb2b6fc230595ff2e1491cdffd45011492349f64058ac0",
+  "side": "private",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 18,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 18
+  },
+  "stdout": "test_clear_inbox (classeval_candidate_under_test.EmailClientTestClearInbox.test_clear_inbox) ... ok\ntest_get_occupied_size (classeval_candidate_under_test.EmailClientTestGetOccupiedSize.test_get_occupied_size) ... ok\ntest_clear_inbox_4 (classeval_candidate_under_test.EmailClientTestClearInbox.test_clear_inbox_4) ... ok\ntest_clear_inbox_2 (classeval_candidate_under_test.EmailClientTestClearInbox.test_clear_inbox_2) ... FAIL\ntest_is_full_with_one_more_email_2 (classeval_candidate_under_test.EmailClientTestIsFullWithOneMoreEmail.test_is_full_with_one_more_email_2) ... ok\ntest_get_occupied_size_5 (classeval_candidate_under_test.EmailClientTestGetOccupiedSize.test_get_occupied_size_5) ... ok\ntest_fetch_3 (classeval_candidate_under_test.EmailClientTestFetch.test_fetch_3) ... ok\ntest_main (classeval_candidate_under_test.EmailClientTestMain.test_main) ... ok\ntest_send_to_4 (classeval_candidate_under_test.EmailClientTestSendTo.test_send_to_4) ... ok\ntest_get_occupied_size_2 (classeval_candidate_under_test.EmailClientTestGetOccupiedSize.test_get_occupied_size_2) ... ok\ntest_fetch_2 (classeval_candidate_under_test.EmailClientTestFetch.test_fetch_2) ... ok\ntest_send_to_3 (classeval_candidate_under_test.EmailClientTestSendTo.test_send_to_3) ... ok\ntest_send_to_5 (classeval_candidate_under_test.EmailClientTestSendTo.test_send_to_5) ... ok\ntest_send_to (classeval_candidate_under_test.EmailClientTestSendTo.test_send_to) ... ok\ntest_is_full_with_one_more_email (classeval_candidate_under_test.EmailClientTestIsFullWithOneMoreEmail.test_is_full_with_one_more_email) ... ok\ntest_clear_inbox_3 (classeval_candidate_under_test.EmailClientTestClearInbox.test_clear_inbox_3) ... ok\ntest_fetch_5 (classeval_candidate_under_test.EmailClientTestFetch.test_fetch_5) ... ok\ntest_is_full_with_one_more_email_4 (classeval_candidate_under_test.EmailClientTestIsFullWithOneMoreEmail.test_is_full_with_one_more_email_4) ... ok\n\n======================================================================\nFAIL: test_clear_inbox_2 (classeval_candidate_under_test.EmailClientTestClearInbox.test_clear_inbox_2)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_36_c1_private\\candidate_under_test.py\", line 215, in test_clear_inbox_2\n    self.assertEqual(receiver.inbox, [{'size': 10},{'size': 20},{'size': 15}])\nAssertionError: Lists differ: [{'size': 15}] != [{'size': 10}, {'size': 20}, {'size': 15}]\n\nFirst differing element 0:\n{'size': 15}\n{'size': 10}\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n{'size': 20}\n\n- [{'size': 15}]\n+ [{'size': 10}, {'size': 20}, {'size': 15}]\n\n----------------------------------------------------------------------\nRan 18 tests in 0.001s\n\nFAILED (failures=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 18, \"failures\": 1, \"errors\": 0, \"skipped\": 0, \"selected_count\": 18}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_12",
+  "task_index": 4,
+  "class_name": "BlackjackGame",
+  "candidate_index": 0,
+  "generator_model": "qwen4-max",
+  "code_sha256": "1e502818ec3726b5232c577b2559344044a0720eb461428d964782d04d94f47a",
+  "side": "public",
+  "status": "pass",
+  "timed_out": false,
+  "returncode": 0,
+  "result": {
+    "success": true,
+    "tests_run": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 6
+  },
+  "stdout": "test_create_deck_3 (classeval_candidate_under_test.BlackjackGameTestCreateDeck.test_create_deck_3) ... ok\ntest_main_1 (classeval_candidate_under_test.BlackjackGameTestMain.test_main_1) ... ok\ntest_calculate_hand_value_4 (classeval_candidate_under_test.BlackjackGameTestCalculateHandValue.test_calculate_hand_value_4) ... ok\ntest_create_deck_1 (classeval_candidate_under_test.BlackjackGameTestCreateDeck.test_create_deck_1) ... ok\ntest_check_winner_2 (classeval_candidate_under_test.BlackjackGameTestCheckWinner.test_check_winner_2) ... ok\ntest_check_winner_3 (classeval_candidate_under_test.BlackjackGameTestCheckWinner.test_check_winner_3) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.000s\n\nOK\n__CLASSEVAL_RESULT__{\"success\": true, \"tests_run\": 6, \"failures\": 0, \"errors\": 0, \"skipped\": 0, \"selected_count\": 6}\n",
+  "stderr": "",
+  "frozen_label": "pass"
+}

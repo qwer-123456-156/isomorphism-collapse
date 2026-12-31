@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_66",
+  "task_index": 52,
+  "class_name": "NumericEntityUnescaper",
+  "candidate_index": 0,
+  "generator_model": "gemma-2-2b-it-q4km",
+  "code_sha256": "4ca6f8bfde92f05a4cd5d24f8af515270bb86ef588d8a2c95625f4ae905c5f92",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 5,
+    "failures": 3,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 5
+  },
+  "stdout": "test_replace_8 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_8) ... FAIL\ntest_is_hex_char_2 (classeval_candidate_under_test.NumericEntityUnescaperTestIsHexChar.test_is_hex_char_2) ... ok\ntest_replace_6 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_6) ... ok\ntest_replace_2 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_2) ... FAIL\ntest_replace_7 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_7) ... FAIL\n\n======================================================================\nFAIL: test_replace_8 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_8)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_66_c0_public\\candidate_under_test.py\", line 80, in test_replace_8\n    self.assertEqual(res, \"&#???;BC\")\nAssertionError: '???6667' != '&#???;BC'\n- ???6667\n+ &#???;BC\n\n\n======================================================================\nFAIL: test_replace_2 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_2)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_66_c0_public\\candidate_under_test.py\", line 50, in test_replace_2\n    self.assertEqual(res, \"AAA\")\nAssertionError: '656565' != 'AAA'\n- 656565\n+ AAA\n\n\n======================================================================\nFAIL: test_replace_7 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_7)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_66_c0_public\\candidate_under_test.py\", line 75, in test_replace_7\n    self.assertEqual(res, \"eBC\")\nAssertionError: 'X656667' != 'eBC'\n- X656667\n+ eBC\n\n\n----------------------------------------------------------------------\nRan 5 tests in 0.001s\n\nFAILED (failures=3)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 5, \"failures\": 3, \"errors\": 0, \"skipped\": 0, \"selected_count\": 5}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

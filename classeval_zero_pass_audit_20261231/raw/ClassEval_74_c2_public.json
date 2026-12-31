@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_74",
+  "task_index": 60,
+  "class_name": "Server",
+  "candidate_index": 2,
+  "generator_model": "qwen4-max",
+  "code_sha256": "ec9b60e9ecb55a0d199316ab041e9d678acd1b2e8c9d90efa549a8d6eb92796a",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 8,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 8
+  },
+  "stdout": "test_del_white_list_2 (classeval_candidate_under_test.ServerTestDelWhiteList.test_del_white_list_2) ... ok\ntest_recv_4 (classeval_candidate_under_test.ServerTestRecv.test_recv_4) ... FAIL\ntest_del_white_list_1 (classeval_candidate_under_test.ServerTestDelWhiteList.test_del_white_list_1) ... ok\ntest_del_white_list_5 (classeval_candidate_under_test.ServerTestDelWhiteList.test_del_white_list_5) ... ok\ntest_server (classeval_candidate_under_test.ServerTest.test_server) ... ok\ntest_show_5 (classeval_candidate_under_test.ServerTestShow.test_show_5) ... ok\ntest_show_1 (classeval_candidate_under_test.ServerTestShow.test_show_1) ... ok\ntest_recv_2 (classeval_candidate_under_test.ServerTestRecv.test_recv_2) ... ok\n\n======================================================================\nFAIL: test_recv_4 (classeval_candidate_under_test.ServerTestRecv.test_recv_4)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_74_c2_public\\candidate_under_test.py\", line 172, in test_recv_4\n    self.assertEqual(flag, -1)\nAssertionError: False != -1\n\n----------------------------------------------------------------------\nRan 8 tests in 0.001s\n\nFAILED (failures=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 8, \"failures\": 1, \"errors\": 0, \"skipped\": 0, \"selected_count\": 8}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

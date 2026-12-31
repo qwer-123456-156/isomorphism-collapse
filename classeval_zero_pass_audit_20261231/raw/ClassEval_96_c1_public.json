@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_96",
+  "task_index": 83,
+  "class_name": "WeatherSystem",
+  "candidate_index": 1,
+  "generator_model": "gemma-2-2b-it-q4km",
+  "code_sha256": "b1a0a6923b420dccf98c4d88d63fb97b61c1153cb38eccbba7a7e687d5364a14",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 7,
+    "failures": 3,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 7
+  },
+  "stdout": "test_query_3 (classeval_candidate_under_test.WeatherSystemTestQuery.test_query_3) ... FAIL\ntest_celsius_to_fahrenheit_2 (classeval_candidate_under_test.WeatherSystemTestCelsiusToFahrenheit.test_celsius_to_fahrenheit_2) ... ok\ntest_fahrenheit_to_celsius_3 (classeval_candidate_under_test.WeatherSystemTestFahrenheitToCelsius.test_fahrenheit_to_celsius_3) ... ok\ntest_fahrenheit_to_celsius_4 (classeval_candidate_under_test.WeatherSystemTestFahrenheitToCelsius.test_fahrenheit_to_celsius_4) ... ok\ntest_set_city (classeval_candidate_under_test.WeatherSystemTestSetCity.test_set_city) ... ok\ntest_fahrenheit_to_celsius (classeval_candidate_under_test.WeatherSystemTestFahrenheitToCelsius.test_fahrenheit_to_celsius) ... FAIL\ntest_query_4 (classeval_candidate_under_test.WeatherSystemTestQuery.test_query_4) ... FAIL\n\n======================================================================\nFAIL: test_query_3 (classeval_candidate_under_test.WeatherSystemTestQuery.test_query_3)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_96_c1_public\\candidate_under_test.py\", line 128, in test_query_3\n    self.assertEqual(weatherSystem.query(weather_list, 'fahrenheit'), (73.4, 'cloudy'))\nAssertionError: None != (73.4, 'cloudy')\n\n======================================================================\nFAIL: test_fahrenheit_to_celsius (classeval_candidate_under_test.WeatherSystemTestFahrenheitToCelsius.test_fahrenheit_to_celsius)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_96_c1_public\\candidate_under_test.py\", line 237, in test_fahrenheit_to_celsius\n    self.assertEqual(weatherSystem.fahrenheit_to_celsius(), 26.999999999999996)\nAssertionError: 27.0 != 26.999999999999996\n\n======================================================================\nFAIL: test_query_4 (classeval_candidate_under_test.WeatherSystemTestQuery.test_query_4)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_96_c1_public\\candidate_under_test.py\", line 144, in test_query_4\n    self.assertEqual(weatherSystem.query(weather_list, 'celsius'), (23.000000000000004, 'cloudy'))\nAssertionError: None != (23.000000000000004, 'cloudy')\n\n----------------------------------------------------------------------\nRan 7 tests in 0.001s\n\nFAILED (failures=3)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 7, \"failures\": 3, \"errors\": 0, \"skipped\": 0, \"selected_count\": 7}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

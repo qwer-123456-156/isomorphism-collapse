@@ -1,0 +1,16 @@
+{
+  "task_id": "ClassEval_39",
+  "task_index": 29,
+  "class_name": "ExpressionCalculator",
+  "candidate_index": 1,
+  "generator_model": "gemma-2-2b-it-q4km",
+  "code_sha256": "bb94e5a4b8d67c2e2cfd05e05ef1cd469130c8bd37fa24c36cfc0c5db7dc3124",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": null,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_fresh_holdout_20261230\\run_selected_tests.py\", line 41, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_fresh_holdout_20261230\\run_selected_tests.py\", line 20, in main\n    spec.loader.exec_module(module)\n  File \"<frozen importlib._bootstrap_external>\", line 999, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_39_c1_public\\candidate_under_test.py\", line 7, in <module>\n    import deque\nModuleNotFoundError: No module named 'deque'\n",
+  "frozen_label": "fail"
+}

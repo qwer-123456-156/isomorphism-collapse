@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_97",
+  "task_index": 84,
+  "class_name": "Words2Numbers",
+  "candidate_index": 0,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "7757f48907b2203316ab30ecc09f61d89bc50e1232c23cb6140c1d8f71f483f6",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 4,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 4
+  },
+  "stdout": "test_is_valid_input (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input) ... FAIL\ntest_is_valid_input5 (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input5) ... ok\ntest_is_valid_input4 (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input4) ... ok\ntest_text2int5 (classeval_candidate_under_test.Words2NumbersTestText2Int.test_text2int5) ... ok\n\n======================================================================\nFAIL: test_is_valid_input (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_97_c0_public\\candidate_under_test.py\", line 115, in test_is_valid_input\n    self.assertTrue(w2n.is_valid_input(\"twenty-five thousand three hundred and forty-two\"))\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 4 tests in 0.001s\n\nFAILED (failures=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 4, \"failures\": 1, \"errors\": 0, \"skipped\": 0, \"selected_count\": 4}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

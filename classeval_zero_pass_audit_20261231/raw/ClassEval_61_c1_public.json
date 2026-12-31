@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_61",
+  "task_index": 47,
+  "class_name": "MusicPlayer",
+  "candidate_index": 1,
+  "generator_model": "qwen4-max",
+  "code_sha256": "9ee90ee62cc467472b542fdb81949911fb1bff4b61c31053aa0126ab2bcb51e5",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 14,
+    "failures": 2,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 14
+  },
+  "stdout": "test_stop_3 (classeval_candidate_under_test.MusicPlayerTestStop.test_stop_3) ... ok\ntest_add_song (classeval_candidate_under_test.MusicPlayerTestAddSong.test_add_song) ... ok\ntest_remove_song2 (classeval_candidate_under_test.MusicPlayerTestRemoveSong.test_remove_song2) ... ok\ntest_previous_song5 (classeval_candidate_under_test.MusicPlayerTestPreviousSong.test_previous_song5) ... ok\ntest_set_volume (classeval_candidate_under_test.MusicPlayerTestSetVolume.test_set_volume) ... FAIL\ntest_stop_4 (classeval_candidate_under_test.MusicPlayerTestStop.test_stop_4) ... ok\ntest_set_volume4 (classeval_candidate_under_test.MusicPlayerTestSetVolume.test_set_volume4) ... ok\ntest_remove_song5 (classeval_candidate_under_test.MusicPlayerTestRemoveSong.test_remove_song5) ... ok\ntest_switch_song2 (classeval_candidate_under_test.MusicPlayerTestSwitchSong.test_switch_song2) ... ok\ntest_remove_song3 (classeval_candidate_under_test.MusicPlayerTestRemoveSong.test_remove_song3) ... ok\ntest_shuffle_3 (classeval_candidate_under_test.MusicPlayerTestShuffle.test_shuffle_3) ... ok\ntest_add_song4 (classeval_candidate_under_test.MusicPlayerTestAddSong.test_add_song4) ... ok\ntest_play_2 (classeval_candidate_under_test.MusicPlayerTestPlay.test_play_2) ... FAIL\ntest_add_song2 (classeval_candidate_under_test.MusicPlayerTestAddSong.test_add_song2) ... ok\n\n======================================================================\nFAIL: test_set_volume (classeval_candidate_under_test.MusicPlayerTestSetVolume.test_set_volume)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_61_c1_public\\candidate_under_test.py\", line 348, in test_set_volume\n    self.assertEqual(musicPlayer.set_volume(50), None)\nAssertionError: True != None\n\n======================================================================\nFAIL: test_play_2 (classeval_candidate_under_test.MusicPlayerTestPlay.test_play_2)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_61_c1_public\\candidate_under_test.py\", line 238, in test_play_2\n    self.assertEqual(musicPlayer.play(), None)\nAssertionError: 'song2' != None\n\n----------------------------------------------------------------------\nRan 14 tests in 0.002s\n\nFAILED (failures=2)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 14, \"failures\": 2, \"errors\": 0, \"skipped\": 0, \"selected_count\": 14}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

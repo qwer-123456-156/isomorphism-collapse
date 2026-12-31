@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_56",
+  "task_index": 41,
+  "class_name": "MetricsCalculator",
+  "candidate_index": 1,
+  "generator_model": "qwen4-max",
+  "code_sha256": "d00420e416857d280aab7db2215dd2e7312d29df28ee62f016bd54791a203ae9",
+  "side": "public",
+  "status": "pass",
+  "timed_out": false,
+  "returncode": 0,
+  "result": {
+    "success": true,
+    "tests_run": 10,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 10
+  },
+  "stdout": "test_precision_1 (classeval_candidate_under_test.MetricsCalculatorTestPrecision.test_precision_1) ... ok\ntest_metricscalculator (classeval_candidate_under_test.MetricsCalculatorTest.test_metricscalculator) ... ok\ntest_f1_score_1 (classeval_candidate_under_test.MetricsCalculatorTestF1Score.test_f1_score_1) ... ok\ntest_f1_score_3 (classeval_candidate_under_test.MetricsCalculatorTestF1Score.test_f1_score_3) ... ok\ntest_recall_4 (classeval_candidate_under_test.MetricsCalculatorTestRecall.test_recall_4) ... ok\ntest_update_4 (classeval_candidate_under_test.MetricsCalculatorTestUpdate.test_update_4) ... ok\ntest_accuracy_6 (classeval_candidate_under_test.MetricsCalculatorTestAccuracy.test_accuracy_6) ... ok\ntest_accuracy_1 (classeval_candidate_under_test.MetricsCalculatorTestAccuracy.test_accuracy_1) ... ok\ntest_recall_1 (classeval_candidate_under_test.MetricsCalculatorTestRecall.test_recall_1) ... ok\ntest_accuracy_5 (classeval_candidate_under_test.MetricsCalculatorTestAccuracy.test_accuracy_5) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.000s\n\nOK\n__CLASSEVAL_RESULT__{\"success\": true, \"tests_run\": 10, \"failures\": 0, \"errors\": 0, \"skipped\": 0, \"selected_count\": 10}\n",
+  "stderr": "",
+  "frozen_label": "pass"
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_23",
+  "task_index": 14,
+  "class_name": "CombinationCalculator",
+  "candidate_index": 2,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "a4696540e717b124f865d004305e8269ccb7b48a0f3007126d506b0c4d873dd4",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 8,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 8
+  },
+  "stdout": "test_count (classeval_candidate_under_test.CombinationCalculatorTestCount.test_count) ... ok\ntest_select2 (classeval_candidate_under_test.CombinationCalculatorTestSelect2.test_select2) ... ok\ntest_select_5 (classeval_candidate_under_test.CombinationCalculatorTestSelect.test_select_5) ... ok\ntest_select_2 (classeval_candidate_under_test.CombinationCalculatorTestSelect.test_select_2) ... ok\ntest_select2_3 (classeval_candidate_under_test.CombinationCalculatorTestSelect2.test_select2_3) ... ok\ntest_count_all_2 (classeval_candidate_under_test.CombinationCalculatorTestCountAll.test_count_all_2) ... FAIL\ntest_count_3 (classeval_candidate_under_test.CombinationCalculatorTestCount.test_count_3) ... ok\ntest_count_5 (classeval_candidate_under_test.CombinationCalculatorTestCount.test_count_5) ... ok\n\n======================================================================\nFAIL: test_count_all_2 (classeval_candidate_under_test.CombinationCalculatorTestCountAll.test_count_all_2)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_23_c2_public\\candidate_under_test.py\", line 121, in test_count_all_2\n    self.assertEqual(CombinationCalculator.count_all(-1), False)\nAssertionError: -0.5 != False\n\n----------------------------------------------------------------------\nRan 8 tests in 0.001s\n\nFAILED (failures=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 8, \"failures\": 1, \"errors\": 0, \"skipped\": 0, \"selected_count\": 8}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

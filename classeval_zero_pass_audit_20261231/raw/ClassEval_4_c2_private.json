@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_4",
+  "task_index": 30,
+  "class_name": "AssessmentSystem",
+  "candidate_index": 2,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "e78c0ccb8a4c3af244bb9ade1b5365ff9ea8e3cbb991c9749fdd9c8007563e48",
+  "side": "private",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 21,
+    "failures": 0,
+    "errors": 1,
+    "skipped": 0,
+    "selected_count": 21
+  },
+  "stdout": "test_get_top_student_3 (classeval_candidate_under_test.AssessmentSystemTestGetTopStudent.test_get_top_student_3) ... ok\ntest_add_course_score_5 (classeval_candidate_under_test.AssessmentSystemTestAddCourseScore.test_add_course_score_5) ... ok\ntest_get_all_students_with_fail_course (classeval_candidate_under_test.AssessmentSystemTestGetAllStudentsWithFailCourse.test_get_all_students_with_fail_course) ... ok\ntest_get_gpa_5 (classeval_candidate_under_test.AssessmentSystemTestGetGPA.test_get_gpa_5) ... ok\ntest_add_course_score (classeval_candidate_under_test.AssessmentSystemTestAddCourseScore.test_add_course_score) ... ok\ntest_get_course_average_2 (classeval_candidate_under_test.AssessmentSystemTestGetCourseAverage.test_get_course_average_2) ... ERROR\ntest_add_course_score_3 (classeval_candidate_under_test.AssessmentSystemTestAddCourseScore.test_add_course_score_3) ... ok\ntest_get_all_students_with_fail_course_2 (classeval_candidate_under_test.AssessmentSystemTestGetAllStudentsWithFailCourse.test_get_all_students_with_fail_course_2) ... ok\ntest_add_student_2 (classeval_candidate_under_test.AssessmentSystemTestAddStudent.test_add_student_2) ... ok\ntest_get_gpa_1 (classeval_candidate_under_test.AssessmentSystemTestGetGPA.test_get_gpa_1) ... ok\ntest_main (classeval_candidate_under_test.AssessmentSystemTestMain.test_main) ... ok\ntest_get_gpa_3 (classeval_candidate_under_test.AssessmentSystemTestGetGPA.test_get_gpa_3) ... ok\ntest_add_student (classeval_candidate_under_test.AssessmentSystemTestAddStudent.test_add_student) ... ok\ntest_get_top_student (classeval_candidate_under_test.AssessmentSystemTestGetTopStudent.test_get_top_student) ... ok\ntest_add_student_5 (classeval_candidate_under_test.AssessmentSystemTestAddStudent.test_add_student_5) ... ok\ntest_get_course_average_1 (classeval_candidate_under_test.AssessmentSystemTestGetCourseAverage.test_get_course_average_1) ... ok\ntest_get_course_average_4 (classeval_candidate_under_test.AssessmentSystemTestGetCourseAverage.test_get_course_average_4) ... ok\ntest_get_course_average_3 (classeval_candidate_under_test.AssessmentSystemTestGetCourseAverage.test_get_course_average_3) ... ok\ntest_add_student_4 (classeval_candidate_under_test.AssessmentSystemTestAddStudent.test_add_student_4) ... ok\ntest_get_gpa_2 (classeval_candidate_under_test.AssessmentSystemTestGetGPA.test_get_gpa_2) ... ok\ntest_get_top_student_2 (classeval_candidate_under_test.AssessmentSystemTestGetTopStudent.test_get_top_student_2) ... ok\n\n======================================================================\nERROR: test_get_course_average_2 (classeval_candidate_under_test.AssessmentSystemTestGetCourseAverage.test_get_course_average_2)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_4_c2_private\\candidate_under_test.py\", line 266, in test_get_course_average_2\n    self.assertEqual(assessment_system.get_course_average('Physics'), 85)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_4_c2_private\\candidate_under_test.py\", line 70, in get_course_average\n    return sum(scores) / len(scores)\n           ^^^^^^^^^^^\nTypeError: unsupported operand type(s) for +: 'int' and 'NoneType'\n\n----------------------------------------------------------------------\nRan 21 tests in 0.001s\n\nFAILED (errors=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 21, \"failures\": 0, \"errors\": 1, \"skipped\": 0, \"selected_count\": 21}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

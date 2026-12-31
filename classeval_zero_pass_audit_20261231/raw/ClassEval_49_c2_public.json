@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_49",
+  "task_index": 36,
+  "class_name": "JobMarketplace",
+  "candidate_index": 2,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "a313a1a833f55e4a029355898d141f6d2c0134ed1b2d6ee7ce4c1e116a951b10",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 12,
+    "failures": 0,
+    "errors": 2,
+    "skipped": 0,
+    "selected_count": 12
+  },
+  "stdout": "test_remove_job_5 (classeval_candidate_under_test.JobMarketplaceTestRemoveJob.test_remove_job_5) ... ok\ntest_get_job_applicants_2 (classeval_candidate_under_test.JobMarketplaceTestGetJobApplicants.test_get_job_applicants_2) ... ok\ntest_post_job_2 (classeval_candidate_under_test.JobMarketplaceTestPostJob.test_post_job_2) ... ok\ntest_withdraw_resume_2 (classeval_candidate_under_test.JobMarketplaceTestWithdrawResume.test_withdraw_resume_2) ... ok\ntest_remove_job (classeval_candidate_under_test.JobMarketplaceTestRemoveJob.test_remove_job) ... ok\ntest_matches_requirements_4 (classeval_candidate_under_test.JobMarketplaceTestMatchesRequirements.test_matches_requirements_4) ... ERROR\ntest_get_job_applicants_5 (classeval_candidate_under_test.JobMarketplaceTestGetJobApplicants.test_get_job_applicants_5) ... ok\ntest_post_job_3 (classeval_candidate_under_test.JobMarketplaceTestPostJob.test_post_job_3) ... ok\ntest_post_job (classeval_candidate_under_test.JobMarketplaceTestPostJob.test_post_job) ... ok\ntest_matches_requirements_3 (classeval_candidate_under_test.JobMarketplaceTestMatchesRequirements.test_matches_requirements_3) ... ERROR\ntest_get_job_applicants_3 (classeval_candidate_under_test.JobMarketplaceTestGetJobApplicants.test_get_job_applicants_3) ... ok\ntest_remove_job_3 (classeval_candidate_under_test.JobMarketplaceTestRemoveJob.test_remove_job_3) ... ok\n\n======================================================================\nERROR: test_matches_requirements_4 (classeval_candidate_under_test.JobMarketplaceTestMatchesRequirements.test_matches_requirements_4)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_49_c2_public\\candidate_under_test.py\", line 301, in test_matches_requirements_4\n    self.assertEqual(jobMarketplace.matches_requirements({\"name\": \"Tom\", \"skills\": ['skill1', 'skill2'], \"experience\": \"experience\"}, ['skill1', 'skill3']), False)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_49_c2_public\\candidate_under_test.py\", line 84, in matches_requirements\n    for requirement in job[\"requirements\"]\n                       ~~~^^^^^^^^^^^^^^^^\nTypeError: list indices must be integers or slices, not str\n\n======================================================================\nERROR: test_matches_requirements_3 (classeval_candidate_under_test.JobMarketplaceTestMatchesRequirements.test_matches_requirements_3)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_49_c2_public\\candidate_under_test.py\", line 297, in test_matches_requirements_3\n    self.assertEqual(jobMarketplace.matches_requirements({\"name\": \"Tom\", \"skills\": ['skill1', 'skill2'], \"experience\": \"experience\"}, ['skill5', 'skill6']), False)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_49_c2_public\\candidate_under_test.py\", line 84, in matches_requirements\n    for requirement in job[\"requirements\"]\n                       ~~~^^^^^^^^^^^^^^^^\nTypeError: list indices must be integers or slices, not str\n\n----------------------------------------------------------------------\nRan 12 tests in 0.002s\n\nFAILED (errors=2)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 12, \"failures\": 0, \"errors\": 2, \"skipped\": 0, \"selected_count\": 12}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

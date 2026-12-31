@@ -1,0 +1,27 @@
+{
+  "experiment": "classeval_zero_pass_audit_20261231",
+  "status": "AUTHOR_SIDE_EVIDENCE_AUDIT_COMPLETE",
+  "n_tasks": 27,
+  "n_candidates": 80,
+  "task_protocol_category_counts": {
+    "spec_or_test_ambiguity": 27
+  },
+  "task_subtype_counts": {
+    "direct_spec_test_conflict": 11,
+    "underspecified_hidden_requirement": 16
+  },
+  "candidate_semantic_class_counts": {
+    "spec_or_test_ambiguity": 76,
+    "inconclusive": 3,
+    "candidate_defect": 1
+  },
+  "n_tasks_all_candidates_share_common": 23,
+  "n_tasks_only_strong_share_common": 4,
+  "n_candidates_sharing_common": 76,
+  "boundaries": [
+    "Author-side and post hoc; not independent replication and not human review.",
+    "Task-level semantic verdicts concern the shared hidden failure that blocks Qwen and Kimi; additional candidate failures are extracted but not individually adjudicated.",
+    "Default broad category is spec_or_test_ambiguity; the audit does not prove whether spec or test was intended to be authoritative.",
+    "No primary labels or frozen experiment files were modified; no API calls."
+  ]
+}

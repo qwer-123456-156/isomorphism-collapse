@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_56",
+  "task_index": 41,
+  "class_name": "MetricsCalculator",
+  "candidate_index": 1,
+  "generator_model": "qwen4-max",
+  "code_sha256": "d00420e416857d280aab7db2215dd2e7312d29df28ee62f016bd54791a203ae9",
+  "side": "private",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 20,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 20
+  },
+  "stdout": "test_recall_5 (classeval_candidate_under_test.MetricsCalculatorTestRecall.test_recall_5) ... ok\ntest_recall_6 (classeval_candidate_under_test.MetricsCalculatorTestRecall.test_recall_6) ... ok\ntest_update_2 (classeval_candidate_under_test.MetricsCalculatorTestUpdate.test_update_2) ... ok\ntest_f1_score_4 (classeval_candidate_under_test.MetricsCalculatorTestF1Score.test_f1_score_4) ... ok\ntest_accuracy_3 (classeval_candidate_under_test.MetricsCalculatorTestAccuracy.test_accuracy_3) ... ok\ntest_update_5 (classeval_candidate_under_test.MetricsCalculatorTestUpdate.test_update_5) ... ok\ntest_precision_6 (classeval_candidate_under_test.MetricsCalculatorTestPrecision.test_precision_6) ... ok\ntest_update_1 (classeval_candidate_under_test.MetricsCalculatorTestUpdate.test_update_1) ... ok\ntest_accuracy_4 (classeval_candidate_under_test.MetricsCalculatorTestAccuracy.test_accuracy_4) ... ok\ntest_precision_4 (classeval_candidate_under_test.MetricsCalculatorTestPrecision.test_precision_4) ... ok\ntest_f1_score_5 (classeval_candidate_under_test.MetricsCalculatorTestF1Score.test_f1_score_5) ... ok\ntest_f1_score_6 (classeval_candidate_under_test.MetricsCalculatorTestF1Score.test_f1_score_6) ... ok\ntest_precision_5 (classeval_candidate_under_test.MetricsCalculatorTestPrecision.test_precision_5) ... ok\ntest_accuracy_2 (classeval_candidate_under_test.MetricsCalculatorTestAccuracy.test_accuracy_2) ... FAIL\ntest_precision_3 (classeval_candidate_under_test.MetricsCalculatorTestPrecision.test_precision_3) ... ok\ntest_precision_2 (classeval_candidate_under_test.MetricsCalculatorTestPrecision.test_precision_2) ... ok\ntest_update_3 (classeval_candidate_under_test.MetricsCalculatorTestUpdate.test_update_3) ... ok\ntest_recall_3 (classeval_candidate_under_test.MetricsCalculatorTestRecall.test_recall_3) ... ok\ntest_f1_score_2 (classeval_candidate_under_test.MetricsCalculatorTestF1Score.test_f1_score_2) ... ok\ntest_recall_2 (classeval_candidate_under_test.MetricsCalculatorTestRecall.test_recall_2) ... ok\n\n======================================================================\nFAIL: test_accuracy_2 (classeval_candidate_under_test.MetricsCalculatorTestAccuracy.test_accuracy_2)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_56_c1_private\\candidate_under_test.py\", line 245, in test_accuracy_2\n    self.assertAlmostEqual(temp, 0.3333333333333333)\nAssertionError: 0.5 != 0.3333333333333333 within 7 places (0.16666666666666669 difference)\n\n----------------------------------------------------------------------\nRan 20 tests in 0.001s\n\nFAILED (failures=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 20, \"failures\": 1, \"errors\": 0, \"skipped\": 0, \"selected_count\": 20}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

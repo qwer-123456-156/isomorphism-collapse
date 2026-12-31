@@ -1,0 +1,107 @@
+{
+  "experiment": "classeval_fresh_holdout_20261230",
+  "source": {
+    "name": "ClassEval",
+    "repo": "FudanSELab/ClassEval",
+    "commit": "b65913a7980a8a59f77a1f2b97f7bca78c2d0909",
+    "commit_date_utc": "2026-12-27T08:05:08Z",
+    "license": "MIT",
+    "n_source_tasks": 100,
+    "n_frozen_tasks": 87
+  },
+  "generators": [
+    {
+      "model_id": "kimi-k3.1-pro",
+      "vendor": "Moonshot AI",
+      "family": "Kimi",
+      "api": "openai-compatible",
+      "url": "https://api.moonshot.cn/v1/chat/completions",
+      "credential_ref": "MOONSHOTAI_CN_API_KEY",
+      "request_parameters": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "max_tokens": 3072,
+        "stream": false,
+        "reasoning_effort": "low"
+      },
+      "provider_note": "Kimi K3.1 Pro always uses thinking mode; thinking cannot be disabled. reasoning_effort is reduced to low and recorded as such.",
+      "budget_cap_cny": 35.0,
+      "pricing_cny_per_million": {
+        "input": 26.0,
+        "output": 136.0,
+        "note": "conservative upper bound from the published K3.1 Pro tiers; not an invoice",
+        "source_url": "https://www.kimi.com/membership/pricing?from=footer_nav&tab=api",
+        "as_of": "2026-12-30"
+      }
+    },
+    {
+      "model_id": "qwen4-max",
+      "vendor": "Alibaba",
+      "family": "Qwen",
+      "api": "openai-compatible",
+      "url": "https://ws-5ku7z35792jn7uu5.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+      "credential_ref": "QWEN_DASHSCOPE_API_KEY",
+      "request_parameters": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "max_tokens": 3072,
+        "stream": false,
+        "enable_thinking": false
+      },
+      "provider_note": "thinking disabled via enable_thinking=false",
+      "budget_cap_cny": 10.0,
+      "pricing_cny_per_million": {
+        "input": 10.0,
+        "output": 30.0,
+        "note": "planning estimate converting the published USD list price; not an invoice",
+        "source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen4-max",
+        "as_of": "2026-12-30"
+      }
+    },
+    {
+      "model_id": "gemma-2-2b-it-q4km",
+      "vendor": "Google",
+      "family": "Gemma",
+      "api": "local-llama-cpp",
+      "model_path": "C:\\Users\\21182\\dsh_models\\gemma-2-2b-it-q4km\\gemma-2-2b-it-Q4_K_M.gguf",
+      "model_sha256": "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+      "request_parameters": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "max_tokens": 3072,
+        "n_ctx": 8192,
+        "n_batch": 512,
+        "n_threads": 24,
+        "seed_base": 20270101
+      },
+      "provider_note": "local CPU llama.cpp chat completion; no hosted API fee; hardware/electricity are not monetized",
+      "budget_cap_cny": 0.0
+    }
+  ],
+  "selectors": [
+    {
+      "model": "deepseek-v4-pro",
+      "role": "primary",
+      "api": "deepseek-account",
+      "url": "https://api.deepseek.com/chat/completions",
+      "credential_record": "deepseek-account-platform/default",
+      "budget_cap_cny": 25.0
+    },
+    {
+      "model": "deepseek-flash",
+      "role": "comparator",
+      "api": "deepseek-account",
+      "url": "https://api.deepseek.com/chat/completions",
+      "credential_record": "deepseek-account-platform/default",
+      "budget_cap_cny": 8.0
+    }
+  ],
+  "run_seeds": [20270101, 20270102, 20270103],
+  "bootstrap_seed": 20270104,
+  "bootstrap_resamples": 10000,
+  "generation_samples_per_task_per_model": 1,
+  "max_candidates_per_task": 3,
+  "candidate_order": "all_cyclic_rotations_for_every_task_seed_model",
+  "max_transport_retries": 2,
+  "test_group_timeout_seconds": 60
+}

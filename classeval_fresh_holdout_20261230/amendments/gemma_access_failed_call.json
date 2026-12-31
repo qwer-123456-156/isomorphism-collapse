@@ -1,0 +1,8 @@
+{
+  "status": "api_error",
+  "task_id": "ClassEval_0",
+  "task_index": 0,
+  "generator_model": "gemma-2-2b-it-q4km",
+  "sample_index": 0,
+  "error": "PermissionError: [Errno 13] Permission denied: 'C:\\\\Users\\\\21182\\\\Documents\\\\deepseek-harness\\\\default-workspace\\\\.v3deps\\\\llama_cpp\\\\__init__.py'"
+}

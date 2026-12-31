@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_62",
+  "task_index": 48,
+  "class_name": "NLPDataProcessor",
+  "candidate_index": 0,
+  "generator_model": "gemma-2-2b-it-q4km",
+  "code_sha256": "083ce6bcc277b6816dc2d5292e822b235182c965229d3b482d9e8154c94fbabb",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 3,
+    "failures": 2,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 3
+  },
+  "stdout": "test_construct_stop_word_list (classeval_candidate_under_test.NLPDataProcessorTestConstruct.test_construct_stop_word_list) ... ok\ntest_remove_stop_words (classeval_candidate_under_test.NLPDataProcessorTestRemove.test_remove_stop_words) ... FAIL\ntest_remove_stop_words_2 (classeval_candidate_under_test.NLPDataProcessorTestRemove.test_remove_stop_words_2) ... FAIL\n\n======================================================================\nFAIL: test_remove_stop_words (classeval_candidate_under_test.NLPDataProcessorTestRemove.test_remove_stop_words)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_62_c0_public\\candidate_under_test.py\", line 58, in test_remove_stop_words\n    self.assertEqual(words_list, expected_words_list)\nAssertionError: Lists differ: ['This is a test', 'This is an apple', 'This is the dog'] != [['This', 'is', 'test'], ['This', 'is', 'apple'], ['This', 'is', 'dog']]\n\nFirst differing element 0:\n'This is a test'\n['This', 'is', 'test']\n\n- ['This is a test', 'This is an apple', 'This is the dog']\n+ [['This', 'is', 'test'], ['This', 'is', 'apple'], ['This', 'is', 'dog']]\n\n======================================================================\nFAIL: test_remove_stop_words_2 (classeval_candidate_under_test.NLPDataProcessorTestRemove.test_remove_stop_words_2)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_62_c0_public\\candidate_under_test.py\", line 64, in test_remove_stop_words_2\n    self.assertEqual(words_list, [[], [], []])\nAssertionError: Lists differ: [] != [[], [], []]\n\nSecond list contains 3 additional elements.\nFirst extra element 0:\n[]\n\n- []\n+ [[], [], []]\n\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nFAILED (failures=2)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 3, \"failures\": 2, \"errors\": 0, \"skipped\": 0, \"selected_count\": 3}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_97",
+  "task_index": 84,
+  "class_name": "Words2Numbers",
+  "candidate_index": 2,
+  "generator_model": "gemma-2-2b-it-q4km",
+  "code_sha256": "f5687078a131b59f11a0552239a1263e6438e7695ebc3e6bc0d29ce6c11ff4dd",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 4,
+    "failures": 2,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 4
+  },
+  "stdout": "test_is_valid_input (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input) ... FAIL\ntest_is_valid_input5 (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input5) ... ok\ntest_is_valid_input4 (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input4) ... ok\ntest_text2int5 (classeval_candidate_under_test.Words2NumbersTestText2Int.test_text2int5) ... FAIL\n\n======================================================================\nFAIL: test_is_valid_input (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_97_c2_public\\candidate_under_test.py\", line 109, in test_is_valid_input\n    self.assertTrue(w2n.is_valid_input(\"twenty-five thousand three hundred and forty-two\"))\nAssertionError: False is not true\n\n======================================================================\nFAIL: test_text2int5 (classeval_candidate_under_test.Words2NumbersTestText2Int.test_text2int5)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_97_c2_public\\candidate_under_test.py\", line 100, in test_text2int5\n    self.assertEqual(w2n.text2int(\"one million and eleven\"), \"1000011\")\nAssertionError: '' != '1000011'\n+ 1000011\n\n\n----------------------------------------------------------------------\nRan 4 tests in 0.001s\n\nFAILED (failures=2)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 4, \"failures\": 2, \"errors\": 0, \"skipped\": 0, \"selected_count\": 4}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_89",
+  "task_index": 76,
+  "class_name": "TwentyFourPointGame",
+  "candidate_index": 0,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "6d0cb1fe233c2acf11878f374395dabdc4eb01cb2789cc3e60d16ec5e69859ef",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 6,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 6
+  },
+  "stdout": "test_answer_6 (classeval_candidate_under_test.TwentyFourPointGameTestAnswer.test_answer_6) ... ok\ntest_get_my_cards_2 (classeval_candidate_under_test.TwentyFourPointGameTestGetMyCards.test_get_my_cards_2) ... ok\ntest_evaluate_expression_1 (classeval_candidate_under_test.TwentyFourPointGameTestEvaluateExpression.test_evaluate_expression_1) ... ok\ntest_get_my_cards_1 (classeval_candidate_under_test.TwentyFourPointGameTestGetMyCards.test_get_my_cards_1) ... ok\ntest_TwentyFourPointGame (classeval_candidate_under_test.TwentyFourPointGameTest.test_TwentyFourPointGame) ... ok\ntest_answer_2 (classeval_candidate_under_test.TwentyFourPointGameTestAnswer.test_answer_2) ... FAIL\n\n======================================================================\nFAIL: test_answer_2 (classeval_candidate_under_test.TwentyFourPointGameTestAnswer.test_answer_2)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_89_c0_public\\candidate_under_test.py\", line 141, in test_answer_2\n    self.assertTrue(result)\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nFAILED (failures=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 6, \"failures\": 1, \"errors\": 0, \"skipped\": 0, \"selected_count\": 6}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

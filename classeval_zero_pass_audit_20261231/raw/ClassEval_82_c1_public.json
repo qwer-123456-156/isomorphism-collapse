@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_82",
+  "task_index": 69,
+  "class_name": "StockPortfolioTracker",
+  "candidate_index": 1,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "c3871200986b1029aaf85e5903ea188f0351bcf63b96044cbde41ff61f8bebd1",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 12,
+    "failures": 2,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 12
+  },
+  "stdout": "test_remove_stock_3 (classeval_candidate_under_test.StockPortfolioTrackerTestRemoveStock.test_remove_stock_3) ... FAIL\ntest_get_portfolio_summary_5 (classeval_candidate_under_test.StockPortfolioTrackerTestGetPortfolioSummary.test_get_portfolio_summary_5) ... ok\ntest_calculate_portfolio_value (classeval_candidate_under_test.StockPortfolioTrackerTestCalculatePortfolioValue.test_calculate_portfolio_value) ... ok\ntest_remove_stock_4 (classeval_candidate_under_test.StockPortfolioTrackerTestRemoveStock.test_remove_stock_4) ... ok\ntest_calculate_portfolio_value_3 (classeval_candidate_under_test.StockPortfolioTrackerTestCalculatePortfolioValue.test_calculate_portfolio_value_3) ... ok\ntest_add_stock (classeval_candidate_under_test.StockPortfolioTrackerTestAddStock.test_add_stock) ... ok\ntest_add_stock_5 (classeval_candidate_under_test.StockPortfolioTrackerTestAddStock.test_add_stock_5) ... FAIL\ntest_remove_stock_2 (classeval_candidate_under_test.StockPortfolioTrackerTestRemoveStock.test_remove_stock_2) ... ok\ntest_main (classeval_candidate_under_test.StockPortfolioTrackerTestMain.test_main) ... ok\ntest_get_portfolio_summary (classeval_candidate_under_test.StockPortfolioTrackerTestGetPortfolioSummary.test_get_portfolio_summary) ... ok\ntest_get_stock_value_5 (classeval_candidate_under_test.StockPortfolioTrackerTestGetStockValue.test_get_stock_value_5) ... ok\ntest_sell_stock_3 (classeval_candidate_under_test.StockPortfolioTrackerTestSellStock.test_sell_stock_3) ... ok\n\n======================================================================\nFAIL: test_remove_stock_3 (classeval_candidate_under_test.StockPortfolioTrackerTestRemoveStock.test_remove_stock_3)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_82_c1_public\\candidate_under_test.py\", line 160, in test_remove_stock_3\n    self.assertEqual(tracker.remove_stock({\"name\": \"MSFT\", \"price\": 150.0, \"quantity\": 20}), False)\nAssertionError: True != False\n\n======================================================================\nFAIL: test_add_stock_5 (classeval_candidate_under_test.StockPortfolioTrackerTestAddStock.test_add_stock_5)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_82_c1_public\\candidate_under_test.py\", line 138, in test_add_stock_5\n    self.assertEqual(tracker.portfolio, [{'name': 'AAPL', 'price': 150.0, 'quantity': 20},\nAssertionError: Lists differ: [{'na[36 chars]ty': 10}, {'name': 'AAPL', 'price': 150.0, 'qu[108 chars] 10}] != [{'na[36 chars]ty': 20}, {'name': 'MSFT', 'price': 150.0, 'quantity': 20}]\n\nFirst differing element 0:\n{'name': 'AAPL', 'price': 150.0, 'quantity': 10}\n{'name': 'AAPL', 'price': 150.0, 'quantity': 20}\n\nFirst list contains 2 additional elements.\nFirst extra element 2:\n{'name': 'MSFT', 'price': 150.0, 'quantity': 10}\n\n- [{'name': 'AAPL', 'price': 150.0, 'quantity': 10},\n?                                               ^\n\n+ [{'name': 'AAPL', 'price': 150.0, 'quantity': 20},\n?                                               ^\n\n-  {'name': 'AAPL', 'price': 150.0, 'quantity': 10},\n-  {'name': 'MSFT', 'price': 150.0, 'quantity': 10},\n-  {'name': 'MSFT', 'price': 150.0, 'quantity': 10}]\n?                                               ^\n\n+  {'name': 'MSFT', 'price': 150.0, 'quantity': 20}]\n?                                               ^\n\n\n----------------------------------------------------------------------\nRan 12 tests in 0.001s\n\nFAILED (failures=2)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 12, \"failures\": 2, \"errors\": 0, \"skipped\": 0, \"selected_count\": 12}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

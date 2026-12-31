@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_85",
+  "task_index": 72,
+  "class_name": "Thermostat",
+  "candidate_index": 1,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "da6e08f3f16de031e558962ef1c78cddf879c9bc9ee4982d80b2e73885760883",
+  "side": "private",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 24,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 24
+  },
+  "stdout": "test_get_target_temperature_3 (classeval_candidate_under_test.ThermostatTestGetTargetTemperature.test_get_target_temperature_3) ... ok\ntest_get_target_temperature_2 (classeval_candidate_under_test.ThermostatTestGetTargetTemperature.test_get_target_temperature_2) ... ok\ntest_auto_set_mode_3 (classeval_candidate_under_test.ThermostatTestAutoSetMode.test_auto_set_mode_3) ... ok\ntest_get_mode_5 (classeval_candidate_under_test.ThermostatTestGetMode.test_get_mode_5) ... ok\ntest_auto_check_conflict_2 (classeval_candidate_under_test.ThermostatTestAutoCheckConflict.test_auto_check_conflict_2) ... ok\ntest_main (classeval_candidate_under_test.ThermostatTestMain.test_main) ... ok\ntest_set_mode_1 (classeval_candidate_under_test.ThermostatTestSetMode.test_set_mode_1) ... ok\ntest_set_mode_4 (classeval_candidate_under_test.ThermostatTestSetMode.test_set_mode_4) ... ok\ntest_get_target_temperature_5 (classeval_candidate_under_test.ThermostatTestGetTargetTemperature.test_get_target_temperature_5) ... ok\ntest_simulate_operation_1 (classeval_candidate_under_test.ThermostatTestSimulateOperation.test_simulate_operation_1) ... ok\ntest_auto_check_conflict_3 (classeval_candidate_under_test.ThermostatTestAutoCheckConflict.test_auto_check_conflict_3) ... ok\ntest_set_mode_5 (classeval_candidate_under_test.ThermostatTestSetMode.test_set_mode_5) ... ok\ntest_get_target_temperature_1 (classeval_candidate_under_test.ThermostatTestGetTargetTemperature.test_get_target_temperature_1) ... ok\ntest_auto_set_mode_2 (classeval_candidate_under_test.ThermostatTestAutoSetMode.test_auto_set_mode_2) ... ok\ntest_auto_set_mode_4 (classeval_candidate_under_test.ThermostatTestAutoSetMode.test_auto_set_mode_4) ... ok\ntest_set_mode_3 (classeval_candidate_under_test.ThermostatTestSetMode.test_set_mode_3) ... ok\ntest_get_mode_2 (classeval_candidate_under_test.ThermostatTestGetMode.test_get_mode_2) ... ok\ntest_auto_check_conflict_1 (classeval_candidate_under_test.ThermostatTestAutoCheckConflict.test_auto_check_conflict_1) ... ok\ntest_get_target_temperature_4 (classeval_candidate_under_test.ThermostatTestGetTargetTemperature.test_get_target_temperature_4) ... ok\ntest_set_mode_2 (classeval_candidate_under_test.ThermostatTestSetMode.test_set_mode_2) ... ok\ntest_auto_check_conflict_5 (classeval_candidate_under_test.ThermostatTestAutoCheckConflict.test_auto_check_conflict_5) ... FAIL\ntest_set_target_temperature_3 (classeval_candidate_under_test.ThermostatTestSetTargetTemperature.test_set_target_temperature_3) ... ok\ntest_simulate_operation_5 (classeval_candidate_under_test.ThermostatTestSimulateOperation.test_simulate_operation_5) ... ok\ntest_get_mode_1 (classeval_candidate_under_test.ThermostatTestGetMode.test_get_mode_1) ... ok\n\n======================================================================\nFAIL: test_auto_check_conflict_5 (classeval_candidate_under_test.ThermostatTestAutoCheckConflict.test_auto_check_conflict_5)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_85_c1_private\\candidate_under_test.py\", line 267, in test_auto_check_conflict_5\n    self.assertFalse(t.auto_check_conflict())\nAssertionError: True is not false\n\n----------------------------------------------------------------------\nRan 24 tests in 23.011s\n\nFAILED (failures=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 24, \"failures\": 1, \"errors\": 0, \"skipped\": 0, \"selected_count\": 24}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

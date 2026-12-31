@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_85",
+  "task_index": 72,
+  "class_name": "Thermostat",
+  "candidate_index": 1,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "da6e08f3f16de031e558962ef1c78cddf879c9bc9ee4982d80b2e73885760883",
+  "side": "public",
+  "status": "pass",
+  "timed_out": false,
+  "returncode": 0,
+  "result": {
+    "success": true,
+    "tests_run": 12,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 12
+  },
+  "stdout": "test_set_target_temperature_2 (classeval_candidate_under_test.ThermostatTestSetTargetTemperature.test_set_target_temperature_2) ... ok\ntest_get_mode_3 (classeval_candidate_under_test.ThermostatTestGetMode.test_get_mode_3) ... ok\ntest_simulate_operation_4 (classeval_candidate_under_test.ThermostatTestSimulateOperation.test_simulate_operation_4) ... ok\ntest_set_target_temperature_5 (classeval_candidate_under_test.ThermostatTestSetTargetTemperature.test_set_target_temperature_5) ... ok\ntest_auto_set_mode_1 (classeval_candidate_under_test.ThermostatTestAutoSetMode.test_auto_set_mode_1) ... ok\ntest_set_target_temperature_1 (classeval_candidate_under_test.ThermostatTestSetTargetTemperature.test_set_target_temperature_1) ... ok\ntest_set_target_temperature_4 (classeval_candidate_under_test.ThermostatTestSetTargetTemperature.test_set_target_temperature_4) ... ok\ntest_auto_check_conflict_4 (classeval_candidate_under_test.ThermostatTestAutoCheckConflict.test_auto_check_conflict_4) ... ok\ntest_simulate_operation_2 (classeval_candidate_under_test.ThermostatTestSimulateOperation.test_simulate_operation_2) ... ok\ntest_simulate_operation_3 (classeval_candidate_under_test.ThermostatTestSimulateOperation.test_simulate_operation_3) ... ok\ntest_get_mode_4 (classeval_candidate_under_test.ThermostatTestGetMode.test_get_mode_4) ... ok\ntest_auto_set_mode_5 (classeval_candidate_under_test.ThermostatTestAutoSetMode.test_auto_set_mode_5) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 6.003s\n\nOK\n__CLASSEVAL_RESULT__{\"success\": true, \"tests_run\": 12, \"failures\": 0, \"errors\": 0, \"skipped\": 0, \"selected_count\": 12}\n",
+  "stderr": "",
+  "frozen_label": "pass"
+}

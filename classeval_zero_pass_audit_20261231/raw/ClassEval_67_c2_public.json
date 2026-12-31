@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_67",
+  "task_index": 53,
+  "class_name": "Order",
+  "candidate_index": 2,
+  "generator_model": "gemma-2-2b-it-q4km",
+  "code_sha256": "915c7f98230c36838b990e8f90d2e865cc700619296c1691c9cf74b3b3638a33",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 5,
+    "failures": 5,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 5
+  },
+  "stdout": "test_add_dish_1 (classeval_candidate_under_test.OrderTestAddDish.test_add_dish_1) ... FAIL\ntest_checkout_1 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_1) ... FAIL\ntest_calculate_total_5 (classeval_candidate_under_test.OrderTestCalculateTotal.test_calculate_total_5) ... FAIL\ntest_order (classeval_candidate_under_test.OrderTest.test_order) ... FAIL\ntest_checkout_5 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_5) ... FAIL\n\n======================================================================\nFAIL: test_add_dish_1 (classeval_candidate_under_test.OrderTestAddDish.test_add_dish_1)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_67_c2_public\\candidate_under_test.py\", line 106, in test_add_dish_1\n    self.assertEqual(menu_dish[\"count\"], 3)\nAssertionError: 11 != 3\n\n======================================================================\nFAIL: test_checkout_1 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_1)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_67_c2_public\\candidate_under_test.py\", line 227, in test_checkout_1\n    self.assertEqual(50, result)\nAssertionError: 50 != False\n\n======================================================================\nFAIL: test_calculate_total_5 (classeval_candidate_under_test.OrderTestCalculateTotal.test_calculate_total_5)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_67_c2_public\\candidate_under_test.py\", line 211, in test_calculate_total_5\n    self.assertEqual(100, result)\nAssertionError: 100 != 0\n\n======================================================================\nFAIL: test_order (classeval_candidate_under_test.OrderTest.test_order)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_67_c2_public\\candidate_under_test.py\", line 307, in test_order\n    self.assertEqual(50, result)\nAssertionError: 50 != False\n\n======================================================================\nFAIL: test_checkout_5 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_5)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_67_c2_public\\candidate_under_test.py\", line 281, in test_checkout_5\n    self.assertEqual(125, result)\nAssertionError: 125 != False\n\n----------------------------------------------------------------------\nRan 5 tests in 0.001s\n\nFAILED (failures=5)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 5, \"failures\": 5, \"errors\": 0, \"skipped\": 0, \"selected_count\": 5}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

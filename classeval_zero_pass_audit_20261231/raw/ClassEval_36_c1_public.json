@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_36",
+  "task_index": 26,
+  "class_name": "EmailClient",
+  "candidate_index": 1,
+  "generator_model": "qwen4-max",
+  "code_sha256": "94e2e40bd90d4eed55eb2b6fc230595ff2e1491cdffd45011492349f64058ac0",
+  "side": "public",
+  "status": "pass",
+  "timed_out": false,
+  "returncode": 0,
+  "result": {
+    "success": true,
+    "tests_run": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 8
+  },
+  "stdout": "test_fetch_4 (classeval_candidate_under_test.EmailClientTestFetch.test_fetch_4) ... ok\ntest_fetch (classeval_candidate_under_test.EmailClientTestFetch.test_fetch) ... ok\ntest_is_full_with_one_more_email_3 (classeval_candidate_under_test.EmailClientTestIsFullWithOneMoreEmail.test_is_full_with_one_more_email_3) ... ok\ntest_get_occupied_size_4 (classeval_candidate_under_test.EmailClientTestGetOccupiedSize.test_get_occupied_size_4) ... ok\ntest_clear_inbox_5 (classeval_candidate_under_test.EmailClientTestClearInbox.test_clear_inbox_5) ... ok\ntest_get_occupied_size_3 (classeval_candidate_under_test.EmailClientTestGetOccupiedSize.test_get_occupied_size_3) ... ok\ntest_send_to_2 (classeval_candidate_under_test.EmailClientTestSendTo.test_send_to_2) ... ok\ntest_is_full_with_one_more_email_5 (classeval_candidate_under_test.EmailClientTestIsFullWithOneMoreEmail.test_is_full_with_one_more_email_5) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.000s\n\nOK\n__CLASSEVAL_RESULT__{\"success\": true, \"tests_run\": 8, \"failures\": 0, \"errors\": 0, \"skipped\": 0, \"selected_count\": 8}\n",
+  "stderr": "",
+  "frozen_label": "pass"
+}

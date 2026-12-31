@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_88",
+  "task_index": 75,
+  "class_name": "TriCalculator",
+  "candidate_index": 1,
+  "generator_model": "qwen4-max",
+  "code_sha256": "a2205bddebe7ca8a1ed487a8602331a54c90438ae2a12735e3d68d0e0ff32250",
+  "side": "private",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 18,
+    "failures": 4,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 18
+  },
+  "stdout": "test_tan_4 (classeval_candidate_under_test.TriCalculatorTestTan.test_tan_4) ... ok\ntest_tricalculator (classeval_candidate_under_test.TriCalculatorTest.test_tricalculator) ... FAIL\ntest_cos_1 (classeval_candidate_under_test.TriCalculatorTestCos.test_cos_1) ... FAIL\ntest_tan_5 (classeval_candidate_under_test.TriCalculatorTestTan.test_tan_5) ... FAIL\ntest_factorial_1 (classeval_candidate_under_test.TriCalculatorTestFactorial.test_factorial_1) ... ok\ntest_cos_3 (classeval_candidate_under_test.TriCalculatorTestCos.test_cos_3) ... ok\ntest_cos_5 (classeval_candidate_under_test.TriCalculatorTestCos.test_cos_5) ... ok\ntest_tan_1 (classeval_candidate_under_test.TriCalculatorTestTan.test_tan_1) ... ok\ntest_cos_2 (classeval_candidate_under_test.TriCalculatorTestCos.test_cos_2) ... ok\ntest_tan_3 (classeval_candidate_under_test.TriCalculatorTestTan.test_tan_3) ... ok\ntest_taylor_4 (classeval_candidate_under_test.TriCalculatorTestTaylor.test_taylor_4) ... ok\ntest_factorial_5 (classeval_candidate_under_test.TriCalculatorTestFactorial.test_factorial_5) ... ok\ntest_taylor_5 (classeval_candidate_under_test.TriCalculatorTestTaylor.test_taylor_5) ... ok\ntest_sin_3 (classeval_candidate_under_test.TriCalculatorTestSin.test_sin_3) ... FAIL\ntest_taylor_1 (classeval_candidate_under_test.TriCalculatorTestTaylor.test_taylor_1) ... ok\ntest_factorial_4 (classeval_candidate_under_test.TriCalculatorTestFactorial.test_factorial_4) ... ok\ntest_factorial_3 (classeval_candidate_under_test.TriCalculatorTestFactorial.test_factorial_3) ... ok\ntest_taylor_3 (classeval_candidate_under_test.TriCalculatorTestTaylor.test_taylor_3) ... ok\n\n======================================================================\nFAIL: test_tricalculator (classeval_candidate_under_test.TriCalculatorTest.test_tricalculator)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_88_c1_private\\candidate_under_test.py\", line 196, in test_tricalculator\n    self.assertEqual(tricalculator.cos(60), 0.5)\nAssertionError: 0.5000000000000001 != 0.5\n\n======================================================================\nFAIL: test_cos_1 (classeval_candidate_under_test.TriCalculatorTestCos.test_cos_1)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_88_c1_private\\candidate_under_test.py\", line 86, in test_cos_1\n    self.assertEqual(tricalculator.cos(60), 0.5)\nAssertionError: 0.5000000000000001 != 0.5\n\n======================================================================\nFAIL: test_tan_5 (classeval_candidate_under_test.TriCalculatorTestTan.test_tan_5)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_88_c1_private\\candidate_under_test.py\", line 190, in test_tan_5\n    self.assertEqual(tricalculator.tan(0), 0.0)\nAssertionError: 4.2539467343847745e-17 != 0.0\n\n======================================================================\nFAIL: test_sin_3 (classeval_candidate_under_test.TriCalculatorTestSin.test_sin_3)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_88_c1_private\\candidate_under_test.py\", line 160, in test_sin_3\n    self.assertEqual(tricalculator.sin(0), 0.0)\nAssertionError: 4.2539467343847745e-17 != 0.0\n\n----------------------------------------------------------------------\nRan 18 tests in 0.003s\n\nFAILED (failures=4)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 18, \"failures\": 4, \"errors\": 0, \"skipped\": 0, \"selected_count\": 18}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

@@ -1,0 +1,8 @@
+{
+  "status": "api_error",
+  "task_id": "ClassEval_0",
+  "task_index": 0,
+  "generator_model": "kimi-k3.1-pro",
+  "sample_index": 0,
+  "error": "RuntimeError: HTTP 400: invalid_request_error: invalid temperature: only 1 is allowed for this model"
+}

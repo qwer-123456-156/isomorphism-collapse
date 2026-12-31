@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_88",
+  "task_index": 75,
+  "class_name": "TriCalculator",
+  "candidate_index": 0,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "3d1c7ebcce2e0199da0382da2ac044719e6bf3136cda85370a4cde9883c10934",
+  "side": "private",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 18,
+    "failures": 0,
+    "errors": 1,
+    "skipped": 0,
+    "selected_count": 18
+  },
+  "stdout": "test_tan_4 (classeval_candidate_under_test.TriCalculatorTestTan.test_tan_4) ... ok\ntest_tricalculator (classeval_candidate_under_test.TriCalculatorTest.test_tricalculator) ... ERROR\ntest_cos_1 (classeval_candidate_under_test.TriCalculatorTestCos.test_cos_1) ... ok\ntest_tan_5 (classeval_candidate_under_test.TriCalculatorTestTan.test_tan_5) ... ok\ntest_factorial_1 (classeval_candidate_under_test.TriCalculatorTestFactorial.test_factorial_1) ... ok\ntest_cos_3 (classeval_candidate_under_test.TriCalculatorTestCos.test_cos_3) ... ok\ntest_cos_5 (classeval_candidate_under_test.TriCalculatorTestCos.test_cos_5) ... ok\ntest_tan_1 (classeval_candidate_under_test.TriCalculatorTestTan.test_tan_1) ... ok\ntest_cos_2 (classeval_candidate_under_test.TriCalculatorTestCos.test_cos_2) ... ok\ntest_tan_3 (classeval_candidate_under_test.TriCalculatorTestTan.test_tan_3) ... ok\ntest_taylor_4 (classeval_candidate_under_test.TriCalculatorTestTaylor.test_taylor_4) ... ok\ntest_factorial_5 (classeval_candidate_under_test.TriCalculatorTestFactorial.test_factorial_5) ... ok\ntest_taylor_5 (classeval_candidate_under_test.TriCalculatorTestTaylor.test_taylor_5) ... ok\ntest_sin_3 (classeval_candidate_under_test.TriCalculatorTestSin.test_sin_3) ... ok\ntest_taylor_1 (classeval_candidate_under_test.TriCalculatorTestTaylor.test_taylor_1) ... ok\ntest_factorial_4 (classeval_candidate_under_test.TriCalculatorTestFactorial.test_factorial_4) ... ok\ntest_factorial_3 (classeval_candidate_under_test.TriCalculatorTestFactorial.test_factorial_3) ... ok\ntest_taylor_3 (classeval_candidate_under_test.TriCalculatorTestTaylor.test_taylor_3) ... ok\n\n======================================================================\nERROR: test_tricalculator (classeval_candidate_under_test.TriCalculatorTest.test_tricalculator)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_88_c0_private\\candidate_under_test.py\", line 196, in test_tricalculator\n    self.assertEqual(tricalculator.tan(90), False)\n                     ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_88_c0_private\\candidate_under_test.py\", line 73, in tan\n    return round(self.sin(x) / self.cos(x), 10)\n                 ~~~~~~~~~~~~^~~~~~~~~~~~~\nZeroDivisionError: float division by zero\n\n----------------------------------------------------------------------\nRan 18 tests in 0.003s\n\nFAILED (errors=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 18, \"failures\": 0, \"errors\": 1, \"skipped\": 0, \"selected_count\": 18}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

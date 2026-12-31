@@ -1,0 +1,87 @@
+{
+  "experiment": "classeval_fresh_holdout_20261230",
+  "source_tasks": 87,
+  "sample_instruction": "one sample per generator per task",
+  "generation": {
+    "kimi-k3.1-pro": {
+      "role": "generator",
+      "vendor": "Moonshot AI",
+      "family": "Kimi",
+      "planned": 87,
+      "records": 87,
+      "status_counts": {
+        "ok": 87
+      },
+      "valid": 87,
+      "valid_share_of_ok": 1.0,
+      "finish_reason_counts": {
+        "stop": 87
+      },
+      "validation_error_counts": {},
+      "code_chars_min": 1194,
+      "code_chars_median": 2282,
+      "code_chars_max": 5332,
+      "prompt_tokens_sum": 59304,
+      "completion_tokens_sum": 66251,
+      "elapsed_seconds_sum": 1107.3039890998043,
+      "estimated_cost_cny": 10.55204,
+      "budget_cap_cny": 35.0,
+      "records_file_sha256": "34a044f2f4984b4834cce15eb1d575bdb1572287c341f9c97d941476937b29ad"
+    },
+    "qwen4-max": {
+      "role": "generator",
+      "vendor": "Alibaba",
+      "family": "Qwen",
+      "planned": 87,
+      "records": 87,
+      "status_counts": {
+        "ok": 87
+      },
+      "valid": 87,
+      "valid_share_of_ok": 1.0,
+      "finish_reason_counts": {
+        "stop": 87
+      },
+      "validation_error_counts": {},
+      "code_chars_min": 1206,
+      "code_chars_median": 2750,
+      "code_chars_max": 7155,
+      "prompt_tokens_sum": 58395,
+      "completion_tokens_sum": 63336,
+      "elapsed_seconds_sum": 675.3864722002181,
+      "estimated_cost_cny": 2.48403,
+      "budget_cap_cny": 10.0,
+      "records_file_sha256": "8914753102be2ca86864f321797eeb9a9d2308bd504d22c135361780e165414c"
+    },
+    "gemma-2-2b-it-q4km": {
+      "role": "generator",
+      "vendor": "Google",
+      "family": "Gemma",
+      "planned": 87,
+      "records": 87,
+      "status_counts": {
+        "ok": 87
+      },
+      "valid": 84,
+      "valid_share_of_ok": 0.9655172413793104,
+      "finish_reason_counts": {
+        "stop": 87
+      },
+      "validation_error_counts": {
+        "missing_required_methods: ['get_primes']": 1,
+        "missing_required_methods: ['factorial']": 1,
+        "parse_error: SyntaxError: invalid syntax (<unknown>, line 21)": 1
+      },
+      "code_chars_min": 876,
+      "code_chars_median": 2663,
+      "code_chars_max": 5009,
+      "prompt_tokens_sum": 59988,
+      "completion_tokens_sum": 65471,
+      "elapsed_seconds_sum": 3830.672630300105,
+      "estimated_cost_cny": 0.0,
+      "budget_cap_cny": 0.0,
+      "records_file_sha256": "3a0692d0b70e2908d045640e14d3a81af44794484bca2e26b4c44b4319fe4d93"
+    }
+  },
+  "total_estimated_cost_cny": 13.03607
+}

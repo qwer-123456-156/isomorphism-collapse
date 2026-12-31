@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_12",
+  "task_index": 4,
+  "class_name": "BlackjackGame",
+  "candidate_index": 1,
+  "generator_model": "gemma-2-2b-it-q4km",
+  "code_sha256": "4b81f980f56ce4b5844f091b434c650cccf8c793fcb44068cde777b18a9504ff",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 6,
+    "failures": 5,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 6
+  },
+  "stdout": "test_create_deck_3 (classeval_candidate_under_test.BlackjackGameTestCreateDeck.test_create_deck_3) ... ok\ntest_main_1 (classeval_candidate_under_test.BlackjackGameTestMain.test_main_1) ... FAIL\ntest_calculate_hand_value_4 (classeval_candidate_under_test.BlackjackGameTestCalculateHandValue.test_calculate_hand_value_4) ... FAIL\ntest_create_deck_1 (classeval_candidate_under_test.BlackjackGameTestCreateDeck.test_create_deck_1) ... FAIL\ntest_check_winner_2 (classeval_candidate_under_test.BlackjackGameTestCheckWinner.test_check_winner_2) ... FAIL\ntest_check_winner_3 (classeval_candidate_under_test.BlackjackGameTestCheckWinner.test_check_winner_3) ... FAIL\n\n======================================================================\nFAIL: test_main_1 (classeval_candidate_under_test.BlackjackGameTestMain.test_main_1)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_12_c1_public\\candidate_under_test.py\", line 216, in test_main_1\n    self.assertEqual(blackjackGame.check_winner(player_hand, dealer_hand), 'Dealer wins')\nAssertionError: 'Player wins' != 'Dealer wins'\n- Player wins\n? ^ --\n+ Dealer wins\n? ^^^\n\n\n======================================================================\nFAIL: test_calculate_hand_value_4 (classeval_candidate_under_test.BlackjackGameTestCalculateHandValue.test_calculate_hand_value_4)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_12_c1_public\\candidate_under_test.py\", line 150, in test_calculate_hand_value_4\n    self.assertEqual(blackjackGame.calculate_hand_value(hand), 25)\nAssertionError: 40 != 25\n\n======================================================================\nFAIL: test_create_deck_1 (classeval_candidate_under_test.BlackjackGameTestCreateDeck.test_create_deck_1)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_12_c1_public\\candidate_under_test.py\", line 101, in test_create_deck_1\n    self.assertEqual(len(self.deck), 52)\nAssertionError: 104 != 52\n\n======================================================================\nFAIL: test_check_winner_2 (classeval_candidate_under_test.BlackjackGameTestCheckWinner.test_check_winner_2)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_12_c1_public\\candidate_under_test.py\", line 177, in test_check_winner_2\n    self.assertEqual(self.blackjackGame.check_winner(player_hand, dealer_hand), 'Player wins')\nAssertionError: 'Tie' != 'Player wins'\n- Tie\n+ Player wins\n\n\n======================================================================\nFAIL: test_check_winner_3 (classeval_candidate_under_test.BlackjackGameTestCheckWinner.test_check_winner_3)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_12_c1_public\\candidate_under_test.py\", line 183, in test_check_winner_3\n    self.assertEqual(self.blackjackGame.check_winner(player_hand, dealer_hand), 'Dealer wins')\nAssertionError: 'Tie' != 'Dealer wins'\n- Tie\n+ Dealer wins\n\n\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nFAILED (failures=5)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 6, \"failures\": 5, \"errors\": 0, \"skipped\": 0, \"selected_count\": 6}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

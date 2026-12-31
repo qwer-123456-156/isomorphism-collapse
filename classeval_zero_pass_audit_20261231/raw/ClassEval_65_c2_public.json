@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_65",
+  "task_index": 51,
+  "class_name": "NumberWordFormatter",
+  "candidate_index": 2,
+  "generator_model": "qwen4-max",
+  "code_sha256": "95d2ba863ffea5f004ab74ac43afdbd6ba36b011ab585bf1bba9b226169c0493",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 9,
+    "failures": 0,
+    "errors": 1,
+    "skipped": 0,
+    "selected_count": 9
+  },
+  "stdout": "test_parse_more_4 (classeval_candidate_under_test.NumberWordFormatterTestParseMore.test_parse_more_4) ... ok\ntest_trans_three_1 (classeval_candidate_under_test.NumberWordFormatterTestTransThree.test_trans_three_1) ... ok\ntest_trans_two_4 (classeval_candidate_under_test.NumberWordFormatterTestTransTwo.test_trans_two_4) ... ok\ntest_NumberWordFormatter (classeval_candidate_under_test.NumberWordFormatterTest.test_NumberWordFormatter) ... ok\ntest_format_6 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_6) ... ERROR\ntest_format_string_2 (classeval_candidate_under_test.NumberWordFormatterTestFormatString.test_format_string_2) ... ok\ntest_parse_more_1 (classeval_candidate_under_test.NumberWordFormatterTestParseMore.test_parse_more_1) ... ok\ntest_trans_three_2 (classeval_candidate_under_test.NumberWordFormatterTestTransThree.test_trans_three_2) ... ok\ntest_format_1 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_1) ... ok\n\n======================================================================\nERROR: test_format_6 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_6)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_65_c2_public\\candidate_under_test.py\", line 193, in test_format_6\n    self.assertEqual(formatter.format(None), \"\")\n                     ^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_65_c2_public\\candidate_under_test.py\", line 31, in format\n    return self.format_string(str(x))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_65_c2_public\\candidate_under_test.py\", line 75, in format_string\n    group_val = int(group)\n                ^^^^^^^^^^\nValueError: invalid literal for int() with base 10: 'N'\n\n----------------------------------------------------------------------\nRan 9 tests in 0.001s\n\nFAILED (errors=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 9, \"failures\": 0, \"errors\": 1, \"skipped\": 0, \"selected_count\": 9}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

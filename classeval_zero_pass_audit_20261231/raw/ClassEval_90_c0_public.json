@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_90",
+  "task_index": 78,
+  "class_name": "URLHandler",
+  "candidate_index": 0,
+  "generator_model": "qwen4-max",
+  "code_sha256": "28022805eb0d370730ac1f90bd4ef6c272c6ccf83cfbf92abca0b1540b113d39",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 10,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 10
+  },
+  "stdout": "test_get_fragment_2 (classeval_candidate_under_test.URLHandlerTestGetFragment.test_get_fragment_2) ... FAIL\ntest_get_query_params_6 (classeval_candidate_under_test.URLHandlerTestGetQueryParams.test_get_query_params_6) ... ok\ntest_get_fragment_3 (classeval_candidate_under_test.URLHandlerTestGetFragment.test_get_fragment_3) ... ok\ntest_get_path_1 (classeval_candidate_under_test.URLHandlerTestGetPath.test_get_path_1) ... ok\ntest_get_path_5 (classeval_candidate_under_test.URLHandlerTestGetPath.test_get_path_5) ... ok\ntest_get_scheme_5 (classeval_candidate_under_test.URLHandlerTestGetScheme.test_get_scheme_5) ... ok\ntest_get_scheme_4 (classeval_candidate_under_test.URLHandlerTestGetScheme.test_get_scheme_4) ... ok\ntest_get_scheme_3 (classeval_candidate_under_test.URLHandlerTestGetScheme.test_get_scheme_3) ... ok\ntest_get_host_7 (classeval_candidate_under_test.URLHandlerTestGetHost.test_get_host_7) ... ok\ntest_get_host_2 (classeval_candidate_under_test.URLHandlerTestGetHost.test_get_host_2) ... ok\n\n======================================================================\nFAIL: test_get_fragment_2 (classeval_candidate_under_test.URLHandlerTestGetFragment.test_get_fragment_2)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_90_c0_public\\candidate_under_test.py\", line 219, in test_get_fragment_2\n    self.assertEqual(temp, None)\nAssertionError: '' != None\n\n----------------------------------------------------------------------\nRan 10 tests in 0.001s\n\nFAILED (failures=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 10, \"failures\": 1, \"errors\": 0, \"skipped\": 0, \"selected_count\": 10}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_0",
+  "task_index": 0,
+  "class_name": "AccessGatewayFilter",
+  "candidate_index": 2,
+  "generator_model": "gemma-2-2b-it-q4km",
+  "code_sha256": "cacff237d285395ae10126304a56a0b2a82a58379b2c33ae8734f6cedc9c0580",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 6,
+    "failures": 5,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 6
+  },
+  "stdout": "test_is_start_with_3 (classeval_candidate_under_test.AccessGatewayFilterTestIsStartWith.test_is_start_with_3) ... FAIL\ntest_is_start_with_4 (classeval_candidate_under_test.AccessGatewayFilterTestIsStartWith.test_is_start_with_4) ... ok\ntest_filter_5 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_5) ... FAIL\ntest_get_jwt_user_2 (classeval_candidate_under_test.AccessGatewayFilterTestGetJwtUser.test_get_jwt_user_2) ... FAIL\ntest_filter_1 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_1) ... FAIL\ntest_is_start_with_1 (classeval_candidate_under_test.AccessGatewayFilterTestIsStartWith.test_is_start_with_1) ... FAIL\n\n======================================================================\nFAIL: test_is_start_with_3 (classeval_candidate_under_test.AccessGatewayFilterTestIsStartWith.test_is_start_with_3)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_0_c2_public\\candidate_under_test.py\", line 146, in test_is_start_with_3\n    self.assertTrue(res)\nAssertionError: None is not true\n\n======================================================================\nFAIL: test_filter_5 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_5)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_0_c2_public\\candidate_under_test.py\", line 99, in test_filter_5\n    self.assertTrue(res)\nAssertionError: None is not true\n\n======================================================================\nFAIL: test_get_jwt_user_2 (classeval_candidate_under_test.AccessGatewayFilterTestGetJwtUser.test_get_jwt_user_2)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_0_c2_public\\candidate_under_test.py\", line 174, in test_get_jwt_user_2\n    self.assertIsNotNone(res)\nAssertionError: unexpectedly None\n\n======================================================================\nFAIL: test_filter_1 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_1)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_0_c2_public\\candidate_under_test.py\", line 72, in test_filter_1\n    self.assertTrue(res)\nAssertionError: None is not true\n\n======================================================================\nFAIL: test_is_start_with_1 (classeval_candidate_under_test.AccessGatewayFilterTestIsStartWith.test_is_start_with_1)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_0_c2_public\\candidate_under_test.py\", line 134, in test_is_start_with_1\n    self.assertTrue(res)\nAssertionError: None is not true\n\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nFAILED (failures=5)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 6, \"failures\": 5, \"errors\": 0, \"skipped\": 0, \"selected_count\": 6}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

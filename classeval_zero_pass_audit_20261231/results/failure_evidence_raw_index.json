@@ -1,0 +1,1872 @@
+[
+  {
+    "task_id": "ClassEval_0",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_0_c0_public.json",
+    "failure_headers": [
+      "FAIL: test_filter_1 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_1)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_0",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_0_c0_private.json",
+    "failure_headers": [
+      "FAIL: test_filter_6 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_6)",
+      "FAIL: test_filter_2 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_2)",
+      "FAIL: test_filter_4 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_4)",
+      "FAIL: test_filter_3 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_3)",
+      "FAIL: test_filter_7 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_7)",
+      "FAIL: test_AccessGatewayFilter (classeval_candidate_under_test.AccessGatewayFilterTest.test_AccessGatewayFilter)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_0",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_0_c1_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_0",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_0_c1_private.json",
+    "failure_headers": [
+      "FAIL: test_filter_8 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_8)",
+      "FAIL: test_filter_7 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_7)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_0",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_0_c2_public.json",
+    "failure_headers": [
+      "FAIL: test_is_start_with_3 (classeval_candidate_under_test.AccessGatewayFilterTestIsStartWith.test_is_start_with_3)",
+      "FAIL: test_filter_5 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_5)",
+      "FAIL: test_get_jwt_user_2 (classeval_candidate_under_test.AccessGatewayFilterTestGetJwtUser.test_get_jwt_user_2)",
+      "FAIL: test_filter_1 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_1)",
+      "FAIL: test_is_start_with_1 (classeval_candidate_under_test.AccessGatewayFilterTestIsStartWith.test_is_start_with_1)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_0",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_0_c2_private.json",
+    "failure_headers": [
+      "FAIL: test_filter_2 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_2)",
+      "FAIL: test_get_jwt_user_1 (classeval_candidate_under_test.AccessGatewayFilterTestGetJwtUser.test_get_jwt_user_1)",
+      "FAIL: test_get_jwt_user_3 (classeval_candidate_under_test.AccessGatewayFilterTestGetJwtUser.test_get_jwt_user_3)",
+      "FAIL: test_filter_8 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_8)",
+      "FAIL: test_get_jwt_user_4 (classeval_candidate_under_test.AccessGatewayFilterTestGetJwtUser.test_get_jwt_user_4)",
+      "FAIL: test_filter_4 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_4)",
+      "FAIL: test_filter_3 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_3)",
+      "FAIL: test_AccessGatewayFilter (classeval_candidate_under_test.AccessGatewayFilterTest.test_AccessGatewayFilter)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_12",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_12_c0_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_12",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_12_c0_private.json",
+    "failure_headers": [
+      "ERROR: test_calculate_hand_value_6 (classeval_candidate_under_test.BlackjackGameTestCalculateHandValue.test_calculate_hand_value_6)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_12",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_12_c1_public.json",
+    "failure_headers": [
+      "FAIL: test_main_1 (classeval_candidate_under_test.BlackjackGameTestMain.test_main_1)",
+      "FAIL: test_calculate_hand_value_4 (classeval_candidate_under_test.BlackjackGameTestCalculateHandValue.test_calculate_hand_value_4)",
+      "FAIL: test_create_deck_1 (classeval_candidate_under_test.BlackjackGameTestCreateDeck.test_create_deck_1)",
+      "FAIL: test_check_winner_2 (classeval_candidate_under_test.BlackjackGameTestCheckWinner.test_check_winner_2)",
+      "FAIL: test_check_winner_3 (classeval_candidate_under_test.BlackjackGameTestCheckWinner.test_check_winner_3)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_12",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_12_c1_private.json",
+    "failure_headers": [
+      "FAIL: test_check_winner_5 (classeval_candidate_under_test.BlackjackGameTestCheckWinner.test_check_winner_5)",
+      "FAIL: test_calculate_hand_value_2 (classeval_candidate_under_test.BlackjackGameTestCalculateHandValue.test_calculate_hand_value_2)",
+      "FAIL: test_check_winner_4 (classeval_candidate_under_test.BlackjackGameTestCheckWinner.test_check_winner_4)",
+      "FAIL: test_calculate_hand_value_1 (classeval_candidate_under_test.BlackjackGameTestCalculateHandValue.test_calculate_hand_value_1)",
+      "FAIL: test_check_winner_1 (classeval_candidate_under_test.BlackjackGameTestCheckWinner.test_check_winner_1)",
+      "FAIL: test_calculate_hand_value_6 (classeval_candidate_under_test.BlackjackGameTestCalculateHandValue.test_calculate_hand_value_6)",
+      "FAIL: test_calculate_hand_value_3 (classeval_candidate_under_test.BlackjackGameTestCalculateHandValue.test_calculate_hand_value_3)",
+      "FAIL: test_check_winner_6 (classeval_candidate_under_test.BlackjackGameTestCheckWinner.test_check_winner_6)",
+      "FAIL: test_calculate_hand_value_5 (classeval_candidate_under_test.BlackjackGameTestCalculateHandValue.test_calculate_hand_value_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_12",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_12_c2_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_12",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_12_c2_private.json",
+    "failure_headers": [
+      "ERROR: test_calculate_hand_value_6 (classeval_candidate_under_test.BlackjackGameTestCalculateHandValue.test_calculate_hand_value_6)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_18",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_18_c0_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_18",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_18_c0_private.json",
+    "failure_headers": [
+      "ERROR: test_convert_key_6 (classeval_candidate_under_test.CamelCaseMapTestConvertKey.test_convert_key_6)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_18",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_18_c1_public.json",
+    "failure_headers": [
+      "FAIL: test_convert_key_3 (classeval_candidate_under_test.CamelCaseMapTestConvertKey.test_convert_key_3)",
+      "FAIL: test_setitem_4 (classeval_candidate_under_test.CamelCaseMapTestSetitem.test_setitem_4)",
+      "FAIL: test_to_camel_case_2 (classeval_candidate_under_test.CamelCaseMapTestToCamelCase.test_to_camel_case_2)",
+      "FAIL: test_convert_key_2 (classeval_candidate_under_test.CamelCaseMapTestConvertKey.test_convert_key_2)",
+      "FAIL: test_to_camel_case_4 (classeval_candidate_under_test.CamelCaseMapTestToCamelCase.test_to_camel_case_4)",
+      "FAIL: test_iter_5 (classeval_candidate_under_test.CamelCaseMapTestIter.test_iter_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_18",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_18_c1_private.json",
+    "failure_headers": [
+      "ERROR: test_convert_key_6 (classeval_candidate_under_test.CamelCaseMapTestConvertKey.test_convert_key_6)",
+      "FAIL: test_getitem_5 (classeval_candidate_under_test.CamelCaseMapTestGetitem.test_getitem_5)",
+      "FAIL: test_iter_3 (classeval_candidate_under_test.CamelCaseMapTestIter.test_iter_3)",
+      "FAIL: test_to_camel_case_1 (classeval_candidate_under_test.CamelCaseMapTestToCamelCase.test_to_camel_case_1)",
+      "FAIL: test_iter_1 (classeval_candidate_under_test.CamelCaseMapTestIter.test_iter_1)",
+      "FAIL: test_delitem_4 (classeval_candidate_under_test.CamelCaseMapTestDelitem.test_delitem_4)",
+      "FAIL: test_convert_key_1 (classeval_candidate_under_test.CamelCaseMapTestConvertKey.test_convert_key_1)",
+      "FAIL: test_convert_key_4 (classeval_candidate_under_test.CamelCaseMapTestConvertKey.test_convert_key_4)",
+      "FAIL: test_iter_4 (classeval_candidate_under_test.CamelCaseMapTestIter.test_iter_4)",
+      "FAIL: test_to_camel_case_5 (classeval_candidate_under_test.CamelCaseMapTestToCamelCase.test_to_camel_case_5)",
+      "FAIL: test_convert_key_5 (classeval_candidate_under_test.CamelCaseMapTestConvertKey.test_convert_key_5)",
+      "FAIL: test_to_camel_case_3 (classeval_candidate_under_test.CamelCaseMapTestToCamelCase.test_to_camel_case_3)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_18",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_18_c2_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_18",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_18_c2_private.json",
+    "failure_headers": [
+      "ERROR: test_convert_key_6 (classeval_candidate_under_test.CamelCaseMapTestConvertKey.test_convert_key_6)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_23",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_23_c0_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_23",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_23_c0_private.json",
+    "failure_headers": [
+      "FAIL: test_count_all_3 (classeval_candidate_under_test.CombinationCalculatorTestCountAll.test_count_all_3)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_23",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_23_c1_public.json",
+    "failure_headers": [
+      "FAIL: test_select2 (classeval_candidate_under_test.CombinationCalculatorTestSelect2.test_select2)",
+      "FAIL: test_select2_3 (classeval_candidate_under_test.CombinationCalculatorTestSelect2.test_select2_3)",
+      "FAIL: test_count_all_2 (classeval_candidate_under_test.CombinationCalculatorTestCountAll.test_count_all_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_23",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_23_c1_private.json",
+    "failure_headers": [
+      "FAIL: test_select_all_3 (classeval_candidate_under_test.CombinationCalculatorTestSelectAll.test_select_all_3)",
+      "FAIL: test_count_all_3 (classeval_candidate_under_test.CombinationCalculatorTestCountAll.test_count_all_3)",
+      "FAIL: test_count_all (classeval_candidate_under_test.CombinationCalculatorTestCountAll.test_count_all)",
+      "FAIL: test_select_all_2 (classeval_candidate_under_test.CombinationCalculatorTestSelectAll.test_select_all_2)",
+      "FAIL: test_count_all_4 (classeval_candidate_under_test.CombinationCalculatorTestCountAll.test_count_all_4)",
+      "FAIL: test_select2_2 (classeval_candidate_under_test.CombinationCalculatorTestSelect2.test_select2_2)",
+      "FAIL: test_select_all_5 (classeval_candidate_under_test.CombinationCalculatorTestSelectAll.test_select_all_5)",
+      "FAIL: test_main (classeval_candidate_under_test.CombinationCalculatorTestMain.test_main)",
+      "FAIL: test_select_all (classeval_candidate_under_test.CombinationCalculatorTestSelectAll.test_select_all)",
+      "FAIL: test_select2_5 (classeval_candidate_under_test.CombinationCalculatorTestSelect2.test_select2_5)",
+      "FAIL: test_select2_4 (classeval_candidate_under_test.CombinationCalculatorTestSelect2.test_select2_4)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_23",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_23_c2_public.json",
+    "failure_headers": [
+      "FAIL: test_count_all_2 (classeval_candidate_under_test.CombinationCalculatorTestCountAll.test_count_all_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_23",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_23_c2_private.json",
+    "failure_headers": [
+      "FAIL: test_count_all_3 (classeval_candidate_under_test.CombinationCalculatorTestCountAll.test_count_all_3)",
+      "FAIL: test_count_all_5 (classeval_candidate_under_test.CombinationCalculatorTestCountAll.test_count_all_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_36",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_36_c0_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_36",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_36_c0_private.json",
+    "failure_headers": [
+      "FAIL: test_clear_inbox_2 (classeval_candidate_under_test.EmailClientTestClearInbox.test_clear_inbox_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_36",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_36_c1_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_36",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_36_c1_private.json",
+    "failure_headers": [
+      "FAIL: test_clear_inbox_2 (classeval_candidate_under_test.EmailClientTestClearInbox.test_clear_inbox_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_36",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_36_c2_public.json",
+    "failure_headers": [
+      "FAIL: test_fetch_4 (classeval_candidate_under_test.EmailClientTestFetch.test_fetch_4)",
+      "FAIL: test_fetch (classeval_candidate_under_test.EmailClientTestFetch.test_fetch)",
+      "FAIL: test_get_occupied_size_4 (classeval_candidate_under_test.EmailClientTestGetOccupiedSize.test_get_occupied_size_4)",
+      "FAIL: test_clear_inbox_5 (classeval_candidate_under_test.EmailClientTestClearInbox.test_clear_inbox_5)",
+      "FAIL: test_get_occupied_size_3 (classeval_candidate_under_test.EmailClientTestGetOccupiedSize.test_get_occupied_size_3)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_36",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_36_c2_private.json",
+    "failure_headers": [
+      "FAIL: test_clear_inbox (classeval_candidate_under_test.EmailClientTestClearInbox.test_clear_inbox)",
+      "FAIL: test_get_occupied_size (classeval_candidate_under_test.EmailClientTestGetOccupiedSize.test_get_occupied_size)",
+      "FAIL: test_clear_inbox_4 (classeval_candidate_under_test.EmailClientTestClearInbox.test_clear_inbox_4)",
+      "FAIL: test_is_full_with_one_more_email_2 (classeval_candidate_under_test.EmailClientTestIsFullWithOneMoreEmail.test_is_full_with_one_more_email_2)",
+      "FAIL: test_get_occupied_size_5 (classeval_candidate_under_test.EmailClientTestGetOccupiedSize.test_get_occupied_size_5)",
+      "FAIL: test_main (classeval_candidate_under_test.EmailClientTestMain.test_main)",
+      "FAIL: test_send_to_4 (classeval_candidate_under_test.EmailClientTestSendTo.test_send_to_4)",
+      "FAIL: test_get_occupied_size_2 (classeval_candidate_under_test.EmailClientTestGetOccupiedSize.test_get_occupied_size_2)",
+      "FAIL: test_send_to_5 (classeval_candidate_under_test.EmailClientTestSendTo.test_send_to_5)",
+      "FAIL: test_send_to (classeval_candidate_under_test.EmailClientTestSendTo.test_send_to)",
+      "FAIL: test_fetch_5 (classeval_candidate_under_test.EmailClientTestFetch.test_fetch_5)",
+      "FAIL: test_is_full_with_one_more_email_4 (classeval_candidate_under_test.EmailClientTestIsFullWithOneMoreEmail.test_is_full_with_one_more_email_4)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_38",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_38_c0_public.json",
+    "failure_headers": [
+      "FAIL: test_read_excel_6 (classeval_candidate_under_test.ExcelProcessorTestReadExcel.test_read_excel_6)",
+      "FAIL: test_process_excel_data_1 (classeval_candidate_under_test.ExcelProcessorTestProcessExcelData.test_process_excel_data_1)",
+      "FAIL: test_ExcelProcessor (classeval_candidate_under_test.ExcelProcessorTest.test_ExcelProcessor)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_38",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_38_c0_private.json",
+    "failure_headers": [
+      "FAIL: test_process_excel_data_3 (classeval_candidate_under_test.ExcelProcessorTestProcessExcelData.test_process_excel_data_3)",
+      "FAIL: test_process_excel_data_5 (classeval_candidate_under_test.ExcelProcessorTestProcessExcelData.test_process_excel_data_5)",
+      "FAIL: test_process_excel_data_6 (classeval_candidate_under_test.ExcelProcessorTestProcessExcelData.test_process_excel_data_6)",
+      "FAIL: test_process_excel_data_4 (classeval_candidate_under_test.ExcelProcessorTestProcessExcelData.test_process_excel_data_4)",
+      "FAIL: test_process_excel_data_2 (classeval_candidate_under_test.ExcelProcessorTestProcessExcelData.test_process_excel_data_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_38",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_38_c1_public.json",
+    "failure_headers": [
+      "ERROR: test_read_excel_6 (classeval_candidate_under_test.ExcelProcessorTestReadExcel.test_read_excel_6)",
+      "FAIL: test_read_excel_4 (classeval_candidate_under_test.ExcelProcessorTestReadExcel.test_read_excel_4)",
+      "FAIL: test_write_excel_3 (classeval_candidate_under_test.ExcelProcessorTestWriteExcel.test_write_excel_3)",
+      "FAIL: test_read_excel_2 (classeval_candidate_under_test.ExcelProcessorTestReadExcel.test_read_excel_2)",
+      "FAIL: test_process_excel_data_1 (classeval_candidate_under_test.ExcelProcessorTestProcessExcelData.test_process_excel_data_1)",
+      "FAIL: test_ExcelProcessor (classeval_candidate_under_test.ExcelProcessorTest.test_ExcelProcessor)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_38",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_38_c1_private.json",
+    "failure_headers": [
+      "ERROR: test_process_excel_data_3 (classeval_candidate_under_test.ExcelProcessorTestProcessExcelData.test_process_excel_data_3)",
+      "ERROR: test_write_excel_6 (classeval_candidate_under_test.ExcelProcessorTestWriteExcel.test_write_excel_6)",
+      "ERROR: test_process_excel_data_4 (classeval_candidate_under_test.ExcelProcessorTestProcessExcelData.test_process_excel_data_4)",
+      "FAIL: test_write_excel_1 (classeval_candidate_under_test.ExcelProcessorTestWriteExcel.test_write_excel_1)",
+      "FAIL: test_read_excel_1 (classeval_candidate_under_test.ExcelProcessorTestReadExcel.test_read_excel_1)",
+      "FAIL: test_write_excel_5 (classeval_candidate_under_test.ExcelProcessorTestWriteExcel.test_write_excel_5)",
+      "FAIL: test_write_excel_4 (classeval_candidate_under_test.ExcelProcessorTestWriteExcel.test_write_excel_4)",
+      "FAIL: test_write_excel_2 (classeval_candidate_under_test.ExcelProcessorTestWriteExcel.test_write_excel_2)",
+      "FAIL: test_read_excel_5 (classeval_candidate_under_test.ExcelProcessorTestReadExcel.test_read_excel_5)",
+      "FAIL: test_process_excel_data_5 (classeval_candidate_under_test.ExcelProcessorTestProcessExcelData.test_process_excel_data_5)",
+      "FAIL: test_process_excel_data_6 (classeval_candidate_under_test.ExcelProcessorTestProcessExcelData.test_process_excel_data_6)",
+      "FAIL: test_read_excel_3 (classeval_candidate_under_test.ExcelProcessorTestReadExcel.test_read_excel_3)",
+      "FAIL: test_process_excel_data_2 (classeval_candidate_under_test.ExcelProcessorTestProcessExcelData.test_process_excel_data_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_38",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_38_c2_public.json",
+    "failure_headers": [
+      "ERROR: test_read_excel_6 (classeval_candidate_under_test.ExcelProcessorTestReadExcel.test_read_excel_6)",
+      "FAIL: test_read_excel_4 (classeval_candidate_under_test.ExcelProcessorTestReadExcel.test_read_excel_4)",
+      "FAIL: test_write_excel_3 (classeval_candidate_under_test.ExcelProcessorTestWriteExcel.test_write_excel_3)",
+      "FAIL: test_read_excel_2 (classeval_candidate_under_test.ExcelProcessorTestReadExcel.test_read_excel_2)",
+      "FAIL: test_process_excel_data_1 (classeval_candidate_under_test.ExcelProcessorTestProcessExcelData.test_process_excel_data_1)",
+      "FAIL: test_ExcelProcessor (classeval_candidate_under_test.ExcelProcessorTest.test_ExcelProcessor)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_38",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_38_c2_private.json",
+    "failure_headers": [
+      "FAIL: test_write_excel_1 (classeval_candidate_under_test.ExcelProcessorTestWriteExcel.test_write_excel_1)",
+      "FAIL: test_read_excel_1 (classeval_candidate_under_test.ExcelProcessorTestReadExcel.test_read_excel_1)",
+      "FAIL: test_write_excel_5 (classeval_candidate_under_test.ExcelProcessorTestWriteExcel.test_write_excel_5)",
+      "FAIL: test_write_excel_4 (classeval_candidate_under_test.ExcelProcessorTestWriteExcel.test_write_excel_4)",
+      "FAIL: test_write_excel_2 (classeval_candidate_under_test.ExcelProcessorTestWriteExcel.test_write_excel_2)",
+      "FAIL: test_process_excel_data_3 (classeval_candidate_under_test.ExcelProcessorTestProcessExcelData.test_process_excel_data_3)",
+      "FAIL: test_read_excel_5 (classeval_candidate_under_test.ExcelProcessorTestReadExcel.test_read_excel_5)",
+      "FAIL: test_process_excel_data_5 (classeval_candidate_under_test.ExcelProcessorTestProcessExcelData.test_process_excel_data_5)",
+      "FAIL: test_process_excel_data_6 (classeval_candidate_under_test.ExcelProcessorTestProcessExcelData.test_process_excel_data_6)",
+      "FAIL: test_process_excel_data_4 (classeval_candidate_under_test.ExcelProcessorTestProcessExcelData.test_process_excel_data_4)",
+      "FAIL: test_read_excel_3 (classeval_candidate_under_test.ExcelProcessorTestReadExcel.test_read_excel_3)",
+      "FAIL: test_process_excel_data_2 (classeval_candidate_under_test.ExcelProcessorTestProcessExcelData.test_process_excel_data_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_39",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_39_c0_public.json",
+    "failure_headers": [
+      "FAIL: test_compare_4 (classeval_candidate_under_test.ExpressionCalculatorTestCompare.test_compare_4)",
+      "FAIL: test_compare_5 (classeval_candidate_under_test.ExpressionCalculatorTestCompare.test_compare_5)",
+      "FAIL: test_compare_7 (classeval_candidate_under_test.ExpressionCalculatorTestCompare.test_compare_7)",
+      "FAIL: test_compare_6 (classeval_candidate_under_test.ExpressionCalculatorTestCompare.test_compare_6)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_39",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_39_c0_private.json",
+    "failure_headers": [
+      "FAIL: test_transform_6 (classeval_candidate_under_test.ExpressionCalculatorTestTransform.test_transform_6)",
+      "FAIL: test_compare_3 (classeval_candidate_under_test.ExpressionCalculatorTestCompare.test_compare_3)",
+      "FAIL: test_transform_5 (classeval_candidate_under_test.ExpressionCalculatorTestTransform.test_transform_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_39",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_39_c1_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_39",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_39_c1_private.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_39",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_39_c2_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_39",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_39_c2_private.json",
+    "failure_headers": [
+      "FAIL: test_transform_6 (classeval_candidate_under_test.ExpressionCalculatorTestTransform.test_transform_6)",
+      "FAIL: test_transform_5 (classeval_candidate_under_test.ExpressionCalculatorTestTransform.test_transform_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_4",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_4_c0_public.json",
+    "failure_headers": [
+      "FAIL: test_get_course_average_5 (classeval_candidate_under_test.AssessmentSystemTestGetCourseAverage.test_get_course_average_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_4",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_4_c0_private.json",
+    "failure_headers": [
+      "ERROR: test_get_top_student_3 (classeval_candidate_under_test.AssessmentSystemTestGetTopStudent.test_get_top_student_3)",
+      "ERROR: test_get_top_student_2 (classeval_candidate_under_test.AssessmentSystemTestGetTopStudent.test_get_top_student_2)",
+      "FAIL: test_get_course_average_2 (classeval_candidate_under_test.AssessmentSystemTestGetCourseAverage.test_get_course_average_2)",
+      "FAIL: test_main (classeval_candidate_under_test.AssessmentSystemTestMain.test_main)",
+      "FAIL: test_get_course_average_1 (classeval_candidate_under_test.AssessmentSystemTestGetCourseAverage.test_get_course_average_1)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_4",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_4_c1_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_4",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_4_c1_private.json",
+    "failure_headers": [
+      "ERROR: test_get_course_average_2 (classeval_candidate_under_test.AssessmentSystemTestGetCourseAverage.test_get_course_average_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_4",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_4_c2_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_4",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_4_c2_private.json",
+    "failure_headers": [
+      "ERROR: test_get_course_average_2 (classeval_candidate_under_test.AssessmentSystemTestGetCourseAverage.test_get_course_average_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_49",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_49_c0_public.json",
+    "failure_headers": [
+      "ERROR: test_get_job_applicants_2 (classeval_candidate_under_test.JobMarketplaceTestGetJobApplicants.test_get_job_applicants_2)",
+      "ERROR: test_matches_requirements_4 (classeval_candidate_under_test.JobMarketplaceTestMatchesRequirements.test_matches_requirements_4)",
+      "ERROR: test_get_job_applicants_5 (classeval_candidate_under_test.JobMarketplaceTestGetJobApplicants.test_get_job_applicants_5)",
+      "ERROR: test_matches_requirements_3 (classeval_candidate_under_test.JobMarketplaceTestMatchesRequirements.test_matches_requirements_3)",
+      "ERROR: test_get_job_applicants_3 (classeval_candidate_under_test.JobMarketplaceTestGetJobApplicants.test_get_job_applicants_3)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_49",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_49_c0_private.json",
+    "failure_headers": [
+      "ERROR: test_get_job_applicants (classeval_candidate_under_test.JobMarketplaceTestGetJobApplicants.test_get_job_applicants)",
+      "ERROR: test_matches_requirements_2 (classeval_candidate_under_test.JobMarketplaceTestMatchesRequirements.test_matches_requirements_2)",
+      "ERROR: test_main (classeval_candidate_under_test.JobMarketplaceTestMain.test_main)",
+      "ERROR: test_matches_requirements (classeval_candidate_under_test.JobMarketplaceTestMatchesRequirements.test_matches_requirements)",
+      "ERROR: test_matches_requirements_5 (classeval_candidate_under_test.JobMarketplaceTestMatchesRequirements.test_matches_requirements_5)",
+      "ERROR: test_get_job_applicants_4 (classeval_candidate_under_test.JobMarketplaceTestGetJobApplicants.test_get_job_applicants_4)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_49",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_49_c1_public.json",
+    "failure_headers": [
+      "ERROR: test_matches_requirements_4 (classeval_candidate_under_test.JobMarketplaceTestMatchesRequirements.test_matches_requirements_4)",
+      "ERROR: test_matches_requirements_3 (classeval_candidate_under_test.JobMarketplaceTestMatchesRequirements.test_matches_requirements_3)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_49",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_49_c1_private.json",
+    "failure_headers": [
+      "ERROR: test_matches_requirements_2 (classeval_candidate_under_test.JobMarketplaceTestMatchesRequirements.test_matches_requirements_2)",
+      "ERROR: test_main (classeval_candidate_under_test.JobMarketplaceTestMain.test_main)",
+      "ERROR: test_matches_requirements (classeval_candidate_under_test.JobMarketplaceTestMatchesRequirements.test_matches_requirements)",
+      "ERROR: test_matches_requirements_5 (classeval_candidate_under_test.JobMarketplaceTestMatchesRequirements.test_matches_requirements_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_49",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_49_c2_public.json",
+    "failure_headers": [
+      "ERROR: test_matches_requirements_4 (classeval_candidate_under_test.JobMarketplaceTestMatchesRequirements.test_matches_requirements_4)",
+      "ERROR: test_matches_requirements_3 (classeval_candidate_under_test.JobMarketplaceTestMatchesRequirements.test_matches_requirements_3)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_49",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_49_c2_private.json",
+    "failure_headers": [
+      "ERROR: test_matches_requirements_2 (classeval_candidate_under_test.JobMarketplaceTestMatchesRequirements.test_matches_requirements_2)",
+      "ERROR: test_main (classeval_candidate_under_test.JobMarketplaceTestMain.test_main)",
+      "ERROR: test_matches_requirements (classeval_candidate_under_test.JobMarketplaceTestMatchesRequirements.test_matches_requirements)",
+      "ERROR: test_matches_requirements_5 (classeval_candidate_under_test.JobMarketplaceTestMatchesRequirements.test_matches_requirements_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_56",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_56_c0_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_56",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_56_c0_private.json",
+    "failure_headers": [
+      "FAIL: test_accuracy_2 (classeval_candidate_under_test.MetricsCalculatorTestAccuracy.test_accuracy_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_56",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_56_c1_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_56",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_56_c1_private.json",
+    "failure_headers": [
+      "FAIL: test_accuracy_2 (classeval_candidate_under_test.MetricsCalculatorTestAccuracy.test_accuracy_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_56",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_56_c2_public.json",
+    "failure_headers": [
+      "ERROR: test_precision_1 (classeval_candidate_under_test.MetricsCalculatorTestPrecision.test_precision_1)",
+      "ERROR: test_f1_score_1 (classeval_candidate_under_test.MetricsCalculatorTestF1Score.test_f1_score_1)",
+      "ERROR: test_f1_score_3 (classeval_candidate_under_test.MetricsCalculatorTestF1Score.test_f1_score_3)",
+      "ERROR: test_recall_4 (classeval_candidate_under_test.MetricsCalculatorTestRecall.test_recall_4)",
+      "ERROR: test_accuracy_6 (classeval_candidate_under_test.MetricsCalculatorTestAccuracy.test_accuracy_6)",
+      "ERROR: test_accuracy_1 (classeval_candidate_under_test.MetricsCalculatorTestAccuracy.test_accuracy_1)",
+      "ERROR: test_recall_1 (classeval_candidate_under_test.MetricsCalculatorTestRecall.test_recall_1)",
+      "ERROR: test_accuracy_5 (classeval_candidate_under_test.MetricsCalculatorTestAccuracy.test_accuracy_5)",
+      "FAIL: test_update_4 (classeval_candidate_under_test.MetricsCalculatorTestUpdate.test_update_4)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_56",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_56_c2_private.json",
+    "failure_headers": [
+      "ERROR: test_recall_5 (classeval_candidate_under_test.MetricsCalculatorTestRecall.test_recall_5)",
+      "ERROR: test_recall_6 (classeval_candidate_under_test.MetricsCalculatorTestRecall.test_recall_6)",
+      "ERROR: test_f1_score_4 (classeval_candidate_under_test.MetricsCalculatorTestF1Score.test_f1_score_4)",
+      "ERROR: test_accuracy_3 (classeval_candidate_under_test.MetricsCalculatorTestAccuracy.test_accuracy_3)",
+      "ERROR: test_precision_6 (classeval_candidate_under_test.MetricsCalculatorTestPrecision.test_precision_6)",
+      "ERROR: test_accuracy_4 (classeval_candidate_under_test.MetricsCalculatorTestAccuracy.test_accuracy_4)",
+      "ERROR: test_precision_4 (classeval_candidate_under_test.MetricsCalculatorTestPrecision.test_precision_4)",
+      "ERROR: test_f1_score_5 (classeval_candidate_under_test.MetricsCalculatorTestF1Score.test_f1_score_5)",
+      "ERROR: test_f1_score_6 (classeval_candidate_under_test.MetricsCalculatorTestF1Score.test_f1_score_6)",
+      "ERROR: test_precision_5 (classeval_candidate_under_test.MetricsCalculatorTestPrecision.test_precision_5)",
+      "ERROR: test_accuracy_2 (classeval_candidate_under_test.MetricsCalculatorTestAccuracy.test_accuracy_2)",
+      "ERROR: test_precision_3 (classeval_candidate_under_test.MetricsCalculatorTestPrecision.test_precision_3)",
+      "ERROR: test_precision_2 (classeval_candidate_under_test.MetricsCalculatorTestPrecision.test_precision_2)",
+      "ERROR: test_recall_3 (classeval_candidate_under_test.MetricsCalculatorTestRecall.test_recall_3)",
+      "ERROR: test_f1_score_2 (classeval_candidate_under_test.MetricsCalculatorTestF1Score.test_f1_score_2)",
+      "ERROR: test_recall_2 (classeval_candidate_under_test.MetricsCalculatorTestRecall.test_recall_2)",
+      "FAIL: test_update_2 (classeval_candidate_under_test.MetricsCalculatorTestUpdate.test_update_2)",
+      "FAIL: test_update_5 (classeval_candidate_under_test.MetricsCalculatorTestUpdate.test_update_5)",
+      "FAIL: test_update_3 (classeval_candidate_under_test.MetricsCalculatorTestUpdate.test_update_3)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_57",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_57_c0_public.json",
+    "failure_headers": [
+      "FAIL: test_map_7 (classeval_candidate_under_test.MetricsCalculator2TestMap.test_map_7)",
+      "FAIL: test_mrr_8 (classeval_candidate_under_test.MetricsCalculator2TestMrr.test_mrr_8)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_57",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_57_c0_private.json",
+    "failure_headers": [
+      "FAIL: test_mrr_7 (classeval_candidate_under_test.MetricsCalculator2TestMrr.test_mrr_7)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_57",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_57_c1_public.json",
+    "failure_headers": [
+      "ERROR: test_map_2 (classeval_candidate_under_test.MetricsCalculator2TestMap.test_map_2)",
+      "ERROR: test_map_1 (classeval_candidate_under_test.MetricsCalculator2TestMap.test_map_1)",
+      "ERROR: test_map_7 (classeval_candidate_under_test.MetricsCalculator2TestMap.test_map_7)",
+      "ERROR: test_mrr_8 (classeval_candidate_under_test.MetricsCalculator2TestMrr.test_mrr_8)",
+      "ERROR: test_map_3 (classeval_candidate_under_test.MetricsCalculator2TestMap.test_map_3)",
+      "ERROR: test_metricscalculator2_2 (classeval_candidate_under_test.MetricsCalculator2Test.test_metricscalculator2_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_57",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_57_c1_private.json",
+    "failure_headers": [
+      "ERROR: test_mrr_4 (classeval_candidate_under_test.MetricsCalculator2TestMrr.test_mrr_4)",
+      "ERROR: test_mrr_1 (classeval_candidate_under_test.MetricsCalculator2TestMrr.test_mrr_1)",
+      "ERROR: test_mrr_5 (classeval_candidate_under_test.MetricsCalculator2TestMrr.test_mrr_5)",
+      "ERROR: test_map_8 (classeval_candidate_under_test.MetricsCalculator2TestMap.test_map_8)",
+      "ERROR: test_metricscalculator2_4 (classeval_candidate_under_test.MetricsCalculator2Test.test_metricscalculator2_4)",
+      "ERROR: test_mrr_3 (classeval_candidate_under_test.MetricsCalculator2TestMrr.test_mrr_3)",
+      "ERROR: test_metricscalculator2_1 (classeval_candidate_under_test.MetricsCalculator2Test.test_metricscalculator2_1)",
+      "ERROR: test_mrr_2 (classeval_candidate_under_test.MetricsCalculator2TestMrr.test_mrr_2)",
+      "ERROR: test_map_5 (classeval_candidate_under_test.MetricsCalculator2TestMap.test_map_5)",
+      "ERROR: test_metricscalculator2_3 (classeval_candidate_under_test.MetricsCalculator2Test.test_metricscalculator2_3)",
+      "ERROR: test_map_4 (classeval_candidate_under_test.MetricsCalculator2TestMap.test_map_4)",
+      "FAIL: test_mrr_7 (classeval_candidate_under_test.MetricsCalculator2TestMrr.test_mrr_7)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_57",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_57_c2_public.json",
+    "failure_headers": [
+      "FAIL: test_map_7 (classeval_candidate_under_test.MetricsCalculator2TestMap.test_map_7)",
+      "FAIL: test_mrr_8 (classeval_candidate_under_test.MetricsCalculator2TestMrr.test_mrr_8)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_57",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_57_c2_private.json",
+    "failure_headers": [
+      "FAIL: test_mrr_7 (classeval_candidate_under_test.MetricsCalculator2TestMrr.test_mrr_7)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_61",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_61_c0_public.json",
+    "failure_headers": [
+      "FAIL: test_stop_3 (classeval_candidate_under_test.MusicPlayerTestStop.test_stop_3)",
+      "FAIL: test_set_volume (classeval_candidate_under_test.MusicPlayerTestSetVolume.test_set_volume)",
+      "FAIL: test_switch_song2 (classeval_candidate_under_test.MusicPlayerTestSwitchSong.test_switch_song2)",
+      "FAIL: test_play_2 (classeval_candidate_under_test.MusicPlayerTestPlay.test_play_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_61",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_61_c0_private.json",
+    "failure_headers": [
+      "FAIL: test_set_volume3 (classeval_candidate_under_test.MusicPlayerTestSetVolume.test_set_volume3)",
+      "FAIL: test_play_4 (classeval_candidate_under_test.MusicPlayerTestPlay.test_play_4)",
+      "FAIL: test_previous_song4 (classeval_candidate_under_test.MusicPlayerTestPreviousSong.test_previous_song4)",
+      "FAIL: test_switch_song3 (classeval_candidate_under_test.MusicPlayerTestSwitchSong.test_switch_song3)",
+      "FAIL: test_previous_song2 (classeval_candidate_under_test.MusicPlayerTestPreviousSong.test_previous_song2)",
+      "FAIL: test_set_volume2 (classeval_candidate_under_test.MusicPlayerTestSetVolume.test_set_volume2)",
+      "FAIL: test_switch_song4 (classeval_candidate_under_test.MusicPlayerTestSwitchSong.test_switch_song4)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_61",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_61_c1_public.json",
+    "failure_headers": [
+      "FAIL: test_set_volume (classeval_candidate_under_test.MusicPlayerTestSetVolume.test_set_volume)",
+      "FAIL: test_play_2 (classeval_candidate_under_test.MusicPlayerTestPlay.test_play_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_61",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_61_c1_private.json",
+    "failure_headers": [
+      "FAIL: test_set_volume3 (classeval_candidate_under_test.MusicPlayerTestSetVolume.test_set_volume3)",
+      "FAIL: test_play_4 (classeval_candidate_under_test.MusicPlayerTestPlay.test_play_4)",
+      "FAIL: test_set_volume2 (classeval_candidate_under_test.MusicPlayerTestSetVolume.test_set_volume2)",
+      "FAIL: test_play_3 (classeval_candidate_under_test.MusicPlayerTestPlay.test_play_3)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_61",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_61_c2_public.json",
+    "failure_headers": [
+      "FAIL: test_set_volume (classeval_candidate_under_test.MusicPlayerTestSetVolume.test_set_volume)",
+      "FAIL: test_play_2 (classeval_candidate_under_test.MusicPlayerTestPlay.test_play_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_61",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_61_c2_private.json",
+    "failure_headers": [
+      "FAIL: test_set_volume3 (classeval_candidate_under_test.MusicPlayerTestSetVolume.test_set_volume3)",
+      "FAIL: test_play_4 (classeval_candidate_under_test.MusicPlayerTestPlay.test_play_4)",
+      "FAIL: test_set_volume2 (classeval_candidate_under_test.MusicPlayerTestSetVolume.test_set_volume2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_62",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_62_c0_public.json",
+    "failure_headers": [
+      "FAIL: test_remove_stop_words (classeval_candidate_under_test.NLPDataProcessorTestRemove.test_remove_stop_words)",
+      "FAIL: test_remove_stop_words_2 (classeval_candidate_under_test.NLPDataProcessorTestRemove.test_remove_stop_words_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_62",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_62_c0_private.json",
+    "failure_headers": [
+      "FAIL: test_process_with_stop_words_only (classeval_candidate_under_test.NLPDataProcessorTestProcess.test_process_with_stop_words_only)",
+      "FAIL: test_process (classeval_candidate_under_test.NLPDataProcessorTestProcess.test_process)",
+      "FAIL: test_remove_stop_words_4 (classeval_candidate_under_test.NLPDataProcessorTestRemove.test_remove_stop_words_4)",
+      "FAIL: test_remove_stop_words_5 (classeval_candidate_under_test.NLPDataProcessorTestRemove.test_remove_stop_words_5)",
+      "FAIL: test_process_with_stop_words_only_2 (classeval_candidate_under_test.NLPDataProcessorTestProcess.test_process_with_stop_words_only_2)",
+      "FAIL: test_process_with_single_word_sentences (classeval_candidate_under_test.NLPDataProcessorTestProcess.test_process_with_single_word_sentences)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_62",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_62_c1_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_62",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_62_c1_private.json",
+    "failure_headers": [
+      "FAIL: test_remove_stop_words_5 (classeval_candidate_under_test.NLPDataProcessorTestRemove.test_remove_stop_words_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_62",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_62_c2_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_62",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_62_c2_private.json",
+    "failure_headers": [
+      "FAIL: test_remove_stop_words_5 (classeval_candidate_under_test.NLPDataProcessorTestRemove.test_remove_stop_words_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_65",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_65_c0_public.json",
+    "failure_headers": [
+      "ERROR: test_format_6 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_6)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_65",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_65_c0_private.json",
+    "failure_headers": [
+      "FAIL: test_format_string_4 (classeval_candidate_under_test.NumberWordFormatterTestFormatString.test_format_string_4)",
+      "FAIL: test_format_4 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_4)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_65",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_65_c1_public.json",
+    "failure_headers": [
+      "ERROR: test_trans_three_1 (classeval_candidate_under_test.NumberWordFormatterTestTransThree.test_trans_three_1)",
+      "ERROR: test_NumberWordFormatter (classeval_candidate_under_test.NumberWordFormatterTest.test_NumberWordFormatter)",
+      "ERROR: test_format_6 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_6)",
+      "ERROR: test_format_string_2 (classeval_candidate_under_test.NumberWordFormatterTestFormatString.test_format_string_2)",
+      "ERROR: test_trans_three_2 (classeval_candidate_under_test.NumberWordFormatterTestTransThree.test_trans_three_2)",
+      "ERROR: test_format_1 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_1)",
+      "FAIL: test_parse_more_4 (classeval_candidate_under_test.NumberWordFormatterTestParseMore.test_parse_more_4)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_65",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_65_c1_private.json",
+    "failure_headers": [
+      "ERROR: test_format_string_4 (classeval_candidate_under_test.NumberWordFormatterTestFormatString.test_format_string_4)",
+      "ERROR: test_trans_two_6 (classeval_candidate_under_test.NumberWordFormatterTestTransTwo.test_trans_two_6)",
+      "ERROR: test_trans_two_1 (classeval_candidate_under_test.NumberWordFormatterTestTransTwo.test_trans_two_1)",
+      "ERROR: test_format_string_6 (classeval_candidate_under_test.NumberWordFormatterTestFormatString.test_format_string_6)",
+      "ERROR: test_format_2 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_2)",
+      "ERROR: test_trans_two_2 (classeval_candidate_under_test.NumberWordFormatterTestTransTwo.test_trans_two_2)",
+      "ERROR: test_format_string_1 (classeval_candidate_under_test.NumberWordFormatterTestFormatString.test_format_string_1)",
+      "FAIL: test_format_4 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_4)",
+      "FAIL: test_format_string_3 (classeval_candidate_under_test.NumberWordFormatterTestFormatString.test_format_string_3)",
+      "FAIL: test_format_3 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_3)",
+      "FAIL: test_format_string_5 (classeval_candidate_under_test.NumberWordFormatterTestFormatString.test_format_string_5)",
+      "FAIL: test_format_5 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_65",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_65_c2_public.json",
+    "failure_headers": [
+      "ERROR: test_format_6 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_6)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_65",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_65_c2_private.json",
+    "failure_headers": [
+      "FAIL: test_format_string_4 (classeval_candidate_under_test.NumberWordFormatterTestFormatString.test_format_string_4)",
+      "FAIL: test_format_4 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_4)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_66",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_66_c0_public.json",
+    "failure_headers": [
+      "FAIL: test_replace_8 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_8)",
+      "FAIL: test_replace_2 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_2)",
+      "FAIL: test_replace_7 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_7)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_66",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_66_c0_private.json",
+    "failure_headers": [
+      "FAIL: test_numericentityunescaper (classeval_candidate_under_test.unescaperTest.test_numericentityunescaper)",
+      "FAIL: test_replace_1 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_1)",
+      "FAIL: test_replace_3 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_3)",
+      "FAIL: test_replace_10 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_10)",
+      "FAIL: test_replace_11 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_11)",
+      "FAIL: test_replace_4 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_4)",
+      "FAIL: test_replace_9 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_9)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_66",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_66_c1_public.json",
+    "failure_headers": [
+      "FAIL: test_replace_6 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_6)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_66",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_66_c1_private.json",
+    "failure_headers": [
+      "FAIL: test_replace_10 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_10)",
+      "FAIL: test_replace_11 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_11)",
+      "FAIL: test_replace_9 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_9)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_66",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_66_c2_public.json",
+    "failure_headers": [
+      "FAIL: test_replace_6 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_6)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_66",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_66_c2_private.json",
+    "failure_headers": [
+      "FAIL: test_replace_10 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_10)",
+      "FAIL: test_replace_11 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_11)",
+      "FAIL: test_replace_9 (classeval_candidate_under_test.NumericEntityUnescaperTestReplace.test_replace_9)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_67",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_67_c0_public.json",
+    "failure_headers": [
+      "FAIL: test_checkout_1 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_1)",
+      "FAIL: test_order (classeval_candidate_under_test.OrderTest.test_order)",
+      "FAIL: test_checkout_5 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_67",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_67_c0_private.json",
+    "failure_headers": [
+      "FAIL: test_checkout_4 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_4)",
+      "FAIL: test_checkout_3 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_3)",
+      "FAIL: test_add_dish_6 (classeval_candidate_under_test.OrderTestAddDish.test_add_dish_6)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_67",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_67_c1_public.json",
+    "failure_headers": [
+      "FAIL: test_checkout_1 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_1)",
+      "FAIL: test_order (classeval_candidate_under_test.OrderTest.test_order)",
+      "FAIL: test_checkout_5 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_67",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_67_c1_private.json",
+    "failure_headers": [
+      "FAIL: test_checkout_4 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_4)",
+      "FAIL: test_checkout_3 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_3)",
+      "FAIL: test_add_dish_6 (classeval_candidate_under_test.OrderTestAddDish.test_add_dish_6)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_67",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_67_c2_public.json",
+    "failure_headers": [
+      "FAIL: test_add_dish_1 (classeval_candidate_under_test.OrderTestAddDish.test_add_dish_1)",
+      "FAIL: test_checkout_1 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_1)",
+      "FAIL: test_calculate_total_5 (classeval_candidate_under_test.OrderTestCalculateTotal.test_calculate_total_5)",
+      "FAIL: test_order (classeval_candidate_under_test.OrderTest.test_order)",
+      "FAIL: test_checkout_5 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_67",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_67_c2_private.json",
+    "failure_headers": [
+      "ERROR: test_add_dish_6 (classeval_candidate_under_test.OrderTestAddDish.test_add_dish_6)",
+      "FAIL: test_checkout_4 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_4)",
+      "FAIL: test_checkout_3 (classeval_candidate_under_test.OrderTestCheckout.test_checkout_3)",
+      "FAIL: test_calculate_total_4 (classeval_candidate_under_test.OrderTestCalculateTotal.test_calculate_total_4)",
+      "FAIL: test_add_dish_4 (classeval_candidate_under_test.OrderTestAddDish.test_add_dish_4)",
+      "FAIL: test_add_dish_3 (classeval_candidate_under_test.OrderTestAddDish.test_add_dish_3)",
+      "FAIL: test_add_dish_2 (classeval_candidate_under_test.OrderTestAddDish.test_add_dish_2)",
+      "FAIL: test_calculate_total_1 (classeval_candidate_under_test.OrderTestCalculateTotal.test_calculate_total_1)",
+      "FAIL: test_calculate_total_3 (classeval_candidate_under_test.OrderTestCalculateTotal.test_calculate_total_3)",
+      "FAIL: test_calculate_total_2 (classeval_candidate_under_test.OrderTestCalculateTotal.test_calculate_total_2)",
+      "FAIL: test_add_dish_5 (classeval_candidate_under_test.OrderTestAddDish.test_add_dish_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_74",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_74_c0_public.json",
+    "failure_headers": [
+      "FAIL: test_recv_4 (classeval_candidate_under_test.ServerTestRecv.test_recv_4)",
+      "FAIL: test_server (classeval_candidate_under_test.ServerTest.test_server)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_74",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_74_c0_private.json",
+    "failure_headers": [
+      "ERROR: test_recv_5 (classeval_candidate_under_test.ServerTestRecv.test_recv_5)",
+      "ERROR: test_recv_3 (classeval_candidate_under_test.ServerTestRecv.test_recv_3)",
+      "FAIL: test_send_4 (classeval_candidate_under_test.ServerTestSend.test_send_4)",
+      "FAIL: test_recv_1 (classeval_candidate_under_test.ServerTestRecv.test_recv_1)",
+      "FAIL: test_show_2 (classeval_candidate_under_test.ServerTestShow.test_show_2)",
+      "FAIL: test_send_2 (classeval_candidate_under_test.ServerTestSend.test_send_2)",
+      "FAIL: test_send_3 (classeval_candidate_under_test.ServerTestSend.test_send_3)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_74",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_74_c1_public.json",
+    "failure_headers": [
+      "FAIL: test_recv_4 (classeval_candidate_under_test.ServerTestRecv.test_recv_4)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_74",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_74_c1_private.json",
+    "failure_headers": [
+      "FAIL: test_recv_5 (classeval_candidate_under_test.ServerTestRecv.test_recv_5)",
+      "FAIL: test_recv_3 (classeval_candidate_under_test.ServerTestRecv.test_recv_3)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_74",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_74_c2_public.json",
+    "failure_headers": [
+      "FAIL: test_recv_4 (classeval_candidate_under_test.ServerTestRecv.test_recv_4)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_74",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_74_c2_private.json",
+    "failure_headers": [
+      "ERROR: test_recv_5 (classeval_candidate_under_test.ServerTestRecv.test_recv_5)",
+      "ERROR: test_recv_3 (classeval_candidate_under_test.ServerTestRecv.test_recv_3)",
+      "FAIL: test_send_4 (classeval_candidate_under_test.ServerTestSend.test_send_4)",
+      "FAIL: test_send_2 (classeval_candidate_under_test.ServerTestSend.test_send_2)",
+      "FAIL: test_send_3 (classeval_candidate_under_test.ServerTestSend.test_send_3)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_75",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_75_c0_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_75",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_75_c0_private.json",
+    "failure_headers": [
+      "FAIL: test_add_item_6 (classeval_candidate_under_test.ShoppingCartTestAddItem.test_add_item_6)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_75",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_75_c1_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_75",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_75_c1_private.json",
+    "failure_headers": [
+      "FAIL: test_add_item_6 (classeval_candidate_under_test.ShoppingCartTestAddItem.test_add_item_6)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_75",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_75_c2_public.json",
+    "failure_headers": [
+      "FAIL: test_add_item_3 (classeval_candidate_under_test.ShoppingCartTestAddItem.test_add_item_3)",
+      "FAIL: test_view_items_3 (classeval_candidate_under_test.ShoppingCartTestViewItems.test_view_items_3)",
+      "FAIL: test_view_items_2 (classeval_candidate_under_test.ShoppingCartTestViewItems.test_view_items_2)",
+      "FAIL: test_add_item_2 (classeval_candidate_under_test.ShoppingCartTestAddItem.test_add_item_2)",
+      "FAIL: test_view_items_5 (classeval_candidate_under_test.ShoppingCartTestViewItems.test_view_items_5)",
+      "FAIL: test_remove_item_2 (classeval_candidate_under_test.ShoppingCartTestRemoveItem.test_remove_item_2)",
+      "FAIL: test_add_item_5 (classeval_candidate_under_test.ShoppingCartTestAddItem.test_add_item_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_75",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_75_c2_private.json",
+    "failure_headers": [
+      "FAIL: test_remove_item_5 (classeval_candidate_under_test.ShoppingCartTestRemoveItem.test_remove_item_5)",
+      "FAIL: test_view_items_4 (classeval_candidate_under_test.ShoppingCartTestViewItems.test_view_items_4)",
+      "FAIL: test_remove_item_1 (classeval_candidate_under_test.ShoppingCartTestRemoveItem.test_remove_item_1)",
+      "FAIL: test_add_item_6 (classeval_candidate_under_test.ShoppingCartTestAddItem.test_add_item_6)",
+      "FAIL: test_add_item_1 (classeval_candidate_under_test.ShoppingCartTestAddItem.test_add_item_1)",
+      "FAIL: test_remove_item_6 (classeval_candidate_under_test.ShoppingCartTestRemoveItem.test_remove_item_6)",
+      "FAIL: test_total_price_4 (classeval_candidate_under_test.ShoppingCartTestTotalPrice.test_total_price_4)",
+      "FAIL: test_view_items_1 (classeval_candidate_under_test.ShoppingCartTestViewItems.test_view_items_1)",
+      "FAIL: test_total_price_1 (classeval_candidate_under_test.ShoppingCartTestTotalPrice.test_total_price_1)",
+      "FAIL: test_total_price_5 (classeval_candidate_under_test.ShoppingCartTestTotalPrice.test_total_price_5)",
+      "FAIL: test_total_price_3 (classeval_candidate_under_test.ShoppingCartTestTotalPrice.test_total_price_3)",
+      "FAIL: test_total_price_2 (classeval_candidate_under_test.ShoppingCartTestTotalPrice.test_total_price_2)",
+      "FAIL: test_add_item_4 (classeval_candidate_under_test.ShoppingCartTestAddItem.test_add_item_4)",
+      "FAIL: test_shoppingcart (classeval_candidate_under_test.ShoppingCartTest.test_shoppingcart)",
+      "FAIL: test_remove_item_3 (classeval_candidate_under_test.ShoppingCartTestRemoveItem.test_remove_item_3)",
+      "FAIL: test_remove_item_4 (classeval_candidate_under_test.ShoppingCartTestRemoveItem.test_remove_item_4)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_81",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_81_c0_public.json",
+    "failure_headers": [
+      "ERROR: test_z_score_5 (classeval_candidate_under_test.Statistics3TestZScore.test_z_score_5)",
+      "ERROR: test_mean_2 (classeval_candidate_under_test.Statistics3TestMean.test_mean_2)",
+      "FAIL: test_correlation_matrix_3 (classeval_candidate_under_test.Statistics3TestCorrelationMatrix.test_correlation_matrix_3)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_81",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_81_c0_private.json",
+    "failure_headers": [
+      "ERROR: test_z_score_2 (classeval_candidate_under_test.Statistics3TestZScore.test_z_score_2)",
+      "ERROR: test_z_score_3 (classeval_candidate_under_test.Statistics3TestZScore.test_z_score_3)",
+      "ERROR: test_correlation_5 (classeval_candidate_under_test.Statistics3TestCorrelation.test_correlation_5)",
+      "ERROR: test_correlation_4 (classeval_candidate_under_test.Statistics3TestCorrelation.test_correlation_4)",
+      "FAIL: test_correlation_matrix_4 (classeval_candidate_under_test.Statistics3TestCorrelationMatrix.test_correlation_matrix_4)",
+      "FAIL: test_correlation_matrix_2 (classeval_candidate_under_test.Statistics3TestCorrelationMatrix.test_correlation_matrix_2)",
+      "FAIL: test_correlation_matrix_5 (classeval_candidate_under_test.Statistics3TestCorrelationMatrix.test_correlation_matrix_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_81",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_81_c1_public.json",
+    "failure_headers": [
+      "ERROR: test_z_score_5 (classeval_candidate_under_test.Statistics3TestZScore.test_z_score_5)",
+      "ERROR: test_mean_2 (classeval_candidate_under_test.Statistics3TestMean.test_mean_2)",
+      "FAIL: test_main (classeval_candidate_under_test.Statistics3TestMain.test_main)",
+      "FAIL: test_correlation_matrix_3 (classeval_candidate_under_test.Statistics3TestCorrelationMatrix.test_correlation_matrix_3)",
+      "FAIL: test_correlation_2 (classeval_candidate_under_test.Statistics3TestCorrelation.test_correlation_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_81",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_81_c1_private.json",
+    "failure_headers": [
+      "ERROR: test_z_score_2 (classeval_candidate_under_test.Statistics3TestZScore.test_z_score_2)",
+      "ERROR: test_z_score_3 (classeval_candidate_under_test.Statistics3TestZScore.test_z_score_3)",
+      "ERROR: test_correlation_5 (classeval_candidate_under_test.Statistics3TestCorrelation.test_correlation_5)",
+      "ERROR: test_correlation_4 (classeval_candidate_under_test.Statistics3TestCorrelation.test_correlation_4)",
+      "FAIL: test_correlation_matrix (classeval_candidate_under_test.Statistics3TestCorrelationMatrix.test_correlation_matrix)",
+      "FAIL: test_correlation_matrix_4 (classeval_candidate_under_test.Statistics3TestCorrelationMatrix.test_correlation_matrix_4)",
+      "FAIL: test_correlation (classeval_candidate_under_test.Statistics3TestCorrelation.test_correlation)",
+      "FAIL: test_correlation_3 (classeval_candidate_under_test.Statistics3TestCorrelation.test_correlation_3)",
+      "FAIL: test_correlation_matrix_2 (classeval_candidate_under_test.Statistics3TestCorrelationMatrix.test_correlation_matrix_2)",
+      "FAIL: test_correlation_matrix_5 (classeval_candidate_under_test.Statistics3TestCorrelationMatrix.test_correlation_matrix_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_81",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_81_c2_public.json",
+    "failure_headers": [
+      "ERROR: test_z_score_5 (classeval_candidate_under_test.Statistics3TestZScore.test_z_score_5)",
+      "ERROR: test_mean_2 (classeval_candidate_under_test.Statistics3TestMean.test_mean_2)",
+      "ERROR: test_main (classeval_candidate_under_test.Statistics3TestMain.test_main)",
+      "ERROR: test_correlation_matrix_3 (classeval_candidate_under_test.Statistics3TestCorrelationMatrix.test_correlation_matrix_3)",
+      "ERROR: test_correlation_2 (classeval_candidate_under_test.Statistics3TestCorrelation.test_correlation_2)",
+      "FAIL: test_standard_deviation (classeval_candidate_under_test.Statistics3TestStandardDeviation.test_standard_deviation)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_81",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_81_c2_private.json",
+    "failure_headers": [
+      "ERROR: test_correlation_matrix (classeval_candidate_under_test.Statistics3TestCorrelationMatrix.test_correlation_matrix)",
+      "ERROR: test_correlation_matrix_4 (classeval_candidate_under_test.Statistics3TestCorrelationMatrix.test_correlation_matrix_4)",
+      "ERROR: test_z_score_4 (classeval_candidate_under_test.Statistics3TestZScore.test_z_score_4)",
+      "ERROR: test_z_score_2 (classeval_candidate_under_test.Statistics3TestZScore.test_z_score_2)",
+      "ERROR: test_correlation (classeval_candidate_under_test.Statistics3TestCorrelation.test_correlation)",
+      "ERROR: test_z_score_3 (classeval_candidate_under_test.Statistics3TestZScore.test_z_score_3)",
+      "ERROR: test_correlation_5 (classeval_candidate_under_test.Statistics3TestCorrelation.test_correlation_5)",
+      "ERROR: test_z_score (classeval_candidate_under_test.Statistics3TestZScore.test_z_score)",
+      "ERROR: test_correlation_3 (classeval_candidate_under_test.Statistics3TestCorrelation.test_correlation_3)",
+      "ERROR: test_correlation_4 (classeval_candidate_under_test.Statistics3TestCorrelation.test_correlation_4)",
+      "ERROR: test_correlation_matrix_2 (classeval_candidate_under_test.Statistics3TestCorrelationMatrix.test_correlation_matrix_2)",
+      "ERROR: test_correlation_matrix_5 (classeval_candidate_under_test.Statistics3TestCorrelationMatrix.test_correlation_matrix_5)",
+      "FAIL: test_standard_deviation_5 (classeval_candidate_under_test.Statistics3TestStandardDeviation.test_standard_deviation_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_82",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_82_c0_public.json",
+    "failure_headers": [
+      "ERROR: test_main (classeval_candidate_under_test.StockPortfolioTrackerTestMain.test_main)",
+      "ERROR: test_sell_stock_3 (classeval_candidate_under_test.StockPortfolioTrackerTestSellStock.test_sell_stock_3)",
+      "FAIL: test_get_portfolio_summary_5 (classeval_candidate_under_test.StockPortfolioTrackerTestGetPortfolioSummary.test_get_portfolio_summary_5)",
+      "FAIL: test_calculate_portfolio_value (classeval_candidate_under_test.StockPortfolioTrackerTestCalculatePortfolioValue.test_calculate_portfolio_value)",
+      "FAIL: test_calculate_portfolio_value_3 (classeval_candidate_under_test.StockPortfolioTrackerTestCalculatePortfolioValue.test_calculate_portfolio_value_3)",
+      "FAIL: test_add_stock_5 (classeval_candidate_under_test.StockPortfolioTrackerTestAddStock.test_add_stock_5)",
+      "FAIL: test_get_portfolio_summary (classeval_candidate_under_test.StockPortfolioTrackerTestGetPortfolioSummary.test_get_portfolio_summary)",
+      "FAIL: test_get_stock_value_5 (classeval_candidate_under_test.StockPortfolioTrackerTestGetStockValue.test_get_stock_value_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_82",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_82_c0_private.json",
+    "failure_headers": [
+      "ERROR: test_sell_stock_4 (classeval_candidate_under_test.StockPortfolioTrackerTestSellStock.test_sell_stock_4)",
+      "ERROR: test_sell_stock_5 (classeval_candidate_under_test.StockPortfolioTrackerTestSellStock.test_sell_stock_5)",
+      "ERROR: test_buy_stock_5 (classeval_candidate_under_test.StockPortfolioTrackerTestBuyStock.test_buy_stock_5)",
+      "ERROR: test_buy_stock_2 (classeval_candidate_under_test.StockPortfolioTrackerTestBuyStock.test_buy_stock_2)",
+      "ERROR: test_buy_stock_3 (classeval_candidate_under_test.StockPortfolioTrackerTestBuyStock.test_buy_stock_3)",
+      "ERROR: test_buy_stock (classeval_candidate_under_test.StockPortfolioTrackerTestBuyStock.test_buy_stock)",
+      "ERROR: test_sell_stock (classeval_candidate_under_test.StockPortfolioTrackerTestSellStock.test_sell_stock)",
+      "ERROR: test_buy_stock_4 (classeval_candidate_under_test.StockPortfolioTrackerTestBuyStock.test_buy_stock_4)",
+      "ERROR: test_sell_stock_2 (classeval_candidate_under_test.StockPortfolioTrackerTestSellStock.test_sell_stock_2)",
+      "FAIL: test_get_stock_value_4 (classeval_candidate_under_test.StockPortfolioTrackerTestGetStockValue.test_get_stock_value_4)",
+      "FAIL: test_get_portfolio_summary_2 (classeval_candidate_under_test.StockPortfolioTrackerTestGetPortfolioSummary.test_get_portfolio_summary_2)",
+      "FAIL: test_get_stock_value_3 (classeval_candidate_under_test.StockPortfolioTrackerTestGetStockValue.test_get_stock_value_3)",
+      "FAIL: test_add_stock_2 (classeval_candidate_under_test.StockPortfolioTrackerTestAddStock.test_add_stock_2)",
+      "FAIL: test_get_stock_value_2 (classeval_candidate_under_test.StockPortfolioTrackerTestGetStockValue.test_get_stock_value_2)",
+      "FAIL: test_calculate_portfolio_value_5 (classeval_candidate_under_test.StockPortfolioTrackerTestCalculatePortfolioValue.test_calculate_portfolio_value_5)",
+      "FAIL: test_calculate_portfolio_value_4 (classeval_candidate_under_test.StockPortfolioTrackerTestCalculatePortfolioValue.test_calculate_portfolio_value_4)",
+      "FAIL: test_calculate_portfolio_value_2 (classeval_candidate_under_test.StockPortfolioTrackerTestCalculatePortfolioValue.test_calculate_portfolio_value_2)",
+      "FAIL: test_main_2 (classeval_candidate_under_test.StockPortfolioTrackerTestMain.test_main_2)",
+      "FAIL: test_main_3 (classeval_candidate_under_test.StockPortfolioTrackerTestMain.test_main_3)",
+      "FAIL: test_get_stock_value (classeval_candidate_under_test.StockPortfolioTrackerTestGetStockValue.test_get_stock_value)",
+      "FAIL: test_get_portfolio_summary_3 (classeval_candidate_under_test.StockPortfolioTrackerTestGetPortfolioSummary.test_get_portfolio_summary_3)",
+      "FAIL: test_get_portfolio_summary_4 (classeval_candidate_under_test.StockPortfolioTrackerTestGetPortfolioSummary.test_get_portfolio_summary_4)",
+      "FAIL: test_add_stock_4 (classeval_candidate_under_test.StockPortfolioTrackerTestAddStock.test_add_stock_4)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_82",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_82_c1_public.json",
+    "failure_headers": [
+      "FAIL: test_remove_stock_3 (classeval_candidate_under_test.StockPortfolioTrackerTestRemoveStock.test_remove_stock_3)",
+      "FAIL: test_add_stock_5 (classeval_candidate_under_test.StockPortfolioTrackerTestAddStock.test_add_stock_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_82",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_82_c1_private.json",
+    "failure_headers": [
+      "FAIL: test_add_stock_2 (classeval_candidate_under_test.StockPortfolioTrackerTestAddStock.test_add_stock_2)",
+      "FAIL: test_add_stock_4 (classeval_candidate_under_test.StockPortfolioTrackerTestAddStock.test_add_stock_4)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_82",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_82_c2_public.json",
+    "failure_headers": [
+      "FAIL: test_add_stock_5 (classeval_candidate_under_test.StockPortfolioTrackerTestAddStock.test_add_stock_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_82",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_82_c2_private.json",
+    "failure_headers": [
+      "FAIL: test_add_stock_2 (classeval_candidate_under_test.StockPortfolioTrackerTestAddStock.test_add_stock_2)",
+      "FAIL: test_buy_stock_5 (classeval_candidate_under_test.StockPortfolioTrackerTestBuyStock.test_buy_stock_5)",
+      "FAIL: test_buy_stock_3 (classeval_candidate_under_test.StockPortfolioTrackerTestBuyStock.test_buy_stock_3)",
+      "FAIL: test_main_3 (classeval_candidate_under_test.StockPortfolioTrackerTestMain.test_main_3)",
+      "FAIL: test_buy_stock_4 (classeval_candidate_under_test.StockPortfolioTrackerTestBuyStock.test_buy_stock_4)",
+      "FAIL: test_add_stock_4 (classeval_candidate_under_test.StockPortfolioTrackerTestAddStock.test_add_stock_4)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_85",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_85_c0_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_85",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_85_c0_private.json",
+    "failure_headers": [
+      "FAIL: test_auto_check_conflict_5 (classeval_candidate_under_test.ThermostatTestAutoCheckConflict.test_auto_check_conflict_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_85",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_85_c1_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_85",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_85_c1_private.json",
+    "failure_headers": [
+      "FAIL: test_auto_check_conflict_5 (classeval_candidate_under_test.ThermostatTestAutoCheckConflict.test_auto_check_conflict_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_85",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_85_c2_public.json",
+    "failure_headers": [
+      "FAIL: test_set_target_temperature_2 (classeval_candidate_under_test.ThermostatTestSetTargetTemperature.test_set_target_temperature_2)",
+      "FAIL: test_simulate_operation_4 (classeval_candidate_under_test.ThermostatTestSimulateOperation.test_simulate_operation_4)",
+      "FAIL: test_set_target_temperature_5 (classeval_candidate_under_test.ThermostatTestSetTargetTemperature.test_set_target_temperature_5)",
+      "FAIL: test_set_target_temperature_1 (classeval_candidate_under_test.ThermostatTestSetTargetTemperature.test_set_target_temperature_1)",
+      "FAIL: test_set_target_temperature_4 (classeval_candidate_under_test.ThermostatTestSetTargetTemperature.test_set_target_temperature_4)",
+      "FAIL: test_auto_check_conflict_4 (classeval_candidate_under_test.ThermostatTestAutoCheckConflict.test_auto_check_conflict_4)",
+      "FAIL: test_simulate_operation_2 (classeval_candidate_under_test.ThermostatTestSimulateOperation.test_simulate_operation_2)",
+      "FAIL: test_simulate_operation_3 (classeval_candidate_under_test.ThermostatTestSimulateOperation.test_simulate_operation_3)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_85",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_85_c2_private.json",
+    "failure_headers": [
+      "FAIL: test_get_target_temperature_3 (classeval_candidate_under_test.ThermostatTestGetTargetTemperature.test_get_target_temperature_3)",
+      "FAIL: test_get_target_temperature_2 (classeval_candidate_under_test.ThermostatTestGetTargetTemperature.test_get_target_temperature_2)",
+      "FAIL: test_auto_check_conflict_2 (classeval_candidate_under_test.ThermostatTestAutoCheckConflict.test_auto_check_conflict_2)",
+      "FAIL: test_main (classeval_candidate_under_test.ThermostatTestMain.test_main)",
+      "FAIL: test_simulate_operation_1 (classeval_candidate_under_test.ThermostatTestSimulateOperation.test_simulate_operation_1)",
+      "FAIL: test_get_target_temperature_1 (classeval_candidate_under_test.ThermostatTestGetTargetTemperature.test_get_target_temperature_1)",
+      "FAIL: test_set_target_temperature_3 (classeval_candidate_under_test.ThermostatTestSetTargetTemperature.test_set_target_temperature_3)",
+      "FAIL: test_simulate_operation_5 (classeval_candidate_under_test.ThermostatTestSimulateOperation.test_simulate_operation_5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_88",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_88_c0_public.json",
+    "failure_headers": [
+      "ERROR: test_tan_2 (classeval_candidate_under_test.TriCalculatorTestTan.test_tan_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_88",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_88_c0_private.json",
+    "failure_headers": [
+      "ERROR: test_tricalculator (classeval_candidate_under_test.TriCalculatorTest.test_tricalculator)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_88",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_88_c1_public.json",
+    "failure_headers": [
+      "ERROR: test_tan_2 (classeval_candidate_under_test.TriCalculatorTestTan.test_tan_2)",
+      "FAIL: test_cos_4 (classeval_candidate_under_test.TriCalculatorTestCos.test_cos_4)",
+      "FAIL: test_sin_1 (classeval_candidate_under_test.TriCalculatorTestSin.test_sin_1)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_88",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_88_c1_private.json",
+    "failure_headers": [
+      "FAIL: test_tricalculator (classeval_candidate_under_test.TriCalculatorTest.test_tricalculator)",
+      "FAIL: test_cos_1 (classeval_candidate_under_test.TriCalculatorTestCos.test_cos_1)",
+      "FAIL: test_tan_5 (classeval_candidate_under_test.TriCalculatorTestTan.test_tan_5)",
+      "FAIL: test_sin_3 (classeval_candidate_under_test.TriCalculatorTestSin.test_sin_3)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_89",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_89_c0_public.json",
+    "failure_headers": [
+      "FAIL: test_answer_2 (classeval_candidate_under_test.TwentyFourPointGameTestAnswer.test_answer_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_89",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_89_c0_private.json",
+    "failure_headers": [
+      "ERROR: test_answer_1 (classeval_candidate_under_test.TwentyFourPointGameTestAnswer.test_answer_1)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_89",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_89_c1_public.json",
+    "failure_headers": [
+      "FAIL: test_answer_2 (classeval_candidate_under_test.TwentyFourPointGameTestAnswer.test_answer_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_89",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_89_c1_private.json",
+    "failure_headers": [
+      "ERROR: test_answer_1 (classeval_candidate_under_test.TwentyFourPointGameTestAnswer.test_answer_1)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_89",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_89_c2_public.json",
+    "failure_headers": [
+      "ERROR: test_get_my_cards_2 (classeval_candidate_under_test.TwentyFourPointGameTestGetMyCards.test_get_my_cards_2)",
+      "ERROR: test_get_my_cards_1 (classeval_candidate_under_test.TwentyFourPointGameTestGetMyCards.test_get_my_cards_1)",
+      "ERROR: test_TwentyFourPointGame (classeval_candidate_under_test.TwentyFourPointGameTest.test_TwentyFourPointGame)",
+      "FAIL: test_answer_2 (classeval_candidate_under_test.TwentyFourPointGameTestAnswer.test_answer_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_89",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_89_c2_private.json",
+    "failure_headers": [
+      "ERROR: test_answer_1 (classeval_candidate_under_test.TwentyFourPointGameTestAnswer.test_answer_1)",
+      "ERROR: test_get_my_cards_5 (classeval_candidate_under_test.TwentyFourPointGameTestGetMyCards.test_get_my_cards_5)",
+      "ERROR: test_get_my_cards_3 (classeval_candidate_under_test.TwentyFourPointGameTestGetMyCards.test_get_my_cards_3)",
+      "ERROR: test_get_my_cards_4 (classeval_candidate_under_test.TwentyFourPointGameTestGetMyCards.test_get_my_cards_4)",
+      "FAIL: test_evaluate_expression_2 (classeval_candidate_under_test.TwentyFourPointGameTestEvaluateExpression.test_evaluate_expression_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_90",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_90_c0_public.json",
+    "failure_headers": [
+      "FAIL: test_get_fragment_2 (classeval_candidate_under_test.URLHandlerTestGetFragment.test_get_fragment_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_90",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_90_c0_private.json",
+    "failure_headers": [
+      "FAIL: test_get_host_6 (classeval_candidate_under_test.URLHandlerTestGetHost.test_get_host_6)",
+      "FAIL: test_get_query_params_3 (classeval_candidate_under_test.URLHandlerTestGetQueryParams.test_get_query_params_3)",
+      "FAIL: test_get_scheme_6 (classeval_candidate_under_test.URLHandlerTestGetScheme.test_get_scheme_6)",
+      "FAIL: test_get_path_6 (classeval_candidate_under_test.URLHandlerTestGetPath.test_get_path_6)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_90",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_90_c1_public.json",
+    "failure_headers": [
+      "ERROR: test_get_fragment_2 (classeval_candidate_under_test.URLHandlerTestGetFragment.test_get_fragment_2)",
+      "ERROR: test_get_query_params_6 (classeval_candidate_under_test.URLHandlerTestGetQueryParams.test_get_query_params_6)",
+      "FAIL: test_get_path_1 (classeval_candidate_under_test.URLHandlerTestGetPath.test_get_path_1)",
+      "FAIL: test_get_path_5 (classeval_candidate_under_test.URLHandlerTestGetPath.test_get_path_5)",
+      "FAIL: test_get_host_7 (classeval_candidate_under_test.URLHandlerTestGetHost.test_get_host_7)",
+      "FAIL: test_get_host_2 (classeval_candidate_under_test.URLHandlerTestGetHost.test_get_host_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_90",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_90_c1_private.json",
+    "failure_headers": [
+      "ERROR: test_get_host_6 (classeval_candidate_under_test.URLHandlerTestGetHost.test_get_host_6)",
+      "ERROR: test_get_query_params_3 (classeval_candidate_under_test.URLHandlerTestGetQueryParams.test_get_query_params_3)",
+      "FAIL: test_get_host_4 (classeval_candidate_under_test.URLHandlerTestGetHost.test_get_host_4)",
+      "FAIL: test_get_host_1 (classeval_candidate_under_test.URLHandlerTestGetHost.test_get_host_1)",
+      "FAIL: test_get_query_params_5 (classeval_candidate_under_test.URLHandlerTestGetQueryParams.test_get_query_params_5)",
+      "FAIL: test_get_host_8 (classeval_candidate_under_test.URLHandlerTestGetHost.test_get_host_8)",
+      "FAIL: test_urlhandler (classeval_candidate_under_test.URLHandlerTest.test_urlhandler)",
+      "FAIL: test_get_host_5 (classeval_candidate_under_test.URLHandlerTestGetHost.test_get_host_5)",
+      "FAIL: test_get_path_3 (classeval_candidate_under_test.URLHandlerTestGetPath.test_get_path_3)",
+      "FAIL: test_get_scheme_6 (classeval_candidate_under_test.URLHandlerTestGetScheme.test_get_scheme_6)",
+      "FAIL: test_get_path_2 (classeval_candidate_under_test.URLHandlerTestGetPath.test_get_path_2)",
+      "FAIL: test_get_path_6 (classeval_candidate_under_test.URLHandlerTestGetPath.test_get_path_6)",
+      "FAIL: test_get_query_params_2 (classeval_candidate_under_test.URLHandlerTestGetQueryParams.test_get_query_params_2)",
+      "FAIL: test_get_host_3 (classeval_candidate_under_test.URLHandlerTestGetHost.test_get_host_3)",
+      "FAIL: test_get_path_4 (classeval_candidate_under_test.URLHandlerTestGetPath.test_get_path_4)",
+      "FAIL: test_get_query_params_1 (classeval_candidate_under_test.URLHandlerTestGetQueryParams.test_get_query_params_1)",
+      "FAIL: test_get_query_params_4 (classeval_candidate_under_test.URLHandlerTestGetQueryParams.test_get_query_params_4)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_90",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_90_c2_public.json",
+    "failure_headers": [
+      "FAIL: test_get_fragment_2 (classeval_candidate_under_test.URLHandlerTestGetFragment.test_get_fragment_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_90",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_90_c2_private.json",
+    "failure_headers": [
+      "FAIL: test_get_host_6 (classeval_candidate_under_test.URLHandlerTestGetHost.test_get_host_6)",
+      "FAIL: test_get_query_params_3 (classeval_candidate_under_test.URLHandlerTestGetQueryParams.test_get_query_params_3)",
+      "FAIL: test_get_scheme_6 (classeval_candidate_under_test.URLHandlerTestGetScheme.test_get_scheme_6)",
+      "FAIL: test_get_path_6 (classeval_candidate_under_test.URLHandlerTestGetPath.test_get_path_6)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_92",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_92_c0_public.json",
+    "failure_headers": [
+      "FAIL: test_delete_user_by_username_5 (classeval_candidate_under_test.UserLoginDBTestDeleteUserByUsername.test_delete_user_by_username_5)",
+      "FAIL: test_insert_user_2 (classeval_candidate_under_test.UserLoginDBTestInsertUser.test_insert_user_2)",
+      "FAIL: test_UserLoginDB (classeval_candidate_under_test.UserLoginDBTest.test_UserLoginDB)",
+      "FAIL: test_delete_user_by_username_2 (classeval_candidate_under_test.UserLoginDBTestDeleteUserByUsername.test_delete_user_by_username_2)",
+      "FAIL: test_insert_user_4 (classeval_candidate_under_test.UserLoginDBTestInsertUser.test_insert_user_4)",
+      "FAIL: test_search_user_by_username_4 (classeval_candidate_under_test.UserLoginDBTestSearchUserByUsername.test_search_user_by_username_4)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_92",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_92_c0_private.json",
+    "failure_headers": [
+      "FAIL: test_delete_user_by_username_1 (classeval_candidate_under_test.UserLoginDBTestDeleteUserByUsername.test_delete_user_by_username_1)",
+      "FAIL: test_delete_user_by_username_4 (classeval_candidate_under_test.UserLoginDBTestDeleteUserByUsername.test_delete_user_by_username_4)",
+      "FAIL: test_insert_user_5 (classeval_candidate_under_test.UserLoginDBTestInsertUser.test_insert_user_5)",
+      "FAIL: test_search_user_by_username_3 (classeval_candidate_under_test.UserLoginDBTestSearchUserByUsername.test_search_user_by_username_3)",
+      "FAIL: test_insert_user_3 (classeval_candidate_under_test.UserLoginDBTestInsertUser.test_insert_user_3)",
+      "FAIL: test_search_user_by_username_2 (classeval_candidate_under_test.UserLoginDBTestSearchUserByUsername.test_search_user_by_username_2)",
+      "FAIL: test_search_user_by_username_1 (classeval_candidate_under_test.UserLoginDBTestSearchUserByUsername.test_search_user_by_username_1)",
+      "FAIL: test_search_user_by_username_5 (classeval_candidate_under_test.UserLoginDBTestSearchUserByUsername.test_search_user_by_username_5)",
+      "FAIL: test_delete_user_by_username_3 (classeval_candidate_under_test.UserLoginDBTestDeleteUserByUsername.test_delete_user_by_username_3)",
+      "FAIL: test_insert_user_1 (classeval_candidate_under_test.UserLoginDBTestInsertUser.test_insert_user_1)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_92",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_92_c1_public.json",
+    "failure_headers": [
+      "FAIL: test_delete_user_by_username_5 (classeval_candidate_under_test.UserLoginDBTestDeleteUserByUsername.test_delete_user_by_username_5)",
+      "FAIL: test_insert_user_2 (classeval_candidate_under_test.UserLoginDBTestInsertUser.test_insert_user_2)",
+      "FAIL: test_UserLoginDB (classeval_candidate_under_test.UserLoginDBTest.test_UserLoginDB)",
+      "FAIL: test_delete_user_by_username_2 (classeval_candidate_under_test.UserLoginDBTestDeleteUserByUsername.test_delete_user_by_username_2)",
+      "FAIL: test_insert_user_4 (classeval_candidate_under_test.UserLoginDBTestInsertUser.test_insert_user_4)",
+      "FAIL: test_search_user_by_username_4 (classeval_candidate_under_test.UserLoginDBTestSearchUserByUsername.test_search_user_by_username_4)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_92",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_92_c1_private.json",
+    "failure_headers": [
+      "FAIL: test_delete_user_by_username_1 (classeval_candidate_under_test.UserLoginDBTestDeleteUserByUsername.test_delete_user_by_username_1)",
+      "FAIL: test_delete_user_by_username_4 (classeval_candidate_under_test.UserLoginDBTestDeleteUserByUsername.test_delete_user_by_username_4)",
+      "FAIL: test_insert_user_5 (classeval_candidate_under_test.UserLoginDBTestInsertUser.test_insert_user_5)",
+      "FAIL: test_search_user_by_username_3 (classeval_candidate_under_test.UserLoginDBTestSearchUserByUsername.test_search_user_by_username_3)",
+      "FAIL: test_insert_user_3 (classeval_candidate_under_test.UserLoginDBTestInsertUser.test_insert_user_3)",
+      "FAIL: test_search_user_by_username_2 (classeval_candidate_under_test.UserLoginDBTestSearchUserByUsername.test_search_user_by_username_2)",
+      "FAIL: test_search_user_by_username_1 (classeval_candidate_under_test.UserLoginDBTestSearchUserByUsername.test_search_user_by_username_1)",
+      "FAIL: test_search_user_by_username_5 (classeval_candidate_under_test.UserLoginDBTestSearchUserByUsername.test_search_user_by_username_5)",
+      "FAIL: test_delete_user_by_username_3 (classeval_candidate_under_test.UserLoginDBTestDeleteUserByUsername.test_delete_user_by_username_3)",
+      "FAIL: test_insert_user_1 (classeval_candidate_under_test.UserLoginDBTestInsertUser.test_insert_user_1)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_92",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_92_c2_public.json",
+    "failure_headers": [
+      "FAIL: test_delete_user_by_username_5 (classeval_candidate_under_test.UserLoginDBTestDeleteUserByUsername.test_delete_user_by_username_5)",
+      "FAIL: test_insert_user_2 (classeval_candidate_under_test.UserLoginDBTestInsertUser.test_insert_user_2)",
+      "FAIL: test_UserLoginDB (classeval_candidate_under_test.UserLoginDBTest.test_UserLoginDB)",
+      "FAIL: test_delete_user_by_username_2 (classeval_candidate_under_test.UserLoginDBTestDeleteUserByUsername.test_delete_user_by_username_2)",
+      "FAIL: test_insert_user_4 (classeval_candidate_under_test.UserLoginDBTestInsertUser.test_insert_user_4)",
+      "FAIL: test_search_user_by_username_4 (classeval_candidate_under_test.UserLoginDBTestSearchUserByUsername.test_search_user_by_username_4)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_92",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_92_c2_private.json",
+    "failure_headers": [
+      "FAIL: test_delete_user_by_username_1 (classeval_candidate_under_test.UserLoginDBTestDeleteUserByUsername.test_delete_user_by_username_1)",
+      "FAIL: test_delete_user_by_username_4 (classeval_candidate_under_test.UserLoginDBTestDeleteUserByUsername.test_delete_user_by_username_4)",
+      "FAIL: test_insert_user_5 (classeval_candidate_under_test.UserLoginDBTestInsertUser.test_insert_user_5)",
+      "FAIL: test_search_user_by_username_3 (classeval_candidate_under_test.UserLoginDBTestSearchUserByUsername.test_search_user_by_username_3)",
+      "FAIL: test_insert_user_3 (classeval_candidate_under_test.UserLoginDBTestInsertUser.test_insert_user_3)",
+      "FAIL: test_search_user_by_username_2 (classeval_candidate_under_test.UserLoginDBTestSearchUserByUsername.test_search_user_by_username_2)",
+      "FAIL: test_search_user_by_username_1 (classeval_candidate_under_test.UserLoginDBTestSearchUserByUsername.test_search_user_by_username_1)",
+      "FAIL: test_search_user_by_username_5 (classeval_candidate_under_test.UserLoginDBTestSearchUserByUsername.test_search_user_by_username_5)",
+      "FAIL: test_delete_user_by_username_3 (classeval_candidate_under_test.UserLoginDBTestDeleteUserByUsername.test_delete_user_by_username_3)",
+      "FAIL: test_insert_user_1 (classeval_candidate_under_test.UserLoginDBTestInsertUser.test_insert_user_1)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_96",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_96_c0_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_96",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_96_c0_private.json",
+    "failure_headers": [
+      "ERROR: test_query_2 (classeval_candidate_under_test.WeatherSystemTestQuery.test_query_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_96",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_96_c1_public.json",
+    "failure_headers": [
+      "FAIL: test_query_3 (classeval_candidate_under_test.WeatherSystemTestQuery.test_query_3)",
+      "FAIL: test_fahrenheit_to_celsius (classeval_candidate_under_test.WeatherSystemTestFahrenheitToCelsius.test_fahrenheit_to_celsius)",
+      "FAIL: test_query_4 (classeval_candidate_under_test.WeatherSystemTestQuery.test_query_4)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_96",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_96_c1_private.json",
+    "failure_headers": [
+      "ERROR: test_query_2 (classeval_candidate_under_test.WeatherSystemTestQuery.test_query_2)",
+      "FAIL: test_query (classeval_candidate_under_test.WeatherSystemTestQuery.test_query)",
+      "FAIL: test_query_5 (classeval_candidate_under_test.WeatherSystemTestQuery.test_query_5)",
+      "FAIL: test_main (classeval_candidate_under_test.WeatherSystemTestMain.test_main)",
+      "FAIL: test_fahrenheit_to_celsius_2 (classeval_candidate_under_test.WeatherSystemTestFahrenheitToCelsius.test_fahrenheit_to_celsius_2)",
+      "FAIL: test_query_6 (classeval_candidate_under_test.WeatherSystemTestQuery.test_query_6)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_96",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_96_c2_public.json",
+    "failure_headers": []
+  },
+  {
+    "task_id": "ClassEval_96",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_96_c2_private.json",
+    "failure_headers": [
+      "FAIL: test_query_2 (classeval_candidate_under_test.WeatherSystemTestQuery.test_query_2)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_97",
+    "candidate_index": 0,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_97_c0_public.json",
+    "failure_headers": [
+      "FAIL: test_is_valid_input (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_97",
+    "candidate_index": 0,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_97_c0_private.json",
+    "failure_headers": [
+      "FAIL: test_is_valid_input3 (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input3)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_97",
+    "candidate_index": 1,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_97_c1_public.json",
+    "failure_headers": [
+      "FAIL: test_is_valid_input (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_97",
+    "candidate_index": 1,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_97_c1_private.json",
+    "failure_headers": [
+      "FAIL: test_is_valid_input3 (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input3)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_97",
+    "candidate_index": 2,
+    "side": "public",
+    "raw_path": "raw\\ClassEval_97_c2_public.json",
+    "failure_headers": [
+      "FAIL: test_is_valid_input (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input)",
+      "FAIL: test_text2int5 (classeval_candidate_under_test.Words2NumbersTestText2Int.test_text2int5)"
+    ]
+  },
+  {
+    "task_id": "ClassEval_97",
+    "candidate_index": 2,
+    "side": "private",
+    "raw_path": "raw\\ClassEval_97_c2_private.json",
+    "failure_headers": [
+      "FAIL: test_is_valid_input3 (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input3)",
+      "FAIL: test_text2int6 (classeval_candidate_under_test.Words2NumbersTestText2Int.test_text2int6)",
+      "FAIL: test_text2int (classeval_candidate_under_test.Words2NumbersTestText2Int.test_text2int)",
+      "FAIL: test_main (classeval_candidate_under_test.Words2NumbersTestMain.test_main)",
+      "FAIL: test_is_valid_input2 (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input2)",
+      "FAIL: test_text2int3 (classeval_candidate_under_test.Words2NumbersTestText2Int.test_text2int3)",
+      "FAIL: test_text2int4 (classeval_candidate_under_test.Words2NumbersTestText2Int.test_text2int4)",
+      "FAIL: test_text2int2 (classeval_candidate_under_test.Words2NumbersTestText2Int.test_text2int2)",
+      "FAIL: test_is_valid_input6 (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input6)"
+    ]
+  }
+]

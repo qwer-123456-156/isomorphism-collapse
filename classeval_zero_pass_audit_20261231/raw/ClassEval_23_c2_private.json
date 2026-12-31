@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_23",
+  "task_index": 14,
+  "class_name": "CombinationCalculator",
+  "candidate_index": 2,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "a4696540e717b124f865d004305e8269ccb7b48a0f3007126d506b0c4d873dd4",
+  "side": "private",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 18,
+    "failures": 2,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 18
+  },
+  "stdout": "test_select_3 (classeval_candidate_under_test.CombinationCalculatorTestSelect.test_select_3) ... ok\ntest_count_2 (classeval_candidate_under_test.CombinationCalculatorTestCount.test_count_2) ... ok\ntest_select_all_3 (classeval_candidate_under_test.CombinationCalculatorTestSelectAll.test_select_all_3) ... ok\ntest_count_4 (classeval_candidate_under_test.CombinationCalculatorTestCount.test_count_4) ... ok\ntest_count_all_3 (classeval_candidate_under_test.CombinationCalculatorTestCountAll.test_count_all_3) ... FAIL\ntest_count_all (classeval_candidate_under_test.CombinationCalculatorTestCountAll.test_count_all) ... ok\ntest_select_all_2 (classeval_candidate_under_test.CombinationCalculatorTestSelectAll.test_select_all_2) ... ok\ntest_count_all_5 (classeval_candidate_under_test.CombinationCalculatorTestCountAll.test_count_all_5) ... FAIL\ntest_count_all_4 (classeval_candidate_under_test.CombinationCalculatorTestCountAll.test_count_all_4) ... ok\ntest_select2_2 (classeval_candidate_under_test.CombinationCalculatorTestSelect2.test_select2_2) ... ok\ntest_select_4 (classeval_candidate_under_test.CombinationCalculatorTestSelect.test_select_4) ... ok\ntest_select_all_5 (classeval_candidate_under_test.CombinationCalculatorTestSelectAll.test_select_all_5) ... ok\ntest_main (classeval_candidate_under_test.CombinationCalculatorTestMain.test_main) ... ok\ntest_select_all (classeval_candidate_under_test.CombinationCalculatorTestSelectAll.test_select_all) ... ok\ntest_select2_5 (classeval_candidate_under_test.CombinationCalculatorTestSelect2.test_select2_5) ... ok\ntest_select (classeval_candidate_under_test.CombinationCalculatorTestSelect.test_select) ... ok\ntest_select2_4 (classeval_candidate_under_test.CombinationCalculatorTestSelect2.test_select2_4) ... ok\ntest_select_all_4 (classeval_candidate_under_test.CombinationCalculatorTestSelectAll.test_select_all_4) ... ok\n\n======================================================================\nFAIL: test_count_all_3 (classeval_candidate_under_test.CombinationCalculatorTestCountAll.test_count_all_3)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_23_c2_private\\candidate_under_test.py\", line 124, in test_count_all_3\n    self.assertEqual(CombinationCalculator.count_all(65), False)\nAssertionError: inf != False\n\n======================================================================\nFAIL: test_count_all_5 (classeval_candidate_under_test.CombinationCalculatorTestCountAll.test_count_all_5)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_23_c2_private\\candidate_under_test.py\", line 130, in test_count_all_5\n    self.assertEqual(CombinationCalculator.count_all(63), float(\"inf\"))\nAssertionError: 9223372036854775807 != inf\n\n----------------------------------------------------------------------\nRan 18 tests in 0.001s\n\nFAILED (failures=2)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 18, \"failures\": 2, \"errors\": 0, \"skipped\": 0, \"selected_count\": 18}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

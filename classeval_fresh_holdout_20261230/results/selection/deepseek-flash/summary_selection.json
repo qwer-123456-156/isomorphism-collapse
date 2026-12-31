@@ -1,0 +1,20 @@
+{
+  "experiment": "classeval_fresh_holdout_20261230",
+  "selector_model": "deepseek-flash",
+  "selector_role": "comparator",
+  "n_pool_tasks": 87,
+  "seeds": [
+    20270101,
+    20270102,
+    20270103
+  ],
+  "planned_calls": 771,
+  "n_records": 771,
+  "n_valid": 771,
+  "n_api_errors": 0,
+  "n_missing_letter_records": 0,
+  "total_cost_cny": 0.94142852,
+  "budget_cap_cny": 8.0,
+  "order_balance": "all cyclic rotations per task/seed/model",
+  "note": "No candidate tests were executed or consulted in this stage."
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_89",
+  "task_index": 76,
+  "class_name": "TwentyFourPointGame",
+  "candidate_index": 1,
+  "generator_model": "qwen4-max",
+  "code_sha256": "73161f0eddfdcf2283a529e8d15b9d26fa1dcb8558eb9123f5b9a3cfb6d7ea5d",
+  "side": "private",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 12,
+    "failures": 0,
+    "errors": 1,
+    "skipped": 0,
+    "selected_count": 12
+  },
+  "stdout": "test_evaluate_expression_5 (classeval_candidate_under_test.TwentyFourPointGameTestEvaluateExpression.test_evaluate_expression_5) ... ok\ntest_answer_1 (classeval_candidate_under_test.TwentyFourPointGameTestAnswer.test_answer_1) ... ERROR\ntest_answer_5 (classeval_candidate_under_test.TwentyFourPointGameTestAnswer.test_answer_5) ... ok\ntest_get_my_cards_5 (classeval_candidate_under_test.TwentyFourPointGameTestGetMyCards.test_get_my_cards_5) ... ok\ntest_evaluate_expression_3 (classeval_candidate_under_test.TwentyFourPointGameTestEvaluateExpression.test_evaluate_expression_3) ... ok\ntest_get_my_cards_3 (classeval_candidate_under_test.TwentyFourPointGameTestGetMyCards.test_get_my_cards_3) ... ok\ntest_evaluate_expression_2 (classeval_candidate_under_test.TwentyFourPointGameTestEvaluateExpression.test_evaluate_expression_2) ... ok\ntest_evaluate_expression_4 (classeval_candidate_under_test.TwentyFourPointGameTestEvaluateExpression.test_evaluate_expression_4) ... ok\ntest_answer_3 (classeval_candidate_under_test.TwentyFourPointGameTestAnswer.test_answer_3) ... ok\ntest_answer_7 (classeval_candidate_under_test.TwentyFourPointGameTestAnswer.test_answer_7) ... ok\ntest_answer_4 (classeval_candidate_under_test.TwentyFourPointGameTestAnswer.test_answer_4) ... ok\ntest_get_my_cards_4 (classeval_candidate_under_test.TwentyFourPointGameTestGetMyCards.test_get_my_cards_4) ... ok\n\n======================================================================\nERROR: test_answer_1 (classeval_candidate_under_test.TwentyFourPointGameTestAnswer.test_answer_1)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_89_c1_private\\candidate_under_test.py\", line 111, in test_answer_1\n    self.assertEqual(len(cards), 4)\n                     ^^^^^^^^^^\nTypeError: object of type 'bool' has no len()\n\n----------------------------------------------------------------------\nRan 12 tests in 0.001s\n\nFAILED (errors=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 12, \"failures\": 0, \"errors\": 1, \"skipped\": 0, \"selected_count\": 12}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

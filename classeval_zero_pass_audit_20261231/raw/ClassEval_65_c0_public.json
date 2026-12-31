@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_65",
+  "task_index": 51,
+  "class_name": "NumberWordFormatter",
+  "candidate_index": 0,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "1eb89f535688bc35f94fcab6794833da256a2be96356ddca60ee179d7e6f7e56",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 9,
+    "failures": 0,
+    "errors": 1,
+    "skipped": 0,
+    "selected_count": 9
+  },
+  "stdout": "test_parse_more_4 (classeval_candidate_under_test.NumberWordFormatterTestParseMore.test_parse_more_4) ... ok\ntest_trans_three_1 (classeval_candidate_under_test.NumberWordFormatterTestTransThree.test_trans_three_1) ... ok\ntest_trans_two_4 (classeval_candidate_under_test.NumberWordFormatterTestTransTwo.test_trans_two_4) ... ok\ntest_NumberWordFormatter (classeval_candidate_under_test.NumberWordFormatterTest.test_NumberWordFormatter) ... ok\ntest_format_6 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_6) ... ERROR\ntest_format_string_2 (classeval_candidate_under_test.NumberWordFormatterTestFormatString.test_format_string_2) ... ok\ntest_parse_more_1 (classeval_candidate_under_test.NumberWordFormatterTestParseMore.test_parse_more_1) ... ok\ntest_trans_three_2 (classeval_candidate_under_test.NumberWordFormatterTestTransThree.test_trans_three_2) ... ok\ntest_format_1 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_1) ... ok\n\n======================================================================\nERROR: test_format_6 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_6)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_65_c0_public\\candidate_under_test.py\", line 157, in test_format_6\n    self.assertEqual(formatter.format(None), \"\")\n                     ^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_65_c0_public\\candidate_under_test.py\", line 29, in format\n    raise TypeError(\"x must be an int or float\")\nTypeError: x must be an int or float\n\n----------------------------------------------------------------------\nRan 9 tests in 0.001s\n\nFAILED (errors=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 9, \"failures\": 0, \"errors\": 1, \"skipped\": 0, \"selected_count\": 9}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

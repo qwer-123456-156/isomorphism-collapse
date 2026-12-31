@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_0",
+  "task_index": 0,
+  "class_name": "AccessGatewayFilter",
+  "candidate_index": 0,
+  "generator_model": "qwen4-max",
+  "code_sha256": "20ee55e56b99d84b200b92821a47f4c1a6edb768f7b945966df367017770aebf",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 6,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 6
+  },
+  "stdout": "test_is_start_with_3 (classeval_candidate_under_test.AccessGatewayFilterTestIsStartWith.test_is_start_with_3) ... ok\ntest_is_start_with_4 (classeval_candidate_under_test.AccessGatewayFilterTestIsStartWith.test_is_start_with_4) ... ok\ntest_filter_5 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_5) ... ok\ntest_get_jwt_user_2 (classeval_candidate_under_test.AccessGatewayFilterTestGetJwtUser.test_get_jwt_user_2) ... ok\ntest_filter_1 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_1) ... FAIL\ntest_is_start_with_1 (classeval_candidate_under_test.AccessGatewayFilterTestIsStartWith.test_is_start_with_1) ... ok\n\n======================================================================\nFAIL: test_filter_1 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_1)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_0_c0_public\\candidate_under_test.py\", line 96, in test_filter_1\n    self.assertTrue(res)\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nFAILED (failures=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 6, \"failures\": 1, \"errors\": 0, \"skipped\": 0, \"selected_count\": 6}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

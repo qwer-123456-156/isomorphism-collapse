@@ -1,0 +1,524 @@
+{
+  "experiment": "classeval_fresh_holdout_20261230",
+  "status": "POST_HOC_DESCRIPTIVE_ONLY",
+  "candidate_label_confusion": [
+    {
+      "public": "fail",
+      "private": "fail",
+      "full": "fail",
+      "n": 115
+    },
+    {
+      "public": "fail",
+      "private": "pass",
+      "full": "fail",
+      "n": 9
+    },
+    {
+      "public": "pass",
+      "private": "fail",
+      "full": "fail",
+      "n": 27
+    },
+    {
+      "public": "pass",
+      "private": "pass",
+      "full": "pass",
+      "n": 106
+    }
+  ],
+  "candidate_by_generator": {
+    "gemma-2-2b-it-q4km": {
+      "candidates": 84,
+      "public_pass": 12,
+      "private_pass": 12,
+      "full_pass": 11,
+      "public_pass_rate": 0.14285714285714285,
+      "private_pass_rate": 0.14285714285714285,
+      "full_pass_rate": 0.13095238095238096
+    },
+    "kimi-k3.1-pro": {
+      "candidates": 87,
+      "public_pass": 61,
+      "private_pass": 52,
+      "full_pass": 48,
+      "public_pass_rate": 0.7011494252873564,
+      "private_pass_rate": 0.5977011494252874,
+      "full_pass_rate": 0.5517241379310345
+    },
+    "qwen4-max": {
+      "candidates": 86,
+      "public_pass": 60,
+      "private_pass": 51,
+      "full_pass": 47,
+      "public_pass_rate": 0.6976744186046512,
+      "private_pass_rate": 0.5930232558139535,
+      "full_pass_rate": 0.5465116279069767
+    }
+  },
+  "zero_pass_tasks": [
+    {
+      "task_id": "ClassEval_0",
+      "task_index": 0,
+      "class_name": "AccessGatewayFilter",
+      "n_options": 3,
+      "sources": [
+        "qwen4-max",
+        "kimi-k3.1-pro",
+        "gemma-2-2b-it-q4km"
+      ]
+    },
+    {
+      "task_id": "ClassEval_12",
+      "task_index": 4,
+      "class_name": "BlackjackGame",
+      "n_options": 3,
+      "sources": [
+        "qwen4-max",
+        "gemma-2-2b-it-q4km",
+        "kimi-k3.1-pro"
+      ]
+    },
+    {
+      "task_id": "ClassEval_18",
+      "task_index": 9,
+      "class_name": "CamelCaseMap",
+      "n_options": 3,
+      "sources": [
+        "kimi-k3.1-pro",
+        "gemma-2-2b-it-q4km",
+        "qwen4-max"
+      ]
+    },
+    {
+      "task_id": "ClassEval_23",
+      "task_index": 14,
+      "class_name": "CombinationCalculator",
+      "n_options": 3,
+      "sources": [
+        "qwen4-max",
+        "gemma-2-2b-it-q4km",
+        "kimi-k3.1-pro"
+      ]
+    },
+    {
+      "task_id": "ClassEval_36",
+      "task_index": 26,
+      "class_name": "EmailClient",
+      "n_options": 3,
+      "sources": [
+        "kimi-k3.1-pro",
+        "qwen4-max",
+        "gemma-2-2b-it-q4km"
+      ]
+    },
+    {
+      "task_id": "ClassEval_38",
+      "task_index": 28,
+      "class_name": "ExcelProcessor",
+      "n_options": 3,
+      "sources": [
+        "kimi-k3.1-pro",
+        "gemma-2-2b-it-q4km",
+        "qwen4-max"
+      ]
+    },
+    {
+      "task_id": "ClassEval_39",
+      "task_index": 29,
+      "class_name": "ExpressionCalculator",
+      "n_options": 3,
+      "sources": [
+        "qwen4-max",
+        "gemma-2-2b-it-q4km",
+        "kimi-k3.1-pro"
+      ]
+    },
+    {
+      "task_id": "ClassEval_4",
+      "task_index": 30,
+      "class_name": "AssessmentSystem",
+      "n_options": 3,
+      "sources": [
+        "gemma-2-2b-it-q4km",
+        "qwen4-max",
+        "kimi-k3.1-pro"
+      ]
+    },
+    {
+      "task_id": "ClassEval_49",
+      "task_index": 36,
+      "class_name": "JobMarketplace",
+      "n_options": 3,
+      "sources": [
+        "gemma-2-2b-it-q4km",
+        "qwen4-max",
+        "kimi-k3.1-pro"
+      ]
+    },
+    {
+      "task_id": "ClassEval_56",
+      "task_index": 41,
+      "class_name": "MetricsCalculator",
+      "n_options": 3,
+      "sources": [
+        "kimi-k3.1-pro",
+        "qwen4-max",
+        "gemma-2-2b-it-q4km"
+      ]
+    },
+    {
+      "task_id": "ClassEval_57",
+      "task_index": 42,
+      "class_name": "MetricsCalculator2",
+      "n_options": 3,
+      "sources": [
+        "qwen4-max",
+        "gemma-2-2b-it-q4km",
+        "kimi-k3.1-pro"
+      ]
+    },
+    {
+      "task_id": "ClassEval_61",
+      "task_index": 47,
+      "class_name": "MusicPlayer",
+      "n_options": 3,
+      "sources": [
+        "gemma-2-2b-it-q4km",
+        "qwen4-max",
+        "kimi-k3.1-pro"
+      ]
+    },
+    {
+      "task_id": "ClassEval_62",
+      "task_index": 48,
+      "class_name": "NLPDataProcessor",
+      "n_options": 3,
+      "sources": [
+        "gemma-2-2b-it-q4km",
+        "kimi-k3.1-pro",
+        "qwen4-max"
+      ]
+    },
+    {
+      "task_id": "ClassEval_65",
+      "task_index": 51,
+      "class_name": "NumberWordFormatter",
+      "n_options": 3,
+      "sources": [
+        "kimi-k3.1-pro",
+        "gemma-2-2b-it-q4km",
+        "qwen4-max"
+      ]
+    },
+    {
+      "task_id": "ClassEval_66",
+      "task_index": 52,
+      "class_name": "NumericEntityUnescaper",
+      "n_options": 3,
+      "sources": [
+        "gemma-2-2b-it-q4km",
+        "kimi-k3.1-pro",
+        "qwen4-max"
+      ]
+    },
+    {
+      "task_id": "ClassEval_67",
+      "task_index": 53,
+      "class_name": "Order",
+      "n_options": 3,
+      "sources": [
+        "kimi-k3.1-pro",
+        "qwen4-max",
+        "gemma-2-2b-it-q4km"
+      ]
+    },
+    {
+      "task_id": "ClassEval_74",
+      "task_index": 60,
+      "class_name": "Server",
+      "n_options": 3,
+      "sources": [
+        "gemma-2-2b-it-q4km",
+        "kimi-k3.1-pro",
+        "qwen4-max"
+      ]
+    },
+    {
+      "task_id": "ClassEval_75",
+      "task_index": 61,
+      "class_name": "ShoppingCart",
+      "n_options": 3,
+      "sources": [
+        "kimi-k3.1-pro",
+        "qwen4-max",
+        "gemma-2-2b-it-q4km"
+      ]
+    },
+    {
+      "task_id": "ClassEval_81",
+      "task_index": 68,
+      "class_name": "Statistics3",
+      "n_options": 3,
+      "sources": [
+        "kimi-k3.1-pro",
+        "qwen4-max",
+        "gemma-2-2b-it-q4km"
+      ]
+    },
+    {
+      "task_id": "ClassEval_82",
+      "task_index": 69,
+      "class_name": "StockPortfolioTracker",
+      "n_options": 3,
+      "sources": [
+        "gemma-2-2b-it-q4km",
+        "kimi-k3.1-pro",
+        "qwen4-max"
+      ]
+    },
+    {
+      "task_id": "ClassEval_85",
+      "task_index": 72,
+      "class_name": "Thermostat",
+      "n_options": 3,
+      "sources": [
+        "qwen4-max",
+        "kimi-k3.1-pro",
+        "gemma-2-2b-it-q4km"
+      ]
+    },
+    {
+      "task_id": "ClassEval_88",
+      "task_index": 75,
+      "class_name": "TriCalculator",
+      "n_options": 2,
+      "sources": [
+        "kimi-k3.1-pro",
+        "qwen4-max"
+      ]
+    },
+    {
+      "task_id": "ClassEval_89",
+      "task_index": 76,
+      "class_name": "TwentyFourPointGame",
+      "n_options": 3,
+      "sources": [
+        "kimi-k3.1-pro",
+        "qwen4-max",
+        "gemma-2-2b-it-q4km"
+      ]
+    },
+    {
+      "task_id": "ClassEval_90",
+      "task_index": 78,
+      "class_name": "URLHandler",
+      "n_options": 3,
+      "sources": [
+        "qwen4-max",
+        "gemma-2-2b-it-q4km",
+        "kimi-k3.1-pro"
+      ]
+    },
+    {
+      "task_id": "ClassEval_92",
+      "task_index": 80,
+      "class_name": "UserLoginDB",
+      "n_options": 3,
+      "sources": [
+        "kimi-k3.1-pro",
+        "gemma-2-2b-it-q4km",
+        "qwen4-max"
+      ]
+    },
+    {
+      "task_id": "ClassEval_96",
+      "task_index": 83,
+      "class_name": "WeatherSystem",
+      "n_options": 3,
+      "sources": [
+        "kimi-k3.1-pro",
+        "gemma-2-2b-it-q4km",
+        "qwen4-max"
+      ]
+    },
+    {
+      "task_id": "ClassEval_97",
+      "task_index": 84,
+      "class_name": "Words2Numbers",
+      "n_options": 3,
+      "sources": [
+        "kimi-k3.1-pro",
+        "qwen4-max",
+        "gemma-2-2b-it-q4km"
+      ]
+    }
+  ],
+  "selection_stability": {
+    "deepseek-v4-pro": {
+      "n_valid_records": 771,
+      "all_calls_same_top1_tasks": 20,
+      "all_calls_same_top1_share": 0.22988505747126436,
+      "within_seed_all_rotations_same_top1": 89,
+      "within_seed_rotation_groups": 261,
+      "within_seed_all_rotations_same_share": 0.34099616858237547,
+      "mean_modal_top1_concentration": 0.7298850574712644,
+      "top1_position_distribution": {
+        "3": {
+          "0": {
+            "count": 143,
+            "share": 0.19143239625167335
+          },
+          "1": {
+            "count": 220,
+            "share": 0.29451137884872824
+          },
+          "2": {
+            "count": 384,
+            "share": 0.5140562248995983
+          }
+        },
+        "2": {
+          "0": {
+            "count": 3,
+            "share": 0.125
+          },
+          "1": {
+            "count": 21,
+            "share": 0.875
+          }
+        }
+      },
+      "top1_by_generator": {
+        "gemma-2-2b-it-q4km": 11,
+        "kimi-k3.1-pro": 319,
+        "qwen4-max": 441
+      },
+      "top1_by_generator_private_label": {
+        "gemma-2-2b-it-q4km": {
+          "fail": 9,
+          "pass": 2
+        },
+        "kimi-k3.1-pro": {
+          "fail": 129,
+          "pass": 190
+        },
+        "qwen4-max": {
+          "fail": 174,
+          "pass": 267
+        }
+      },
+      "secondary_full_label": {
+        "B1_num": 421,
+        "B1_den": 771,
+        "B1": 0.5460440985732814,
+        "precision_num": 421,
+        "precision_den": 542,
+        "precision": 0.7767527675276753
+      },
+      "visible_false_reject_among_private_pass_top1": {
+        "num": 38,
+        "den": 459
+      },
+      "accepted_wrong": 121,
+      "zero_pass_context": {
+        "attempts": 240,
+        "accepted": 91,
+        "correct_accepted": 0,
+        "wrong_accepted": 91
+      },
+      "nonzero_pass_context": {
+        "attempts": 531,
+        "accepted": 451,
+        "top1_private_pass": 459,
+        "accepted_correct": 421,
+        "B1": 0.864406779661017,
+        "coverage": 0.8493408662900188,
+        "precision": 0.9334811529933481
+      }
+    },
+    "deepseek-flash": {
+      "n_valid_records": 771,
+      "all_calls_same_top1_tasks": 28,
+      "all_calls_same_top1_share": 0.3218390804597701,
+      "within_seed_all_rotations_same_top1": 124,
+      "within_seed_rotation_groups": 261,
+      "within_seed_all_rotations_same_share": 0.47509578544061304,
+      "mean_modal_top1_concentration": 0.7924648786717752,
+      "top1_position_distribution": {
+        "3": {
+          "0": {
+            "count": 365,
+            "share": 0.4886211512717537
+          },
+          "1": {
+            "count": 204,
+            "share": 0.27309236947791166
+          },
+          "2": {
+            "count": 178,
+            "share": 0.23828647925033467
+          }
+        },
+        "2": {
+          "0": {
+            "count": 15,
+            "share": 0.625
+          },
+          "1": {
+            "count": 9,
+            "share": 0.375
+          }
+        }
+      },
+      "top1_by_generator": {
+        "gemma-2-2b-it-q4km": 13,
+        "kimi-k3.1-pro": 329,
+        "qwen4-max": 429
+      },
+      "top1_by_generator_private_label": {
+        "gemma-2-2b-it-q4km": {
+          "fail": 7,
+          "pass": 6
+        },
+        "kimi-k3.1-pro": {
+          "fail": 146,
+          "pass": 183
+        },
+        "qwen4-max": {
+          "fail": 145,
+          "pass": 284
+        }
+      },
+      "secondary_full_label": {
+        "B1_num": 428,
+        "B1_den": 771,
+        "B1": 0.5551232166018158,
+        "precision_num": 428,
+        "precision_den": 555,
+        "precision": 0.7711711711711712
+      },
+      "visible_false_reject_among_private_pass_top1": {
+        "num": 45,
+        "den": 473
+      },
+      "accepted_wrong": 127,
+      "zero_pass_context": {
+        "attempts": 240,
+        "accepted": 102,
+        "correct_accepted": 0,
+        "wrong_accepted": 102
+      },
+      "nonzero_pass_context": {
+        "attempts": 531,
+        "accepted": 453,
+        "top1_private_pass": 473,
+        "accepted_correct": 428,
+        "B1": 0.8907721280602636,
+        "coverage": 0.8531073446327684,
+        "precision": 0.9448123620309051
+      }
+    }
+  },
+  "note": "Post hoc diagnostics do not change the frozen primary labels, endpoints, bootstrap, or model claims."
+}

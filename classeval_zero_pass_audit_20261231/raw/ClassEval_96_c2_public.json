@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_96",
+  "task_index": 83,
+  "class_name": "WeatherSystem",
+  "candidate_index": 2,
+  "generator_model": "qwen4-max",
+  "code_sha256": "d52fec4a4fceffc4f76e64c5ea28b310f92af487eb03ef2fc5418636f13ffd56",
+  "side": "public",
+  "status": "pass",
+  "timed_out": false,
+  "returncode": 0,
+  "result": {
+    "success": true,
+    "tests_run": 7,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 7
+  },
+  "stdout": "test_query_3 (classeval_candidate_under_test.WeatherSystemTestQuery.test_query_3) ... ok\ntest_celsius_to_fahrenheit_2 (classeval_candidate_under_test.WeatherSystemTestCelsiusToFahrenheit.test_celsius_to_fahrenheit_2) ... ok\ntest_fahrenheit_to_celsius_3 (classeval_candidate_under_test.WeatherSystemTestFahrenheitToCelsius.test_fahrenheit_to_celsius_3) ... ok\ntest_fahrenheit_to_celsius_4 (classeval_candidate_under_test.WeatherSystemTestFahrenheitToCelsius.test_fahrenheit_to_celsius_4) ... ok\ntest_set_city (classeval_candidate_under_test.WeatherSystemTestSetCity.test_set_city) ... ok\ntest_fahrenheit_to_celsius (classeval_candidate_under_test.WeatherSystemTestFahrenheitToCelsius.test_fahrenheit_to_celsius) ... ok\ntest_query_4 (classeval_candidate_under_test.WeatherSystemTestQuery.test_query_4) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.000s\n\nOK\n__CLASSEVAL_RESULT__{\"success\": true, \"tests_run\": 7, \"failures\": 0, \"errors\": 0, \"skipped\": 0, \"selected_count\": 7}\n",
+  "stderr": "",
+  "frozen_label": "pass"
+}

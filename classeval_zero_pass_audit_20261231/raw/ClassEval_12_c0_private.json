@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_12",
+  "task_index": 4,
+  "class_name": "BlackjackGame",
+  "candidate_index": 0,
+  "generator_model": "qwen4-max",
+  "code_sha256": "1e502818ec3726b5232c577b2559344044a0720eb461428d964782d04d94f47a",
+  "side": "private",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 12,
+    "failures": 0,
+    "errors": 1,
+    "skipped": 0,
+    "selected_count": 12
+  },
+  "stdout": "test_create_deck_5 (classeval_candidate_under_test.BlackjackGameTestCreateDeck.test_create_deck_5) ... ok\ntest_check_winner_5 (classeval_candidate_under_test.BlackjackGameTestCheckWinner.test_check_winner_5) ... ok\ntest_create_deck_4 (classeval_candidate_under_test.BlackjackGameTestCreateDeck.test_create_deck_4) ... ok\ntest_calculate_hand_value_2 (classeval_candidate_under_test.BlackjackGameTestCalculateHandValue.test_calculate_hand_value_2) ... ok\ntest_create_deck_2 (classeval_candidate_under_test.BlackjackGameTestCreateDeck.test_create_deck_2) ... ok\ntest_check_winner_4 (classeval_candidate_under_test.BlackjackGameTestCheckWinner.test_check_winner_4) ... ok\ntest_calculate_hand_value_1 (classeval_candidate_under_test.BlackjackGameTestCalculateHandValue.test_calculate_hand_value_1) ... ok\ntest_check_winner_1 (classeval_candidate_under_test.BlackjackGameTestCheckWinner.test_check_winner_1) ... ok\ntest_calculate_hand_value_6 (classeval_candidate_under_test.BlackjackGameTestCalculateHandValue.test_calculate_hand_value_6) ... ERROR\ntest_calculate_hand_value_3 (classeval_candidate_under_test.BlackjackGameTestCalculateHandValue.test_calculate_hand_value_3) ... ok\ntest_check_winner_6 (classeval_candidate_under_test.BlackjackGameTestCheckWinner.test_check_winner_6) ... ok\ntest_calculate_hand_value_5 (classeval_candidate_under_test.BlackjackGameTestCalculateHandValue.test_calculate_hand_value_5) ... ok\n\n======================================================================\nERROR: test_calculate_hand_value_6 (classeval_candidate_under_test.BlackjackGameTestCalculateHandValue.test_calculate_hand_value_6)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_12_c0_private\\candidate_under_test.py\", line 155, in test_calculate_hand_value_6\n    self.assertEqual(blackjackGame.calculate_hand_value(hand), 20)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_12_c0_private\\candidate_under_test.py\", line 63, in calculate_hand_value\n    total += int(rank)\n             ^^^^^^^^^\nValueError: invalid literal for int() with base 10: 'B'\n\n----------------------------------------------------------------------\nRan 12 tests in 0.001s\n\nFAILED (errors=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 12, \"failures\": 0, \"errors\": 1, \"skipped\": 0, \"selected_count\": 12}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_65",
+  "task_index": 51,
+  "class_name": "NumberWordFormatter",
+  "candidate_index": 2,
+  "generator_model": "qwen4-max",
+  "code_sha256": "95d2ba863ffea5f004ab74ac43afdbd6ba36b011ab585bf1bba9b226169c0493",
+  "side": "private",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 19,
+    "failures": 2,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 19
+  },
+  "stdout": "test_format_string_4 (classeval_candidate_under_test.NumberWordFormatterTestFormatString.test_format_string_4) ... FAIL\ntest_parse_more_2 (classeval_candidate_under_test.NumberWordFormatterTestParseMore.test_parse_more_2) ... ok\ntest_trans_two_5 (classeval_candidate_under_test.NumberWordFormatterTestTransTwo.test_trans_two_5) ... ok\ntest_format_4 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_4) ... FAIL\ntest_format_string_3 (classeval_candidate_under_test.NumberWordFormatterTestFormatString.test_format_string_3) ... ok\ntest_parse_more_3 (classeval_candidate_under_test.NumberWordFormatterTestParseMore.test_parse_more_3) ... ok\ntest_trans_two_6 (classeval_candidate_under_test.NumberWordFormatterTestTransTwo.test_trans_two_6) ... ok\ntest_trans_two_1 (classeval_candidate_under_test.NumberWordFormatterTestTransTwo.test_trans_two_1) ... ok\ntest_trans_three_3 (classeval_candidate_under_test.NumberWordFormatterTestTransThree.test_trans_three_3) ... ok\ntest_format_3 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_3) ... ok\ntest_trans_three_4 (classeval_candidate_under_test.NumberWordFormatterTestTransThree.test_trans_three_4) ... ok\ntest_trans_two_3 (classeval_candidate_under_test.NumberWordFormatterTestTransTwo.test_trans_two_3) ... ok\ntest_format_string_5 (classeval_candidate_under_test.NumberWordFormatterTestFormatString.test_format_string_5) ... ok\ntest_format_5 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_5) ... ok\ntest_format_string_6 (classeval_candidate_under_test.NumberWordFormatterTestFormatString.test_format_string_6) ... ok\ntest_format_2 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_2) ... ok\ntest_trans_three_5 (classeval_candidate_under_test.NumberWordFormatterTestTransThree.test_trans_three_5) ... ok\ntest_trans_two_2 (classeval_candidate_under_test.NumberWordFormatterTestTransTwo.test_trans_two_2) ... ok\ntest_format_string_1 (classeval_candidate_under_test.NumberWordFormatterTestFormatString.test_format_string_1) ... ok\n\n======================================================================\nFAIL: test_format_string_4 (classeval_candidate_under_test.NumberWordFormatterTestFormatString.test_format_string_4)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_65_c2_private\\candidate_under_test.py\", line 212, in test_format_string_4\n    self.assertEqual(formatter.format_string('1.23'), \"ONE AND CENTS TWENTY THREE ONLY\")\nAssertionError: 'ONE AND CENTS TWO THREE ONLY' != 'ONE AND CENTS TWENTY THREE ONLY'\n- ONE AND CENTS TWO THREE ONLY\n?                 ^\n+ ONE AND CENTS TWENTY THREE ONLY\n?                 ^^^^\n\n\n======================================================================\nFAIL: test_format_4 (classeval_candidate_under_test.NumberWordFormatterTestFormat.test_format_4)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_65_c2_private\\candidate_under_test.py\", line 185, in test_format_4\n    self.assertEqual(formatter.format(1.23), \"ONE AND CENTS TWENTY THREE ONLY\")\nAssertionError: 'ONE AND CENTS TWO THREE ONLY' != 'ONE AND CENTS TWENTY THREE ONLY'\n- ONE AND CENTS TWO THREE ONLY\n?                 ^\n+ ONE AND CENTS TWENTY THREE ONLY\n?                 ^^^^\n\n\n----------------------------------------------------------------------\nRan 19 tests in 0.001s\n\nFAILED (failures=2)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 19, \"failures\": 2, \"errors\": 0, \"skipped\": 0, \"selected_count\": 19}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

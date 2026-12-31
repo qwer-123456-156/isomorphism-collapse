@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_57",
+  "task_index": 42,
+  "class_name": "MetricsCalculator2",
+  "candidate_index": 0,
+  "generator_model": "qwen4-max",
+  "code_sha256": "34e271c7269f0ac4f8920406db44acf4be21e8cbea0cffaa7261fd493260958e",
+  "side": "private",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 14,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 14
+  },
+  "stdout": "test_mrr_4 (classeval_candidate_under_test.MetricsCalculator2TestMrr.test_mrr_4) ... ok\ntest_mrr_1 (classeval_candidate_under_test.MetricsCalculator2TestMrr.test_mrr_1) ... ok\ntest_mrr_6 (classeval_candidate_under_test.MetricsCalculator2TestMrr.test_mrr_6) ... ok\ntest_mrr_5 (classeval_candidate_under_test.MetricsCalculator2TestMrr.test_mrr_5) ... ok\ntest_map_8 (classeval_candidate_under_test.MetricsCalculator2TestMap.test_map_8) ... ok\ntest_metricscalculator2_4 (classeval_candidate_under_test.MetricsCalculator2Test.test_metricscalculator2_4) ... ok\ntest_mrr_3 (classeval_candidate_under_test.MetricsCalculator2TestMrr.test_mrr_3) ... ok\ntest_metricscalculator2_1 (classeval_candidate_under_test.MetricsCalculator2Test.test_metricscalculator2_1) ... ok\ntest_mrr_2 (classeval_candidate_under_test.MetricsCalculator2TestMrr.test_mrr_2) ... ok\ntest_map_5 (classeval_candidate_under_test.MetricsCalculator2TestMap.test_map_5) ... ok\ntest_metricscalculator2_3 (classeval_candidate_under_test.MetricsCalculator2Test.test_metricscalculator2_3) ... ok\ntest_map_6 (classeval_candidate_under_test.MetricsCalculator2TestMap.test_map_6) ... ok\ntest_map_4 (classeval_candidate_under_test.MetricsCalculator2TestMap.test_map_4) ... ok\ntest_mrr_7 (classeval_candidate_under_test.MetricsCalculator2TestMrr.test_mrr_7) ... FAIL\n\n======================================================================\nFAIL: test_mrr_7 (classeval_candidate_under_test.MetricsCalculator2TestMrr.test_mrr_7)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_57_c0_private\\candidate_under_test.py\", line 130, in test_mrr_7\n    self.assertEqual(res2, [0.0])\nAssertionError: Lists differ: [] != [0.0]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n0.0\n\n- []\n+ [0.0]\n\n----------------------------------------------------------------------\nRan 14 tests in 0.001s\n\nFAILED (failures=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 14, \"failures\": 1, \"errors\": 0, \"skipped\": 0, \"selected_count\": 14}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

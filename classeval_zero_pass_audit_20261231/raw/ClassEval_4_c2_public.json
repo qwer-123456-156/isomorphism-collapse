@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_4",
+  "task_index": 30,
+  "class_name": "AssessmentSystem",
+  "candidate_index": 2,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "e78c0ccb8a4c3af244bb9ade1b5365ff9ea8e3cbb991c9749fdd9c8007563e48",
+  "side": "public",
+  "status": "pass",
+  "timed_out": false,
+  "returncode": 0,
+  "result": {
+    "success": true,
+    "tests_run": 10,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 10
+  },
+  "stdout": "test_add_student_3 (classeval_candidate_under_test.AssessmentSystemTestAddStudent.test_add_student_3) ... ok\ntest_get_top_student_5 (classeval_candidate_under_test.AssessmentSystemTestGetTopStudent.test_get_top_student_5) ... ok\ntest_get_all_students_with_fail_course_5 (classeval_candidate_under_test.AssessmentSystemTestGetAllStudentsWithFailCourse.test_get_all_students_with_fail_course_5) ... ok\ntest_get_course_average_5 (classeval_candidate_under_test.AssessmentSystemTestGetCourseAverage.test_get_course_average_5) ... ok\ntest_get_all_students_with_fail_course_4 (classeval_candidate_under_test.AssessmentSystemTestGetAllStudentsWithFailCourse.test_get_all_students_with_fail_course_4) ... ok\ntest_add_course_score_4 (classeval_candidate_under_test.AssessmentSystemTestAddCourseScore.test_add_course_score_4) ... ok\ntest_get_all_students_with_fail_course_3 (classeval_candidate_under_test.AssessmentSystemTestGetAllStudentsWithFailCourse.test_get_all_students_with_fail_course_3) ... ok\ntest_get_gpa_4 (classeval_candidate_under_test.AssessmentSystemTestGetGPA.test_get_gpa_4) ... ok\ntest_add_course_score_2 (classeval_candidate_under_test.AssessmentSystemTestAddCourseScore.test_add_course_score_2) ... ok\ntest_get_top_student_4 (classeval_candidate_under_test.AssessmentSystemTestGetTopStudent.test_get_top_student_4) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.000s\n\nOK\n__CLASSEVAL_RESULT__{\"success\": true, \"tests_run\": 10, \"failures\": 0, \"errors\": 0, \"skipped\": 0, \"selected_count\": 10}\n",
+  "stderr": "",
+  "frozen_label": "pass"
+}

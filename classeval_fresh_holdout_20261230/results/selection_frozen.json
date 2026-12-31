@@ -1,0 +1,48 @@
+{
+  "experiment": "classeval_fresh_holdout_20261230",
+  "status": "SELECTION_RECORDS_FROZEN_BEFORE_CANDIDATE_TESTS",
+  "pools_sha256": "003dfceaffd8f074cba3e0da9d4ef26f475b68ddcf87d9cac514d4e68b537d3d",
+  "seeds": [
+    20270101,
+    20270102,
+    20270103
+  ],
+  "expected_task_seed_rotation_records_per_model": 771,
+  "models": {
+    "deepseek-v4-pro": {
+      "role": "primary",
+      "planned_calls": 771,
+      "n_records": 771,
+      "n_valid": 771,
+      "n_invalid": 0,
+      "n_api_errors": 0,
+      "n_missing_probability_letter_records": 0,
+      "cost_cny": 4.7670108,
+      "records_all_sha256": "c9c73a48e4218508292db724a19a39d1acf6dbb4dee49449f86342eb317ce9f0",
+      "summary_selection_sha256": "6ffa4dba0cfa6e349d727f6bd3db8b1c58d993bdce4b8c9ece75c53ed8b8df32",
+      "per_seed_sha256": {
+        "records_20270101.json": "76ffad2fc2861e31f53ea2a17b0e563ba844048c673997c205dbb6f1ef5214e8",
+        "records_20270102.json": "bbc51906f2822df0bbb377bf888b589cfba66084fde6d522a997e7fd27ff134c",
+        "records_20270103.json": "8f2b68057d9f0a660790af608a8aa9bdf6beab558b7707577d9280ec794903f9"
+      }
+    },
+    "deepseek-flash": {
+      "role": "comparator",
+      "planned_calls": 771,
+      "n_records": 771,
+      "n_valid": 771,
+      "n_invalid": 0,
+      "n_api_errors": 0,
+      "n_missing_probability_letter_records": 0,
+      "cost_cny": 0.94142852,
+      "records_all_sha256": "4ed2913b32b6fd82a29cc2a9ae46086437d07ae5909fd5d42664c6a8e18a4e54",
+      "summary_selection_sha256": "b36f486d700bd1fe6e5c4cf22e127611c59c43d6d32727b6355fdaf2a294c6c5",
+      "per_seed_sha256": {
+        "records_20270101.json": "cb5b2e0e64e2c1e20a0dc01bd7441bda99ad8ec388056225877cb8bf119ff1a1",
+        "records_20270102.json": "14a450a625e1323ac292d2a5a5ae2ebd68d11323cf0ab47c0a77cc4b330ccd48",
+        "records_20270103.json": "b0fe73b6084236b20dc8b9c34784a94432cb679cb2116a58c178961e5c5ef9fe"
+      }
+    }
+  },
+  "note": "No candidate tests were executed before this seal; run_candidate_tests.py checks this file."
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_23",
+  "task_index": 14,
+  "class_name": "CombinationCalculator",
+  "candidate_index": 1,
+  "generator_model": "gemma-2-2b-it-q4km",
+  "code_sha256": "631487845658ca7a6c2b4a990b8e5c31430ec0c7914e2dc4101d6029b807fb5f",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 8,
+    "failures": 3,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 8
+  },
+  "stdout": "test_count (classeval_candidate_under_test.CombinationCalculatorTestCount.test_count) ... ok\ntest_select2 (classeval_candidate_under_test.CombinationCalculatorTestSelect2.test_select2) ... FAIL\ntest_select_5 (classeval_candidate_under_test.CombinationCalculatorTestSelect.test_select_5) ... ok\ntest_select_2 (classeval_candidate_under_test.CombinationCalculatorTestSelect.test_select_2) ... ok\ntest_select2_3 (classeval_candidate_under_test.CombinationCalculatorTestSelect2.test_select2_3) ... FAIL\ntest_count_all_2 (classeval_candidate_under_test.CombinationCalculatorTestCountAll.test_count_all_2) ... FAIL\ntest_count_3 (classeval_candidate_under_test.CombinationCalculatorTestCount.test_count_3) ... ok\ntest_count_5 (classeval_candidate_under_test.CombinationCalculatorTestCount.test_count_5) ... ok\n\n======================================================================\nFAIL: test_select2 (classeval_candidate_under_test.CombinationCalculatorTestSelect2.test_select2)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_23_c1_public\\candidate_under_test.py\", line 175, in test_select2\n    self.assertEqual(result, [['A', 'B'], ['A', 'C'], ['A', 'D'], ['B', 'C'], ['B', 'D'], ['C', 'D']])\nAssertionError: Lists differ: [[None, None], [None, None]] != [['A', 'B'], ['A', 'C'], ['A', 'D'], ['B', 'C'], ['B', 'D'], ['C', 'D']]\n\nFirst differing element 0:\n[None, None]\n['A', 'B']\n\nSecond list contains 4 additional elements.\nFirst extra element 2:\n['A', 'D']\n\n- [[None, None], [None, None]]\n+ [['A', 'B'], ['A', 'C'], ['A', 'D'], ['B', 'C'], ['B', 'D'], ['C', 'D']]\n\n======================================================================\nFAIL: test_select2_3 (classeval_candidate_under_test.CombinationCalculatorTestSelect2.test_select2_3)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_23_c1_public\\candidate_under_test.py\", line 187, in test_select2_3\n    self.assertEqual(result, [['A'], ['B'], ['C'], ['D']])\nAssertionError: Lists differ: [[None]] != [['A'], ['B'], ['C'], ['D']]\n\nFirst differing element 0:\n[None]\n['A']\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n['B']\n\n- [[None]]\n+ [['A'], ['B'], ['C'], ['D']]\n\n======================================================================\nFAIL: test_count_all_2 (classeval_candidate_under_test.CombinationCalculatorTestCountAll.test_count_all_2)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_23_c1_public\\candidate_under_test.py\", line 116, in test_count_all_2\n    self.assertEqual(CombinationCalculator.count_all(-1), False)\nAssertionError: inf != False\n\n----------------------------------------------------------------------\nRan 8 tests in 0.001s\n\nFAILED (failures=3)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 8, \"failures\": 3, \"errors\": 0, \"skipped\": 0, \"selected_count\": 8}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

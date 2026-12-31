@@ -1,0 +1,90 @@
+{
+  "experiment": "classeval_zero_pass_audit_20261231",
+  "n_checks": 16,
+  "n_passed": 16,
+  "n_failed": 0,
+  "checks": [
+    {
+      "name": "27_tasks_80_candidates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "160_test_groups_rerun",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero_frozen_label_mismatches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "all_80_private_fail",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "public_21_pass_59_fail",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no_extra_contract_only_in_metadata",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "160_raw_files_exist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "task_27_spec_test_ambiguity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "subtypes_11_conflict_16_underspecified",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "candidate_76_3_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "23_all_candidates_share_4_strong_only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "task_audit_ids_match_evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "candidate_audit_ids_match_evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "conclusion_does_not_claim_human_or_external",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "parent_primary_artifacts_unchanged",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "parent_results_manifest_exists",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "parent_results_manifest_sha256": "6a9dddf3d7b64f9db82a9b8ae9a6ad6e3c9ad81f5f49fb665e6a689f4b188db7",
+  "note": "Author-side post hoc audit only; no API calls and no independent human review."
+}

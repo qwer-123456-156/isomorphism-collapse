@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_88",
+  "task_index": 75,
+  "class_name": "TriCalculator",
+  "candidate_index": 1,
+  "generator_model": "qwen4-max",
+  "code_sha256": "a2205bddebe7ca8a1ed487a8602331a54c90438ae2a12735e3d68d0e0ff32250",
+  "side": "public",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 8,
+    "failures": 2,
+    "errors": 1,
+    "skipped": 0,
+    "selected_count": 8
+  },
+  "stdout": "test_sin_4 (classeval_candidate_under_test.TriCalculatorTestSin.test_sin_4) ... ok\ntest_factorial_2 (classeval_candidate_under_test.TriCalculatorTestFactorial.test_factorial_2) ... ok\ntest_taylor_2 (classeval_candidate_under_test.TriCalculatorTestTaylor.test_taylor_2) ... ok\ntest_tan_2 (classeval_candidate_under_test.TriCalculatorTestTan.test_tan_2) ... ERROR\ntest_sin_2 (classeval_candidate_under_test.TriCalculatorTestSin.test_sin_2) ... ok\ntest_sin_5 (classeval_candidate_under_test.TriCalculatorTestSin.test_sin_5) ... ok\ntest_cos_4 (classeval_candidate_under_test.TriCalculatorTestCos.test_cos_4) ... FAIL\ntest_sin_1 (classeval_candidate_under_test.TriCalculatorTestSin.test_sin_1) ... FAIL\n\n======================================================================\nERROR: test_tan_2 (classeval_candidate_under_test.TriCalculatorTestTan.test_tan_2)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_88_c1_public\\candidate_under_test.py\", line 178, in test_tan_2\n    self.assertEqual(tricalculator.tan(90), False)\n                     ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_88_c1_public\\candidate_under_test.py\", line 76, in tan\n    raise ValueError(\"tan is undefined for this angle\")\nValueError: tan is undefined for this angle\n\n======================================================================\nFAIL: test_cos_4 (classeval_candidate_under_test.TriCalculatorTestCos.test_cos_4)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_88_c1_public\\candidate_under_test.py\", line 98, in test_cos_4\n    self.assertEqual(tricalculator.cos(90), 0.0)\nAssertionError: 4.2539467343847745e-17 != 0.0\n\n======================================================================\nFAIL: test_sin_1 (classeval_candidate_under_test.TriCalculatorTestSin.test_sin_1)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_88_c1_public\\candidate_under_test.py\", line 152, in test_sin_1\n    self.assertEqual(tricalculator.sin(30), 0.5)\nAssertionError: 0.5000000000000001 != 0.5\n\n----------------------------------------------------------------------\nRan 8 tests in 0.001s\n\nFAILED (failures=2, errors=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 8, \"failures\": 2, \"errors\": 1, \"skipped\": 0, \"selected_count\": 8}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

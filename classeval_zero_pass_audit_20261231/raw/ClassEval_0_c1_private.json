@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_0",
+  "task_index": 0,
+  "class_name": "AccessGatewayFilter",
+  "candidate_index": 1,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "4b0ed1b7e9809aff9b4e51a64b2c1420dd5adb819136840f60eb2262fca77933",
+  "side": "private",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 13,
+    "failures": 2,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 13
+  },
+  "stdout": "test_filter_6 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_6) ... ok\ntest_filter_2 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_2) ... ok\ntest_is_start_with_2 (classeval_candidate_under_test.AccessGatewayFilterTestIsStartWith.test_is_start_with_2) ... ok\ntest_get_jwt_user_1 (classeval_candidate_under_test.AccessGatewayFilterTestGetJwtUser.test_get_jwt_user_1) ... ok\ntest_get_jwt_user_3 (classeval_candidate_under_test.AccessGatewayFilterTestGetJwtUser.test_get_jwt_user_3) ... ok\ntest_is_start_with_5 (classeval_candidate_under_test.AccessGatewayFilterTestIsStartWith.test_is_start_with_5) ... ok\ntest_get_jwt_user_5 (classeval_candidate_under_test.AccessGatewayFilterTestGetJwtUser.test_get_jwt_user_5) ... ok\ntest_filter_8 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_8) ... FAIL\ntest_get_jwt_user_4 (classeval_candidate_under_test.AccessGatewayFilterTestGetJwtUser.test_get_jwt_user_4) ... ok\ntest_filter_4 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_4) ... ok\ntest_filter_3 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_3) ... ok\ntest_filter_7 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_7) ... FAIL\ntest_AccessGatewayFilter (classeval_candidate_under_test.AccessGatewayFilterTest.test_AccessGatewayFilter) ... ok\n\n======================================================================\nFAIL: test_filter_8 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_8)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_0_c1_private\\candidate_under_test.py\", line 130, in test_filter_8\n    self.assertTrue(res)\nAssertionError: False is not true\n\n======================================================================\nFAIL: test_filter_7 (classeval_candidate_under_test.AccessGatewayFilterTestFilter.test_filter_7)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_0_c1_private\\candidate_under_test.py\", line 121, in test_filter_7\n    self.assertIsNone(res)\nAssertionError: True is not None\n\n----------------------------------------------------------------------\nRan 13 tests in 0.001s\n\nFAILED (failures=2)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 13, \"failures\": 2, \"errors\": 0, \"skipped\": 0, \"selected_count\": 13}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

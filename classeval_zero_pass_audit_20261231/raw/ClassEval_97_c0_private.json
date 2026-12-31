@@ -1,0 +1,23 @@
+{
+  "task_id": "ClassEval_97",
+  "task_index": 84,
+  "class_name": "Words2Numbers",
+  "candidate_index": 0,
+  "generator_model": "kimi-k3.1-pro",
+  "code_sha256": "7757f48907b2203316ab30ecc09f61d89bc50e1232c23cb6140c1d8f71f483f6",
+  "side": "private",
+  "status": "fail",
+  "timed_out": false,
+  "returncode": 1,
+  "result": {
+    "success": false,
+    "tests_run": 9,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "selected_count": 9
+  },
+  "stdout": "test_is_valid_input3 (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input3) ... FAIL\ntest_text2int6 (classeval_candidate_under_test.Words2NumbersTestText2Int.test_text2int6) ... ok\ntest_text2int (classeval_candidate_under_test.Words2NumbersTestText2Int.test_text2int) ... ok\ntest_main (classeval_candidate_under_test.Words2NumbersTestMain.test_main) ... ok\ntest_is_valid_input2 (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input2) ... ok\ntest_text2int3 (classeval_candidate_under_test.Words2NumbersTestText2Int.test_text2int3) ... ok\ntest_text2int4 (classeval_candidate_under_test.Words2NumbersTestText2Int.test_text2int4) ... ok\ntest_text2int2 (classeval_candidate_under_test.Words2NumbersTestText2Int.test_text2int2) ... ok\ntest_is_valid_input6 (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input6) ... ok\n\n======================================================================\nFAIL: test_is_valid_input3 (classeval_candidate_under_test.Words2NumbersTestIsValidInput.test_is_valid_input3)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\21182\\Documents\\deepseek-harness\\default-workspace\\isomorphism_collapse\\classeval_zero_pass_audit_20261231\\workdirs\\ClassEval_97_c0_private\\candidate_under_test.py\", line 123, in test_is_valid_input3\n    self.assertTrue(w2n.is_valid_input(\"twenty-fifth thousand three hundred and forty-second\"))\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 9 tests in 0.001s\n\nFAILED (failures=1)\n__CLASSEVAL_RESULT__{\"success\": false, \"tests_run\": 9, \"failures\": 1, \"errors\": 0, \"skipped\": 0, \"selected_count\": 9}\n",
+  "stderr": "",
+  "frozen_label": "fail"
+}

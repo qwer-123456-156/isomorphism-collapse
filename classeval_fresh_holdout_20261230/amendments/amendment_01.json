@@ -1,0 +1,33 @@
+{
+  "amendment_id": "AMENDMENT_01_KIMI_TEMPERATURE",
+  "created_at_beijing": "2026-12-30T22:24:00+08:00",
+  "phase": "generation",
+  "result_driven": false,
+  "reason": "Moonshot HTTP 400 rejected temperature=0.8 for kimi-k3.1-pro: only 1 is allowed",
+  "failed_call": {
+    "model": "kimi-k3.1-pro",
+    "task_id": "ClassEval_0",
+    "status": "api_error",
+    "returned_candidate": false,
+    "error": "RuntimeError: HTTP 400: invalid_request_error: invalid temperature: only 1 is allowed for this model",
+    "record": "results/generation/kimi-k3.1-pro/generation_records.json"
+  },
+  "change": {
+    "kimi-k3.1-pro.request_parameters.temperature": {
+      "from": 0.8,
+      "to": 1.0
+    }
+  },
+  "unchanged": [
+    "all 87 tasks and their frozen test split",
+    "generation prompts",
+    "candidate extraction and validity rules",
+    "Qwen4 Max and Gemma generation parameters",
+    "all budgets",
+    "both selectors",
+    "all endpoints, denominators, bootstrap and sensitivity rules"
+  ],
+  "original_manifest_file_sha256": "f4f87a88df73fd8c9316d2e3239c09f52d1974100025afb2dc801d7cb485189f",
+  "original_model_plan_sha256": "07de6a48fd3d8491cced0a418ddc3a01c855b51818efa18dd3771a3544a17b04",
+  "amended_model_plan_sha256": "392db2d33d5db13ce1941615f6646b4b65945a2a4bc61d810c5302e79dda73ea"
+}
