@@ -1,0 +1,9 @@
+embedding,threshold,total_queries,rejected_num,allowed_hits,correct_delivery_num,recompute_num,miss_kill_rate,parse_fail_num
+bge-small-zh-v1.5,0.60,600,0,600,600,0,0.000000000,0
+bge-small-zh-v1.5,0.70,600,0,600,600,0,0.000000000,0
+bge-small-zh-v1.5,0.80,600,0,535,600,65,0.000000000,0
+bge-small-zh-v1.5,0.90,600,0,282,600,318,0.000000000,0
+bge-m3,0.60,600,0,600,600,0,0.000000000,0
+bge-m3,0.70,600,0,599,600,1,0.000000000,0
+bge-m3,0.80,600,0,574,600,26,0.000000000,0
+bge-m3,0.90,600,0,339,600,261,0.000000000,0

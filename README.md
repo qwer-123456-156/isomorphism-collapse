@@ -1,23 +1,22 @@
 # VerifyKit
 
-**原 Isomorphism-Collapse（历史名）｜可复核的 AI 评测与验证机制｜独立研究**  
-谢佳峻 · 独立研究  
-*Auditable AI evaluation & verification — preregistered multi-model audits, calibration studies, and interactive prototypes.*
+**一句话**：给"AI 的判定"配一把能被人查的尺子——判定发生时留下依据，第三方能复算。
 
-因为“看起来相似”“结论一致”“已经检查过”都不等于验证，所以要把这三件事从默认信任，变成可预注册、可复算、可审计的证据。
+**三个可复算的数**（同池、同嵌入比较，不跨池横比）
 
-在 `verification_kit` 目录下执行：
+- 语义缓存：同一嵌入、同一阈值下，正确与错误两组的命中率相差约 1 个百分点（BGE-small 86.5% vs 85.6%；BGE-M3 94.25% vs 92.9%）。说明相似度本身不携带对错信息。
+- 参数一致性门：错误缓存拦截 987/987。
+- 参数一致性门：正对照误杀 0/600（脚本与输出见 `semcache_holdout_20261231/A_effectiveness_gated.csv`）。
 
-```bash
-python examples/check_published_frontier.py
-```
+**你可以直接做的三件事**
 
-**期望输出：候选级 A=15 / B=4 / C=0。**
+1. 跑一遍：`verification_kit/`（纯标准库，2 秒，不联网）
+2. 看主梁实验：`semcache_holdout_20261231/REPORT_SEMCACHE.md`（含 R3 增补）
+3. 看全部实验：`reports/INDEX.md`
 
-**以下三个数各自独立，禁止横比（第四个见“数字地图”）：**
-- **114/114** 个强模型回答有效（池子：19 个候选 × 3 个模型 × 2 种顺序 = 114 次回答；agent-mediated review，无独立人工评审、无严格盲审）。
-- **27/133 = 20.30%** 个 public 通过候选在 private 失败（池子：ClassEval 87 题、257 个测试盲候选中的 133 个 public 通过候选）。
-- **27/27** 道 zero-pass 题存在题面/测试歧义（池子：ClassEval 87 题中的 27 道 zero-pass 题；作者侧事后审计，非独立、非人审、非确认性）。
+**与已有工作的关系**：本方法与 2026 年已发表的"确定性输入键 + 复用守卫"类工作（arXiv 2611.09254）同源；我的增量在判据形态（用结构化字段一致性替代模型判等价）与记账方式（同时报漏与误杀两个分母），以及判定依据是否可被第三方复核。
+
+**边界**：纯合成题集、零 LLM 调用、无第三方复核、无真实用户。不主张可用于生产，也不主张该方法在自由文本上有效。
 
 ## 数字地图（四个数不同池，禁止横比）
 
