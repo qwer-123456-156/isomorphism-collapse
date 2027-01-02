@@ -3,7 +3,7 @@
 
 Inputs (all frozen in the repository; nothing is regenerated here):
 - tasks_200.jsonl: cache text is each task's phrasings[0];
-  queries are each task's phrasings[1:4] (1-based: 2nd-4th).
+  queries are each task's phrasings[1:5] (1-based: 2nd-5th), 4 per task.
 - generator.py: parameter parsing uses the existing per-template parsers
   through TEMPLATES[name]["parse"]; no parser is reimplemented here.
 - similarity_pairs.csv: frozen A-side cosine similarities.
@@ -43,9 +43,10 @@ FIELDS = [
     "parse_fail_num",
 ]
 
-# Work-order T1: "查询取第 2–4 个表述".  These are the zero-based indices
-# into each 5-element phrasings list.
-QUERY_PHRASE_INDEXES = (1, 2, 3)
+# Work-order T8: cache = phrasings[0]; queries = phrasings[1..4]
+# (1-based: 2nd-5th) => 200 tasks x 4 queries = 800 total_queries.
+# These are the zero-based indices into each 5-element phrasings list.
+QUERY_PHRASE_INDEXES = (1, 2, 3, 4)
 
 
 def same_slots(left, right) -> bool:
@@ -179,6 +180,8 @@ def main() -> int:
             recompute_num = total_queries - allowed_hits
             miss_kill_rate = rejected_num / total_queries if total_queries else None
 
+            if total_queries != 800:
+                raise SystemExit(f"total_queries={total_queries}，应为 800；停止，不许调口径。")
             rows.append(
                 {
                     "embedding": embedding,
@@ -198,7 +201,7 @@ def main() -> int:
             writer = csv.DictWriter(handle, fieldnames=FIELDS, lineterminator="\n")
             writer.writeheader()
             writer.writerows(rows)
-        summary_stream = sys.stdout
+        summary_stream = sys.stderr
     else:
         writer = csv.DictWriter(sys.stdout, fieldnames=FIELDS, lineterminator="\n")
         writer.writeheader()
